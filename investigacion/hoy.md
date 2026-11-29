@@ -1,6 +1,6 @@
-# Carpeta del día · 28/11/2026
+# Carpeta del día · 29/11/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-11-28 04:57 UTC. Sigues 16 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-11-29 17:50 UTC. Sigues 16 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · REPX a 40.26 $ está en su zona de entrada (≤ 46.0), potencial 44% hasta objetivo
@@ -10,9 +10,6 @@ _Resumen automático, sin IA. Precios y avisos del 2026-11-28 04:57 UTC. Sigues 
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
 - 25/11 **ALT** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 5.07 %)
-- 24/11 **ORIC** · Sube 11.4 % en un día (2.6 veces lo normal, volumen x1.3 su media) (1 día: 11.41 %)
-- 24/11 **AMPX** · 4 avisos de compra/venta de directivos (Form 4) (1 día: -6.99 %)
-- 24/11 **SSII** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -0.81 %)
 
 ## 🎯 Dentro de su zona de entrada
 - **AMPX** a 6.16 $ ≤ zona 9.5, objetivo 11.5 (+87 %), stop de tesis 6.8 · vigilar
