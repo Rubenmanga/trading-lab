@@ -88,15 +88,11 @@ lista_noticias:
     tope_mensual_usd: 3       # al llegar a este gasto en el mes, deja de llamar a Haiku hasta el mes siguiente
   empresas:
     ALT:  {nombre: "Altimmune", sector: salud, referencia: XBI}
-    MSFT: {nombre: "Microsoft", sector: tecnología, referencia: QQQ, umbral_movimiento_pct: 4}
-    RAPP: {nombre: "Rapport Therapeutics", sector: salud, referencia: XBI}
     SLS:  {nombre: "SELLAS Life Sciences", sector: salud, referencia: XBI}
     SVRA: {nombre: "Savara", sector: salud, referencia: XBI}
     KURA: {nombre: "Kura Oncology", sector: salud, referencia: XBI}
     MAIA: {nombre: "MAIA Biotechnology", sector: salud, referencia: XBI}
     OLMA: {nombre: "Olema Pharmaceuticals", sector: salud, referencia: XBI}
-    # RCAT, PGY, IPH y NVDA: vendidas en Trading 212 (16-24 nov). Cartera al 30-nov en config/mi_cartera.csv.
-    # DFTX y POET: vendidas el 16-nov-2026 (ver config/mi_cartera.csv), ya no se siguen como «tus acciones».
-  materias_primas:
-    XAU: {nombre: "Oro", yahoo: "GC=F", umbral_movimiento_pct: 3}
-    EURUSD: {nombre: "Euro/dólar (para pasar tu oro de dólares a euros)", yahoo: "EURUSD=X", umbral_movimiento_pct: 3}
+    # Cartera renovada el 30-nov-2026 (Ruben): solo estas 6. Todo lo demás está vendido (ver config/mi_cartera.csv).
+  materias_primas:              # sin oro desde el 30-nov-2026; el euro/dólar lo usa el panel para pasar tus acciones a euros
+    EURUSD: {nombre: "Euro/dólar (para pasar tus acciones de dólares a euros)", yahoo: "EURUSD=X", umbral_movimiento_pct: 3}
