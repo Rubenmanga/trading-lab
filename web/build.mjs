@@ -131,6 +131,11 @@ const datos = {
   entradas: (() => { try { return JSON.parse(leer("investigacion", "entradas.json") || "{}"); } catch { return {}; } })(),
   marcador: (() => { try { return JSON.parse(leer("investigacion/marcador", "marcador.json") || "null"); } catch { return null; } })(),
   lab,
+  // Radar de fases III (biotecs con datos de un ensayo final en 12 meses) + backtest de lecturas pasadas.
+  fase3: {
+    radar: (() => { try { return JSON.parse(leer("investigacion/fase3", "radar.json") || "null"); } catch { return null; } })(),
+    backtest: (() => { try { return JSON.parse(leer("investigacion/fase3", "backtest.json") || "null"); } catch { return null; } })(),
+  },
   // Control de riesgo (agente A): topes de pérdida, dinero en juego y listón para dinero real (`lab corto riesgo`).
   riesgo: (() => { try { return JSON.parse(leer("investigacion/riesgo", "estado.json") || "null"); } catch { return null; } })(),
   // «¿Qué da dinero de verdad?»: lab laboratorio realista (costes reales, cortables, fuera de muestra).
@@ -197,6 +202,8 @@ fresco("corto", "Bot corto del hueco", "Lo que decide el bot cada día de bolsa 
   "eToro DEMO + huecos de apertura de Yahoo", ultimaFila(csv(leer("investigacion/corto-hueco", "registro.csv")), "fecha_hora_ny"), 1, "#/bot", "investigacion/corto-hueco/registro.csv");
 fresco("laboratorio", "Laboratorio intradía", "Cuenta sombra de las estrategias del agente A (L-V 22:15 UTC)",
   "Velas de 1 minuto de Alpaca (cuenta paper), calculado en GitHub Actions", lab?.actualizado, 1, "#/lab", "investigacion/laboratorio/resumen.json");
+fresco("fase3", "Radar de fases III", "Ensayos finales de biotecs pequeñas con datos en 12 meses, con nota",
+  "ClinicalTrials.gov + SEC (caja) + Yahoo (precio), calculado en GitHub Actions", datos.fase3.radar?.actualizado, 1, "#/fase3", "investigacion/fase3/radar.json");
 const marc = (() => { try { return JSON.parse(leer("investigacion/marcador", "marcador.json") || "null"); } catch { return null; } })();
 fresco("marcador", "Marcador de aciertos", "Puntúa cada predicción frente al índice de small caps (cada viernes)",
   "Cierres de Yahoo Finance de cada acción y del IWM", marc?.actualizado, 5, "#/marcador", "investigacion/marcador/marcador.json");

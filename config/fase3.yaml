@@ -1,0 +1,63 @@
+# Radar de fases III (agente B). Busca biotecs que pueden doblar (o hundirse) con los datos de un ensayo final.
+# ⚠️ ALTO RIESGO: es una apuesta «todo o nada». Solo ideas para estudiar; nada opera solo.
+# Lo calcula GitHub Actions (workflow radar-fase3.yml) → investigacion/fase3/. Gratis: ClinicalTrials.gov, SEC, Yahoo.
+
+modo_cuenta: demo   # obligatorio en todo el proyecto: nunca dinero real
+
+censo:
+  # Ensayos de fase 3 de empresas (no universidades) cuyo «fin del objetivo principal» cae en esta ventana.
+  dias_atras: 120            # ya terminados hace poco y sin datos publicados: la lectura puede salir cualquier día
+  dias_adelante: 365
+  meses_hasta_datos: 3       # los datos suelen salir ~1-4 meses después del fin del objetivo principal
+  cap_max_musd: 8000         # solo empresas de menos de 8.000 M$ (las grandes no doblan con un ensayo)
+  cap_min_musd: 30
+  max_empresas_fase2: 160    # a cuántas se les busca la fase 2 previa (una llamada por empresa)
+
+# Tasa histórica aproximada de éxito de una fase 3 por área (redondeada; BIO/Informa/QLS «Clinical Development
+# Success Rates 2011-2020» y Wong, Siah y Lo, Biostatistics 2019). Sirve de punto de partida, no de verdad exacta.
+areas:
+  oncologia:    {tasa: 0.48, nombre: "Cáncer"}
+  neurologia:   {tasa: 0.52, nombre: "Neurología"}
+  psiquiatria:  {tasa: 0.55, nombre: "Psiquiatría"}
+  cardiometab:  {tasa: 0.60, nombre: "Corazón, riñón y metabolismo"}
+  inmunologia:  {tasa: 0.62, nombre: "Inmunología e inflamación"}
+  respiratorio: {tasa: 0.60, nombre: "Pulmón"}
+  oftalmologia: {tasa: 0.58, nombre: "Ojos"}
+  dermatologia: {tasa: 0.65, nombre: "Piel"}
+  hematologia:  {tasa: 0.68, nombre: "Sangre (no cáncer)"}
+  infecciosas:  {tasa: 0.70, nombre: "Infecciones y vacunas"}
+  otras:        {tasa: 0.58, nombre: "Otras"}
+
+# Tamaño de posición recomendado para apuestas binarias (de tu capital TOTAL de inversión).
+tamano:
+  por_apuesta_pct: 1.5        # máximo 2 %: si sale mal puedes perder 60-80 % de eso en un día
+  total_binarias_pct: 10      # todas las apuestas de fase 3 juntas
+  min_apuestas: 5             # repartir en 5 o más lecturas distintas: el método solo funciona con varias
+  texto: >-
+    El stop NO protege: la noticia sale con el mercado cerrado y la acción abre ya −60 % o +80 %.
+    Por eso el riesgo se controla con el TAMAÑO: 1-2 % de tu capital por apuesta, como mucho 10 % entre todas,
+    y siempre varias a la vez (con una sola es una moneda al aire). Una alternativa más prudente: comprar 2-3 meses
+    antes (cuando suele empezar la subida previa) y vender la mitad la víspera de los datos.
+
+# Lo que el ordenador no sabe leer en ClinicalTrials.gov: lo apunta Claude (o Ruben) a mano, con fuente y fecha.
+#   fase2: fuerte | moderada | debil | sin_fase2     mecanismo: validado | nuevo
+#   ventas_pico_musd: ventas máximas que esperan los analistas (para comparar con lo que vale la empresa)
+fichas:
+  SMMT:
+    fase2: fuerte
+    mecanismo: nuevo
+    nota: "Ivonescimab (PD-1 + VEGF). HARMONi-2 (China, 2024) batió a Keytruda en supervivencia sin progresión. +83 % el 30-nov-2026 con una fase 3."
+    fuente: "Nota de prensa de Summit Therapeutics (smmttx.com), 30-nov-2026; captura de Ruben"
+  SLS:
+    fase2: moderada
+    mecanismo: nuevo
+    nota: "Galinpepimut-S (vacuna WT1) en leucemia mieloide aguda. REGAL positiva el 18-nov-2026 (se triplicó). Es su apuesta de convicción."
+    fuente: "Nota de prensa de SELLAS (sellaslifesciences.com), 18-nov-2026"
+
+# Decisiones de la FDA ya conocidas (otra apuesta binaria, ya con fecha exacta). Vienen de la selección de salud
+# del 30-nov-2026 (investigacion/seleccion-2026-11-30/salud.md, PR #126). Fuente: pdufa.bio y notas de las empresas.
+fda:
+  - {ticker: MLYS, fecha: "2026-12-22", que: "FDA decide sobre lorundrostat (hipertensión)", fuente: "pdufa.bio + nota de Mineralys"}
+  - {ticker: DYN,  fecha: "2027-01-21", que: "FDA decide sobre z-rostudirsen (Duchenne exón 51); datos en DM1 en T1-2027", fuente: "pdufa.bio + nota de Dyne"}
+  - {ticker: APMD, fecha: "2027-02-28", que: "FDA decide sobre AD109 (apnea del sueño)", fuente: "pdufa.bio + nota de Apnimed"}
+  - {ticker: QURE, fecha: "2027-05-01", que: "FDA decide sobre AMT-130 (Huntington)", fuente: "pdufa.bio + nota de uniQure"}

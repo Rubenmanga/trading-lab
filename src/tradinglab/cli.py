@@ -167,6 +167,12 @@ def _medio(args):
         from .medio_plazo import regla_fuentes
         if regla_fuentes.main([args.ticker] if args.ticker else []):
             raise SystemExit(1)
+    elif args.accion == "fase3":
+        from .medio_plazo import fase3, fase3_backtest
+        if args.ticker in (None, "radar"):
+            print(f"Radar: {fase3.ejecutar()}")
+        if args.ticker in (None, "backtest"):
+            print(f"Backtest: {fase3_backtest.ejecutar()}")
     elif args.accion == "hoy":
         from .medio_plazo import carpeta_dia
         print(carpeta_dia.ejecutar().read_text(encoding="utf-8"))
@@ -381,7 +387,7 @@ def main(argv=None):
     pi.add_argument("accion", choices=["demo", "comprobar", "backtest", "sesion", "cerrar-todo"])
     pi.add_argument("--dias", type=int, default=30)
     pm = sub.add_parser("medio", help="Agente B: inversión a 12 meses")
-    pm.add_argument("accion", choices=["oportunidades", "cribado", "ficha", "probar", "alertas", "fuentes", "seguimiento", "noticias", "expediente", "marcador", "regla-fuentes", "hoy", "propuestas", "entrada", "autopsias"])
+    pm.add_argument("accion", choices=["oportunidades", "cribado", "ficha", "probar", "alertas", "fuentes", "seguimiento", "noticias", "expediente", "marcador", "regla-fuentes", "hoy", "propuestas", "entrada", "autopsias", "fase3"])
     pm.add_argument("ticker", nargs="?")
     pm.add_argument("--max", type=int, default=None, help="máximo de empresas a analizar (para pruebas)")
     pm.add_argument("--parte", type=int, default=1, help="oportunidades: qué trozo del universo descargar (1..N)")

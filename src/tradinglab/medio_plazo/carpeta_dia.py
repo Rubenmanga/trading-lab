@@ -127,6 +127,25 @@ def nuevas_arriba(ranking: list[dict], anterior: list[dict]) -> list[str]:
     return out
 
 
+def fase3_proximas(radar: dict, hoy: date, dias: int = 60, nota_min: int = 55) -> list[str]:
+    """Radar de fases III: lecturas de ensayo (nota alta) y decisiones de la FDA en los próximos `dias`. ⚠️ binarias."""
+    filas = []
+    for x in radar.get("fda") or []:
+        d = _fecha(x.get("fecha"))
+        if d and 0 <= (d - hoy).days <= dias:
+            filas.append(f"- ⚠️ **{x['ticker']}** FDA {d:%d/%m}: {x.get('que', '')} (binaria)")
+    vistos = set()
+    for f in radar.get("filas") or []:
+        if f.get("ticker") in vistos or (f.get("nota") or 0) < nota_min or f.get("dias") is None or f["dias"] > dias:
+            continue
+        vistos.add(f["ticker"])
+        filas.append(f"- ⚠️ **{f['ticker']}** fase 3 ({(f.get('farmaco') or '')[:30]}) · datos hacia {f.get('lectura_estimada')}"
+                     f" · nota {f['nota']}/100 · prob. aprox. {round((f.get('prob_aprox') or 0) * 100)} % (binaria)")
+        if len(vistos) >= 5:
+            break
+    return filas
+
+
 def _ranking_anterior(carpeta: Path, hoy: date, actualizado: str) -> list[dict]:
     """El último CSV de `historico/` anterior al ranking actual."""
     fecha_rank = (actualizado or "")[:10] or hoy.isoformat()
@@ -154,6 +173,7 @@ def construir(hoy: date | None = None, base: Path | None = None, tickers: dict[s
         (f"📅 Catalizadores en los próximos {DIAS_CATALIZADOR} días", catalizadores(watch, filas_rank, tickers, hoy)),
         (f"🆕 Nuevas en el top {TOP} del ranking",
          nuevas_arriba(filas_rank, _ranking_anterior(inv / "historico", hoy, rank.get("actualizado", "")))),
+        ("🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)", fase3_proximas(_json(inv / "fase3" / "radar.json"), hoy)),
     ]
     act = (estado.get("actualizado") or "")[:16].replace("T", " ")
     lineas = [f"# Carpeta del día · {hoy:%d/%m/%Y}", "",

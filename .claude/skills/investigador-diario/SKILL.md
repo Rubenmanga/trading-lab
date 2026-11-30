@@ -21,6 +21,9 @@ lo pesado ya lo hizo GitHub Actions esta noche en `investigacion/hoy.md`.
 - `stop < entrada < objetivo`. Si `hoy.md` trae zona/objetivo/stop de tesis de la lista, úsalos; si no, pon tú
   un stop prudente (≈10-15 % bajo la entrada) y dilo. Con una decisión «todo o nada» (FDA, ensayo) usa `evitar`
   o `vigilar`: ahí no hay buen precio, solo tamaño.
+- Sección «🧪 Fases III…» de `hoy.md` (radar de fases III, `investigacion/fase3/`): son apuestas binarias. Si una tiene
+  nota ≥ 70 y datos en ≤ 60 días, puedes proponerla como `vigilar` con el motivo «fase 3 hacia FECHA, nota N, prob. ~P %»
+  y recuerda el tamaño: 1-2 % del capital, nunca con stop como protección.
 - `idea`: `comprar_en_zona` (entrar si está en/por debajo de «entrada») · `vigilar` (aún no) · `evitar`.
 
 ## Pasos
