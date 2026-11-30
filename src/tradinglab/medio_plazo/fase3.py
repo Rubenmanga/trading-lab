@@ -120,15 +120,16 @@ def ticker_de(patrocinador: str, indice: dict[str, str]) -> str | None:
 def ventas_musd(facts: dict | None) -> float | None:
     """Ventas del último año completo (M$). Si ya vende mucho, un ensayo mueve menos la acción."""
     g = ((facts or {}).get("facts") or {}).get("us-gaap") or {}
-    mejor = None
-    for n in ("Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"):
+    anuales = []
+    for n in ("Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"):
         for v in ((g.get(n) or {}).get("units") or {}).get("USD") or []:
             ini, fin = _fecha(v.get("start")), _fecha(v.get("end"))
-            if ini and fin and 330 <= (fin - ini).days <= 380 and (mejor is None or v["end"] > mejor["end"]):
-                mejor = v
-        if mejor:
-            break
-    return round(mejor["val"] / 1e6, 1) if mejor else None
+            if ini and fin and 330 <= (fin - ini).days <= 380:
+                anuales.append(v)
+    if not anuales:
+        return None
+    ultimo = max(v["end"] for v in anuales)   # el último año; si hay trozos (segmentos), el total es el mayor
+    return round(max(v["val"] for v in anuales if v["end"] == ultimo) / 1e6, 1)
 
 
 def meses_de_caja(facts: dict | None) -> float | None:
@@ -200,7 +201,7 @@ def fecha_lectura(fin_principal: str | None, hoy: date, meses: int = 3) -> tuple
         return None, None
     lect = d + timedelta(days=int(meses * 30.4))
     if lect < hoy:
-        lect = hoy   # ya terminó y no hay datos: pueden salir cualquier día
+        return None, None   # ya terminó y la empresa no ha dado fecha: NO es un evento de hoy
     return lect.isoformat(), (lect - hoy).days
 
 
@@ -330,6 +331,7 @@ def montar(ensayos: list[dict], cfg: dict, hoy: date, info: dict[str, dict], fas
                           farmaco=", ".join(e.get("farmacos") or [])[:80], area=e["area"],
                           enfermedad=", ".join(e.get("condiciones") or [])[:100], estado=e["estado"],
                           fin_principal=e["fin_principal"], lectura_estimada=lect, dias=dias,
+                          terminado_sin_fecha=lect is None and bool(e.get("fin_principal")),
                           pacientes=e.get("pacientes"), objetivo=e.get("objetivo"), cap_musd=cap,
                           precio=info[t].get("precio"), ventas_musd=info[t].get("ventas_musd"), meses_caja=caja.get(t), fase2_auto=extra["fase2_auto"],
                           ficha=extra["ficha"] or None, **r, motivo=motivo(e, r, extra, cfg),
@@ -399,12 +401,13 @@ def informe(d: dict, top: int = 25) -> str:
            f"5. Tamaño: {t.get('por_apuesta_pct', 1.5)} % del capital por apuesta, máx. {t.get('total_binarias_pct', 10)} % entre todas, "
            f"en {t.get('min_apuestas', 5)} o más lecturas distintas.", "",
            "_Fuentes: ClinicalTrials.gov (fechas del ensayo), SEC (caja), Yahoo (precio y tamaño). Sin IA. "
-           "«Lectura estimada» = fin del objetivo principal + ~3 meses: la fecha exacta la da la empresa._", "",
+           "«Lectura est.» = fin del objetivo principal + ~3 meses: es una ESTIMACIÓN, no una fecha anunciada; la fecha real la da la empresa. "
+           "«Terminado, sin fecha» = el ensayo ya acabó y la empresa no ha dicho cuándo publica._", "",
            "| # | ticker | nota | prob. aprox. | lectura est. | fármaco | enfermedad | cap. M$ | caja (meses) | ensayo |",
            "|---|---|---|---|---|---|---|---|---|---|"]
     for i, f in enumerate(filas[:top], 1):
         caja = "—" if f["meses_caja"] is None else "sin quema" if f["meses_caja"] >= 999 else f"{f['meses_caja']:.0f}"
-        lin.append(f"| {i} | {f['ticker']} | {f['nota']} | {round(f['prob_aprox'] * 100)} % | {f['lectura_estimada']} | "
+        lin.append(f"| {i} | {f['ticker']} | {f['nota']} | {round(f['prob_aprox'] * 100)} % | {f['lectura_estimada'] or 'terminado, sin fecha'} | "
                    f"{f['farmaco'][:30]} | {f['enfermedad'][:40]} | {f['cap_musd']:.0f} | {caja} | [{f['nct']}]({f['fuente']}) |")
     if d.get("fda"):
         lin += ["", "## Decisiones de la FDA ya con fecha (selección de salud 30-nov)", ""]

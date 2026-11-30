@@ -66,6 +66,19 @@ def test_puntuar_y_ficha():
     assert vende["piezas"]["palanca"] == sin["piezas"]["palanca"] - 6
 
 
+def test_fecha_lectura_no_inventa_hoy():
+    assert fase3.fecha_lectura("2026-08-12", HOY) == (None, None)   # terminado sin fecha: no es «hoy»
+    assert fase3.fecha_lectura("2027-02", HOY)[0] == "2027-05-17"
+
+
+def test_ventas_toma_el_total_del_ultimo_ano():
+    facts = {"facts": {"us-gaap": {"Revenues": {"units": {"USD": [
+        {"start": "2025-01-01", "end": "2025-12-31", "val": 0},
+        {"start": "2025-01-01", "end": "2025-12-31", "val": 180e6},
+        {"start": "2020-01-01", "end": "2020-12-31", "val": 999e6}]}}}}}
+    assert fase3.ventas_musd(facts) == 180.0
+
+
 def test_fase2_auto():
     f2 = [{"farmacos": ["Ivonescimab (AK112)"], "estado": "COMPLETED", "con_resultados": True},
           {"farmacos": ["Otro"], "estado": "RECRUITING", "con_resultados": False}]

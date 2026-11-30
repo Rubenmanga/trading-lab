@@ -1159,7 +1159,7 @@ function fase3Vista() {
     const c = R.cuentas || {}, F = R.filas || [], pronto = F.filter((f) => f.dias != null && f.dias <= 90);
     h += `<div class="kpis"><div class="kpi"><div class="lbl">Fases 3 revisadas</div><div class="val">${c.ensayos_fase3 ?? "—"}</div><div class="det">en ClinicalTrials.gov</div></div>
       <div class="kpi"><div class="lbl">De empresas pequeñas</div><div class="val">${F.length}</div><div class="det">${new Set(F.map((f) => f.ticker)).size} empresas</div></div>
-      <div class="kpi"><div class="lbl">Datos en ≤ 90 días</div><div class="val">${pronto.length}</div><div class="det">fecha estimada</div></div>
+      <div class="kpi"><div class="lbl">Datos en ≤ 90 días</div><div class="val">${pronto.length}</div><div class="det">estimado, no anunciado</div></div>
       <div class="kpi"><div class="lbl">Actualizado</div><div class="val" style="font-size:1rem">${esc(diaCorto(R.actualizado))}</div><div class="det">cada noche L-V</div></div></div>`;
     if (R.fda?.length) h += `<div class="sec" style="--c:var(--warn)">Decisiones de la FDA ya con fecha</div>` + R.fda.map((x) => `<div class="card"><div class="row"><span><a class="tk" href="#/historia/${encodeURIComponent(x.ticker)}">${esc(x.ticker)}</a> <span class="sub">${esc(x.que)}</span></span><b>${esc(diaCorto(x.fecha))}</b></div><div class="mut">Fuente: ${esc(x.fuente)} · de la selección de salud del 30-nov</div></div>`).join("");
     const P = { area: "área", fase2: "fase 2", mecanismo: "mecanismo", objetivo: "objetivo", diseno: "diseño", caja: "caja", palanca: "palanca" };
@@ -1168,7 +1168,7 @@ function fase3Vista() {
       const col = f.nota >= 70 ? "okt" : f.nota >= 55 ? "warnt" : "mut";
       const caja = f.meses_caja == null ? "caja s/d" : f.meses_caja >= 999 ? "no quema caja" : `caja ~${num(f.meses_caja, 0)} meses`;
       return `<details class="card plie"><summary><div style="flex:1;min-width:0"><div class="row"><span><span class="tk">${esc(f.ticker)}</span> <span class="sub">${esc(f.farmaco || "fármaco s/d")}</span></span><b class="${col}">${f.nota}/100</b></div>
-        <div class="sub">${esc((AREA[f.area] || {}).nombre || f.area)} · ${esc(f.enfermedad)} · datos hacia <b>${esc(f.lectura_estimada || "—")}</b>${f.dias != null && f.dias <= 0 ? " (pueden salir ya)" : ""}</div>
+        <div class="sub">${esc((AREA[f.area] || {}).nombre || f.area)} · ${esc(f.enfermedad)} · ${f.lectura_estimada ? `datos estimados hacia <b>${esc(f.lectura_estimada)}</b> <span class="mut">(cálculo, no fecha anunciada)</span>` : `<b>ensayo terminado el ${esc(f.fin_principal || "—")}</b> <span class="mut">(la empresa no ha anunciado fecha de datos)</span>`}</div>
         <div class="mut">Prob. aprox. ${Math.round((f.prob_aprox || 0) * 100)} % · ${num(f.cap_musd, 0)} M$${f.precio ? ` · ${num(f.precio)} $` : ""} · ${caja}${f.fases3_empresa === 1 ? " · ⚠️ su única fase 3 en la ventana" : ""}</div></div></summary>
         <div style="margin-top:8px">${Object.keys(P).map((k) => `<span class="chip mini">${P[k]} ${f.piezas?.[k] ?? "—"}/${MAX[k]}</span>`).join(" ")}</div>
         <div class="sub" style="margin-top:6px">${esc(f.motivo)}</div>

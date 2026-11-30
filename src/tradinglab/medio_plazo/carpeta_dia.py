@@ -139,7 +139,7 @@ def fase3_proximas(radar: dict, hoy: date, dias: int = 60, nota_min: int = 55) -
         if f.get("ticker") in vistos or (f.get("nota") or 0) < nota_min or f.get("dias") is None or f["dias"] > dias:
             continue
         vistos.add(f["ticker"])
-        filas.append(f"- ⚠️ **{f['ticker']}** fase 3 ({(f.get('farmaco') or '')[:30]}) · datos hacia {f.get('lectura_estimada')}"
+        filas.append(f"- ⚠️ **{f['ticker']}** fase 3 ({(f.get('farmaco') or '')[:30]}) · datos estimados hacia {f.get('lectura_estimada')} (cálculo, no fecha anunciada)"
                      f" · nota {f['nota']}/100 · prob. aprox. {round((f.get('prob_aprox') or 0) * 100)} % (binaria)")
         if len(vistos) >= 5:
             break
