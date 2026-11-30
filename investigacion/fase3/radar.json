@@ -85,114 +85,6 @@
  },
  "filas": [
   {
-   "ticker": "AKBA",
-   "empresa": "Akebia Therapeutics",
-   "nct": "NCT06901505",
-   "titulo": "To Evaluate the Efficacy of Three Times Weekly (TIW) Vadadustat Compared to Standard of Care ESA in Patients With Anemia of CKD Receiving In-Center Hemodialysis",
-   "farmaco": "Erythropoiesis-Stimulating Agent (ESA), Vadadustat",
-   "area": "hematologia",
-   "enfermedad": "Anemia of Chronic Kidney Disease",
-   "estado": "COMPLETED",
-   "fin_principal": "2026-08-12",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 353,
-   "objetivo": "Change in hemoglobin (Hb)",
-   "cap_musd": 110.5,
-   "precio": 0.4,
-   "ventas_musd": 0.0,
-   "meses_caja": 999.0,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 84,
-   "piezas": {
-    "area": 19,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 11,
-    "caja": 15,
-    "palanca": 10
-   },
-   "prob_aprox": 0.68,
-   "tasa_area": 0.68,
-   "motivo": "Sangre (no cáncer): suele salir bien ~68 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, 353 pacientes; no quema caja.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06901505",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "LXRX",
-   "empresa": "Lexicon Pharmaceuticals",
-   "nct": "NCT06481891",
-   "titulo": "A Study to Evaluate the Efficacy and Safety of Sotagliflozin in Symptomatic Obstructive and Non-obstructive Hypertrophic Cardiomyopathy",
-   "farmaco": "Sotagliflozin",
-   "area": "cardiometab",
-   "enfermedad": "Obstructive Cardiomyopathy, Hypertrophic, Non-obstructive Hypertrophic Cardiomyopathy",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2027-01",
-   "lectura_estimada": "2027-04-16",
-   "dias": 137,
-   "pacientes": 500,
-   "objetivo": "Change from Baseline to Week 26 in Kansas City Cardiomyopathy Questionnaire Clinical Summary Score (KCCQ CSS)",
-   "cap_musd": 794.7,
-   "precio": 1.78,
-   "ventas_musd": 49.8,
-   "meses_caja": 32.4,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 82,
-   "piezas": {
-    "area": 14,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 9
-   },
-   "prob_aprox": 0.6,
-   "tasa_area": 0.6,
-   "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 500 pacientes; caja para ~32 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06481891",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "ARDX",
-   "empresa": "Ardelyx",
-   "nct": "NCT05643534",
-   "titulo": "Study to Assess Safety and Efficacy of Tenapanor for Treatment of IBS-C in Pediatric Patients 12 to Less Than 18 Years",
-   "farmaco": "Tenapanor 50 MG, Tenapanor 25 mg bid",
-   "area": "otras",
-   "enfermedad": "Irritable Bowel Syndrome With Constipation (IBS-C)",
-   "estado": "COMPLETED",
-   "fin_principal": "2026-08-20",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 180,
-   "objetivo": "6/12-week APS (abdominal pain and SBM) +2 response",
-   "cap_musd": 790.6,
-   "precio": 3.14,
-   "ventas_musd": 2.6,
-   "meses_caja": 80.6,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 81,
-   "piezas": {
-    "area": 13,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 9
-   },
-   "prob_aprox": 0.58,
-   "tasa_area": 0.58,
-   "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 180 pacientes; caja para ~81 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT05643534",
-   "fases3_empresa": 2
-  },
-  {
    "ticker": "MLTX",
    "empresa": "MoonLake Immunotherapeutics AG",
    "nct": "NCT06641089",
@@ -226,43 +118,10 @@
    "tasa_area": 0.62,
    "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 600 pacientes; caja para ~30 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06641089",
-   "fases3_empresa": 2
-  },
-  {
-   "ticker": "ARDX",
-   "empresa": "Ardelyx",
-   "nct": "NCT07382167",
-   "titulo": "A 26-Wk Study to Assess Safety & Efficacy of Tenapanor for T/t of Chronic Idiopathic Constipation in Adults",
-   "farmaco": "Tenapanor 5 mg BID, Tenapanor 25 mg BID, Tenapanor 50 mg BID",
-   "area": "otras",
-   "enfermedad": "Chronic Idiopathic Constipation (CIC)",
-   "estado": "RECRUITING",
-   "fin_principal": "2027-02-26",
-   "lectura_estimada": "2027-05-28",
-   "dias": 179,
-   "pacientes": 692,
-   "objetivo": "Durable complete spontaneous bowel movements (CSBM) response",
-   "cap_musd": 790.6,
-   "precio": 3.14,
-   "ventas_musd": 2.6,
-   "meses_caja": 80.6,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 81,
-   "piezas": {
-    "area": 13,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 9
-   },
-   "prob_aprox": 0.58,
-   "tasa_area": 0.58,
-   "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 692 pacientes; caja para ~81 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07382167",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IVVD",
@@ -274,8 +133,8 @@
    "enfermedad": "COVID-19",
    "estado": "COMPLETED",
    "fin_principal": "2026-08-15",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
+   "lectura_estimada": null,
+   "dias": null,
    "pacientes": 210,
    "objetivo": "Assessment of safety based on treatment emergent adverse events, injection site reactions, and hypersensitivity reactions through day 6",
    "cap_musd": 171.1,
@@ -298,43 +157,11 @@
    "tasa_area": 0.7,
    "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 210 pacientes; caja para ~26 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07655180",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "VRCA",
-   "empresa": "Verrica Pharmaceuticals Inc.",
-   "nct": "NCT07246590",
-   "titulo": "Cantharidin Application in Patients With Common Warts (Verruca Vulgaris) (COVE-2)",
-   "farmaco": "VP-102",
-   "area": "infecciosas",
-   "enfermedad": "Common Warts, Common Warts (Verruca Vulgaris), Human Papilloma Virus (HPV), Warts",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2026-11",
-   "lectura_estimada": "2027-02-14",
-   "dias": 76,
-   "pacientes": 302,
-   "objetivo": "Proportion of subjects achieving complete clearance of all treatable common warts (baseline and new) at the Day 84 (EOT) Visit.",
-   "cap_musd": 57.0,
-   "precio": 3.32,
-   "ventas_musd": 35.6,
-   "meses_caja": 9.8,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 78,
-   "piezas": {
-    "area": 20,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 4,
-    "palanca": 10
-   },
-   "prob_aprox": 0.7,
-   "tasa_area": 0.7,
-   "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 302 pacientes; caja para ~10 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07246590",
-   "fases3_empresa": 3
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": [],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "MNOV",
@@ -370,7 +197,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 234 pacientes; caja para ~36 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT04057898",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "NAMS",
@@ -406,7 +236,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 9541 pacientes; caja para ~51 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05202509",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "LBRX",
@@ -442,7 +275,10 @@
    "tasa_area": 0.55,
    "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 456 pacientes; caja para ~138 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07363577",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "TRVI",
@@ -478,7 +314,10 @@
    "tasa_area": 0.6,
    "motivo": "Pulmón: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 201 pacientes; caja para ~85 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07868419",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "NAMS",
@@ -514,7 +353,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 300 pacientes; caja para ~51 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06305559",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VTVT",
@@ -550,79 +392,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 150 pacientes; caja para ~37 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06334133",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "CLDX",
-   "empresa": "Celldex Therapeutics",
-   "nct": "NCT06455202",
-   "titulo": "A Phase 3 Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria (CSU)",
-   "farmaco": "barzolvolimab",
-   "area": "inmunologia",
-   "enfermedad": "Chronic Spontaneous Urticaria",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2026-08-04",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 976,
-   "objetivo": "Mean change from baseline to Week 12 of UAS7 (Urticaria Activity Score)",
-   "cap_musd": 2439.6,
-   "precio": 31.06,
-   "ventas_musd": 12.7,
-   "meses_caja": 37.0,
-   "fase2_auto": "terminada",
-   "ficha": null,
-   "nota": 75,
-   "piezas": {
-    "area": 15,
-    "fase2": 10,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 4
-   },
-   "prob_aprox": 0.62,
-   "tasa_area": 0.62,
-   "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 976 pacientes; caja para ~37 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06455202",
-   "fases3_empresa": 2
-  },
-  {
-   "ticker": "CLDX",
-   "empresa": "Celldex Therapeutics",
-   "nct": "NCT06445023",
-   "titulo": "A Phase 3 Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria",
-   "farmaco": "barzolvolimab",
-   "area": "inmunologia",
-   "enfermedad": "Chronic Spontaneous Urticaria",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2026-08-12",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 963,
-   "objetivo": "Mean change from baseline to Week 12 of UAS7 (Urticaria Activity Score)",
-   "cap_musd": 2439.6,
-   "precio": 31.06,
-   "ventas_musd": 12.7,
-   "meses_caja": 37.0,
-   "fase2_auto": "terminada",
-   "ficha": null,
-   "nota": 75,
-   "piezas": {
-    "area": 15,
-    "fase2": 10,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 4
-   },
-   "prob_aprox": 0.62,
-   "tasa_area": 0.62,
-   "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 963 pacientes; caja para ~37 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06445023",
-   "fases3_empresa": 2
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "TTRX",
@@ -658,7 +431,52 @@
    "tasa_area": 0.62,
    "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 190 pacientes; caja para ~44 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07355075",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "CLDX",
+   "empresa": "Celldex Therapeutics",
+   "nct": "NCT06455202",
+   "titulo": "A Phase 3 Study of Barzolvolimab in Participants With Chronic Spontaneous Urticaria (CSU)",
+   "farmaco": "barzolvolimab",
+   "area": "inmunologia",
+   "enfermedad": "Chronic Spontaneous Urticaria",
+   "estado": "ACTIVE_NOT_RECRUITING",
+   "fin_principal": "2026-08-04",
+   "lectura_estimada": null,
+   "dias": null,
+   "pacientes": 976,
+   "objetivo": "Mean change from baseline to Week 12 of UAS7 (Urticaria Activity Score)",
+   "cap_musd": 2439.6,
+   "precio": 31.06,
+   "ventas_musd": 12.7,
+   "meses_caja": 37.0,
+   "fase2_auto": "terminada",
+   "ficha": null,
+   "nota": 75,
+   "piezas": {
+    "area": 15,
+    "fase2": 10,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 15,
+    "palanca": 4
+   },
+   "prob_aprox": 0.62,
+   "tasa_area": 0.62,
+   "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 976 pacientes; caja para ~37 meses.",
+   "fuente": "https://clinicaltrials.gov/study/NCT06455202",
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT06445023"
+   ],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "AVIR",
@@ -694,7 +512,10 @@
    "tasa_area": 0.7,
    "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, 880 pacientes; ya vende ~351 M$/año: el ensayo mueve menos la acción; caja para ~17 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07037277",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "FDMT",
@@ -730,7 +551,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 480 pacientes; caja para ~34 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06864988",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VKTX",
@@ -766,43 +590,12 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 1100 pacientes; caja para ~41 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07104383",
-   "fases3_empresa": 2
-  },
-  {
-   "ticker": "VKTX",
-   "empresa": "Viking Therapeutics, Inc.",
-   "nct": "NCT07104500",
-   "titulo": "VK2735 for Weight Management Phase 3",
-   "farmaco": "VK2735",
-   "area": "cardiometab",
-   "enfermedad": "Weight Loss",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2027-07-01",
-   "lectura_estimada": "2027-09-30",
-   "dias": 304,
-   "pacientes": 4500,
-   "objetivo": "Percentage change in body weight from baseline for participants receiving VK2735 after 78 weeks of treatment",
-   "cap_musd": 4090.9,
-   "precio": 32.08,
-   "ventas_musd": 0.0,
-   "meses_caja": 41.3,
-   "fase2_auto": "terminada",
-   "ficha": null,
-   "nota": 74,
-   "piezas": {
-    "area": 14,
-    "fase2": 10,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 4
-   },
-   "prob_aprox": 0.6,
-   "tasa_area": 0.6,
-   "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 4500 pacientes; caja para ~41 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07104500",
-   "fases3_empresa": 2
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT07104500"
+   ]
   },
   {
    "ticker": "FDMT",
@@ -838,43 +631,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 480 pacientes; caja para ~34 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07064759",
-   "fases3_empresa": 2
-  },
-  {
-   "ticker": "SLGL",
-   "empresa": "Sol-Gel Technologies, Ltd.",
-   "nct": "NCT06050122",
-   "titulo": "Efficacy and Safety of Patidegib Gel 2% for Preventing Basal Cell Carcinomas on the Face of Adults With Gorlin Syndrome",
-   "farmaco": "Patidegib Topical Gel, Patidegib Topical Gel with no active patidegib",
-   "area": "oncologia",
-   "enfermedad": "Gorlin Syndrome",
-   "estado": "COMPLETED",
-   "fin_principal": "2026-08-20",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 113,
-   "objetivo": "Number of new BCCs on the face at Month 12",
-   "cap_musd": 597.8,
-   "precio": 182.6,
-   "ventas_musd": 19.4,
-   "meses_caja": 999.0,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 73,
-   "piezas": {
-    "area": 7,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 13,
-    "caja": 15,
-    "palanca": 9
-   },
-   "prob_aprox": 0.48,
-   "tasa_area": 0.48,
-   "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 113 pacientes; no quema caja.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06050122",
-   "fases3_empresa": 1
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IMUX",
@@ -910,43 +670,12 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 1121 pacientes; caja para ~18 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05134441",
-   "fases3_empresa": 2
-  },
-  {
-   "ticker": "IMUX",
-   "empresa": "Immunic AG",
-   "nct": "NCT05201638",
-   "titulo": "Study to Evaluate the Efficacy, Safety and Tolerability of IMU-838 in Patients With Relapsing Multiple Sclerosis",
-   "farmaco": "IMU-838 tablets",
-   "area": "neurologia",
-   "enfermedad": "Multiple Sclerosis, Relapsing-Remitting",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2026-11",
-   "lectura_estimada": "2027-02-14",
-   "dias": 76,
-   "pacientes": 1100,
-   "objetivo": "To evaluate efficacy of IMU-838 versus placebo based on time to first relapse",
-   "cap_musd": 150.7,
-   "precio": 9.49,
-   "ventas_musd": null,
-   "meses_caja": 18.5,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 73,
-   "piezas": {
-    "area": 9,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 10,
-    "palanca": 10
-   },
-   "prob_aprox": 0.52,
-   "tasa_area": 0.52,
-   "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 1100 pacientes; caja para ~18 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT05201638",
-   "fases3_empresa": 2
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT05201638"
+   ]
   },
   {
    "ticker": "CMPX",
@@ -982,7 +711,50 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, 168 pacientes; caja para ~40 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05506943",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "SLGL",
+   "empresa": "Sol-Gel Technologies, Ltd.",
+   "nct": "NCT06050122",
+   "titulo": "Efficacy and Safety of Patidegib Gel 2% for Preventing Basal Cell Carcinomas on the Face of Adults With Gorlin Syndrome",
+   "farmaco": "Patidegib Topical Gel, Patidegib Topical Gel with no active patidegib",
+   "area": "oncologia",
+   "enfermedad": "Gorlin Syndrome",
+   "estado": "COMPLETED",
+   "fin_principal": "2026-08-20",
+   "lectura_estimada": null,
+   "dias": null,
+   "pacientes": 113,
+   "objetivo": "Number of new BCCs on the face at Month 12",
+   "cap_musd": 597.8,
+   "precio": 182.6,
+   "ventas_musd": 19.4,
+   "meses_caja": 999.0,
+   "fase2_auto": "con_resultados",
+   "ficha": null,
+   "nota": 73,
+   "piezas": {
+    "area": 7,
+    "fase2": 13,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 13,
+    "caja": 15,
+    "palanca": 9
+   },
+   "prob_aprox": 0.48,
+   "tasa_area": 0.48,
+   "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 113 pacientes; no quema caja.",
+   "fuente": "https://clinicaltrials.gov/study/NCT06050122",
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": [],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "CRDL",
@@ -1018,7 +790,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 110 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT06708299",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "QUIT",
@@ -1054,7 +829,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 800 pacientes; caja para ~14 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07392125",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "XENE",
@@ -1090,7 +868,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 160 pacientes; caja para ~41 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05667142",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IRD",
@@ -1126,7 +907,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 580 pacientes; caja para ~30 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07140783",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "DBVT",
@@ -1162,115 +946,10 @@
    "tasa_area": 0.65,
    "motivo": "Piel: suele salir bien ~65 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 480 pacientes; caja para ~16 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07003919",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "VRCA",
-   "empresa": "Verrica Pharmaceuticals Inc.",
-   "nct": "NCT07637734",
-   "titulo": "Cantharidin Application in Patients With Common Warts (Verruca Vulgaris) (COVE-3)",
-   "farmaco": "VP-102 (US) / TO-208 (Japan)",
-   "area": "infecciosas",
-   "enfermedad": "Common Warts, Common Warts (Verruca Vulgaris), Human Papilloma Virus (HPV), Warts",
-   "estado": "RECRUITING",
-   "fin_principal": "2027-05",
-   "lectura_estimada": "2027-08-14",
-   "dias": 257,
-   "pacientes": 300,
-   "objetivo": "Proportion of subjects achieving complete clearance of all treatable common warts (baseline and new) at the Day 84 (EOT) Visit.",
-   "cap_musd": 57.0,
-   "precio": 3.32,
-   "ventas_musd": 35.6,
-   "meses_caja": 9.8,
-   "fase2_auto": "en_marcha",
-   "ficha": null,
-   "nota": 71,
-   "piezas": {
-    "area": 20,
-    "fase2": 6,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 4,
-    "palanca": 10
-   },
-   "prob_aprox": 0.7,
-   "tasa_area": 0.7,
-   "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 300 pacientes; caja para ~10 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07637734",
-   "fases3_empresa": 3
-  },
-  {
-   "ticker": "OGN",
-   "empresa": "Organon and Co",
-   "nct": "NCT07265479",
-   "titulo": "A Study to Investigate Safety and Efficacy of Tapinarof Cream, 1% in Participants Ages 3 Months to < 24 Months With Atopic Dermatitis",
-   "farmaco": "Tapinarof cream, 1%",
-   "area": "inmunologia",
-   "enfermedad": "Atopic Dermatitis",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2027-08",
-   "lectura_estimada": "2027-11-14",
-   "dias": 349,
-   "pacientes": 187,
-   "objetivo": "Percentage of participants who have a validated Investigator Global Assessment for Atopic Dermatitis (vIGA-AD) score of clear or almost clear (0 or 1) and a min",
-   "cap_musd": 3646.5,
-   "precio": 13.89,
-   "ventas_musd": 6216.0,
-   "meses_caja": 999.0,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 71,
-   "piezas": {
-    "area": 15,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 7,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 0
-   },
-   "prob_aprox": 0.62,
-   "tasa_area": 0.62,
-   "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 187 pacientes; ya vende ~6216 M$/año: el ensayo mueve menos la acción; no quema caja.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07265479",
-   "fases3_empresa": 2
-  },
-  {
-   "ticker": "PHAT",
-   "empresa": "Phathom Pharmaceuticals, Inc.",
-   "nct": "NCT07752407",
-   "titulo": "A Study to Evaluate the Efficacy and Safety of Vonoprazan 10 mg Compared to Placebo for Relief of Episodic Heartburn in Participants With Symptomatic Non-Erosive Gastroesophageal Reflux Disease Throug",
-   "farmaco": "Vonoprazan",
-   "area": "cardiometab",
-   "enfermedad": "Symptomatic Non-erosive Gastroesophageal Reflux Disease",
-   "estado": "RECRUITING",
-   "fin_principal": "2027-10-20",
-   "lectura_estimada": "2028-01-19",
-   "dias": 415,
-   "pacientes": 500,
-   "objetivo": "Percentage of Treated Heartburn Episodes Achieving Complete Relief at 2 Hours and Sustained Relief for 24 Hours up to Week 12",
-   "cap_musd": 497.9,
-   "precio": 6.12,
-   "ventas_musd": 175.1,
-   "meses_caja": 13.3,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 71,
-   "piezas": {
-    "area": 14,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 10,
-    "palanca": 3
-   },
-   "prob_aprox": 0.6,
-   "tasa_area": 0.6,
-   "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 500 pacientes; ya vende ~175 M$/año: el ensayo mueve menos la acción; caja para ~13 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07752407",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IRON",
@@ -1306,7 +985,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 183 pacientes; caja para ~45 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06910358",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IVA",
@@ -1342,7 +1024,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 1000 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT04849728",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "OCUL",
@@ -1378,7 +1063,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 825 pacientes; caja para ~31 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06495918",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "OCUL",
@@ -1414,7 +1102,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 930 pacientes; caja para ~31 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07235085",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "NGEN",
@@ -1450,7 +1141,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 150 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07799532",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "SGMT",
@@ -1486,7 +1180,10 @@
    "tasa_area": 0.65,
    "motivo": "Piel: suele salir bien ~65 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 800 pacientes; caja para ~62 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07863193",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "OCS",
@@ -1522,7 +1219,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 160 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07548632",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "DMAC",
@@ -1558,7 +1258,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 728 pacientes; caja para ~14 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05065216",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "COYA",
@@ -1594,7 +1297,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 120 pacientes; caja para ~40 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07161999",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MIRM",
@@ -1630,7 +1336,10 @@
    "tasa_area": 0.7,
    "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 172 pacientes; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT07200908",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "EYPT",
@@ -1666,7 +1375,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 400 pacientes; caja para ~6 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06683742",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MDWD",
@@ -1702,7 +1414,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 216 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT06568627",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MANE",
@@ -1738,7 +1453,10 @@
    "tasa_area": 0.65,
    "motivo": "Piel: suele salir bien ~65 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 480 pacientes; caja para ~134 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06972264",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "SRPT",
@@ -1774,7 +1492,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 148 pacientes; ya vende ~2198 M$/año: el ensayo mueve menos la acción; caja para ~51 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05881408",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MANE",
@@ -1810,7 +1531,10 @@
    "tasa_area": 0.65,
    "motivo": "Piel: suele salir bien ~65 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 552 pacientes; caja para ~134 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07146022",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "EYPT",
@@ -1846,43 +1570,12 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 240 pacientes; caja para ~6 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07449936",
-   "fases3_empresa": 3
-  },
-  {
-   "ticker": "EYPT",
-   "empresa": "EyePoint Pharmaceuticals, Inc.",
-   "nct": "NCT07449923",
-   "titulo": "CAPRI: A Phase 3 Randomized, Double-Masked Study Comparing the Efficacy of EYP-1901 Against Aflibercept in DME",
-   "farmaco": "EYP-1901, Aflibercept (2.0 mg)",
-   "area": "oftalmologia",
-   "enfermedad": "Diabetic Macular Edema, DME, Diabetic Macular Edema (DME)",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2027-10",
-   "lectura_estimada": "2028-01-14",
-   "dias": 410,
-   "pacientes": 240,
-   "objetivo": "Average change in best corrected visual acuity (BCVA)",
-   "cap_musd": 35.5,
-   "precio": 0.31,
-   "ventas_musd": 7.5,
-   "meses_caja": 5.9,
-   "fase2_auto": "con_resultados",
-   "ficha": null,
-   "nota": 67,
-   "piezas": {
-    "area": 13,
-    "fase2": 13,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 0,
-    "palanca": 10
-   },
-   "prob_aprox": 0.58,
-   "tasa_area": 0.58,
-   "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 240 pacientes; caja para ~6 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07449923",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT07449923"
+   ]
   },
   {
    "ticker": "VNDA",
@@ -1918,7 +1611,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 376 pacientes; ya vende ~216 M$/año: el ensayo mueve menos la acción; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07446439",
-   "fases3_empresa": 6
+   "fases3_empresa": 6,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "BLTE",
@@ -1954,79 +1650,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 429 pacientes; caja para ~114 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05949593",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "DFTX",
-   "empresa": "Definium Therapeutics US, Inc.",
-   "nct": "NCT06809595",
-   "titulo": "A Phase 3 Trial of MM120 for Generalized Anxiety Disorder (Panorama)",
-   "farmaco": "DT120",
-   "area": "psiquiatria",
-   "enfermedad": "Generalized Anxiety Disorder",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2026-08-13",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 245,
-   "objetivo": "Change from Baseline in Hamilton Anxiety Rating Scale (HAM-A) total score at Week 12",
-   "cap_musd": 4504.0,
-   "precio": 32.9,
-   "ventas_musd": null,
-   "meses_caja": 95.5,
-   "fase2_auto": null,
-   "ficha": null,
-   "nota": 65,
-   "piezas": {
-    "area": 11,
-    "fase2": 4,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 4
-   },
-   "prob_aprox": 0.55,
-   "tasa_area": 0.55,
-   "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 245 pacientes; caja para ~96 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06809595",
-   "fases3_empresa": 2
-  },
-  {
-   "ticker": "XENE",
-   "empresa": "Xenon Pharmaceuticals Inc.",
-   "nct": "NCT07076407",
-   "titulo": "A Randomized Study of Azetukalner Versus Placebo in Major Depressive Disorder (X-NOVA3)",
-   "farmaco": "Azetukalner",
-   "area": "psiquiatria",
-   "enfermedad": "Major Depressive Disorder",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2027-05",
-   "lectura_estimada": "2027-08-14",
-   "dias": 257,
-   "pacientes": 450,
-   "objetivo": "Change from baseline in the Hamilton Depression Rating Scale, 17-item (HAMD-17) score at Week 6",
-   "cap_musd": 3992.3,
-   "precio": 40.62,
-   "ventas_musd": 0.3,
-   "meses_caja": 40.9,
-   "fase2_auto": null,
-   "ficha": null,
-   "nota": 65,
-   "piezas": {
-    "area": 11,
-    "fase2": 4,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 15,
-    "palanca": 4
-   },
-   "prob_aprox": 0.55,
-   "tasa_area": 0.55,
-   "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 450 pacientes; caja para ~41 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07076407",
-   "fases3_empresa": 3
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "DFTX",
@@ -2062,43 +1689,50 @@
    "tasa_area": 0.55,
    "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 165 pacientes; caja para ~96 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07592689",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
-   "ticker": "VIR",
-   "empresa": "Vir Biotechnology, Inc.",
-   "nct": "NCT07128550",
-   "titulo": "A Study to Evaluate Tobevibart+Elebsiran in Participants With Chronic HDV Infection Not Virologically Suppressed With Bulevirtide",
-   "farmaco": "Tobevibart, Elebsiran, Bulevirtide",
-   "area": "infecciosas",
-   "enfermedad": "Viral Hepatitis",
+   "ticker": "DFTX",
+   "empresa": "Definium Therapeutics US, Inc.",
+   "nct": "NCT06809595",
+   "titulo": "A Phase 3 Trial of MM120 for Generalized Anxiety Disorder (Panorama)",
+   "farmaco": "DT120",
+   "area": "psiquiatria",
+   "enfermedad": "Generalized Anxiety Disorder",
    "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2026-12",
-   "lectura_estimada": "2027-03-16",
-   "dias": 106,
-   "pacientes": 150,
-   "objetivo": "HDV RNA < Lower Limit of Quantification (LLOQ), Target not detected (TND) at Week 24",
-   "cap_musd": 1845.9,
-   "precio": 9.91,
-   "ventas_musd": 68.6,
-   "meses_caja": 13.9,
-   "fase2_auto": "en_marcha",
+   "fin_principal": "2026-08-13",
+   "lectura_estimada": null,
+   "dias": null,
+   "pacientes": 245,
+   "objetivo": "Change from Baseline in Hamilton Anxiety Rating Scale (HAM-A) total score at Week 12",
+   "cap_musd": 4504.0,
+   "precio": 32.9,
+   "ventas_musd": null,
+   "meses_caja": 95.5,
+   "fase2_auto": null,
    "ficha": null,
-   "nota": 64,
+   "nota": 65,
    "piezas": {
-    "area": 20,
-    "fase2": 6,
+    "area": 11,
+    "fase2": 4,
     "mecanismo": 6,
-    "objetivo": 7,
-    "diseno": 8,
-    "caja": 10,
-    "palanca": 7
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 15,
+    "palanca": 4
    },
-   "prob_aprox": 0.7,
-   "tasa_area": 0.7,
-   "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 150 pacientes; caja para ~14 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07128550",
-   "fases3_empresa": 2
+   "prob_aprox": 0.55,
+   "tasa_area": 0.55,
+   "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 245 pacientes; caja para ~96 meses.",
+   "fuente": "https://clinicaltrials.gov/study/NCT06809595",
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": [],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "HUMA",
@@ -2134,7 +1768,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, 121 pacientes; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05908084",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "ANNX",
@@ -2170,7 +1807,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 659 pacientes; caja para ~14 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06510816",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "TVTX",
@@ -2206,7 +1846,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 70 pacientes; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT06247085",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "CRVS",
@@ -2242,7 +1885,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 150 pacientes; caja para ~74 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06561048",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "SRPT",
@@ -2278,7 +1924,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 160 pacientes; ya vende ~2198 M$/año: el ensayo mueve menos la acción; caja para ~51 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT03992430",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IONS",
@@ -2314,7 +1963,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 156 pacientes; ya vende ~508 M$/año: el ensayo mueve menos la acción; caja para ~84 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06914609",
-   "fases3_empresa": 3
+   "fases3_empresa": 3,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "HRMY",
@@ -2350,7 +2002,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 248 pacientes; ya vende ~868 M$/año: el ensayo mueve menos la acción; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT07500090",
-   "fases3_empresa": 3
+   "fases3_empresa": 3,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VNDA",
@@ -2386,7 +2041,10 @@
    "tasa_area": 0.55,
    "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 420 pacientes; ya vende ~216 M$/año: el ensayo mueve menos la acción; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06953869",
-   "fases3_empresa": 6
+   "fases3_empresa": 6,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "KOD",
@@ -2422,7 +2080,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 667 pacientes; caja para ~8 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06556368",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VNDA",
@@ -2458,7 +2119,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 43 pacientes; ya vende ~216 M$/año: el ensayo mueve menos la acción; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT04652882",
-   "fases3_empresa": 6
+   "fases3_empresa": 6,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MLTX",
@@ -2494,7 +2158,10 @@
    "tasa_area": 0.65,
    "motivo": "Piel: suele salir bien ~65 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 35 pacientes; caja para ~30 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06768671",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VIR",
@@ -2530,7 +2197,12 @@
    "tasa_area": 0.7,
    "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 124 pacientes; caja para ~14 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06903338",
-   "fases3_empresa": 2
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT07128550"
+   ]
   },
   {
    "ticker": "AVBP",
@@ -2566,7 +2238,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, 398 pacientes; caja para ~29 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05607550",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "AXSM",
@@ -2602,7 +2277,10 @@
    "tasa_area": 0.55,
    "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 450 pacientes; caja para ~40 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06413433",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "RNAC",
@@ -2638,7 +2316,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 128 pacientes; caja para ~20 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06799247",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "HROW",
@@ -2674,7 +2355,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 250 pacientes; ya vende ~272 M$/año: el ensayo mueve menos la acción; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT07832552",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "AXSM",
@@ -2710,7 +2394,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 520 pacientes; caja para ~40 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06568367",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "ZLAB",
@@ -2746,7 +2433,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 108 pacientes; ya vende ~460 M$/año: el ensayo mueve menos la acción; caja para ~44 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07211776",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "STOK",
@@ -2782,7 +2472,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 170 pacientes; ya vende ~184 M$/año: el ensayo mueve menos la acción; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT06872125",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "HRMY",
@@ -2818,7 +2511,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 134 pacientes; ya vende ~868 M$/año: el ensayo mueve menos la acción; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT06366464",
-   "fases3_empresa": 3
+   "fases3_empresa": 3,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "ALVO",
@@ -2854,7 +2550,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 256 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07489131",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "KARD",
@@ -2890,7 +2589,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 332 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07210723",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "ADRX",
@@ -2926,43 +2628,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 90 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT06960213",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "VNDA",
-   "empresa": "Vanda Pharmaceuticals",
-   "nct": "NCT07221578",
-   "titulo": "Study to Evaluate the Efficacy and Safety of VQW-765 for the On-Demand Treatment of Social Anxiety Disorder",
-   "farmaco": "VQW-765",
-   "area": "psiquiatria",
-   "enfermedad": "Social Anxiety Disorder (SAD)",
-   "estado": "COMPLETED",
-   "fin_principal": "2026-08-17",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 546,
-   "objetivo": "Subjective Units of Distress Scale (SUDS)",
-   "cap_musd": 256.1,
-   "precio": 4.24,
-   "ventas_musd": 216.1,
-   "meses_caja": 6.8,
-   "fase2_auto": "terminada",
-   "ficha": null,
-   "nota": 60,
-   "piezas": {
-    "area": 11,
-    "fase2": 10,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 15,
-    "caja": 4,
-    "palanca": 4
-   },
-   "prob_aprox": 0.55,
-   "tasa_area": 0.55,
-   "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 546 pacientes; ya vende ~216 M$/año: el ensayo mueve menos la acción; caja para ~7 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT07221578",
-   "fases3_empresa": 6
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "SUPN",
@@ -2998,7 +2667,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 1400 pacientes; ya vende ~1239 M$/año: el ensayo mueve menos la acción; caja para ~136 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT02736656",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "OCGN",
@@ -3034,7 +2706,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, 140 pacientes; caja para ~18 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06388200",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "SVRA",
@@ -3070,7 +2745,10 @@
    "tasa_area": 0.6,
    "motivo": "Pulmón: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 5 pacientes; caja para ~15 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06431776",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MGTX",
@@ -3106,7 +2784,10 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; sin sorteo, doble ciego, 4 pacientes; caja para ~48 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05926583",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VRCA",
@@ -3142,7 +2823,50 @@
    "tasa_area": 0.7,
    "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 250 pacientes; caja para ~10 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07457918",
-   "fases3_empresa": 3
+   "fases3_empresa": 3,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "VNDA",
+   "empresa": "Vanda Pharmaceuticals",
+   "nct": "NCT07221578",
+   "titulo": "Study to Evaluate the Efficacy and Safety of VQW-765 for the On-Demand Treatment of Social Anxiety Disorder",
+   "farmaco": "VQW-765",
+   "area": "psiquiatria",
+   "enfermedad": "Social Anxiety Disorder (SAD)",
+   "estado": "COMPLETED",
+   "fin_principal": "2026-08-17",
+   "lectura_estimada": null,
+   "dias": null,
+   "pacientes": 546,
+   "objetivo": "Subjective Units of Distress Scale (SUDS)",
+   "cap_musd": 256.1,
+   "precio": 4.24,
+   "ventas_musd": 216.1,
+   "meses_caja": 6.8,
+   "fase2_auto": "terminada",
+   "ficha": null,
+   "nota": 60,
+   "piezas": {
+    "area": 11,
+    "fase2": 10,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 4,
+    "palanca": 4
+   },
+   "prob_aprox": 0.55,
+   "tasa_area": 0.55,
+   "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 546 pacientes; ya vende ~216 M$/año: el ensayo mueve menos la acción; caja para ~7 meses.",
+   "fuente": "https://clinicaltrials.gov/study/NCT07221578",
+   "fases3_empresa": 6,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": [],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "HRMY",
@@ -3178,7 +2902,59 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 258 pacientes; ya vende ~868 M$/año: el ensayo mueve menos la acción; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT07675135",
-   "fases3_empresa": 3
+   "fases3_empresa": 3,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "AKBA",
+   "empresa": "Akebia Therapeutics",
+   "nct": "NCT06901505",
+   "titulo": "To Evaluate the Efficacy of Three Times Weekly (TIW) Vadadustat Compared to Standard of Care ESA in Patients With Anemia of CKD Receiving In-Center Hemodialysis",
+   "farmaco": "Erythropoiesis-Stimulating Agent (ESA), Vadadustat",
+   "area": "hematologia",
+   "enfermedad": "Anemia of Chronic Kidney Disease",
+   "estado": "COMPLETED",
+   "fin_principal": "2026-08-12",
+   "lectura_estimada": null,
+   "dias": null,
+   "pacientes": 353,
+   "objetivo": "Change in hemoglobin (Hb)",
+   "cap_musd": 110.5,
+   "precio": 0.4,
+   "ventas_musd": 0.0,
+   "meses_caja": 999.0,
+   "fase2_auto": "con_resultados",
+   "ficha": null,
+   "nota": 59,
+   "piezas": {
+    "area": 19,
+    "fase2": 13,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 11,
+    "caja": 15,
+    "palanca": 0,
+    "aprobado": -15
+   },
+   "prob_aprox": 0.68,
+   "tasa_area": 0.68,
+   "motivo": "Sangre (no cáncer): suele salir bien ~68 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, 353 pacientes; no quema caja; ⚠️ el fármaco YA está aprobado (Vafseo): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT06901505",
+   "fases3_empresa": 1,
+   "ya_aprobado": {
+    "farmacos": [
+     "vadadustat"
+    ],
+    "marca": "Vafseo",
+    "fecha": "2024-03-27",
+    "fuente": "FDA (Drugs@FDA) y nota de Akebia 27-mar-2024",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": [],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "OCGN",
@@ -3214,7 +2990,58 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 51 pacientes; caja para ~18 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05956626",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "LXRX",
+   "empresa": "Lexicon Pharmaceuticals",
+   "nct": "NCT06481891",
+   "titulo": "A Study to Evaluate the Efficacy and Safety of Sotagliflozin in Symptomatic Obstructive and Non-obstructive Hypertrophic Cardiomyopathy",
+   "farmaco": "Sotagliflozin",
+   "area": "cardiometab",
+   "enfermedad": "Obstructive Cardiomyopathy, Hypertrophic, Non-obstructive Hypertrophic Cardiomyopathy",
+   "estado": "ACTIVE_NOT_RECRUITING",
+   "fin_principal": "2027-01",
+   "lectura_estimada": "2027-04-16",
+   "dias": 137,
+   "pacientes": 500,
+   "objetivo": "Change from Baseline to Week 26 in Kansas City Cardiomyopathy Questionnaire Clinical Summary Score (KCCQ CSS)",
+   "cap_musd": 794.7,
+   "precio": 1.78,
+   "ventas_musd": 49.8,
+   "meses_caja": 32.4,
+   "fase2_auto": "con_resultados",
+   "ficha": null,
+   "nota": 58,
+   "piezas": {
+    "area": 14,
+    "fase2": 13,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 15,
+    "palanca": 0,
+    "aprobado": -15
+   },
+   "prob_aprox": 0.6,
+   "tasa_area": 0.6,
+   "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 500 pacientes; caja para ~32 meses; ⚠️ el fármaco YA está aprobado (Inpefa): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT06481891",
+   "fases3_empresa": 1,
+   "ya_aprobado": {
+    "farmacos": [
+     "sotagliflozin"
+    ],
+    "marca": "Inpefa",
+    "fecha": "2023-05-26",
+    "fuente": "FDA (Drugs@FDA): Inpefa para insuficiencia cardiaca, 2023 (miocardiopatía = uso nuevo)",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "OKYO",
@@ -3250,7 +3077,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 111 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07838506",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MESO",
@@ -3286,7 +3116,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 300 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT06325566",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "KYTX",
@@ -3322,7 +3155,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, 66 pacientes; caja para ~13 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06193889",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VNDA",
@@ -3358,7 +3194,58 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, 705 pacientes; ya vende ~216 M$/año: el ensayo mueve menos la acción; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06138613",
-   "fases3_empresa": 6
+   "fases3_empresa": 6,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "ARDX",
+   "empresa": "Ardelyx",
+   "nct": "NCT07382167",
+   "titulo": "A 26-Wk Study to Assess Safety & Efficacy of Tenapanor for T/t of Chronic Idiopathic Constipation in Adults",
+   "farmaco": "Tenapanor 5 mg BID, Tenapanor 25 mg BID, Tenapanor 50 mg BID",
+   "area": "otras",
+   "enfermedad": "Chronic Idiopathic Constipation (CIC)",
+   "estado": "RECRUITING",
+   "fin_principal": "2027-02-26",
+   "lectura_estimada": "2027-05-28",
+   "dias": 179,
+   "pacientes": 692,
+   "objetivo": "Durable complete spontaneous bowel movements (CSBM) response",
+   "cap_musd": 790.6,
+   "precio": 3.14,
+   "ventas_musd": 2.6,
+   "meses_caja": 80.6,
+   "fase2_auto": "con_resultados",
+   "ficha": null,
+   "nota": 57,
+   "piezas": {
+    "area": 13,
+    "fase2": 13,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 15,
+    "palanca": 0,
+    "aprobado": -15
+   },
+   "prob_aprox": 0.58,
+   "tasa_area": 0.58,
+   "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 692 pacientes; caja para ~81 meses; ⚠️ el fármaco YA está aprobado (Ibsrela / Xphozah): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT07382167",
+   "fases3_empresa": 2,
+   "ya_aprobado": {
+    "farmacos": [
+     "tenapanor"
+    ],
+    "marca": "Ibsrela / Xphozah",
+    "fecha": "2019-09-12",
+    "fuente": "FDA (Drugs@FDA): Ibsrela para el colon irritable con estreñimiento, 2019",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MIRM",
@@ -3394,7 +3281,59 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 120 pacientes; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT07454837",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "ARDX",
+   "empresa": "Ardelyx",
+   "nct": "NCT05643534",
+   "titulo": "Study to Assess Safety and Efficacy of Tenapanor for Treatment of IBS-C in Pediatric Patients 12 to Less Than 18 Years",
+   "farmaco": "Tenapanor 50 MG, Tenapanor 25 mg bid",
+   "area": "otras",
+   "enfermedad": "Irritable Bowel Syndrome With Constipation (IBS-C)",
+   "estado": "COMPLETED",
+   "fin_principal": "2026-08-20",
+   "lectura_estimada": null,
+   "dias": null,
+   "pacientes": 180,
+   "objetivo": "6/12-week APS (abdominal pain and SBM) +2 response",
+   "cap_musd": 790.6,
+   "precio": 3.14,
+   "ventas_musd": 2.6,
+   "meses_caja": 80.6,
+   "fase2_auto": "con_resultados",
+   "ficha": null,
+   "nota": 57,
+   "piezas": {
+    "area": 13,
+    "fase2": 13,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 15,
+    "palanca": 0,
+    "aprobado": -15
+   },
+   "prob_aprox": 0.58,
+   "tasa_area": 0.58,
+   "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 180 pacientes; caja para ~81 meses; ⚠️ el fármaco YA está aprobado (Ibsrela / Xphozah): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT05643534",
+   "fases3_empresa": 2,
+   "ya_aprobado": {
+    "farmacos": [
+     "tenapanor"
+    ],
+    "marca": "Ibsrela / Xphozah",
+    "fecha": "2019-09-12",
+    "fuente": "FDA (Drugs@FDA): Ibsrela para el colon irritable con estreñimiento, 2019",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": [],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "OLMA",
@@ -3430,7 +3369,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, 510 pacientes; caja para ~34 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06016738",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "NTLA",
@@ -3466,7 +3408,58 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 67 pacientes; caja para ~14 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06672237",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "OGN",
+   "empresa": "Organon and Co",
+   "nct": "NCT07265479",
+   "titulo": "A Study to Investigate Safety and Efficacy of Tapinarof Cream, 1% in Participants Ages 3 Months to < 24 Months With Atopic Dermatitis",
+   "farmaco": "Tapinarof cream, 1%",
+   "area": "inmunologia",
+   "enfermedad": "Atopic Dermatitis",
+   "estado": "ACTIVE_NOT_RECRUITING",
+   "fin_principal": "2027-08",
+   "lectura_estimada": "2027-11-14",
+   "dias": 349,
+   "pacientes": 187,
+   "objetivo": "Percentage of participants who have a validated Investigator Global Assessment for Atopic Dermatitis (vIGA-AD) score of clear or almost clear (0 or 1) and a min",
+   "cap_musd": 3646.5,
+   "precio": 13.89,
+   "ventas_musd": 6216.0,
+   "meses_caja": 999.0,
+   "fase2_auto": "con_resultados",
+   "ficha": null,
+   "nota": 56,
+   "piezas": {
+    "area": 15,
+    "fase2": 13,
+    "mecanismo": 6,
+    "objetivo": 7,
+    "diseno": 15,
+    "caja": 15,
+    "palanca": 0,
+    "aprobado": -15
+   },
+   "prob_aprox": 0.62,
+   "tasa_area": 0.62,
+   "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 187 pacientes; ya vende ~6216 M$/año: el ensayo mueve menos la acción; no quema caja; ⚠️ el fármaco YA está aprobado (Vtama): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT07265479",
+   "fases3_empresa": 2,
+   "ya_aprobado": {
+    "farmacos": [
+     "tapinarof"
+    ],
+    "marca": "Vtama",
+    "fecha": "2024-12-13",
+    "fuente": "FDA (Drugs@FDA): Vtama para dermatitis atópica, dic-2024 (Dermavant, hoy de Organon)",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IMCR",
@@ -3502,7 +3495,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 680 pacientes; ya vende ~249 M$/año: el ensayo mueve menos la acción; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT06112314",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VNDA",
@@ -3538,7 +3534,10 @@
    "tasa_area": 0.55,
    "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 400 pacientes; ya vende ~216 M$/año: el ensayo mueve menos la acción; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06961968",
-   "fases3_empresa": 6
+   "fases3_empresa": 6,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "VOR",
@@ -3574,7 +3573,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 191 pacientes; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06456580",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IONS",
@@ -3610,7 +3612,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 885 pacientes; ya vende ~508 M$/año: el ensayo mueve menos la acción; caja para ~84 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05681351",
-   "fases3_empresa": 3
+   "fases3_empresa": 3,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "AMRX",
@@ -3646,43 +3651,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, doble ciego, 190 pacientes; ya vende ~3019 M$/año: el ensayo mueve menos la acción; no quema caja.",
    "fuente": "https://clinicaltrials.gov/study/NCT07898072",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "RCUS",
-   "empresa": "Arcus Biosciences, Inc.",
-   "nct": "NCT05568095",
-   "titulo": "A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Cancer That Cannot be Removed With Surgery That Has S",
-   "farmaco": "Domvanalimab, Zimberelimab, Capecitabine, Fluorouracil",
-   "area": "oncologia",
-   "enfermedad": "Advanced Upper Gastrointestinal Tract Adenocarcinoma",
-   "estado": "COMPLETED",
-   "fin_principal": "2026-08-28",
-   "lectura_estimada": "2026-11-30",
-   "dias": 0,
-   "pacientes": 1040,
-   "objetivo": "Overall survival",
-   "cap_musd": 2533.5,
-   "precio": 17.59,
-   "ventas_musd": 247.0,
-   "meses_caja": 15.7,
-   "fase2_auto": "terminada",
-   "ficha": null,
-   "nota": 54,
-   "piezas": {
-    "area": 7,
-    "fase2": 10,
-    "mecanismo": 6,
-    "objetivo": 10,
-    "diseno": 11,
-    "caja": 10,
-    "palanca": 0
-   },
-   "prob_aprox": 0.48,
-   "tasa_area": 0.48,
-   "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, 1040 pacientes; ya vende ~247 M$/año: el ensayo mueve menos la acción; caja para ~16 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT05568095",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "BHVN",
@@ -3718,7 +3690,52 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 390 pacientes; caja para ~3 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06309966",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT06132893"
+   ]
+  },
+  {
+   "ticker": "RCUS",
+   "empresa": "Arcus Biosciences, Inc.",
+   "nct": "NCT05568095",
+   "titulo": "A Clinical Trial of a New Combination Treatment, Domvanalimab and Zimberelimab, Plus Chemotherapy, for People With an Upper Gastrointestinal Tract Cancer That Cannot be Removed With Surgery That Has S",
+   "farmaco": "Domvanalimab, Zimberelimab, Capecitabine, Fluorouracil",
+   "area": "oncologia",
+   "enfermedad": "Advanced Upper Gastrointestinal Tract Adenocarcinoma",
+   "estado": "COMPLETED",
+   "fin_principal": "2026-08-28",
+   "lectura_estimada": null,
+   "dias": null,
+   "pacientes": 1040,
+   "objetivo": "Overall survival",
+   "cap_musd": 2533.5,
+   "precio": 17.59,
+   "ventas_musd": 247.0,
+   "meses_caja": 15.7,
+   "fase2_auto": "terminada",
+   "ficha": null,
+   "nota": 54,
+   "piezas": {
+    "area": 7,
+    "fase2": 10,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 11,
+    "caja": 10,
+    "palanca": 0
+   },
+   "prob_aprox": 0.48,
+   "tasa_area": 0.48,
+   "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, 1040 pacientes; ya vende ~247 M$/año: el ensayo mueve menos la acción; caja para ~16 meses.",
+   "fuente": "https://clinicaltrials.gov/study/NCT05568095",
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": [],
+   "terminado_sin_fecha": true
   },
   {
    "ticker": "RGNX",
@@ -3754,43 +3771,59 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 aún en marcha; sin sorteo, 65 pacientes; caja para ~24 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05693142",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
-   "ticker": "OGN",
-   "empresa": "Organon and Co",
-   "nct": "NCT05172726",
-   "titulo": "Tapinarof for the Treatment of Plaque Psoriasis in Pediatric Subjects",
-   "farmaco": "tapinarof cream, 1%",
-   "area": "inmunologia",
-   "enfermedad": "Plaque Psoriasis",
-   "estado": "COMPLETED",
-   "fin_principal": "2026-10-14",
-   "lectura_estimada": "2027-01-13",
-   "dias": 44,
-   "pacientes": 58,
-   "objetivo": "Adverse Events (AEs) and Serious Adverse Events (SAEs)",
-   "cap_musd": 3646.5,
-   "precio": 13.89,
-   "ventas_musd": 6216.0,
-   "meses_caja": 999.0,
+   "ticker": "VRCA",
+   "empresa": "Verrica Pharmaceuticals Inc.",
+   "nct": "NCT07246590",
+   "titulo": "Cantharidin Application in Patients With Common Warts (Verruca Vulgaris) (COVE-2)",
+   "farmaco": "VP-102",
+   "area": "infecciosas",
+   "enfermedad": "Common Warts, Common Warts (Verruca Vulgaris), Human Papilloma Virus (HPV), Warts",
+   "estado": "ACTIVE_NOT_RECRUITING",
+   "fin_principal": "2026-11",
+   "lectura_estimada": "2027-02-14",
+   "dias": 76,
+   "pacientes": 302,
+   "objetivo": "Proportion of subjects achieving complete clearance of all treatable common warts (baseline and new) at the Day 84 (EOT) Visit.",
+   "cap_musd": 57.0,
+   "precio": 3.32,
+   "ventas_musd": 35.6,
+   "meses_caja": 9.8,
    "fase2_auto": "con_resultados",
    "ficha": null,
    "nota": 53,
    "piezas": {
-    "area": 15,
+    "area": 20,
     "fase2": 13,
     "mecanismo": 6,
-    "objetivo": 4,
-    "diseno": 0,
-    "caja": 15,
-    "palanca": 0
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 4,
+    "palanca": 0,
+    "aprobado": -15
    },
-   "prob_aprox": 0.62,
-   "tasa_area": 0.62,
-   "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 58 pacientes; ya vende ~6216 M$/año: el ensayo mueve menos la acción; no quema caja.",
-   "fuente": "https://clinicaltrials.gov/study/NCT05172726",
-   "fases3_empresa": 2
+   "prob_aprox": 0.7,
+   "tasa_area": 0.7,
+   "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 302 pacientes; caja para ~10 meses; ⚠️ el fármaco YA está aprobado (Ycanth): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT07246590",
+   "fases3_empresa": 3,
+   "ya_aprobado": {
+    "farmacos": [
+     "vp-102",
+     "to-208"
+    ],
+    "marca": "Ycanth",
+    "fecha": "2023-07-21",
+    "fuente": "FDA (Drugs@FDA): Ycanth para molusco contagioso, 2023 (verrugas = uso nuevo)",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "CGON",
@@ -3826,7 +3859,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 367 pacientes; caja para ~89 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06111235",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "XENE",
@@ -3862,7 +3898,12 @@
    "tasa_area": 0.55,
    "motivo": "Psiquiatría: suele salir bien ~55 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 460 pacientes; caja para ~41 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06922110",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT07076407"
+   ]
   },
   {
    "ticker": "KOD",
@@ -3898,43 +3939,60 @@
    "tasa_area": 0.58,
    "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 300 pacientes; caja para ~8 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06996080",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 2,
+   "nct_otros": [
+    "NCT06990399"
+   ]
   },
   {
-   "ticker": "KOD",
-   "empresa": "Kodiak Sciences Inc",
-   "nct": "NCT06990399",
-   "titulo": "A Phase 3 Study to Evaluate the Efficacy and Safety of Intravitreal KSI-101 in Participants With Macular Edema Secondary to Inflammation (MESI) - PEAK",
-   "farmaco": "KSI-101",
-   "area": "oftalmologia",
-   "enfermedad": "Macular Edema Secondary to Inflammation",
+   "ticker": "PHAT",
+   "empresa": "Phathom Pharmaceuticals, Inc.",
+   "nct": "NCT07752407",
+   "titulo": "A Study to Evaluate the Efficacy and Safety of Vonoprazan 10 mg Compared to Placebo for Relief of Episodic Heartburn in Participants With Symptomatic Non-Erosive Gastroesophageal Reflux Disease Throug",
+   "farmaco": "Vonoprazan",
+   "area": "cardiometab",
+   "enfermedad": "Symptomatic Non-erosive Gastroesophageal Reflux Disease",
    "estado": "RECRUITING",
-   "fin_principal": "2027-04",
-   "lectura_estimada": "2027-07-15",
-   "dias": 227,
-   "pacientes": 600,
-   "objetivo": "Mean change in BCVA",
-   "cap_musd": 7424.4,
-   "precio": 113.53,
-   "ventas_musd": null,
-   "meses_caja": 7.8,
-   "fase2_auto": null,
+   "fin_principal": "2027-10-20",
+   "lectura_estimada": "2028-01-19",
+   "dias": 415,
+   "pacientes": 500,
+   "objetivo": "Percentage of Treated Heartburn Episodes Achieving Complete Relief at 2 Hours and Sustained Relief for 24 Hours up to Week 12",
+   "cap_musd": 497.9,
+   "precio": 6.12,
+   "ventas_musd": 175.1,
+   "meses_caja": 13.3,
+   "fase2_auto": "con_resultados",
    "ficha": null,
    "nota": 53,
    "piezas": {
-    "area": 13,
-    "fase2": 4,
+    "area": 14,
+    "fase2": 13,
     "mecanismo": 6,
     "objetivo": 10,
     "diseno": 15,
-    "caja": 4,
-    "palanca": 1
+    "caja": 10,
+    "palanca": 0,
+    "aprobado": -15
    },
-   "prob_aprox": 0.58,
-   "tasa_area": 0.58,
-   "motivo": "Ojos: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 600 pacientes; caja para ~8 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06990399",
-   "fases3_empresa": 3
+   "prob_aprox": 0.6,
+   "tasa_area": 0.6,
+   "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; aleatorizado, doble ciego, 500 pacientes; ya vende ~175 M$/año: el ensayo mueve menos la acción; caja para ~13 meses; ⚠️ el fármaco YA está aprobado (Voquezna): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT07752407",
+   "fases3_empresa": 1,
+   "ya_aprobado": {
+    "farmacos": [
+     "vonoprazan"
+    ],
+    "marca": "Voquezna",
+    "fecha": "2024-07-18",
+    "fuente": "FDA (Drugs@FDA): Voquezna para reflujo no erosivo, jul-2024",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "HURA",
@@ -3970,7 +4028,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 118 pacientes; caja para ~1 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06947928",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "LONA",
@@ -4006,7 +4067,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, 600 pacientes; caja para ~8 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05696626",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "RNXT",
@@ -4042,7 +4106,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, 190 pacientes; caja para ~11 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT03257033",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IONS",
@@ -4078,7 +4145,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 24 pacientes; ya vende ~508 M$/año: el ensayo mueve menos la acción; caja para ~84 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05185843",
-   "fases3_empresa": 3
+   "fases3_empresa": 3,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "GNLX",
@@ -4114,7 +4184,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 186 pacientes; caja para ~5 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05281471",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MAIA",
@@ -4150,7 +4223,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 300 pacientes; caja para ~0 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06908304",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "BHVN",
@@ -4186,7 +4262,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 550 pacientes; caja para ~3 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06976268",
-   "fases3_empresa": 3
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "SRRK",
@@ -4222,7 +4301,10 @@
    "tasa_area": 0.52,
    "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; sin sorteo, 238 pacientes; caja para ~16 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05626855",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "GOSS",
@@ -4258,7 +4340,10 @@
    "tasa_area": 0.6,
    "motivo": "Pulmón: suele salir bien ~60 % de las fases 3; fase 2: fase 2 aún en marcha; sin sorteo, 330 pacientes; caja para ~4 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06274801",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "IDYA",
@@ -4294,7 +4379,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, 420 pacientes; ya vende ~219 M$/año: el ensayo mueve menos la acción; caja para ~142 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05987332",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "ANNX",
@@ -4330,7 +4418,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 30 pacientes; caja para ~14 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07020819",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "PHVS",
@@ -4366,7 +4457,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 48 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07266805",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "MCUJF",
@@ -4402,7 +4496,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 15 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT04706013",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "AURA",
@@ -4438,43 +4535,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 108 pacientes; caja para ~6 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06007690",
-   "fases3_empresa": 1
-  },
-  {
-   "ticker": "BHVN",
-   "empresa": "Biohaven Therapeutics Ltd.",
-   "nct": "NCT06132893",
-   "titulo": "A Study to Determine if BHV-7000 is Effective and Safe in Adults With Refractory Focal Onset Epilepsy",
-   "farmaco": "BHV-7000, BHV-7000, BHV-7000",
-   "area": "neurologia",
-   "enfermedad": "Focal Epilepsy",
-   "estado": "ACTIVE_NOT_RECRUITING",
-   "fin_principal": "2026-12",
-   "lectura_estimada": "2027-03-16",
-   "dias": 106,
-   "pacientes": 390,
-   "objetivo": "Part B: Change from Baseline in 28-day average seizure frequency",
-   "cap_musd": 2276.5,
-   "precio": 15.07,
-   "ventas_musd": null,
-   "meses_caja": 3.2,
-   "fase2_auto": "terminada",
-   "ficha": null,
-   "nota": 48,
-   "piezas": {
-    "area": 9,
-    "fase2": 10,
-    "mecanismo": 6,
-    "objetivo": 4,
-    "diseno": 15,
-    "caja": 0,
-    "palanca": 4
-   },
-   "prob_aprox": 0.52,
-   "tasa_area": 0.52,
-   "motivo": "Neurología: suele salir bien ~52 % de las fases 3; fase 2: fase 2 del mismo fármaco terminada; aleatorizado, doble ciego, 390 pacientes; caja para ~3 meses.",
-   "fuente": "https://clinicaltrials.gov/study/NCT06132893",
-   "fases3_empresa": 3
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "ARWR",
@@ -4510,7 +4574,10 @@
    "tasa_area": 0.6,
    "motivo": "Corazón, riñón y metabolismo: suele salir bien ~60 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 70 pacientes; caja para ~3 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT07037771",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "RARE",
@@ -4546,7 +4613,59 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 69 pacientes; ya vende ~673 M$/año: el ensayo mueve menos la acción; caja para ~4 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05933200",
-   "fases3_empresa": 4
+   "fases3_empresa": 4,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "VRCA",
+   "empresa": "Verrica Pharmaceuticals Inc.",
+   "nct": "NCT07637734",
+   "titulo": "Cantharidin Application in Patients With Common Warts (Verruca Vulgaris) (COVE-3)",
+   "farmaco": "VP-102 (US) / TO-208 (Japan)",
+   "area": "infecciosas",
+   "enfermedad": "Common Warts, Common Warts (Verruca Vulgaris), Human Papilloma Virus (HPV), Warts",
+   "estado": "RECRUITING",
+   "fin_principal": "2027-05",
+   "lectura_estimada": "2027-08-14",
+   "dias": 257,
+   "pacientes": 300,
+   "objetivo": "Proportion of subjects achieving complete clearance of all treatable common warts (baseline and new) at the Day 84 (EOT) Visit.",
+   "cap_musd": 57.0,
+   "precio": 3.32,
+   "ventas_musd": 35.6,
+   "meses_caja": 9.8,
+   "fase2_auto": "en_marcha",
+   "ficha": null,
+   "nota": 46,
+   "piezas": {
+    "area": 20,
+    "fase2": 6,
+    "mecanismo": 6,
+    "objetivo": 10,
+    "diseno": 15,
+    "caja": 4,
+    "palanca": 0,
+    "aprobado": -15
+   },
+   "prob_aprox": 0.7,
+   "tasa_area": 0.7,
+   "motivo": "Infecciones y vacunas: suele salir bien ~70 % de las fases 3; fase 2: fase 2 aún en marcha; aleatorizado, doble ciego, 300 pacientes; caja para ~10 meses; ⚠️ el fármaco YA está aprobado (Ycanth): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT07637734",
+   "fases3_empresa": 3,
+   "ya_aprobado": {
+    "farmacos": [
+     "vp-102",
+     "to-208"
+    ],
+    "marca": "Ycanth",
+    "fecha": "2023-07-21",
+    "fuente": "FDA (Drugs@FDA): Ycanth para molusco contagioso, 2023 (verrugas = uso nuevo)",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "DNLI",
@@ -4582,7 +4701,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 aún en marcha; sin sorteo, 99 pacientes; caja para ~15 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06075537",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "RARE",
@@ -4618,7 +4740,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 6 pacientes; ya vende ~673 M$/año: el ensayo mueve menos la acción; caja para ~4 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06636071",
-   "fases3_empresa": 4
+   "fases3_empresa": 4,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "RARE",
@@ -4654,7 +4779,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, doble ciego, 37 pacientes; ya vende ~673 M$/año: el ensayo mueve menos la acción; caja para ~4 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT05345171",
-   "fases3_empresa": 4
+   "fases3_empresa": 4,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "PHAR",
@@ -4690,7 +4818,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 15 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT05438407",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "PHVS",
@@ -4726,7 +4857,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 150 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT05396105",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "URGN",
@@ -4762,7 +4896,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 70 pacientes; caja para ~7 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT06774131",
-   "fases3_empresa": 1
+   "fases3_empresa": 1,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "TLX",
@@ -4798,7 +4935,58 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; aleatorizado, 40 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07197580",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
+  },
+  {
+   "ticker": "OGN",
+   "empresa": "Organon and Co",
+   "nct": "NCT05172726",
+   "titulo": "Tapinarof for the Treatment of Plaque Psoriasis in Pediatric Subjects",
+   "farmaco": "tapinarof cream, 1%",
+   "area": "inmunologia",
+   "enfermedad": "Plaque Psoriasis",
+   "estado": "COMPLETED",
+   "fin_principal": "2026-10-14",
+   "lectura_estimada": "2027-01-13",
+   "dias": 44,
+   "pacientes": 58,
+   "objetivo": "Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+   "cap_musd": 3646.5,
+   "precio": 13.89,
+   "ventas_musd": 6216.0,
+   "meses_caja": 999.0,
+   "fase2_auto": "con_resultados",
+   "ficha": null,
+   "nota": 38,
+   "piezas": {
+    "area": 15,
+    "fase2": 13,
+    "mecanismo": 6,
+    "objetivo": 4,
+    "diseno": 0,
+    "caja": 15,
+    "palanca": 0,
+    "aprobado": -15
+   },
+   "prob_aprox": 0.62,
+   "tasa_area": 0.62,
+   "motivo": "Inmunología e inflamación: suele salir bien ~62 % de las fases 3; fase 2: fase 2 del mismo fármaco con resultados publicados; sin sorteo, 58 pacientes; ya vende ~6216 M$/año: el ensayo mueve menos la acción; no quema caja; ⚠️ el fármaco YA está aprobado (Vtama): este ensayo amplía su uso, no es todo o nada.",
+   "fuente": "https://clinicaltrials.gov/study/NCT05172726",
+   "fases3_empresa": 2,
+   "ya_aprobado": {
+    "farmacos": [
+     "tapinarof"
+    ],
+    "marca": "Vtama",
+    "fecha": "2024-12-13",
+    "fuente": "FDA (Drugs@FDA): Vtama para dermatitis atópica, dic-2024 (Dermavant, hoy de Organon)",
+    "origen": "lista revisada a mano"
+   },
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "TLX",
@@ -4834,7 +5022,10 @@
    "tasa_area": 0.48,
    "motivo": "Cáncer: suele salir bien ~48 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 338 pacientes.",
    "fuente": "https://clinicaltrials.gov/study/NCT07052214",
-   "fases3_empresa": 2
+   "fases3_empresa": 2,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   },
   {
    "ticker": "RARE",
@@ -4870,7 +5061,10 @@
    "tasa_area": 0.58,
    "motivo": "Otras: suele salir bien ~58 % de las fases 3; fase 2: sin fase 2 propia en ClinicalTrials.gov; sin sorteo, 41 pacientes; ya vende ~673 M$/año: el ensayo mueve menos la acción; caja para ~4 meses.",
    "fuente": "https://clinicaltrials.gov/study/NCT04360265",
-   "fases3_empresa": 4
+   "fases3_empresa": 4,
+   "ya_aprobado": null,
+   "ensayos_iguales": 1,
+   "nct_otros": []
   }
  ]
 }

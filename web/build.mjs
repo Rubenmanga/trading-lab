@@ -132,6 +132,7 @@ const datos = {
   marcador: (() => { try { return JSON.parse(leer("investigacion/marcador", "marcador.json") || "null"); } catch { return null; } })(),
   lab,
   // Radar de fases III (biotecs con datos de un ensayo final en 12 meses) + backtest de lecturas pasadas.
+  comprobaciones: (() => { try { return JSON.parse(leer("investigacion", "comprobaciones.json") || "null"); } catch { return null; } })(),
   fase3: {
     radar: (() => { try { return JSON.parse(leer("investigacion/fase3", "radar.json") || "null"); } catch { return null; } })(),
     backtest: (() => { try { return JSON.parse(leer("investigacion/fase3", "backtest.json") || "null"); } catch { return null; } })(),
