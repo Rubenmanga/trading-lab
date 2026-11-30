@@ -1,0 +1,175 @@
+{
+ "actualizado": "2026-11-30",
+ "limites": {
+  "riesgo_por_operacion_pct": 1.0,
+  "tope_perdida_dia_pct": 3.0,
+  "tope_perdida_semana_pct": 6.0,
+  "tope_caida_total_pct": 10.0,
+  "racha_perdidas_pausa": 5,
+  "max_riesgo_abierto_pct": 3.0
+ },
+ "cuentas": [
+  {
+   "puede_abrir": true,
+   "motivos": [],
+   "riesgo_pct": 1.0,
+   "resultado_dia_pct": 0.0,
+   "resultado_semana_pct": 0.0,
+   "resultado_total_pct": 0.0,
+   "caida_desde_maximo_pct": 0.0,
+   "racha_perdidas": 0,
+   "abiertas": 0,
+   "en_juego_pct": 0.0,
+   "operaciones_cerradas": 0,
+   "R_medio": null,
+   "nombre": "eToro demo · corto del hueco",
+   "capital_usd": 100000.0,
+   "en_juego_usd": 0.0,
+   "resultado_total_usd": 0.0
+  }
+ ],
+ "liston_real": [
+  {
+   "estrategia": "Corto del hueco",
+   "lista": false,
+   "pruebas": [
+    {
+     "que": "Backtest positivo incluso en el peor caso (margen 95 %)",
+     "ok": true,
+     "dato": "peor caso +0.188 R"
+    },
+    {
+     "que": "Al menos 40 operaciones en demo",
+     "ok": false,
+     "dato": "lleva 0"
+    },
+    {
+     "que": "Media en demo de al menos +0.1 R",
+     "ok": false,
+     "dato": "sin datos"
+    },
+    {
+     "que": "Sin parada total activa",
+     "ok": true,
+     "dato": "bien"
+    }
+   ],
+   "texto": "Aún no: sigue en demo hasta que cumpla todo."
+  },
+  {
+   "estrategia": "Hueco con volumen (catalizador)",
+   "lista": false,
+   "pruebas": [
+    {
+     "que": "Backtest positivo incluso en el peor caso (margen 95 %)",
+     "ok": false,
+     "dato": "peor caso -0.194 R"
+    },
+    {
+     "que": "Al menos 40 operaciones en demo",
+     "ok": false,
+     "dato": "lleva 0"
+    },
+    {
+     "que": "Media en demo de al menos +0.1 R",
+     "ok": false,
+     "dato": "sin datos"
+    },
+    {
+     "que": "Sin parada total activa",
+     "ok": true,
+     "dato": "bien"
+    }
+   ],
+   "texto": "Aún no: sigue en demo hasta que cumpla todo."
+  },
+  {
+   "estrategia": "Ruptura de apertura (ORB)",
+   "lista": false,
+   "pruebas": [
+    {
+     "que": "Backtest positivo incluso en el peor caso (margen 95 %)",
+     "ok": false,
+     "dato": "peor caso -0.000 R"
+    },
+    {
+     "que": "Al menos 40 operaciones en demo",
+     "ok": false,
+     "dato": "lleva 0"
+    },
+    {
+     "que": "Media en demo de al menos +0.1 R",
+     "ok": false,
+     "dato": "sin datos"
+    },
+    {
+     "que": "Sin parada total activa",
+     "ok": true,
+     "dato": "bien"
+    }
+   ],
+   "texto": "Aún no: sigue en demo hasta que cumpla todo."
+  },
+  {
+   "estrategia": "Rebote tras caída",
+   "lista": false,
+   "pruebas": [
+    {
+     "que": "Backtest positivo incluso en el peor caso (margen 95 %)",
+     "ok": false,
+     "dato": "peor caso -0.115 R"
+    },
+    {
+     "que": "Al menos 40 operaciones en demo",
+     "ok": false,
+     "dato": "lleva 0"
+    },
+    {
+     "que": "Media en demo de al menos +0.1 R",
+     "ok": false,
+     "dato": "sin datos"
+    },
+    {
+     "que": "Sin parada total activa",
+     "ok": true,
+     "dato": "bien"
+    }
+   ],
+   "texto": "Aún no: sigue en demo hasta que cumpla todo."
+  },
+  {
+   "estrategia": "Retroceso al VWAP",
+   "lista": false,
+   "pruebas": [
+    {
+     "que": "Backtest positivo incluso en el peor caso (margen 95 %)",
+     "ok": false,
+     "dato": "peor caso -0.128 R"
+    },
+    {
+     "que": "Al menos 40 operaciones en demo",
+     "ok": false,
+     "dato": "lleva 0"
+    },
+    {
+     "que": "Media en demo de al menos +0.1 R",
+     "ok": false,
+     "dato": "sin datos"
+    },
+    {
+     "que": "Sin parada total activa",
+     "ok": true,
+     "dato": "bien"
+    }
+   ],
+   "texto": "Aún no: sigue en demo hasta que cumpla todo."
+  }
+ ],
+ "paso_a_real": {
+  "pedido": false,
+  "activo": false,
+  "capital_real_eur": 0.0,
+  "texto": "Apagado: todo en demo."
+ },
+ "reanudar_desde": null
+}

@@ -136,6 +136,16 @@ def operar(cfg: dict, alpaca, etoro, ensayo: bool = False, simbolos: list[str] |
         guardar_estado(estado)
         diario.guardar("Apertura")
         return diario
+    from .. import control_riesgo   # topes de pérdida diaria/semanal/total y racha (código fijo, sin IA)
+    ok, motivos = control_riesgo.puede_abrir(carpeta() / "registro.csv", float(cfg["stop_pct"]),
+                                             float(cfg["riesgo_pct"]), ahora.date())
+    if not ok:
+        for m in motivos:
+            diario.apuntar("", "freno", m)
+        diario.avisos.append("Control de riesgo: hoy el bot no abre operaciones. " + " ".join(motivos))
+        guardar_estado(estado)
+        diario.guardar("Apertura")
+        return diario
     expuesto = sum(float(p.get("amount") or 0) for p in posiciones if p.get("isBuy") is False)
     abiertas = estado.get("abiertas", [])
     hechas = 0

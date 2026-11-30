@@ -1,0 +1,34 @@
+# ============================================================
+#  CONTROL DE RIESGO DE LA CUENTA (agente A) · código fijo, SIN IA: siempre manda
+#  1 R = lo que pierdes si salta el stop de UNA operación (= riesgo_pct del capital).
+#  Las cuentas que opera el código son SOLO DEMO (eToro demo, Alpaca paper).
+#  Lo vigila `lab riesgo` (lo lanza corto-hueco.yml) → investigacion/riesgo/estado.json → panel #/riesgo
+# ============================================================
+
+modo_cuenta: demo                 # obligatorio: el código nunca opera dinero real
+
+# Topes de pérdida (en % del capital). Si se tocan, el bot deja de ABRIR (las abiertas siguen con su stop).
+limites:
+  riesgo_por_operacion_pct: 1.0   # lo máximo que se pierde en una operación
+  tope_perdida_dia_pct: 3.0       # perder un 3 % en un día → no se abre nada más hasta mañana
+  tope_perdida_semana_pct: 6.0    # perder un 6 % en la semana → parado hasta el lunes
+  tope_caida_total_pct: 10.0      # caer un 10 % desde el máximo → parado hasta que Ruben lo revise
+  racha_perdidas_pausa: 5         # 5 pérdidas seguidas → pausa de 1 día para revisar
+  max_riesgo_abierto_pct: 3.0     # entre todas las abiertas, como mucho un 3 % en juego
+
+# Si la parada total salta, el bot sigue parado hasta que Ruben ponga aquí la fecha (AAAA-MM-DD)
+# en la que lo revisó. Desde ese día se vuelve a contar.
+reanudar_desde: null
+
+# Listón para que una estrategia se considere «lista para dinero real» (solo lo dice: no opera nada).
+liston_real:
+  backtest_ic95_min: 0.0          # el peor caso del backtest (margen 95 %) tiene que ser positivo
+  ops_demo_min: 40                # al menos 40 operaciones reales en demo
+  R_demo_min: 0.1                 # y una media en demo de al menos +0,1 R
+
+# Interruptor CONSCIENTE de Ruben. Aunque lo pongas en true, el código sigue en demo:
+# solo activa en el panel la calculadora de órdenes para tu bróker real (las metes tú a mano)
+# y solo para estrategias que pasen el listón de arriba.
+paso_a_real:
+  activar: false
+  capital_real_eur: 0             # el dinero que de verdad quieres dedicar (pon solo lo que puedas perder)
