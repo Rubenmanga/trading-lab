@@ -1,6 +1,6 @@
-# Carpeta del día · 29/11/2026
+# Carpeta del día · 30/11/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-11-29 17:50 UTC. Sigues 16 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-11-30 03:14 UTC. Sigues 16 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · REPX a 40.26 $ está en su zona de entrada (≤ 46.0), potencial 44% hasta objetivo
@@ -9,7 +9,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-11-29 17:50 UTC. Sigues 
 - **TESIS EN PELIGRO** · TE a 1.32 $ ha caído bajo el stop de tesis (1.35). Revisar.
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
-- 25/11 **ALT** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 5.07 %)
+- Nada.
 
 ## 🎯 Dentro de su zona de entrada
 - **AMPX** a 6.16 $ ≤ zona 9.5, objetivo 11.5 (+87 %), stop de tesis 6.8 · vigilar
@@ -21,6 +21,6 @@ _Resumen automático, sin IA. Precios y avisos del 2026-11-29 17:50 UTC. Sigues 
 - Nada.
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #7 **OPRT** · nota 68.8 · GARP (crecimiento a buen precio)
+- #10 **CCSI** · nota 68.1 · Calidad barata
 
 _Detector de inflexión x3-x4: llegará en el Paso 8._

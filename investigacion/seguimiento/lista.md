@@ -2,7 +2,7 @@
 
 ## Resumen (5 líneas)
 1. Mercado (S&P 500, SPY): +1.6 % hoy.
-2. Movimientos grandes: AMSC +8.2 %, AMPX +8.3 %, SSII +9.7 %, TE +20.0 %, XAU +3.8 %.
+2. Movimientos grandes: AMSC +8.2 %, AMPX +8.3 %, SSII +9.7 %, TE +20.0 %.
 3. Noticias importantes nuevas: ninguna.
 4. Resultados en los próximos 14 días: ninguno.
 5. Datos: todas las empresas se leyeron bien.
@@ -32,10 +32,10 @@ Cierre 492.85 (2026-11-27) · 5 días -1.1 % · lo normal en un día: ±2.39 %.
 - **Qué cambió:** 42 titulares nuevos.
 - **Próximos catalizadores:** Resultados el 2027-01-26.
 - Analistas que dicen comprar: 95 % de 65.
-  - 2026-11-29 · [The tiny Silicon Valley start-up tearing the internet apart](https://finnhub.io/api/news?id=2bb21045f01c6b45b84439d7e63207c9572f0e37382ba53fd540c92e5c851640)
-  - 2026-11-29 · [Musk Calls Cloud Giants ‘Slowpokes.’ What It Means for Amazon, Microsoft and Google.](https://finnhub.io/api/news?id=d780d5562b84c5c74a327e7d0c7ebc34faf612f61e22829f466c8f7c2f7bd478)
-  - 2026-11-29 · [Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports](https://finnhub.io/api/news?id=a07dec7758cc321e7f9a6aa5bbb6d0a6054a5a412b99bfe9762f70ea04977d4d)
-  - 2026-11-29 · [Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”](https://finnhub.io/api/news?id=a0f6d7dbb3db8b906a8b41093fe77cbd982f0c5f55212c705bc05171fa1e117b)
+  - 2026-11-29 · [Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds](https://finnhub.io/api/news?id=3089cefa25f8240ccedcae7735f418f224cbd1e36656f42f1e5cb2f2261f0212)
+  - 2026-11-29 · [Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”](https://finnhub.io/api/news?id=884796bb8b8b5c5198a1d1f88cc28219e4651e28db3616153b7bce065b32a564)
+  - 2026-11-29 · [Apple, Microsoft, and Google share their best Cyber Monday deals](https://finnhub.io/api/news?id=807ad3f34e1d415a9d067253476af045f3b460c4a3c44b8c11b8d7f681a10736)
+  - 2026-11-29 · [Which strategies performed best and worst in Q3 2026?](https://finnhub.io/api/news?id=2aa7de3fe0a12a8a9688c597148932e761fdd4a468acb0b608ff5eb56e1da871)
 
 ## RAPP · Rapport Therapeutics — ▲ +1.5 % · volumen 0.2x lo normal
 Cierre 25.69 (2026-11-27) · 5 días +8.9 % · lo normal en un día: ±4.03 %.
@@ -151,8 +151,9 @@ Cierre 45.83 (2026-11-27) · 5 días +1.9 % · lo normal en un día: ±2.67 %.
 ## AII · American Integrity Insurance Gr — ▲ +0.2 % · volumen 0.4x lo normal
 Cierre 29.04 (2026-11-27) · 5 días -0.3 % · lo normal en un día: ±2.73 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - Analistas que dicen comprar: 80 % de 10.
+  - 2026-11-30 · [Keefe, Bruyette & Woods Analyst Updates Rating for American Integrity Insurance Group](https://www.moomoo.com/stock/AII-US?chain_id=Name1K9-3FXPhg.1kvvik0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2F688599-SH%22%7D)
 
 ## DFIN · Donnelley Financial Solutions,  — ▲ +0.2 % · volumen 0.4x lo normal
 Cierre 65.83 (2026-11-27) · 5 días +0.6 % · lo normal en un día: ±4.17 %.
@@ -170,8 +171,6 @@ Cierre 11.11 (2026-11-27) · 5 días +1.6 % · lo normal en un día: ±7.4 %.
 - Analistas que dicen comprar: 64 % de 11.
   - 2026-11-27 · [Are Investors Undervaluing Oportun Financial (OPRT) Right Now?](https://finnhub.io/api/news?id=65c390f2b2e8d9b3436f0d31e556a749b4170ceb085d6457264383a70f9e78d4)
   - 2026-11-25 · [Oportun Completes $372 Million Asset-Backed Notes Issuance](https://www.quantisnow.com/insight/oportun-financial-corporation-filed-sec-form-8-k-creation-of-a-6806192)
-  - 2026-11-24 · [Oportun Appoints Laura Unger to Board of Directors](https://www.globenewswire.com/news-release/2026/11/24/3409878/0/en/oportun-appoints-laura-unger-to-its-board-of-directors.html) [directivos]
-  - 2026-11-24 · [Oportun Appoints Laura Unger to its Board of Directors](https://finnhub.io/api/news?id=66ac9294231b75039f8b8a7ef8b105f5198d9260d955f92636f6f5dd920811c6) [directivos]
 
 ## IBEX · IBEX Limited — ▲ +1.5 % · volumen 0.4x lo normal
 Cierre 58.63 (2026-11-27) · 5 días +8.6 % · lo normal en un día: ±4.14 %.
@@ -197,13 +196,13 @@ Cierre 32.88 (2026-11-27) · 5 días -1.6 % · lo normal en un día: ±3.33 %.
 
 # Materias primas
 
-## XAU · Oro — ▲ +3.8 % · volumen 1.2x lo normal ⚠️
-Cierre 3668.5 (2026-11-27) · 5 días -0.5 % · lo normal en un día: ±2.11 %.
-- **Por qué:** Movimiento grande para el oro: suele reaccionar a tipos de interés, dólar y tensiones geopolíticas.
+## XAU · Oro — ▲ +1.5 % · volumen 0.1x lo normal
+Cierre 3694.4 (2026-11-29) · 5 días +5.1 % · lo normal en un día: ±2.25 %.
+- **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
-## EURUSD · Euro/dólar (para pasar tu oro de dólares a euros) — ▲ +0.0 %
-Cierre 1.1 (2026-11-27) · 5 días +0.0 % · lo normal en un día: ±0.37 %.
+## EURUSD · Euro/dólar (para pasar tu oro de dólares a euros) — ▼ -0.5 %
+Cierre 1.09 (2026-11-30) · 5 días -0.5 % · lo normal en un día: ±0.36 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
