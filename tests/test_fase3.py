@@ -62,6 +62,8 @@ def test_puntuar_y_ficha():
     assert 0 <= sin["nota"] < con["nota"] <= 100
     assert con["prob_aprox"] > sin["prob_aprox"]
     assert sin["piezas"]["diseno"] == 15 and sin["piezas"]["objetivo"] == 10
+    vende = fase3.puntuar(e, CFG, dict(cap_musd=500, meses_caja=30, ventas_musd=300))
+    assert vende["piezas"]["palanca"] == sin["piezas"]["palanca"] - 6
 
 
 def test_fase2_auto():

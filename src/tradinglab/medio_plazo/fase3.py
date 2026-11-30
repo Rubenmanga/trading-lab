@@ -117,6 +117,20 @@ def ticker_de(patrocinador: str, indice: dict[str, str]) -> str | None:
     return None
 
 
+def ventas_musd(facts: dict | None) -> float | None:
+    """Ventas del último año completo (M$). Si ya vende mucho, un ensayo mueve menos la acción."""
+    g = ((facts or {}).get("facts") or {}).get("us-gaap") or {}
+    mejor = None
+    for n in ("Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"):
+        for v in ((g.get(n) or {}).get("units") or {}).get("USD") or []:
+            ini, fin = _fecha(v.get("start")), _fecha(v.get("end"))
+            if ini and fin and 330 <= (fin - ini).days <= 380 and (mejor is None or v["end"] > mejor["end"]):
+                mejor = v
+        if mejor:
+            break
+    return round(mejor["val"] / 1e6, 1) if mejor else None
+
+
 def meses_de_caja(facts: dict | None) -> float | None:
     """Meses que aguanta la caja (caja + inversiones a corto) al ritmo de gasto del último año (flujo operativo).
     999 = no quema caja. None = sin datos (empresas extranjeras con IFRS, etc.)."""
@@ -173,6 +187,8 @@ def puntuar(e: dict, cfg: dict, extra: dict | None = None) -> dict:
     p["caja"] = 6 if m is None else 15 if m >= 24 else 10 if m >= 12 else 4 if m >= 6 else 0
     cap = extra.get("cap_musd")
     p["palanca"] = 5 if cap is None else 10 if cap < 300 else 9 if cap < 1000 else 7 if cap < 2000 else 4 if cap < 5000 else 1
+    if (extra.get("ventas_musd") or 0) >= 100:   # ya vende: el ensayo no es «todo o nada»
+        p["palanca"] = max(0, p["palanca"] - 6)
     nota = sum(p.values())
     ajuste = {"fuerte": 0.10, "moderada": 0.03, "debil": -0.10, "sin_fase2": -0.12}.get(f2, 0)
     return dict(nota=nota, piezas=p, prob_aprox=round(max(0.2, min(0.85, tasa + ajuste)), 2), tasa_area=tasa)
@@ -214,6 +230,8 @@ def motivo(e: dict, r: dict, extra: dict, cfg: dict) -> str:
     trozos.append(f"fase 2: {f2}")
     trozos.append(("aleatorizado" if e.get("aleatorizado") else "sin sorteo") + (", doble ciego" if e.get("ciego") in ("DOUBLE", "TRIPLE", "QUADRUPLE") else "")
                   + (f", {e['pacientes']} pacientes" if e.get("pacientes") else ""))
+    if (extra.get("ventas_musd") or 0) >= 100:
+        trozos.append(f"ya vende ~{extra['ventas_musd']:.0f} M$/año: el ensayo mueve menos la acción")
     m = extra.get("meses_caja")
     if m is not None:
         trozos.append("no quema caja" if m >= 999 else f"caja para ~{m:.0f} meses")
@@ -274,14 +292,17 @@ def caps_yahoo(tickers: list[str]) -> dict[str, dict]:
     return out
 
 
-def caja_sec(tickers: list[str], ciks: dict[str, str]) -> dict[str, float]:
+def caja_sec(tickers: list[str], ciks: dict[str, str], ventas: dict | None = None) -> dict[str, float]:
     from .sec_cuentas import SEC_FACTS, _get_gz
     out = {}
     for t in tickers:
         cik = ciks.get(t)
         if not cik:
             continue
-        m = meses_de_caja(_get_gz(SEC_FACTS.format(cik=cik)))
+        facts = _get_gz(SEC_FACTS.format(cik=cik))
+        if ventas is not None:
+            ventas[t] = ventas_musd(facts)
+        m = meses_de_caja(facts)
         if m is not None:
             out[t] = m
         time.sleep(0.15)
@@ -301,7 +322,7 @@ def montar(ensayos: list[dict], cfg: dict, hoy: date, info: dict[str, dict], fas
         cap = info[t].get("cap_musd")
         if cap is None or not (c.get("cap_min_musd", 30) <= cap <= c.get("cap_max_musd", 8000)):
             continue
-        extra = dict(cap_musd=cap, meses_caja=caja.get(t), ficha=fichas.get(t) or {},
+        extra = dict(cap_musd=cap, meses_caja=caja.get(t), ventas_musd=info[t].get("ventas_musd"), ficha=fichas.get(t) or {},
                      fase2_auto=fase2_auto(fase2.get(t) or [], e.get("farmacos") or []))
         r = puntuar(e, cfg, extra)
         lect, dias = fecha_lectura(e.get("fin_principal"), hoy, c.get("meses_hasta_datos", 3))
@@ -310,7 +331,7 @@ def montar(ensayos: list[dict], cfg: dict, hoy: date, info: dict[str, dict], fas
                           enfermedad=", ".join(e.get("condiciones") or [])[:100], estado=e["estado"],
                           fin_principal=e["fin_principal"], lectura_estimada=lect, dias=dias,
                           pacientes=e.get("pacientes"), objetivo=e.get("objetivo"), cap_musd=cap,
-                          precio=info[t].get("precio"), meses_caja=caja.get(t), fase2_auto=extra["fase2_auto"],
+                          precio=info[t].get("precio"), ventas_musd=info[t].get("ventas_musd"), meses_caja=caja.get(t), fase2_auto=extra["fase2_auto"],
                           ficha=extra["ficha"] or None, **r, motivo=motivo(e, r, extra, cfg),
                           fuente=f"https://clinicaltrials.gov/study/{e['nct']}"))
     # Cuántas fases 3 tiene cada empresa en la ventana: con 1 sola, el día de la lectura se juega casi todo.
@@ -338,7 +359,10 @@ def ejecutar(hoy: date | None = None) -> Path:
     validos = [t for t in tickers if t in info and c.get("cap_min_musd", 30) <= info[t]["cap_musd"] <= c.get("cap_max_musd", 8000)]
     nombres = {e["ticker"]: e["patrocinador"] for e in ensayos if e.get("ticker") in validos}
     fase2 = {t: fase2_de(nombres[t]) for t in validos[: c.get("max_empresas_fase2", 160)]}
-    caja = caja_sec(validos, ciks)
+    ventas: dict = {}
+    caja = caja_sec(validos, ciks, ventas)
+    for t, v in ventas.items():
+        info[t]["ventas_musd"] = v
     filas = montar(ensayos, cfg, hoy, info, fase2, caja)
     return guardar(filas, cfg, hoy, dict(ensayos_fase3=len(ensayos), con_ticker=sum(1 for e in ensayos if e.get("ticker")),
                                          empresas=len(validos)))
