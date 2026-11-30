@@ -193,7 +193,7 @@ svg text{font-family:inherit}
     <button class="tema" id="tema" title="Cambiar tema (automático / oscuro / claro)" aria-label="Cambiar tema">◐</button>
   </div>
   <nav class="tabs" id="tabs">
-    <a href="#/">Hoy</a><a href="#/cartera">Mis acciones</a><a href="#/ranking">Ranking</a><a href="#/bot">Bot corto</a><a href="#/lab">Laboratorio</a><a href="#/seguimiento">Seguimiento</a><a href="#/vigilancia">Vigilancia del agente</a><a href="#/duplicar">¿Puede duplicar?</a><a href="#/x6">¿+500 %?</a><a href="#/informes">Informes</a><a href="#/marcador">Marcador</a><a href="#/mas">Más</a>
+    <a href="#/">Hoy</a><a href="#/cartera">Mis acciones</a><a href="#/ranking">Ranking</a><a href="#/bot">Bot corto</a><a href="#/lab">Laboratorio</a><a href="#/estrategias">¿Qué funciona?</a><a href="#/seguimiento">Seguimiento</a><a href="#/vigilancia">Vigilancia del agente</a><a href="#/duplicar">¿Puede duplicar?</a><a href="#/x6">¿+500 %?</a><a href="#/informes">Informes</a><a href="#/marcador">Marcador</a><a href="#/mas">Más</a>
   </nav>
 </div></header>
 <main class="wrap" id="app"><div class="empty">Cargando…</div></main>
@@ -1128,8 +1128,46 @@ function riesgoVista() {
   });
   return h;
 }
+/* ---------- ¿Qué da dinero de verdad? (lab laboratorio realista) ---------- */
+const ALC = { papel: ["var(--mut)", "Solo en papel"], demo: ["var(--ok)", "Lo puedes hacer en demo"], especial: ["var(--warn)", "Necesita bróker especial"] };
+function estrategiasVista() {
+  const X = D.realista;
+  if (!X) return vacioBox("Aún sin la prueba de realismo", "Se genera con «lab laboratorio realista» a partir de los datos ya guardados.");
+  const C = X.corto_hueco || {}, B = X.bot_real || {}, A = X.agente_b || [];
+  const val = A.find((a) => a.clave === "valoracion"), f10 = C.faciles10 || {}, pap = C.bot_real || {};
+  const inf = D.informes.find((x) => x.id === "investigacion/estrategias/REALISTA.md");
+  let h = `<p class="sub" style="margin-top:0">Todas las estrategias del proyecto, pasadas por la misma prueba: <b>costes reales</b>, <b>¿se puede hacer de verdad?</b> y <b>¿sigue funcionando en años que no se miraron?</b> (${esc(X.supuestos?.fuera_de_muestra_desde)}-hoy). Los «% al año» suponen arriesgar el ${num(X.supuestos?.riesgo_por_operacion_pct, 1)} % de la cuenta en cada operación. Datos ${esc((X.periodo || [""])[0].slice(0, 4))}-${esc((X.periodo || ["", ""])[1].slice(0, 4))}. Todo en <b>cuenta demo</b>.</p>
+  <div class="kpis">
+    <div class="kpi" style="--c:var(--ok)"><div class="lbl">Lo más sólido</div><div class="val okt" style="font-size:1.05rem">${val ? pct(val.anual_pct) + "/año" : "—"}</div><div class="det">20 small caps baratas, cambio cada trimestre (IWM ${val ? pct(val.iwm_pct) : "—"})</div></div>
+    <div class="kpi" style="--c:var(--warn)"><div class="lbl">Corto del hueco real</div><div class="val" style="font-size:1.05rem">${pct(f10.anual_pct)}/año</div><div class="det">solo las que se pueden cortar, stop 10 % · ~${num(f10.ops_anio, 0)} ops/año</div></div>
+    <div class="kpi" style="--c:var(--bad)"><div class="lbl">Bot eToro</div><div class="val">${B.operaciones ?? 0}</div><div class="det">operaciones en ${B.dias || 0} días · ${B.descartadas_sin_corto || 0} sin corto en eToro</div></div>
+  </div>
+  <div class="card md" style="border-left:3px solid var(--acc)"><b>En una frase</b><p>El corto del hueco gana mucho <b>en papel</b> (${pct(pap.anual_pct)} al año), pero casi todo viene de acciones que eToro y Alpaca <b>no dejan vender en corto</b>. En las que sí se puede, con stop del 10 % queda en ${pct(f10.anual_pct)} al año y aún sin seguridad estadística. Lo que más dinero ha dado de forma constante es lo aburrido: una cartera de empresas pequeñas baratas${val ? ` (${pct(val.anual_pct)} al año frente a ${pct(val.iwm_pct)} del índice)` : ""}, con caídas de hasta ${val ? pct(val.peor_caida_pct) : "—"} por el camino.</p></div>`;
+  h += `<div class="sec" style="--c:var(--ia)">Corto del hueco: del papel a la realidad</div>`;
+  for (const e of Object.values(C)) {
+    if (!e.n) continue;
+    const [c, nom] = SEMC[e.semaforo || "gris"], [ca, noma] = ALC[e.alcance] || ALC.papel;
+    const anios = Object.entries(e.por_anio || {});
+    h += `<details class="card" style="border-left:3px solid ${c}"><summary><div class="row"><b>${esc(e.nombre)}</b><span class="chip" style="color:${ca}">${noma}</span></div>
+      <div class="grid" style="margin-top:8px"><div><div class="k">Al año*</div><div class="n ${(e.anual_pct ?? 0) >= 0 ? "okt" : "badt"}">${pct(e.anual_pct)}</div></div><div><div class="k">R medio</div><div class="n">${rr(e.R_medio)}</div></div><div><div class="k">Ops al año</div><div class="n">${num(e.ops_anio, 0)}</div></div><div><div class="k">Peor caída*</div><div class="n badt">${pct(e.peor_caida_pct)}</div></div></div></summary>
+      <div class="grid" style="margin-top:8px"><div><div class="k">Margen 95 %</div><div class="n">${e.ic95 ? `${rr(e.ic95[0])} a ${rr(e.ic95[1])}` : "—"}</div></div><div><div class="k">2016-2021</div><div class="n">${rr(e.dentro?.R_medio)}</div></div><div><div class="k">${esc(X.supuestos?.fuera_de_muestra_desde)}-hoy</div><div class="n">${rr(e.fuera?.R_medio)}</div></div><div><div class="k">Años en positivo</div><div class="n">${e.anios_positivos}/${e.anios}</div></div><div><div class="k">Aciertos</div><div class="n">${num(e.aciertos_pct, 0)} %</div></div><div><div class="k">Por operación</div><div class="n">${pct(e.ret_pct_medio)}</div></div></div>
+      ${anios.length >= 2 ? `<div class="mut" style="margin-top:8px">R medio por año</div>${linea(anios.map(([, v]) => v), { base: 0, color: c, etiquetas: anios.map(([k, v]) => `${k}: ${num(v, 2)} R`) })}` : ""}
+      <div class="sub">Estadística: <b style="color:${c}">${nom}</b>. ${e.alcance === "papel" ? "Incluye acciones que hoy no se pueden vender en corto: es el techo teórico, no lo que ganarías." : e.alcance === "especial" ? "Solo con brókers que localizan acciones difíciles (no eToro ni Revolut) y cobran por ello." : "Acciones que Alpaca deja vender en corto hoy."}</div>
+    </details>`;
+  }
+  h += `<div class="mut">* Arriesgando el ${num(X.supuestos?.riesgo_por_operacion_pct, 1)} % de la cuenta por operación, con interés compuesto.</div>`;
+  if (A.length) {
+    h += `<div class="sec" style="--c:var(--ok)">Agente B: carteras de 20 small caps (cambio cada trimestre)</div><div class="card scroll"><table class="t"><thead><tr><th>Estrategia</th><th>Al año</th><th>Peor caída</th><th>Gana al universo</th></tr></thead><tbody>${A.map((a) => `<tr><td>${esc(a.nombre)}</td><td class="${a.anual_pct >= a.iwm_pct ? "okt" : "badt"}">${pct(a.anual_pct)}</td><td class="badt">${pct(a.peor_caida_pct)}</td><td>${num(a.gana_universo_pct, 0)} % trim.</td></tr>`).join("")}<tr><td class="mut">Universo (todas a partes iguales)</td><td>${pct(A[0].universo_pct)}</td><td></td><td></td></tr><tr><td class="mut">IWM (índice small caps)</td><td>${pct(A[0].iwm_pct)}</td><td></td><td></td></tr></tbody></table></div>
+    <div class="sub">Con coste del 0,5 % por operación. Ojo: cada año desaparece ~${num(A[0].desaparecen_pct_anio, 0)} % de estas empresas (compras y quiebras) y no están en los datos; las baratas quiebran más, así que «solo valoración» sale algo mejor de lo que fue. No se ha probado aún en demo.</div>`;
+  }
+  const LB = Object.values(X.laboratorio || {}).filter((e) => e.n).sort((a, b) => (b.R_medio ?? -9) - (a.R_medio ?? -9));
+  if (LB.length) h += `<div class="sec" style="--c:var(--mut)">Las demás estrategias intradía (laboratorio)</div><div class="card scroll"><table class="t"><thead><tr><th>Estrategia</th><th>R medio</th><th>Ops</th><th>Años +</th></tr></thead><tbody>${LB.map((e) => { const [c] = SEMC[e.semaforo || "gris"]; return `<tr><td><span class="dot" style="--c:${c}"></span>${esc(e.nombre)}</td><td class="${(e.R_medio ?? 0) >= 0 ? "okt" : "badt"}">${rr(e.R_medio)}</td><td>${e.n}</td><td>${e.anios_positivos}/${e.anios}</td></tr>`; }).join("")}</tbody></table></div><div class="sub">Comprar huecos, VWAP y rebotes pierden incluso antes de costes reales: no merece la pena operarlas. Detalle en <a href="#/lab">Laboratorio</a>.</div>`;
+  h += `<div class="card md"><b>Límites</b><ul><li>«Se puede vender en corto» usa la lista de Alpaca de hoy, no la de cada día del pasado.</li><li>El coste del diferencial es un supuesto prudente por tramos de precio (3 % por debajo de 1 $, 0,15 % por encima de 20 $).</li><li>Velas de 1 minuto: dentro del minuto se supone lo peor.</li><li>El pasado no garantiza el futuro.</li></ul>${inf ? `<a href="#/informe/${encodeURIComponent(inf.id)}">Leer el informe completo →</a>` : ""}</div>`;
+  return h;
+}
 function masVista() {
-  const it = [["#/riesgo", "⛨", "var(--bad)", "Riesgo y paso a real", "Cuánto dinero hay en juego, topes de pérdida, ¿alguna estrategia lista para real? y calculadora de órdenes."],
+  const it = [["#/estrategias", "€", "var(--ok)", "¿Qué da dinero de verdad?", "Todas las estrategias con costes reales, lo que se puede hacer y su riesgo."],
+    ["#/riesgo", "⛨", "var(--bad)", "Riesgo y paso a real", "Cuánto dinero hay en juego, topes de pérdida, ¿alguna estrategia lista para real? y calculadora de órdenes."],
     ["#/seguimiento", "N", "var(--acc)", "Noticias de tu lista", "Titulares y precios de tus acciones y de la lista de seguimiento, cada 2 horas."],
     ["#/marcador", "◎", "var(--acc)", "Marcador de aciertos", "¿Aciertan los análisis? Cada predicción frente al índice de small caps."],
     ["#/bot", "⚡", "var(--ia)", "Bot corto del hueco", "Agente A en eToro demo: cómo decide y qué hizo cada día."],
@@ -1255,8 +1293,8 @@ function historiaVista(t) {
 }
 
 /* ---------- Navegación ---------- */
-const TITULO = { "/ranking": "Ranking", "/bot": "Bot corto del hueco", "/lab": "Laboratorio intradía", "/seguimiento": "Seguimiento de noticias", "/vigilancia": "Vigilancia del agente", "/cartera": "Mis acciones", "/duplicar": "¿Puede duplicar?", "/x6": "¿+500 %?", "/informes": "Informes", "/candidatos": "Cribado simple", "/ayuda": "Cómo se usa", "/mas": "Más", "/fuentes": "Salud de las fuentes", "/marcador": "Marcador de aciertos", "/riesgo": "Riesgo y paso a real" };
-const EN_MAS = ["/riesgo", "/seguimiento", "/lab", "/vigilancia", "/duplicar", "/x6", "/informes", "/candidatos", "/ayuda", "/fuentes", "/marcador"];
+const TITULO = { "/ranking": "Ranking", "/bot": "Bot corto del hueco", "/lab": "Laboratorio intradía", "/seguimiento": "Seguimiento de noticias", "/vigilancia": "Vigilancia del agente", "/cartera": "Mis acciones", "/duplicar": "¿Puede duplicar?", "/x6": "¿+500 %?", "/informes": "Informes", "/candidatos": "Cribado simple", "/ayuda": "Cómo se usa", "/mas": "Más", "/fuentes": "Salud de las fuentes", "/marcador": "Marcador de aciertos", "/riesgo": "Riesgo y paso a real", "/estrategias": "¿Qué da dinero de verdad?" };
+const EN_MAS = ["/estrategias", "/riesgo", "/seguimiento", "/lab", "/vigilancia", "/duplicar", "/x6", "/informes", "/candidatos", "/ayuda", "/fuentes", "/marcador"];
 function pintar(mantener) {
   const r = location.hash.replace(/^#/, "") || "/";
   const pest = r.startsWith("/informe/") ? "/informes" : r.startsWith("/empresa/") ? "/ranking" : r.startsWith("/seguimiento") ? "/seguimiento" : r.startsWith("/cartera") || r.startsWith("/historia/") ? "/cartera" : r;
@@ -1274,7 +1312,7 @@ function pintar(mantener) {
       : r.startsWith("/cartera") ? carteraVista()
       : r === "/ranking" ? oportunidades() : r === "/bot" ? bot() : r === "/lab" ? labVista() : r === "/informes" ? informes() : r === "/candidatos" ? candidatos()
       : r === "/ayuda" ? ayuda() : r === "/vigilancia" ? resumen() : r === "/duplicar" ? duplicar() : r === "/x6" ? quintuplicar()
-      : r === "/marcador" ? marcadorVista() : r === "/riesgo" ? riesgoVista()
+      : r === "/marcador" ? marcadorVista() : r === "/riesgo" ? riesgoVista() : r === "/estrategias" ? estrategiasVista()
       : r === "/mas" ? masVista() : r === "/fuentes" ? fuentesVista() : hoy();
   } catch (e) { console.error(e); cuerpo = vacioBox("Algo ha fallado al dibujar esta parte", esc(e.message)); }
   let avisoViejo = "";

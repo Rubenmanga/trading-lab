@@ -13,6 +13,7 @@
   lab laboratorio demo      ... EN DIRECTO en la demo de Alpaca (cada 10 min; a las 15:45 NY cierra)
   lab laboratorio directo   ... igual que demo pero con conexión continua (websocket Alpaca IEX, 30 acciones, al segundo)
   lab laboratorio informe   ... compara las estrategias y escribe investigacion/laboratorio/
+  lab laboratorio realista  «¿Qué da dinero de verdad?»: costes reales, cortables, fuera de muestra
   lab corto operar          Corto del hueco en eToro DEMO: escanea a las 9:34 NY y vende en corto a las 9:35
   lab corto cerrar          ... cierra las posiciones del bot (a partir de las 15:45 NY)
   lab corto marcador        ... resultados reales del bot frente al backtest y fecha de decisión
@@ -240,6 +241,12 @@ def _laboratorio(args):
     from .common import config
     from .intradia.laboratorio import informe, motor
 
+    if args.accion == "realista":  # sin internet: solo lee datos ya guardados
+        from .intradia.laboratorio import realista
+        raiz = config.ruta("investigacion").parent
+        realista.escribir(raiz)
+        print((raiz / "investigacion" / "estrategias" / "REALISTA.md").read_text(encoding="utf-8"))
+        return
     config.cargar_env()
     cfg = config.cargar("laboratorio_intradia")
     carpeta = config.ruta("investigacion", "laboratorio")
@@ -402,7 +409,7 @@ def main(argv=None):
     pr.add_argument("--salida", default="partes_radar/parte-1.jsonl")
     pr.add_argument("--entrada", default="partes_radar")
     pl = sub.add_parser("laboratorio", help="Agente A · laboratorio de estrategias en cuenta sombra (solo papel)")
-    pl.add_argument("accion", choices=["tramo", "dia", "informe", "demo", "directo"])
+    pl.add_argument("accion", choices=["tramo", "dia", "informe", "demo", "directo", "realista"])
     pl.add_argument("--ensayo", action="store_true", help="demo: todo menos enviar órdenes")
     pl.add_argument("--ahora", help="demo (ensayo): hacer como si fuera esta hora, AAAA-MM-DDTHH:MM-05:00")
     pl.add_argument("--desde")

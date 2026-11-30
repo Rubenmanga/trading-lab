@@ -131,6 +131,8 @@ const datos = {
   lab,
   // Control de riesgo (agente A): topes de pérdida, dinero en juego y listón para dinero real (`lab corto riesgo`).
   riesgo: (() => { try { return JSON.parse(leer("investigacion/riesgo", "estado.json") || "null"); } catch { return null; } })(),
+  // «¿Qué da dinero de verdad?»: lab laboratorio realista (costes reales, cortables, fuera de muestra).
+  realista: (() => { try { return JSON.parse(leer("investigacion/estrategias", "realista.json") || "null"); } catch { return null; } })(),
   lab_demo: csv(leer("investigacion/laboratorio/demo", "registro.csv")),
   corto: { registro: csv(leer("investigacion/corto-hueco", "registro.csv")), config: cfgCorto,
     // Paso 9: marcador del bot (real frente al backtest) y fecha de decisión.

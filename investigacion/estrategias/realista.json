@@ -1,0 +1,618 @@
+{
+ "actualizado": "2026-11-30",
+ "periodo": [
+  "2016-01-19",
+  "2026-11-13"
+ ],
+ "supuestos": {
+  "riesgo_por_operacion_pct": 0.5,
+  "fuera_de_muestra_desde": 2022,
+  "spread_ida_vuelta_pct": {
+   "<1 $": 3.0,
+   "1-2 $": 2.0,
+   "2-5 $": 1.0,
+   "5-10 $": 0.5,
+   "10-20 $": 0.3,
+   "≥20 $": 0.15
+  }
+ },
+ "corto_hueco": {
+  "bot_papel": {
+   "n": 2176,
+   "R_medio": 0.233,
+   "ic95": [
+    0.174,
+    0.292
+   ],
+   "ret_pct_medio": 3.5,
+   "aciertos_pct": 48.9,
+   "ops_anio": 201.0,
+   "anios_positivos": 11,
+   "anios": 11,
+   "dentro": {
+    "n": 708,
+    "R_medio": 0.236,
+    "ic95": [
+     0.143,
+     0.328
+    ]
+   },
+   "fuera": {
+    "n": 1468,
+    "R_medio": 0.232,
+    "ic95": [
+     0.157,
+     0.306
+    ]
+   },
+   "anual_pct": 25.8,
+   "peor_caida_pct": -11.3,
+   "por_anio": {
+    "2016": 0.462,
+    "2017": 0.27,
+    "2018": 0.167,
+    "2019": 0.247,
+    "2020": 0.203,
+    "2021": 0.261,
+    "2022": 0.299,
+    "2023": 0.27,
+    "2024": 0.255,
+    "2025": 0.242,
+    "2026": 0.165
+   },
+   "nombre": "Como el bot, costes del estudio",
+   "semaforo": "verde",
+   "reglas": {
+    "coste_real": false
+   },
+   "alcance": "papel"
+  },
+  "bot_real": {
+   "n": 2176,
+   "R_medio": 0.217,
+   "ic95": [
+    0.158,
+    0.275
+   ],
+   "ret_pct_medio": 3.25,
+   "aciertos_pct": 48.4,
+   "ops_anio": 201.0,
+   "anios_positivos": 11,
+   "anios": 11,
+   "dentro": {
+    "n": 708,
+    "R_medio": 0.222,
+    "ic95": [
+     0.13,
+     0.315
+    ]
+   },
+   "fuera": {
+    "n": 1468,
+    "R_medio": 0.214,
+    "ic95": [
+     0.139,
+     0.288
+    ]
+   },
+   "anual_pct": 23.7,
+   "peor_caida_pct": -11.5,
+   "por_anio": {
+    "2016": 0.449,
+    "2017": 0.26,
+    "2018": 0.154,
+    "2019": 0.232,
+    "2020": 0.188,
+    "2021": 0.249,
+    "2022": 0.285,
+    "2023": 0.258,
+    "2024": 0.239,
+    "2025": 0.224,
+    "2026": 0.141
+   },
+   "nombre": "Como el bot, con el coste real del diferencial",
+   "semaforo": "verde",
+   "reglas": {},
+   "alcance": "papel"
+  },
+  "faciles15": {
+   "n": 518,
+   "R_medio": 0.075,
+   "ic95": [
+    -0.027,
+    0.177
+   ],
+   "ret_pct_medio": 1.13,
+   "aciertos_pct": 47.5,
+   "ops_anio": 48.0,
+   "anios_positivos": 7,
+   "anios": 11,
+   "dentro": {
+    "n": 234,
+    "R_medio": 0.085,
+    "ic95": [
+     -0.069,
+     0.239
+    ]
+   },
+   "fuera": {
+    "n": 284,
+    "R_medio": 0.067,
+    "ic95": [
+     -0.069,
+     0.203
+    ]
+   },
+   "anual_pct": 1.7,
+   "peor_caida_pct": -10.1,
+   "por_anio": {
+    "2016": 0.552,
+    "2017": -0.068,
+    "2018": -0.189,
+    "2019": 0.239,
+    "2020": 0.019,
+    "2021": 0.184,
+    "2022": 0.317,
+    "2023": 0.231,
+    "2024": 0.156,
+    "2025": -0.082,
+    "2026": -0.071
+   },
+   "nombre": "Solo las que se pueden vender en corto (stop 15 %)",
+   "semaforo": "amarillo",
+   "reglas": {
+    "solo": "faciles"
+   },
+   "alcance": "demo"
+  },
+  "faciles10": {
+   "n": 518,
+   "R_medio": 0.184,
+   "ic95": [
+    0.046,
+    0.322
+   ],
+   "ret_pct_medio": 1.84,
+   "aciertos_pct": 41.9,
+   "ops_anio": 48.0,
+   "anios_positivos": 9,
+   "anios": 11,
+   "dentro": {
+    "n": 234,
+    "R_medio": 0.216,
+    "ic95": [
+     0.009,
+     0.423
+    ]
+   },
+   "fuera": {
+    "n": 284,
+    "R_medio": 0.157,
+    "ic95": [
+     -0.029,
+     0.342
+    ]
+   },
+   "anual_pct": 4.3,
+   "peor_caida_pct": -10.6,
+   "por_anio": {
+    "2016": 0.919,
+    "2017": 0.09,
+    "2018": -0.195,
+    "2019": 0.325,
+    "2020": 0.085,
+    "2021": 0.441,
+    "2022": 0.489,
+    "2023": 0.299,
+    "2024": 0.319,
+    "2025": -0.066,
+    "2026": 0.016
+   },
+   "nombre": "Solo las que se pueden vender en corto, stop 10 %",
+   "semaforo": "amarillo",
+   "reglas": {
+    "solo": "faciles",
+    "stop": 10
+   },
+   "alcance": "demo"
+  },
+  "dificiles15": {
+   "n": 1730,
+   "R_medio": 0.249,
+   "ic95": [
+    0.181,
+    0.316
+   ],
+   "ret_pct_medio": 3.73,
+   "aciertos_pct": 48.5,
+   "ops_anio": 160.0,
+   "anios_positivos": 11,
+   "anios": 11,
+   "dentro": {
+    "n": 493,
+    "R_medio": 0.282,
+    "ic95": [
+     0.169,
+     0.395
+    ]
+   },
+   "fuera": {
+    "n": 1237,
+    "R_medio": 0.235,
+    "ic95": [
+     0.152,
+     0.319
+    ]
+   },
+   "anual_pct": 21.5,
+   "peor_caida_pct": -9.8,
+   "por_anio": {
+    "2016": 0.369,
+    "2017": 0.43,
+    "2018": 0.353,
+    "2019": 0.229,
+    "2020": 0.274,
+    "2021": 0.266,
+    "2022": 0.273,
+    "2023": 0.267,
+    "2024": 0.256,
+    "2025": 0.272,
+    "2026": 0.161
+   },
+   "nombre": "Solo las difíciles de pedir prestadas (stop 15 %)",
+   "semaforo": "verde",
+   "reglas": {
+    "solo": "dificiles"
+   },
+   "alcance": "papel"
+  },
+  "dificiles15_loc2": {
+   "n": 1730,
+   "R_medio": 0.115,
+   "ic95": [
+    0.048,
+    0.183
+   ],
+   "ret_pct_medio": 1.73,
+   "aciertos_pct": 45.3,
+   "ops_anio": 160.0,
+   "anios_positivos": 11,
+   "anios": 11,
+   "dentro": {
+    "n": 493,
+    "R_medio": 0.149,
+    "ic95": [
+     0.036,
+     0.262
+    ]
+   },
+   "fuera": {
+    "n": 1237,
+    "R_medio": 0.102,
+    "ic95": [
+     0.019,
+     0.185
+    ]
+   },
+   "anual_pct": 9.2,
+   "peor_caida_pct": -11.4,
+   "por_anio": {
+    "2016": 0.235,
+    "2017": 0.297,
+    "2018": 0.219,
+    "2019": 0.096,
+    "2020": 0.141,
+    "2021": 0.133,
+    "2022": 0.14,
+    "2023": 0.133,
+    "2024": 0.123,
+    "2025": 0.138,
+    "2026": 0.028
+   },
+   "nombre": "Difíciles pagando un localizador del 2 %",
+   "semaforo": "verde",
+   "reglas": {
+    "solo": "dificiles",
+    "localizador_pct": 2.0
+   },
+   "alcance": "especial"
+  },
+  "dificiles15_loc4": {
+   "n": 1730,
+   "R_medio": -0.018,
+   "ic95": [
+    -0.086,
+    0.05
+   ],
+   "ret_pct_medio": -0.27,
+   "aciertos_pct": 43.4,
+   "ops_anio": 160.0,
+   "anios_positivos": 7,
+   "anios": 11,
+   "dentro": {
+    "n": 493,
+    "R_medio": 0.016,
+    "ic95": [
+     -0.097,
+     0.129
+    ]
+   },
+   "fuera": {
+    "n": 1237,
+    "R_medio": -0.031,
+    "ic95": [
+     -0.115,
+     0.052
+    ]
+   },
+   "anual_pct": -1.8,
+   "peor_caida_pct": -32.4,
+   "por_anio": {
+    "2016": 0.102,
+    "2017": 0.164,
+    "2018": 0.086,
+    "2019": -0.038,
+    "2020": 0.008,
+    "2021": -0.0,
+    "2022": 0.007,
+    "2023": 0.0,
+    "2024": -0.01,
+    "2025": 0.005,
+    "2026": -0.106
+   },
+   "nombre": "Difíciles pagando un localizador del 4 %",
+   "semaforo": "rojo",
+   "reglas": {
+    "solo": "dificiles",
+    "localizador_pct": 4.0
+   },
+   "alcance": "especial"
+  },
+  "precio5_10": {
+   "n": 1631,
+   "R_medio": 0.322,
+   "ic95": [
+    0.232,
+    0.412
+   ],
+   "ret_pct_medio": 3.22,
+   "aciertos_pct": 40.2,
+   "ops_anio": 151.0,
+   "anios_positivos": 11,
+   "anios": 11,
+   "dentro": {
+    "n": 579,
+    "R_medio": 0.333,
+    "ic95": [
+     0.196,
+     0.471
+    ]
+   },
+   "fuera": {
+    "n": 1052,
+    "R_medio": 0.315,
+    "ic95": [
+     0.198,
+     0.433
+    ]
+   },
+   "anual_pct": 26.6,
+   "peor_caida_pct": -9.3,
+   "por_anio": {
+    "2016": 0.695,
+    "2017": 0.439,
+    "2018": 0.438,
+    "2019": 0.559,
+    "2020": 0.142,
+    "2021": 0.396,
+    "2022": 0.576,
+    "2023": 0.49,
+    "2024": 0.373,
+    "2025": 0.277,
+    "2026": 0.105
+   },
+   "nombre": "Mejora: precio ≥ 5 $, stop 10 %",
+   "semaforo": "verde",
+   "reglas": {
+    "precio_min": 5,
+    "stop": 10
+   },
+   "alcance": "papel"
+  },
+  "precio5_10_faciles": {
+   "n": 358,
+   "R_medio": 0.208,
+   "ic95": [
+    0.041,
+    0.376
+   ],
+   "ret_pct_medio": 2.08,
+   "aciertos_pct": 42.5,
+   "ops_anio": 33.0,
+   "anios_positivos": 8,
+   "anios": 11,
+   "dentro": {
+    "n": 177,
+    "R_medio": 0.224,
+    "ic95": [
+     -0.009,
+     0.457
+    ]
+   },
+   "fuera": {
+    "n": 181,
+    "R_medio": 0.192,
+    "ic95": [
+     -0.049,
+     0.433
+    ]
+   },
+   "anual_pct": 3.4,
+   "peor_caida_pct": -8.2,
+   "por_anio": {
+    "2016": 0.953,
+    "2017": 0.018,
+    "2018": -0.049,
+    "2019": 0.699,
+    "2020": -0.058,
+    "2021": 0.507,
+    "2022": 0.415,
+    "2023": 0.294,
+    "2024": 0.43,
+    "2025": 0.004,
+    "2026": -0.069
+   },
+   "nombre": "Mejora + solo las que se pueden vender en corto",
+   "semaforo": "amarillo",
+   "reglas": {
+    "precio_min": 5,
+    "stop": 10,
+    "solo": "faciles"
+   },
+   "alcance": "demo"
+  }
+ },
+ "bot_real": {
+  "dias": 5,
+  "candidatas": 7,
+  "descartadas": 4,
+  "descartadas_sin_corto": 3,
+  "operaciones": 0,
+  "ejemplos": [
+   "SEAT (2026-11-19)",
+   "LGHL (2026-11-24)",
+   "POM (2026-11-27)"
+  ]
+ },
+ "agente_b": [
+  {
+   "clave": "valoracion",
+   "nombre": "Solo valoración (empresas baratas)",
+   "anual_pct": 13.9,
+   "peor_caida_pct": -38.7,
+   "universo_pct": 9.7,
+   "iwm_pct": 8.6,
+   "gana_universo_pct": 56.0,
+   "anios": 12.5,
+   "desaparecen_pct_anio": 9.0
+  },
+  {
+   "clave": "nota",
+   "nombre": "Nota completa del ranking",
+   "anual_pct": 10.2,
+   "peor_caida_pct": -36.7,
+   "universo_pct": 9.7,
+   "iwm_pct": 8.6,
+   "gana_universo_pct": 54.0,
+   "anios": 12.5,
+   "desaparecen_pct_anio": 9.0
+  },
+  {
+   "clave": "solidez",
+   "nombre": "Solo solidez (balance)",
+   "anual_pct": 7.3,
+   "peor_caida_pct": -24.3,
+   "universo_pct": 9.7,
+   "iwm_pct": 8.6,
+   "gana_universo_pct": 48.0,
+   "anios": 12.5,
+   "desaparecen_pct_anio": 9.0
+  },
+  {
+   "clave": "calidad",
+   "nombre": "Solo calidad",
+   "anual_pct": 5.3,
+   "peor_caida_pct": -51.4,
+   "universo_pct": 9.7,
+   "iwm_pct": 8.6,
+   "gana_universo_pct": 48.0,
+   "anios": 12.5,
+   "desaparecen_pct_anio": 9.0
+  },
+  {
+   "clave": "momentum",
+   "nombre": "Solo momentum",
+   "anual_pct": -1.0,
+   "peor_caida_pct": -79.6,
+   "universo_pct": 9.7,
+   "iwm_pct": 8.6,
+   "gana_universo_pct": 38.0,
+   "anios": 12.5,
+   "desaparecen_pct_anio": 9.0
+  }
+ ],
+ "laboratorio": {
+  "orb": {
+   "nombre": "Ruptura de apertura (ORB)",
+   "n": 21180,
+   "R_medio": 0.017,
+   "ic95": [
+    -0.0,
+    0.035
+   ],
+   "semaforo": "amarillo",
+   "anios_positivos": 6,
+   "anios": 11
+  },
+  "hueco_volumen": {
+   "nombre": "Hueco con volumen (catalizador)",
+   "n": 14841,
+   "R_medio": -0.172,
+   "ic95": [
+    -0.194,
+    -0.15
+   ],
+   "semaforo": "rojo",
+   "anios_positivos": 0,
+   "anios": 11
+  },
+  "vwap": {
+   "nombre": "Retroceso al VWAP",
+   "n": 33329,
+   "R_medio": -0.115,
+   "ic95": [
+    -0.128,
+    -0.103
+   ],
+   "semaforo": "rojo",
+   "anios_positivos": 0,
+   "anios": 11
+  },
+  "corto_hueco": {
+   "nombre": "Corto del hueco",
+   "n": 7042,
+   "R_medio": 0.114,
+   "ic95": [
+    0.087,
+    0.14
+   ],
+   "semaforo": "amarillo",
+   "anios_positivos": 11,
+   "anios": 11
+  },
+  "rebote": {
+   "nombre": "Rebote tras caída",
+   "n": 7750,
+   "R_medio": -0.085,
+   "ic95": [
+    -0.115,
+    -0.054
+   ],
+   "semaforo": "rojo",
+   "anios_positivos": 2,
+   "anios": 11
+  },
+  "azar": {
+   "nombre": "Azar (control)",
+   "n": 10884,
+   "R_medio": -0.108,
+   "ic95": [
+    -0.13,
+    -0.086
+   ],
+   "semaforo": "rojo",
+   "anios_positivos": 0,
+   "anios": 11
+  }
+ }
+}
