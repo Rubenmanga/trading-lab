@@ -114,6 +114,8 @@ function expedientes() {
 const datos = {
   construido: new Date().toISOString(),
   watchlist: csv(leer("investigacion", "watchlist.csv")),
+  // Lista antigua (14-16 nov): ya no se recomienda, pero guarda el stop de las acciones que Ruben tiene compradas.
+  watchlist_archivo: csv(leer("investigacion/archivo", "watchlist-2026-11-14.csv")),
   candidatos: csv(leer("investigacion", "candidatos.csv")),
   estado,
   seguimiento,
@@ -146,6 +148,7 @@ const datos = {
   seleccion: (() => { try { return JSON.parse(leer("investigacion/seleccion", "seleccion.json") || "null"); } catch { return null; } })(),
   informes: [
     ...markdowns("investigacion/seleccion").map((d) => ({ ...d, clase: "Selección 12 meses" })),
+    ...markdowns("investigacion/seleccion-2026-11-30").map((d) => ({ ...d, clase: "Selección 12 meses" })),
     ...markdowns("investigacion/analisis").map((d) => ({ ...d, clase: "Empresa" })),
     ...markdowns("investigacion/propuestas").map((d) => ({ ...d, clase: "Investigador diario" })),
     ...markdowns("investigacion/quintuplicar", "INFORME").map((d) => ({ ...d, clase: "+500 %" })),

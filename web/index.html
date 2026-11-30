@@ -606,7 +606,7 @@ function propuestasHoy() {
 function acciones() {
   const out = [], vistos = new Set();
   for (const p of (D.cartera || []).map(posicion).filter((p) => p.estado === "abierta")) {
-    const t = p.ticker, href = `#/cartera/${encodeURIComponent(t)}`, w = D.watchlist.find((w) => w.ticker === t);
+    const t = p.ticker, href = `#/cartera/${encodeURIComponent(t)}`, w = D.watchlist.find((w) => w.ticker === t) || (D.watchlist_archivo || []).find((w) => w.ticker === t);
     const niv = D.seguimiento?.empresas?.[t]?.niveles, stop = !vacio(niv?.stop) ? +niv.stop : !vacio(w?.stop_tesis) ? +w.stop_tesis : null, pr = p.cierreUsd;
     if (stop && pr && pr < stop) { out.push({ n: 0, verbo: "Revisa si vender", t, mia: true, href, txt: `Está a ${num(pr)} $, por debajo de su ${gl("stop")} (${num(stop)} $). Lo normal es salir, salvo que la ${gl("tesis")} siga viva.` }); vistos.add(t); }
     for (const a of (p.e?.avisos || []).filter((a) => /PELIGRO/.test(a.tipo))) if (!vistos.has(t)) { out.push({ n: 0, verbo: "Revisa", t, mia: true, href, txt: esc(a.texto) }); vistos.add(t); }
