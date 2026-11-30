@@ -233,6 +233,20 @@ def puntuar(filas: list[dict], pesos: dict | None = None, min_sector: int = 8, h
 
 
 # ---------------------------------------------------------------- descarga
+def _con_reintentos(fn, intentos: int = 5, espera: float = 5.0):
+    """Yahoo a veces tarda o corta (Timeout de curl_cffi): reintenta con esperas crecientes (5, 10, 20, 40 s)
+    en vez de tirar el trabajo entero. El 29-nov una sola petición lenta dejó fuera 1/4 del universo."""
+    for k in range(intentos):
+        try:
+            return fn()
+        except Exception as e:  # noqa: BLE001
+            if k == intentos - 1:
+                raise
+            print(f"  Yahoo falló ({type(e).__name__}); reintento {k + 1}/{intentos - 1} en {espera * 2 ** k:.0f} s",
+                  flush=True)
+            time.sleep(espera * 2 ** k)
+
+
 def universo(cfg: dict) -> list[dict]:
     """Paso 1-2: todas las small caps de EE. UU. que pasan el filtro rápido."""
     import yfinance as yf
@@ -248,7 +262,8 @@ def universo(cfg: dict) -> list[dict]:
     ])
     quotes, offset = [], 0
     while offset < 6000:
-        r = yf.screen(q, offset=offset, size=250, sortField="intradaymarketcap", sortAsc=False)
+        r = _con_reintentos(lambda: yf.screen(q, offset=offset, size=250, sortField="intradaymarketcap",
+                                              sortAsc=False))
         lote = r.get("quotes", [])
         quotes += lote
         if len(lote) < 250:
@@ -279,7 +294,7 @@ def enriquecer(tickers: list[str], hilos: int = 4, pausa: float = 0.15, limite_s
 
     from .metricas import empresa
     try:
-        ref = yf.Ticker("IWM").history(period="15mo", interval="1d", auto_adjust=True)["Close"]
+        ref = _con_reintentos(lambda: yf.Ticker("IWM").history(period="15mo", interval="1d", auto_adjust=True)["Close"], intentos=3)
     except Exception:  # noqa: BLE001
         ref = None
     out = []

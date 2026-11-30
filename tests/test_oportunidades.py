@@ -86,3 +86,31 @@ def test_partes_y_ranking_provisional(tmp_path):
     cfg = {"oportunidades": {"extra_top": 0}}
     res = op.combinar(cfg, leidas, universo_n=100)
     assert res["provisional"] is True and res["descargadas"] == 2 and res["analizadas"] == 1
+
+
+def test_con_reintentos_aguanta_fallos_de_yahoo(monkeypatch):
+    """El 29-nov un Timeout de Yahoo tumbó 1/4 del universo: ahora se reintenta."""
+    from tradinglab.medio_plazo import oportunidades as op
+    monkeypatch.setattr(op.time, "sleep", lambda s: None)
+    llamadas = {"n": 0}
+
+    def falla_dos_veces():
+        llamadas["n"] += 1
+        if llamadas["n"] < 3:
+            raise TimeoutError("curl_cffi Timeout")
+        return {"quotes": []}
+
+    assert op._con_reintentos(falla_dos_veces) == {"quotes": []}
+    assert llamadas["n"] == 3
+
+
+def test_con_reintentos_se_rinde_al_final(monkeypatch):
+    import pytest
+    from tradinglab.medio_plazo import oportunidades as op
+    monkeypatch.setattr(op.time, "sleep", lambda s: None)
+
+    def siempre_falla():
+        raise TimeoutError("x")
+
+    with pytest.raises(TimeoutError):
+        op._con_reintentos(siempre_falla, intentos=3)

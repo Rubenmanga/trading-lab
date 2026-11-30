@@ -156,6 +156,49 @@ const datos = {
   ],
 };
 
+// Frescura de cada dato: de dónde sale, de qué fecha es y cada cuánto debería renovarse. El panel calcula al abrirse
+// cuántas sesiones de bolsa lleva de retraso (con los festivos de la bolsa de Nueva York) y avisa si se ha quedado viejo.
+// `fecha`: día de bolsa que cubre el dato (AAAA-MM-DD) o momento en que se hizo (ISO con hora: cubre la última sesión
+// ya cerrada a esa hora). `max`: sesiones de retraso normales (1 = se renueva cada noche de bolsa).
+const MESES = { ene: 1, feb: 2, mar: 3, abr: 4, may: 5, jun: 6, jul: 7, ago: 8, sep: 9, oct: 10, nov: 11, dic: 12 };
+const ultimaFila = (filas, campo) => filas.map((r) => (r[campo] || "").slice(0, 10)).filter(Boolean).sort().pop() || null;
+function notaFecha(texto) { // «## 28-nov-2026 · …» → 2026-11-28 (primera entrada = la más nueva)
+  const m = (texto || "").match(/^##\s+(\d{1,2})-([a-z]{3})-(\d{4})/m);
+  return m && MESES[m[2]] ? `${m[3]}-${String(MESES[m[2]]).padStart(2, "0")}-${m[1].padStart(2, "0")}` : null;
+}
+const frescura = [];
+const fresco = (id, nombre, que, fuente, fecha, max, href, ruta) => frescura.push({ id, nombre, que, fuente, fecha: fecha || null, max, href, ruta });
+fresco("ranking", "Ranking de small caps", "Puntúa ~1.100 small caps de EE. UU. cada noche",
+  "Yahoo Finance (cotizaciones y cuentas) + SEC EDGAR + ClinicalTrials.gov, calculado en GitHub Actions", ranking?.actualizado, 1, "#/ranking", "investigacion/ranking.json");
+fresco("precios", "Precios y avisos de tu lista", "Zona de entrada, stop y catalizadores de las acciones vigiladas",
+  "Cierres de Yahoo Finance, calculado en GitHub Actions", estado?.actualizado, 1, "#/vigilancia", "investigacion/estado.json");
+fresco("noticias", "Seguimiento de noticias", "Titulares, documentos SEC y precio de tu lista cada 2 h con la bolsa abierta",
+  "Yahoo Finance + SEC EDGAR + titulares de Alpaca/Finnhub", seguimiento?.lista?.fecha, 1, "#/seguimiento", "investigacion/seguimiento.json");
+const hist = csv(leer("investigacion/seguimiento", "lista-historial.csv"));
+fresco("historial", "Historial diario de cada acción", "Un apunte por acción y día: cierre, cambio y por qué",
+  "Cierres de Yahoo Finance + titulares guardados", ultimaFila(hist, "fecha"), 1, "#/cartera", "investigacion/seguimiento/lista-historial.csv");
+const prop = markdowns("investigacion/propuestas")[0];
+fresco("propuestas", "Propuestas del investigador diario", "3-5 ideas cada mañana de bolsa (L-V 7:40 España)",
+  "Claude, leyendo solo la carpeta del día (datos de Yahoo y SEC ya guardados)", prop?.fecha, 1, "#/", "investigacion/propuestas/");
+const oricF = notaFecha(leer("investigacion/seguimiento", "ORIC-notas.md"));
+if (oricF) fresco("oric", "Repaso diario de ORIC", "Nota de cada mañana (mar-sáb 8:42 España) sobre el plan de entrada de ORIC",
+  "Claude con el informe nocturno + noticias de la empresa, SEC y webs de bolsa (dichas en la nota)", `${oricF}T07:42:00Z`, 1, "#/seguimiento/ORIC", "investigacion/seguimiento/ORIC-notas.md");
+fresco("corto", "Bot corto del hueco", "Lo que decide el bot cada día de bolsa (aunque sea «nada»)",
+  "eToro DEMO + huecos de apertura de Yahoo", ultimaFila(csv(leer("investigacion/corto-hueco", "registro.csv")), "fecha_hora_ny"), 1, "#/bot", "investigacion/corto-hueco/registro.csv");
+fresco("laboratorio", "Laboratorio intradía", "Cuenta sombra de las estrategias del agente A (L-V 22:15 UTC)",
+  "Velas de 1 minuto de Alpaca (cuenta paper), calculado en GitHub Actions", lab?.actualizado, 1, "#/lab", "investigacion/laboratorio/resumen.json");
+const marc = (() => { try { return JSON.parse(leer("investigacion/marcador", "marcador.json") || "null"); } catch { return null; } })();
+fresco("marcador", "Marcador de aciertos", "Puntúa cada predicción frente al índice de small caps (cada viernes)",
+  "Cierres de Yahoo Finance de cada acción y del IWM", marc?.actualizado, 5, "#/marcador", "investigacion/marcador/marcador.json");
+fresco("macro", "Semáforo macro", "Tipos de interés, crédito y small caps",
+  "FRED (Reserva Federal de San Luis) + IWM de Yahoo", ranking?.macro?.fecha, 3, "#/ranking", "investigacion/ranking.json");
+datos.frescura = frescura;
+// Días sin bolsa en Nueva York (NYSE/Nasdaq), para no avisar de retraso en festivos.
+datos.festivos = ["2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07",
+  "2026-11-26", "2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05",
+  "2027-09-06", "2027-11-25", "2027-12-24", "2028-01-17", "2028-02-21", "2028-04-14", "2028-05-29", "2028-06-19", "2028-07-04",
+  "2028-09-04", "2028-11-23", "2028-12-25"];
+
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 fs.writeFileSync(path.join(DIST, "datos.json"), JSON.stringify(datos));
