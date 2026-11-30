@@ -114,6 +114,8 @@ function expedientes() {
 const datos = {
   construido: new Date().toISOString(),
   watchlist: csv(leer("investigacion", "watchlist.csv")),
+  // Lista antigua (14-16 nov): ya no se recomienda, pero guarda el stop de las acciones que Ruben tiene compradas.
+  watchlist_archivo: csv(leer("investigacion/archivo", "watchlist-2026-11-14.csv")),
   candidatos: csv(leer("investigacion", "candidatos.csv")),
   estado,
   seguimiento,
@@ -142,7 +144,11 @@ const datos = {
   duplicar: (markdowns("investigacion/duplicar", "INFORME")[0] || markdowns("investigacion/duplicar", "PROVISIONAL")[0] || null),
   // Investigación «+500 %»: objetivos de analistas que multiplican por 6 (el informe más reciente).
   quintuplicar: (markdowns("investigacion/quintuplicar", "INFORME")[0] || null),
+  // Selección a 12 meses: la lista de recomendaciones vigente (sustituye a la de 14-16 nov el 30-nov-2026).
+  seleccion: (() => { try { return JSON.parse(leer("investigacion/seleccion", "seleccion.json") || "null"); } catch { return null; } })(),
   informes: [
+    ...markdowns("investigacion/seleccion").map((d) => ({ ...d, clase: "Selección 12 meses" })),
+    ...markdowns("investigacion/seleccion-2026-11-30").map((d) => ({ ...d, clase: "Selección 12 meses" })),
     ...markdowns("investigacion/analisis").map((d) => ({ ...d, clase: "Empresa" })),
     ...markdowns("investigacion/propuestas").map((d) => ({ ...d, clase: "Investigador diario" })),
     ...markdowns("investigacion/quintuplicar", "INFORME").map((d) => ({ ...d, clase: "+500 %" })),

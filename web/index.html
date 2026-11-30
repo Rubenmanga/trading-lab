@@ -178,6 +178,8 @@ details[open]>summary::after{transform:rotate(90deg)}
 .idea .tk{color:var(--txt);text-decoration:none}
 .idea details{margin-top:6px}
 .evitar,.pro{font-size:.88rem}
+.sel .puesto{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border-radius:50%;background:var(--ok);color:#fff;font-size:.75rem;font-weight:700}
+.tabla-x{overflow-x:auto}.tabla-x table{font-size:.78rem}
 .bot-l{display:block;text-decoration:none;color:inherit}
 .plie summary{display:flex;gap:8px;align-items:center}
 .plie summary::after{margin-left:auto}
@@ -193,7 +195,7 @@ svg text{font-family:inherit}
     <button class="tema" id="tema" title="Cambiar tema (automático / oscuro / claro)" aria-label="Cambiar tema">◐</button>
   </div>
   <nav class="tabs" id="tabs">
-    <a href="#/">Hoy</a><a href="#/cartera">Mis acciones</a><a href="#/ranking">Ranking</a><a href="#/bot">Bot corto</a><a href="#/lab">Laboratorio</a><a href="#/estrategias">¿Qué funciona?</a><a href="#/seguimiento">Seguimiento</a><a href="#/vigilancia">Vigilancia del agente</a><a href="#/duplicar">¿Puede duplicar?</a><a href="#/x6">¿+500 %?</a><a href="#/informes">Informes</a><a href="#/marcador">Marcador</a><a href="#/mas">Más</a>
+    <a href="#/">Hoy</a><a href="#/seleccion">Selección 12 m</a><a href="#/cartera">Mis acciones</a><a href="#/ranking">Ranking</a><a href="#/bot">Bot corto</a><a href="#/lab">Laboratorio</a><a href="#/estrategias">¿Qué funciona?</a><a href="#/seguimiento">Seguimiento</a><a href="#/vigilancia">Vigilancia del agente</a><a href="#/duplicar">¿Puede duplicar?</a><a href="#/x6">¿+500 %?</a><a href="#/informes">Informes</a><a href="#/marcador">Marcador</a><a href="#/mas">Más</a>
   </nav>
 </div></header>
 <main class="wrap" id="app"><div class="empty">Cargando…</div></main>
@@ -201,7 +203,7 @@ svg text{font-family:inherit}
 <nav class="abajo" id="abajo">
   <a href="#/"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Hoy</a>
   <a href="#/cartera"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>Mis acciones</a>
-  <a href="#/ranking"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Ranking</a>
+  <a href="#/seleccion"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Selección</a>
   <a href="#/bot"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Bot demo</a>
   <a href="#/mas"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>Más</a>
 </nav>
@@ -498,6 +500,53 @@ function propLista(t) {
   }).join("\n");
 }
 
+/* ---------- Selección a 12 meses: la lista de recomendaciones vigente (investigacion/seleccion/seleccion.json) ---------- */
+const selPublicada = () => D.seleccion && D.seleccion.estado === "publicada" && (D.seleccion.filas || []).length ? D.seleccion : null;
+const potencial = (f, pr) => !vacio(f.objetivo) && pr ? (f.objetivo / pr - 1) * 100 : null;
+function selCard(f, corta) {
+  const pr = precioDe(f.ticker) ?? (vacio(f.precio) ? null : +f.precio), dentro = pr != null && !vacio(f.entrada) && pr <= +f.entrada;
+  const rr = !vacio(f.objetivo) && +f.entrada > +f.stop ? (f.objetivo - f.entrada) / (f.entrada - f.stop) : null, tm = tamano(+f.entrada, +f.stop, +f.objetivo), pot = potencial(f, pr);
+  const cat = (f.catalizadores || []).filter((c) => !c.fecha || dias(c.fecha) >= 0)[0];
+  return `<div class="card idea sel" id="sel-${esc(f.ticker)}"><div class="row"><span><span class="puesto">${f.puesto}</span> <a class="tk" href="#/seleccion/${encodeURIComponent(f.ticker)}">${esc(f.ticker)}</a> <span class="mut">${esc(f.empresa || "")}</span></span><span class="n">${num(pr)} $</span></div>
+    <div class="mut" style="margin:2px 0 4px">${esc(f.sector || "")} · nota <b>${num(f.nota, 0)}</b>/100 · convicción ${"●".repeat(+f.conviccion || 0)}${"○".repeat(5 - (+f.conviccion || 0))}${f.binaria === "si" ? ` · <b class="warnt">todo o nada</b>` : ""}</div>
+    ${escala({ precio: pr, stop: f.stop, zona: f.entrada, objetivo: f.objetivo, objBajo: f.malo })}
+    <div class="sub">${dentro ? `<b class="okt">✓ A buen precio</b>` : pr && !vacio(f.entrada) ? `Falta que baje un <b>${num((pr / f.entrada - 1) * 100, 1)} %</b> hasta su ${gl("entrada")}` : ""}${pot != null ? ` · potencial <b class="okt">${pct(pot)}</b>` : ""}${rr ? ` · ${gl("rr", `gana ${num(rr, 1)} por cada 1 que arriesga`)}` : ""}</div>
+    ${cat ? `<div class="sub">⏰ ${gl("catalizador", "Catalizador")}: ${esc(cat.que)}${cat.fecha ? ` <b>(${esc(diaCorto(cat.fecha))})</b>` : ""}</div>` : ""}
+    ${tm ? `<div class="calc">${dentro ? "Compra" : `Si baja a ${num(f.entrada)} $, compra`} <b>${num(tm.n, tm.n < 1 ? 2 : 0)} acciones</b> (≈ ${eur(tm.coste)}). Pierdes ≈ <b class="badt">${eur(tm.pierde)}</b> si toca el stop; ganas ≈ <b class="okt">${eur(tm.gana)}</b> si llega al objetivo.</div>` : ""}
+    ${corta ? `<details><summary class="mut">Por qué</summary><div class="sub" style="margin-top:4px">${esc(f.tesis || "")}</div></details>` : selDetalle(f)}</div>`;
+}
+function selDetalle(f) {
+  const fu = (f.fuentes || []).map((x) => `<tr><td>${esc(x.dato)}</td><td>${esc(x.valor)}</td><td>${urlOk(x.url) ? `<a href="${urlOk(x.url)}" target="_blank" rel="noopener">${esc(x.fuente)}</a>` : esc(x.fuente)}</td><td>${esc(x.fecha || "")}</td></tr>`).join("");
+  return `<div class="sub" style="margin-top:8px"><b>Por qué:</b> ${esc(f.tesis || "")}</div>
+    ${(f.catalizadores || []).length ? `<div class="sub" style="margin-top:6px"><b>Catalizadores:</b><ul>${f.catalizadores.map((c) => `<li>${c.fecha ? `<b>${esc(diaCorto(c.fecha))}</b> · ` : ""}${esc(c.que)}</li>`).join("")}</ul></div>` : ""}
+    ${f.riesgo ? `<div class="sub"><b class="badt">Qué puede salir mal:</b> ${esc(f.riesgo)}</div>` : ""}
+    <div class="niveles"><span>${gl("entrada", "Entrada")} <b>≤ ${num(f.entrada)} $</b></span><span>${gl("stop", "Stop")} <b class="badt">${num(f.stop)} $</b></span><span>${gl("objetivo", "Objetivo")} <b class="okt">${num(f.objetivo)} $</b></span>${vacio(f.malo) ? "" : `<span>Escenario malo <b>${num(f.malo)} $</b></span>`}${vacio(f.bueno) ? "" : `<span>Escenario bueno <b>${num(f.bueno)} $</b></span>`}</div>
+    ${fu ? `<details><summary class="mut">Fuentes (${f.fuentes.length})</summary><div class="tabla-x"><table class="t"><tr><th>dato</th><th>valor</th><th>fuente</th><th>fecha</th></tr>${fu}</table></div></details>` : ""}
+    <div class="mut" style="margin-top:6px">Precio del análisis: ${num(f.precio)} $ (${esc(diaCorto(f.fecha_precio || ""))}) · <a href="#/historia/${encodeURIComponent(f.ticker)}">Historia de la acción →</a></div>`;
+}
+function seleccionPortada() {
+  const S = D.seleccion, P = selPublicada();
+  let h = `<div class="sec" style="--c:var(--ok)">Selección a 12 meses${S?.fecha ? ` <span class="mas">${esc(diaCorto(S.fecha))}</span>` : ""} <a class="mas" href="#/seleccion">Ver todo →</a></div>`;
+  if (!P) return h + vacioBox("Nueva selección en preparación", `${esc(S?.resumen || "Se está haciendo una investigación nueva de todo el mercado.")} <a href="#/seleccion">Ver el análisis del mercado →</a>`);
+  if (S.resumen) h += `<div class="card pro"><div>${esc(S.resumen)}</div></div>`;
+  h += P.filas.slice(0, 5).map((f) => selCard(f, true)).join("");
+  if (P.filas.length > 5) h += `<a class="card" href="#/seleccion" style="display:block;text-decoration:none;color:inherit;text-align:center"><b>Ver las ${P.filas.length} de la selección →</b></a>`;
+  return h + `<div class="mut" style="margin:2px 2px 0">Ideas para estudiar, no órdenes: compra tú a mano, solo a precio de entrada o por debajo, y con su stop.</div>`;
+}
+function seleccionVista(foco) {
+  const S = D.seleccion, P = selPublicada();
+  if (!S) return vacioBox("Aún no hay selección", "");
+  const inf = (id) => D.informes.find((i) => i.id === id);
+  let h = `<div class="card heroe" style="--c:var(--ok)"><h1 style="font-size:1.2rem">${esc(S.titulo || "Selección a 12 meses")}</h1><p class="sub">${esc(S.resumen || "")}</p>
+    ${S.mercado ? `<div class="h-meta"><span><span class="dot" style="--c:var(--${{ verde: "ok", ambar: "warn", rojo: "bad" }[S.mercado.semaforo] || "mut"})"></span>Mercado: <b>${esc({ ambar: "ámbar" }[S.mercado.semaforo] || S.mercado.semaforo || "")}</b></span><span class="mut">${esc(S.mercado.frase || "")}</span></div>` : ""}
+    <div class="chips" style="margin-top:8px">${S.mercado?.informe && inf(S.mercado.informe) ? `<a class="chip" href="#/informe/${encodeURIComponent(S.mercado.informe)}">Cómo está el mercado</a>` : ""}${S.informe && inf(S.informe) ? `<a class="chip" href="#/informe/${encodeURIComponent(S.informe)}">Informe completo</a>` : ""}</div></div>`;
+  if (P) h += `<div class="sec" style="--c:var(--ok)">Las ${P.filas.length} elegidas <span class="mas">de mejor a peor nota</span></div>` + P.filas.map((f) => selCard(f, false)).join("");
+  else h += vacioBox("Selección en preparación", "Cuatro equipos están investigando tecnología, salud, industria-energía y consumo-finanzas. Aquí saldrán las 10-15 mejores con precio de entrada, stop, catalizadores y fuentes.");
+  if ((S.criterio || []).length) h += `<details class="card plie"><summary><b>Cómo se han elegido</b></summary><ul class="sub">${S.criterio.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></details>`;
+  const A = S.archivadas;
+  if (A) h += `<details class="card plie"><summary><b>Recomendaciones antiguas (archivadas)</b> <span class="chip mini">${(A.tickers || []).length}</span></summary><div class="sub" style="margin-top:8px">${esc(A.motivo || "")}</div><div class="sub" style="margin-top:6px">${(A.tickers || []).map((t) => `<a href="#/historia/${encodeURIComponent(t)}">${esc(t)}</a>`).join(" · ")}</div><div class="mut" style="margin-top:6px">Guardadas en <code>${esc(A.lista || "")}</code>; sus predicciones siguen contando en el <a href="#/marcador">Marcador</a>.</div></details>`;
+  return h;
+}
 /* ---------- Portada: qué hacer hoy (pensada para leerse en 10 segundos en el móvil) ---------- */
 // Glosario: al tocar una palabra subrayada con puntos sale su explicación (usa la misma pista que los gráficos).
 const GLOS = {
@@ -557,7 +606,7 @@ function propuestasHoy() {
 function acciones() {
   const out = [], vistos = new Set();
   for (const p of (D.cartera || []).map(posicion).filter((p) => p.estado === "abierta")) {
-    const t = p.ticker, href = `#/cartera/${encodeURIComponent(t)}`, w = D.watchlist.find((w) => w.ticker === t);
+    const t = p.ticker, href = `#/cartera/${encodeURIComponent(t)}`, w = D.watchlist.find((w) => w.ticker === t) || (D.watchlist_archivo || []).find((w) => w.ticker === t);
     const niv = D.seguimiento?.empresas?.[t]?.niveles, stop = !vacio(niv?.stop) ? +niv.stop : !vacio(w?.stop_tesis) ? +w.stop_tesis : null, pr = p.cierreUsd;
     if (stop && pr && pr < stop) { out.push({ n: 0, verbo: "Revisa si vender", t, mia: true, href, txt: `Está a ${num(pr)} $, por debajo de su ${gl("stop")} (${num(stop)} $). Lo normal es salir, salvo que la ${gl("tesis")} siga viva.` }); vistos.add(t); }
     for (const a of (p.e?.avisos || []).filter((a) => /PELIGRO/.test(a.tipo))) if (!vistos.has(t)) { out.push({ n: 0, verbo: "Revisa", t, mia: true, href, txt: esc(a.texto) }); vistos.add(t); }
@@ -565,7 +614,16 @@ function acciones() {
     if (c && dias(c.f) <= 3) out.push({ n: 1, verbo: "Atento", t, mia: true, href, txt: `${esc(c.texto)} <b>${cuenta(c.f)}</b>. El precio puede dar un salto fuerte (${gl("catalizador")}).` });
     if (w && !vacio(w.precio_objetivo_12m) && pr && pr >= +w.precio_objetivo_12m) out.push({ n: 2, verbo: "Recoge beneficios", t, mia: true, href, txt: `Ya llegó a su ${gl("objetivo")} (${num(w.precio_objetivo_12m)} $). Puedes vender una parte.` });
   }
-  for (const i of propuestasHoy().filas) {
+  const SEL = selPublicada();
+  for (const f of SEL ? SEL.filas : []) {
+    if (vacio(f.entrada) || vacio(f.stop)) continue;
+    const i = { t: f.ticker, idea: "comprar_en_zona", ent: +f.entrada, stop: +f.stop, obj: vacio(f.objetivo) ? null : +f.objetivo };
+    const pr = precioDe(f.ticker) ?? (vacio(f.precio) ? null : +f.precio), href = `#/seleccion/${encodeURIComponent(f.ticker)}`;
+    if (pr == null) continue;
+    if (pr <= i.ent) out.push({ n: 2, verbo: "Puedes comprar", t: f.ticker, href, idea: i, pr, txt: `Está a ${num(pr)} $, por debajo de su precio de ${gl("entrada")} (${num(i.ent)} $). Es la n.º ${f.puesto} de la selección a 12 meses.` });
+    else if (pr <= i.ent * 1.04) out.push({ n: 1, verbo: "Casi", t: f.ticker, href, idea: i, pr, txt: `Está a ${num(pr)} $, a un ${num((pr / i.ent - 1) * 100, 1)} % de su ${gl("entrada")}. Deja puesta una ${gl("limite", "orden límite")} a ${num(i.ent)} $.` });
+  }
+  for (const i of SEL ? [] : propuestasHoy().filas) {
     if (vacio(i.ent) || i.idea === "evitar") continue;
     const pr = precioDe(i.t) ?? i.precio, href = `#/historia/${encodeURIComponent(i.t)}`;
     if (pr == null) continue;
@@ -600,6 +658,24 @@ function cfgHtml(abierto) {
     <label>${gl("riesgo", "Riesgo por idea")} <span><input id="cfg-r" type="number" inputmode="decimal" min="0.25" max="3" step="0.25" value="${CFG.riesgo}"> %</span></label>
     <button>Guardar</button><div class="mut" style="grid-column:1/-1">Se guarda solo en este móvil. Con 1.000 € y 1 % de riesgo, si una idea sale mal pierdes como mucho 10 €. Nunca más del ${CFG.maxPeso} % del dinero en una sola acción.</div></form>`;
 }
+function ideasDiarias() {
+  let h = "";
+  const { P, filas, frase } = propuestasHoy(), ideas = filas.filter((i) => i.idea !== "evitar"), evitar = filas.filter((i) => i.idea === "evitar");
+    if (P) {
+    h += ideas.map((i) => {
+      const pr = precioDe(i.t) ?? i.precio, rr = !vacio(i.obj) && i.ent > i.stop ? (i.obj - i.ent) / (i.ent - i.stop) : null, tm = tamano(i.ent, i.stop, i.obj), dentro = pr != null && pr <= i.ent;
+      return `<div class="card idea"><div class="row"><span><a class="tk" href="#/historia/${encodeURIComponent(i.t)}">${esc(i.t)}</a> <span class="chip" style="color:var(--${i.idea === "comprar_en_zona" ? "okt" : "warnt"})">${i.idea === "comprar_en_zona" ? "comprar en zona" : "vigilar"}</span></span><span class="n">${num(pr)} $</span></div>
+        ${escala({ precio: pr, stop: i.stop, zona: i.ent, objetivo: i.obj })}
+        <div class="sub">${dentro ? `<b class="okt">✓ A buen precio</b>` : `Falta que baje un <b>${num((pr / i.ent - 1) * 100, 1)} %</b>`}${rr ? ` · ${gl("rr", `gana ${num(rr, 1)} por cada 1 que arriesga`)}` : ""}</div>
+        ${tm ? `<div class="calc">${dentro ? "Compra" : `Si baja a ${num(i.ent)} $, compra`} <b>${num(tm.n, tm.n < 1 ? 2 : 0)} acciones</b> (≈ ${eur(tm.coste)}). Pierdes ≈ <b class="badt">${eur(tm.pierde)}</b> si toca el stop; ganas ≈ <b class="okt">${eur(tm.gana)}</b> si llega al objetivo.</div>` : ""}
+        <details><summary class="mut">Por qué</summary><div class="sub" style="margin-top:4px">${esc(i.motivo)}</div></details></div>`;
+    }).join("");
+    if (evitar.length) h += `<div class="card evitar"><b class="badt">Mejor no comprar:</b> ${evitar.map((i) => `<a href="#/historia/${encodeURIComponent(i.t)}">${esc(i.t)}</a> <span class="mut">(${esc(i.motivo.split(";")[0].split(".")[0])})</span>`).join(" · ")}</div>`;
+    if (frase) h += `<div class="card pro"><span class="mut">Qué haría un profesional hoy</span><div>${esc(frase)}</div></div>`;
+    h += `<div class="mut" style="margin:2px 2px 0">Ideas para estudiar, no órdenes. Cada una queda apuntada en el <a href="#/marcador">Marcador</a> para ver si se acierta.${P.fecha < HOY() ? ` Son del ${esc(diaCorto(P.fecha))}: el investigador publica de lunes a viernes por la mañana.` : ""}</div>`;
+  } else h += vacioBox("Aún sin ideas", "Cada mañana de lunes a viernes el investigador diario deja aquí 3-5 ideas con precio de entrada, stop y objetivo.");
+  return h;
+}
 function hoy() {
   const E = D.estado, R = D.ranking, L = D.seguimiento?.lista;
   const acc = acciones(), urg = acc.filter((a) => a.n === 0).length, comp = acc.filter((a) => a.n === 2 && !a.mia).length, casi = acc.filter((a) => a.n === 1 && !a.mia).length;
@@ -622,22 +698,8 @@ function hoy() {
   // 3. Calculadora (la única configuración).
   h += CFG.capital ? `<details class="card cfg-d"><summary><b>Calculadora:</b> ${eur(CFG.capital)} · ${num(CFG.riesgo, CFG.riesgo % 1 ? 2 : 0)} % de ${gl("riesgo")} por idea <span class="mut">· cambiar</span></summary>${cfgHtml()}</details>`
     : `<div class="card cfg-nuevo"><b>Configura en 10 segundos</b><div class="sub">Dime con cuánto dinero inviertes y te diré cuántas acciones comprar en cada idea y cuánto puedes ganar o perder.</div>${cfgHtml()}</div>`;
-  // 4. Ideas del investigador diario.
-  const { P, filas, frase } = propuestasHoy(), ideas = filas.filter((i) => i.idea !== "evitar"), evitar = filas.filter((i) => i.idea === "evitar");
-  h += `<div class="sec" style="--c:var(--ia)">Ideas con precio de entrada${P ? ` <span class="mas">${esc(diaCorto(P.fecha))}</span>` : ""}</div>`;
-  if (P) {
-    h += ideas.map((i) => {
-      const pr = precioDe(i.t) ?? i.precio, rr = !vacio(i.obj) && i.ent > i.stop ? (i.obj - i.ent) / (i.ent - i.stop) : null, tm = tamano(i.ent, i.stop, i.obj), dentro = pr != null && pr <= i.ent;
-      return `<div class="card idea"><div class="row"><span><a class="tk" href="#/historia/${encodeURIComponent(i.t)}">${esc(i.t)}</a> <span class="chip" style="color:var(--${i.idea === "comprar_en_zona" ? "okt" : "warnt"})">${i.idea === "comprar_en_zona" ? "comprar en zona" : "vigilar"}</span></span><span class="n">${num(pr)} $</span></div>
-        ${escala({ precio: pr, stop: i.stop, zona: i.ent, objetivo: i.obj })}
-        <div class="sub">${dentro ? `<b class="okt">✓ A buen precio</b>` : `Falta que baje un <b>${num((pr / i.ent - 1) * 100, 1)} %</b>`}${rr ? ` · ${gl("rr", `gana ${num(rr, 1)} por cada 1 que arriesga`)}` : ""}</div>
-        ${tm ? `<div class="calc">${dentro ? "Compra" : `Si baja a ${num(i.ent)} $, compra`} <b>${num(tm.n, tm.n < 1 ? 2 : 0)} acciones</b> (≈ ${eur(tm.coste)}). Pierdes ≈ <b class="badt">${eur(tm.pierde)}</b> si toca el stop; ganas ≈ <b class="okt">${eur(tm.gana)}</b> si llega al objetivo.</div>` : ""}
-        <details><summary class="mut">Por qué</summary><div class="sub" style="margin-top:4px">${esc(i.motivo)}</div></details></div>`;
-    }).join("");
-    if (evitar.length) h += `<div class="card evitar"><b class="badt">Mejor no comprar:</b> ${evitar.map((i) => `<a href="#/historia/${encodeURIComponent(i.t)}">${esc(i.t)}</a> <span class="mut">(${esc(i.motivo.split(";")[0].split(".")[0])})</span>`).join(" · ")}</div>`;
-    if (frase) h += `<div class="card pro"><span class="mut">Qué haría un profesional hoy</span><div>${esc(frase)}</div></div>`;
-    h += `<div class="mut" style="margin:2px 2px 0">Ideas para estudiar, no órdenes. Cada una queda apuntada en el <a href="#/marcador">Marcador</a> para ver si se acierta.${P.fecha < HOY() ? ` Son del ${esc(diaCorto(P.fecha))}: el investigador publica de lunes a viernes por la mañana.` : ""}</div>`;
-  } else h += vacioBox("Aún sin ideas", "Cada mañana de lunes a viernes el investigador diario deja aquí 3-5 ideas con precio de entrada, stop y objetivo.");
+  // 4. Selección a 12 meses (la lista de recomendaciones vigente). Las ideas del investigador diario van plegadas abajo.
+  h += seleccionPortada();
   // 5. Mis acciones de un vistazo.
   const mp = (D.cartera || []).map(posicion).filter((p) => p.estado === "abierta"), calc = mp.filter((p) => p.pl != null);
   if (mp.length) {
@@ -657,6 +719,7 @@ function hoy() {
   const at = atencion(), F = fuentes(), mal = F.filter((f) => f.estado === "mal").length, reg = F.filter((f) => f.estado === "regular").length;
   h += `<div class="sec">Más detalle</div>
   <details class="card plie"><summary><b>Todos los avisos</b> <span class="chip mini">${at.length}</span></summary><div style="margin-top:10px">${at.length ? at.map(avisoHtml).join("") : `<div class="sub">Sin avisos.</div>`}</div></details>
+  <details class="card plie"><summary><b>Ideas del investigador diario</b>${(D.propuestas || [])[0] ? ` <span class="mut">${esc(diaCorto(D.propuestas[0].fecha))}</span>` : ""}</summary><div style="margin-top:10px">${ideasDiarias()}</div></details>
   <details class="card plie"><summary><b>Empresas que vigila el agente</b> <span class="chip mini">${D.watchlist.length}</span></summary><div class="dos" style="margin-top:10px">${D.watchlist.map((w) => wlMini(w, precios[w.ticker])).join("")}</div></details>
   <details class="card plie"><summary><b>Cómo se movió tu seguimiento</b>${L?.fecha ? ` <span class="mut">${esc(diaCorto(L.fecha))}</span>` : ""}</summary><div style="margin-top:10px">${L?.mercado ? `<div class="sub" style="margin-bottom:8px">Mercado (${esc(L.mercado.ticker)}): <b class="${L.mercado.cambio_pct >= 0 ? "okt" : "badt"}">${pct(L.mercado.cambio_pct)}</b></div>` : ""}${divergentes(mov) || `<div class="sub">Sin datos.</div>`}</div></details>
   <a class="card plie" href="#/fuentes" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;flex-wrap:wrap"><b>Salud de los datos</b><span><span class="dot" style="--c:var(--ok)"></span>${F.length - mal - reg}</span><span><span class="dot" style="--c:var(--warn)"></span>${reg}</span><span><span class="dot" style="--c:var(--bad)"></span>${mal}</span><span class="sub" style="margin-left:auto">→</span></a>
@@ -1024,7 +1087,7 @@ function resumen() {
   }
   return h;
 }
-const CLASE_COL = { "Empresa": "var(--acc)", "+500 %": "var(--s5)", "Buscador": "var(--ok)", "Sectores": "var(--s3)", "Repaso": "var(--warn)", "¿Acierta el ranking?": "var(--s4)", "Corto del hueco": "var(--ia)", "Vigilante": "var(--ia)", "Backtest 12 meses": "var(--s3)", "Intradía (agente A)": "var(--ia)", "Diario intradía": "var(--ia)" };
+const CLASE_COL = { "Selección 12 meses": "var(--ok)", "Empresa": "var(--acc)", "+500 %": "var(--s5)", "Buscador": "var(--ok)", "Sectores": "var(--s3)", "Repaso": "var(--warn)", "¿Acierta el ranking?": "var(--s4)", "Corto del hueco": "var(--ia)", "Vigilante": "var(--ia)", "Backtest 12 meses": "var(--s3)", "Intradía (agente A)": "var(--ia)", "Diario intradía": "var(--ia)" };
 let filtroInf = "";
 function informes() {
   if (!D.informes.length) return vacioBox("Aún no hay informes", "");
@@ -1172,7 +1235,9 @@ function estrategiasVista() {
   return h;
 }
 function masVista() {
-  const it = [["#/estrategias", "€", "var(--ok)", "¿Qué da dinero de verdad?", "Todas las estrategias con costes reales, lo que se puede hacer y su riesgo."],
+  const it = [["#/seleccion", "★", "var(--ok)", "Selección a 12 meses", "Las mejores acciones para el próximo año (30-nov-2026), con precio de entrada, stop, catalizadores y fuentes."],
+    ["#/ranking", "▥", "var(--acc)", "Ranking", "Nota diaria de ~1.000 small caps (automática, sin revisar a mano)."],
+    ["#/estrategias", "€", "var(--ok)", "¿Qué da dinero de verdad?", "Todas las estrategias con costes reales, lo que se puede hacer y su riesgo."],
     ["#/riesgo", "⛨", "var(--bad)", "Riesgo y paso a real", "Cuánto dinero hay en juego, topes de pérdida, ¿alguna estrategia lista para real? y calculadora de órdenes."],
     ["#/seguimiento", "N", "var(--acc)", "Noticias de tu lista", "Titulares y precios de tus acciones y de la lista de seguimiento, cada 2 horas."],
     ["#/marcador", "◎", "var(--acc)", "Marcador de aciertos", "¿Aciertan los análisis? Cada predicción frente al índice de small caps."],
@@ -1299,11 +1364,11 @@ function historiaVista(t) {
 }
 
 /* ---------- Navegación ---------- */
-const TITULO = { "/ranking": "Ranking", "/bot": "Bot corto del hueco", "/lab": "Laboratorio intradía", "/seguimiento": "Seguimiento de noticias", "/vigilancia": "Vigilancia del agente", "/cartera": "Mis acciones", "/duplicar": "¿Puede duplicar?", "/x6": "¿+500 %?", "/informes": "Informes", "/candidatos": "Cribado simple", "/ayuda": "Cómo se usa", "/mas": "Más", "/fuentes": "Salud de las fuentes", "/marcador": "Marcador de aciertos", "/riesgo": "Riesgo y paso a real", "/estrategias": "¿Qué da dinero de verdad?" };
-const EN_MAS = ["/estrategias", "/riesgo", "/seguimiento", "/lab", "/vigilancia", "/duplicar", "/x6", "/informes", "/candidatos", "/ayuda", "/fuentes", "/marcador"];
+const TITULO = { "/seleccion": "Selección a 12 meses", "/ranking": "Ranking", "/bot": "Bot corto del hueco", "/lab": "Laboratorio intradía", "/seguimiento": "Seguimiento de noticias", "/vigilancia": "Vigilancia del agente", "/cartera": "Mis acciones", "/duplicar": "¿Puede duplicar?", "/x6": "¿+500 %?", "/informes": "Informes", "/candidatos": "Cribado simple", "/ayuda": "Cómo se usa", "/mas": "Más", "/fuentes": "Salud de las fuentes", "/marcador": "Marcador de aciertos", "/riesgo": "Riesgo y paso a real", "/estrategias": "¿Qué da dinero de verdad?" };
+const EN_MAS = ["/ranking", "/estrategias", "/riesgo", "/seguimiento", "/lab", "/vigilancia", "/duplicar", "/x6", "/informes", "/candidatos", "/ayuda", "/fuentes", "/marcador"];
 function pintar(mantener) {
   const r = location.hash.replace(/^#/, "") || "/";
-  const pest = r.startsWith("/informe/") ? "/informes" : r.startsWith("/empresa/") ? "/ranking" : r.startsWith("/seguimiento") ? "/seguimiento" : r.startsWith("/cartera") || r.startsWith("/historia/") ? "/cartera" : r;
+  const pest = r.startsWith("/seleccion") ? "/seleccion" : r.startsWith("/informe/") ? "/informes" : r.startsWith("/empresa/") ? "/ranking" : r.startsWith("/seguimiento") ? "/seguimiento" : r.startsWith("/cartera") || r.startsWith("/historia/") ? "/cartera" : r;
   document.querySelectorAll("#tabs a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + pest || (pest !== "/" && !TITULO[pest] && a.getAttribute("href") === "#/mas")));
   document.querySelectorAll("#abajo a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + (EN_MAS.includes(pest) ? "/mas" : pest)));
   const app = $("#app");
@@ -1315,6 +1380,7 @@ function pintar(mantener) {
       : r.startsWith("/empresa/") ? empresaFicha(decodeURIComponent(r.slice(9)))
       : r.startsWith("/seguimiento") ? seguimientoVista(decodeURIComponent(r.slice(13)))
       : r.startsWith("/historia/") ? historiaVista(decodeURIComponent(r.slice(10)))
+      : r.startsWith("/seleccion") ? seleccionVista(decodeURIComponent(r.slice(11)))
       : r.startsWith("/cartera") ? carteraVista()
       : r === "/ranking" ? oportunidades() : r === "/bot" ? bot() : r === "/lab" ? labVista() : r === "/informes" ? informes() : r === "/candidatos" ? candidatos()
       : r === "/ayuda" ? ayuda() : r === "/vigilancia" ? resumen() : r === "/duplicar" ? duplicar() : r === "/x6" ? quintuplicar()
@@ -1340,7 +1406,7 @@ function pintar(mantener) {
     const n = TITULARES[+b.dataset.tit], [, , c] = familia(n);
     $("#det-titular").innerHTML = `<div class="mut"><span class="dot" style="--c:${c}"></span>${esc(n.nom)} · ${esc(n.t)} · ${esc(n.fecha)} · ${esc(n.fuente || "")}${n.importante ? ' · <b class="warnt">importante</b>' : ""}</div><div>${urlOk(n.url) ? `<a href="${urlOk(n.url)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>` : esc(n.titulo)}</div>`;
   });
-  const foco = (r.startsWith("/seguimiento/") && document.getElementById("seg-" + decodeURIComponent(r.slice(13)))) || (r.startsWith("/cartera/") && document.getElementById("pos-" + decodeURIComponent(r.slice(9))));
+  const foco = (r.startsWith("/seleccion/") && document.getElementById("sel-" + decodeURIComponent(r.slice(11)))) || (r.startsWith("/seguimiento/") && document.getElementById("seg-" + decodeURIComponent(r.slice(13)))) || (r.startsWith("/cartera/") && document.getElementById("pos-" + decodeURIComponent(r.slice(9))));
   if (foco) foco.scrollIntoView({ block: "start" }); else if (!mantener) window.scrollTo(0, 0);
 }
 
