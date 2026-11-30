@@ -142,6 +142,7 @@ details>summary::after{content:"›";float:right;color:var(--mut);transition:tra
 details[open]>summary::after{transform:rotate(90deg)}
 .flag{color:var(--badt);font-size:.82rem} .sig{color:var(--okt);font-size:.82rem}
 .back{display:inline-block;margin-bottom:10px;text-decoration:none;font-size:.88rem}
+.subtabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:0 0 12px}.subtabs a{white-space:nowrap;text-align:center;overflow:hidden;text-overflow:ellipsis;padding:8px 4px;border-radius:999px;color:var(--sub);text-decoration:none;font-size:.8rem;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}.subtabs a.on{background:var(--acc);color:#fff;box-shadow:none}.intro{margin:-6px 2px 12px}
 .menu a{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}
 .menu .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);font-weight:800;flex:none}
 .ficha-cab{display:flex;gap:14px;align-items:center}
@@ -195,17 +196,17 @@ svg text{font-family:inherit}
     <button class="tema" id="tema" title="Cambiar tema (automático / oscuro / claro)" aria-label="Cambiar tema">◐</button>
   </div>
   <nav class="tabs" id="tabs">
-    <a href="#/">Hoy</a><a href="#/seleccion">Selección 12 m</a><a href="#/fase3">Fases III</a><a href="#/cartera">Mis acciones</a><a href="#/ranking">Ranking</a><a href="#/bot">Bot corto</a><a href="#/lab">Laboratorio</a><a href="#/estrategias">¿Qué funciona?</a><a href="#/seguimiento">Seguimiento</a><a href="#/vigilancia">Vigilancia del agente</a><a href="#/duplicar">¿Puede duplicar?</a><a href="#/x6">¿+500 %?</a><a href="#/informes">Informes</a><a href="#/marcador">Marcador</a><a href="#/mas">Más</a>
+    <a href="#/">Hoy</a><a href="#/cartera">Mi cartera</a><a href="#/candidatas">Candidatas</a><a href="#/noticias">Noticias</a><a href="#/agentes">Agentes</a>
   </nav>
 </div></header>
 <main class="wrap" id="app"><div class="empty">Cargando…</div></main>
 <footer id="pie"></footer>
 <nav class="abajo" id="abajo">
   <a href="#/"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Hoy</a>
-  <a href="#/cartera"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>Mis acciones</a>
-  <a href="#/seleccion"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Selección</a>
-  <a href="#/bot"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Bot demo</a>
-  <a href="#/mas"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>Más</a>
+  <a href="#/cartera"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>Mi cartera</a>
+  <a href="#/candidatas"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Candidatas</a>
+  <a href="#/noticias"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>Noticias</a>
+  <a href="#/agentes"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Agentes</a>
 </nav>
 <div id="tip"></div>
 <script src="vendor/marked.min.js"></script>
@@ -526,11 +527,11 @@ function selDetalle(f) {
 }
 function seleccionPortada() {
   const S = D.seleccion, P = selPublicada();
-  let h = `<div class="sec" style="--c:var(--ok)">Selección a 12 meses${S?.fecha ? ` <span class="mas">${esc(diaCorto(S.fecha))}</span>` : ""} <a class="mas" href="#/seleccion">Ver todo →</a></div>`;
+  let h = `<div class="sec" style="--c:var(--ok)">Selección a 12 meses${S?.fecha ? ` <span class="mas">${esc(diaCorto(S.fecha))}</span>` : ""} <a class="mas" href="#/candidatas">Ver todas →</a></div>`;
   if (!P) return h + vacioBox("Nueva selección en preparación", `${esc(S?.resumen || "Se está haciendo una investigación nueva de todo el mercado.")} <a href="#/seleccion">Ver el análisis del mercado →</a>`);
   if (S.resumen) h += `<div class="card pro"><div>${esc(S.resumen)}</div></div>`;
-  h += P.filas.slice(0, 5).map((f) => selCard(f, true)).join("");
-  if (P.filas.length > 5) h += `<a class="card" href="#/seleccion" style="display:block;text-decoration:none;color:inherit;text-align:center"><b>Ver las ${P.filas.length} de la selección →</b></a>`;
+  h += P.filas.slice(0, 3).map((f) => selCard(f, true)).join("");
+  if (P.filas.length > 3) h += `<a class="card" href="#/seleccion" style="display:block;text-decoration:none;color:inherit;text-align:center"><b>Ver las ${P.filas.length} de la selección →</b></a>`;
   return h + `<div class="mut" style="margin:2px 2px 0">Ideas para estudiar, no órdenes: compra tú a mano, solo a precio de entrada o por debajo, y con su stop.</div>`;
 }
 function seleccionVista(foco) {
@@ -717,14 +718,11 @@ function hoy() {
   const precios = Object.fromEntries((E?.precios || []).map((p) => [p.ticker, p]));
   const mov = Object.entries({ ...(L?.empresas || {}), ...(L?.materias_primas || {}) }).filter(([, e]) => !vacio(e.cambio_pct)).map(([t, e]) => ({ t, v: +e.cambio_pct, href: `#/seguimiento/${encodeURIComponent(t)}`, tip: `${e.nombre}: cierre ${e.cierre}` })).sort((a, b) => b.v - a.v);
   const at = atencion(), F = fuentes(), mal = F.filter((f) => f.estado === "mal").length, reg = F.filter((f) => f.estado === "regular").length;
-  h += `<div class="sec">Más detalle</div>
+  const PD = (D.propuestas || [])[0], nIdeas = propuestasHoy().filas.filter((i) => i.idea !== "evitar").length;
+  h += `<div class="sec">Más</div>
+  <a class="card plie" href="#/ideas" style="display:block;text-decoration:none;color:inherit"><b>Ideas del investigador diario</b>${PD ? ` <span class="mut">${esc(diaCorto(PD.fecha))} · ${nIdeas} ${nIdeas === 1 ? "idea" : "ideas"}</span>` : ""}<div class="sub">Cada mañana de lunes a viernes propone ideas con precio de entrada, stop y objetivo. Ver →</div></a>
   <details class="card plie"><summary><b>Todos los avisos</b> <span class="chip mini">${at.length}</span></summary><div style="margin-top:10px">${at.length ? at.map(avisoHtml).join("") : `<div class="sub">Sin avisos.</div>`}</div></details>
-  <details class="card plie"><summary><b>Ideas del investigador diario</b>${(D.propuestas || [])[0] ? ` <span class="mut">${esc(diaCorto(D.propuestas[0].fecha))}</span>` : ""}</summary><div style="margin-top:10px">${ideasDiarias()}</div></details>
-  <details class="card plie"><summary><b>Empresas que vigila el agente</b> <span class="chip mini">${D.watchlist.length}</span></summary><div class="dos" style="margin-top:10px">${D.watchlist.map((w) => wlMini(w, precios[w.ticker])).join("")}</div></details>
-  <details class="card plie"><summary><b>Cómo se movió tu seguimiento</b>${L?.fecha ? ` <span class="mut">${esc(diaCorto(L.fecha))}</span>` : ""}</summary><div style="margin-top:10px">${L?.mercado ? `<div class="sub" style="margin-bottom:8px">Mercado (${esc(L.mercado.ticker)}): <b class="${L.mercado.cambio_pct >= 0 ? "okt" : "badt"}">${pct(L.mercado.cambio_pct)}</b></div>` : ""}${divergentes(mov) || `<div class="sub">Sin datos.</div>`}</div></details>
-  <a class="card plie" href="#/fuentes" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;flex-wrap:wrap"><b>Salud de los datos</b><span><span class="dot" style="--c:var(--ok)"></span>${F.length - mal - reg}</span><span><span class="dot" style="--c:var(--warn)"></span>${reg}</span><span><span class="dot" style="--c:var(--bad)"></span>${mal}</span><span class="sub" style="margin-left:auto">→</span></a>
-  ${(() => { const v = (D.realista?.agente_b || []).find((a) => a.clave === "valoracion"); return v ? `<a class="card" href="#/estrategias" style="display:block;text-decoration:none;color:inherit;border-left:3px solid var(--ok)"><b>¿Qué da dinero de verdad?</b><div class="sub">Lo más probado es comprar small caps baratas y aguantar: ${pct(v.anual_pct)} al año en el pasado (peor caída ${pct(v.peor_caida_pct)}) frente a un ${pct(v.iwm_pct)} del ${gl("smallcap", "índice de small caps")}. El bot del hueco sigue siendo un experimento en demo. Ver la prueba →</div></a>` : ""; })()}
-  <a class="card plie" href="#/ayuda" style="display:block;text-decoration:none;color:inherit"><b>¿Cómo funciona todo esto?</b><div class="sub">Dos agentes: el A opera solo en ${gl("demo")} (bot del hueco); el B puntúa ${R ? R.analizadas : "cientos de"} ${gl("smallcap", "small caps")}, vigila y te propone ideas. Tú decides y compras a mano.</div></a>`;
+  ${mal ? `<a class="card plie" href="#/fuentes" style="display:block;text-decoration:none;color:inherit;border-left:3px solid var(--bad)"><b class="badt">${mal} ${mal === 1 ? "dato desactualizado" : "datos desactualizados"}</b><div class="sub">No te fíes de esa parte hasta que se renueve. Ver →</div></a>` : ""}`;
   return h;
 }
 function wlMini(w, p) {
@@ -1278,23 +1276,20 @@ function estrategiasVista() {
   return h;
 }
 function masVista() {
-  const it = [["#/seleccion", "★", "var(--ok)", "Selección a 12 meses", "Las mejores acciones para el próximo año (30-nov-2026), con precio de entrada, stop, catalizadores y fuentes."],
-    ["#/fase3", "Ⅲ", "var(--bad)", "Radar de fases III", "Biotecs pequeñas con datos de un ensayo final en 12 meses: nota, fecha, caja y backtest. ⚠️ Alto riesgo."],
-    ["#/ranking", "▥", "var(--acc)", "Ranking", "Nota diaria de ~1.000 small caps (automática, sin revisar a mano)."],
-    ["#/estrategias", "€", "var(--ok)", "¿Qué da dinero de verdad?", "Todas las estrategias con costes reales, lo que se puede hacer y su riesgo."],
-    ["#/riesgo", "⛨", "var(--bad)", "Riesgo y paso a real", "Cuánto dinero hay en juego, topes de pérdida, ¿alguna estrategia lista para real? y calculadora de órdenes."],
-    ["#/seguimiento", "N", "var(--acc)", "Noticias de tu lista", "Titulares y precios de tus acciones y de la lista de seguimiento, cada 2 horas."],
-    ["#/marcador", "◎", "var(--acc)", "Marcador de aciertos", "¿Aciertan los análisis? Cada predicción frente al índice de small caps."],
-    ["#/bot", "⚡", "var(--ia)", "Bot corto del hueco", "Agente A en eToro demo: cómo decide y qué hizo cada día."],
-    ["#/lab", "⚗", "var(--ia)", "Laboratorio intradía", "Agente A: 6 estrategias a la vez en papel, con el pasado y cada día."],
-    ["#/vigilancia", "✓", "var(--ok)", "Vigilancia del agente", "Empresas que el agente analiza y vigila por su cuenta, con zona de entrada, objetivo y stop."],
-    ["#/duplicar", "×2", "var(--ok)", "¿Puede duplicar?", "Perfil con tus criterios para buscar acciones que puedan doblar."],
-    ["#/x6", "×6", "var(--s5)", "¿+500 %?", "Objetivos de analistas de +500 %: por qué y si es realista."],
-    ["#/informes", "▤", "var(--acc)", "Informes", "Análisis de empresas, buscador, sectores, diario y bot."],
-    ["#/candidatos", "≡", "var(--mut)", "Cribado simple", "La primera criba de cada domingo, en tabla."],
-    ["#/fuentes", "●", "var(--warn)", "Salud de las fuentes", "Qué datos llegan, de cuándo y cuáles fallan."],
+  const fila = ([h, ic, c, t, d]) => `<a class="card" href="${h}" style="--c:${c}"><span class="ic">${ic}</span><span><b>${t}</b><div class="sub">${d}</div></span></a>`;
+  const util = [["#/riesgo", "⛨", "var(--bad)", "Riesgo y paso a real", "Topes de pérdida, ¿alguna estrategia lista para dinero real? y calculadora de órdenes."],
+    ["#/lab", "⚗", "var(--ia)", "Laboratorio intradía", "Estrategias del agente A probadas en papel, con el pasado y cada día."],
+    ["#/informes", "▤", "var(--acc)", "Informes", "Todos los análisis de empresas guardados."],
+    ["#/fuentes", "●", "var(--warn)", "Salud de los datos", "Qué datos llegan, de cuándo y cuáles fallan."],
     ["#/ayuda", "?", "var(--ia)", "Cómo se usa", "Qué hace cada parte y qué significan las palabras."]];
-  return `<div class="menu">${it.map(([h, ic, c, t, d]) => `<a class="card" href="${h}" style="--c:${c}"><span class="ic">${ic}</span><span><b>${t}</b><div class="sub">${d}</div></span></a>`).join("")}</div>`;
+  const archivo = [["#/vigilancia", "✓", "var(--mut)", "Vigilancia del agente", "Lista antigua del agente B (ahora manda la selección a 12 meses)."],
+    ["#/duplicar", "×2", "var(--mut)", "¿Puede duplicar?", "Perfil del 14-nov."],
+    ["#/x6", "×6", "var(--mut)", "¿+500 %?", "Estudio del 15-nov."],
+    ["#/candidatos", "≡", "var(--mut)", "Cribado simple", "Primera criba del domingo, en tabla."]];
+  return `<div class="menu">${util.map(fila).join("")}</div><details class="card plie" style="margin-top:6px"><summary><b>Archivo</b> <span class="mut">páginas antiguas que ya no hacen falta a diario</span></summary><div class="menu" style="margin-top:10px">${archivo.map(fila).join("")}</div></details>`;
+}
+function ideasVista() {
+  return `<div class="sub intro">El investigador diario lee las novedades cada mañana (lunes a viernes) y propone 3-5 ideas.</div>` + ideasDiarias();
 }
 function ayuda() {
   return `<div class="card md">
@@ -1409,15 +1404,33 @@ function historiaVista(t) {
 
 /* ---------- Navegación ---------- */
 const TITULO = { "/seleccion": "Selección a 12 meses", "/ranking": "Ranking", "/bot": "Bot corto del hueco", "/lab": "Laboratorio intradía", "/seguimiento": "Seguimiento de noticias", "/vigilancia": "Vigilancia del agente", "/cartera": "Mis acciones", "/duplicar": "¿Puede duplicar?", "/x6": "¿+500 %?", "/informes": "Informes", "/candidatos": "Cribado simple", "/ayuda": "Cómo se usa", "/mas": "Más", "/fuentes": "Salud de las fuentes", "/marcador": "Marcador de aciertos", "/riesgo": "Riesgo y paso a real", "/estrategias": "¿Qué da dinero de verdad?", "/fase3": "Radar de fases III" };
-const EN_MAS = ["/fase3", "/ranking", "/estrategias", "/riesgo", "/seguimiento", "/lab", "/vigilancia", "/duplicar", "/x6", "/informes", "/candidatos", "/ayuda", "/fuentes", "/marcador"];
+// 5 secciones: Hoy, Mi cartera, Candidatas, Noticias, Agentes. Candidatas y Agentes tienen pestañas dentro.
+const SEC = { "/cartera": ["Mi cartera", "Tus acciones reales: cómo van, sus niveles y su historia."], "/noticias": ["Noticias", "Titulares y precios de tus acciones y de las que sigues. Se renuevan cada 2 horas en bolsa."], "/candidatas": ["Candidatas", "Empresas que podrían merecer tu dinero. Se renuevan solas cada día."], "/agentes": ["Agentes", "Lo que hacen solos los agentes y si aciertan."] };
+const GRUPO = { "/candidatas": [["/seleccion", "Selección"], ["/fase3", "Fases III"], ["/ideas", "Ideas del día"], ["/ranking", "Ranking"]], "/agentes": [["/bot", "Bot demo"], ["/marcador", "Aciertos"], ["/estrategias", "Estrategias"], ["/mas", "Más"]] };
+const EN_MAS = ["/riesgo", "/lab", "/fuentes", "/ayuda", "/informes", "/vigilancia", "/duplicar", "/x6", "/candidatos"];
+TITULO["/ideas"] = "Ideas del investigador diario"; TITULO["/cartera"] = "Mi cartera";
+function seccion(r) {
+  if (r === "/") return "/";
+  if (r.startsWith("/cartera") || r.startsWith("/historia/")) return "/cartera";
+  if (r.startsWith("/seguimiento")) return "/noticias";
+  if (r.startsWith("/seleccion") || r.startsWith("/empresa/") || ["/fase3", "/ideas", "/ranking"].includes(r)) return "/candidatas";
+  return "/agentes";
+}
 function pintar(mantener) {
-  const r = location.hash.replace(/^#/, "") || "/";
+  let r = location.hash.replace(/^#/, "") || "/";
+  r = { "/candidatas": "/seleccion", "/agentes": "/bot", "/noticias": "/seguimiento" }[r] || r;
   const pest = r.startsWith("/seleccion") ? "/seleccion" : r.startsWith("/informe/") ? "/informes" : r.startsWith("/empresa/") ? "/ranking" : r.startsWith("/seguimiento") ? "/seguimiento" : r.startsWith("/cartera") || r.startsWith("/historia/") ? "/cartera" : r;
-  document.querySelectorAll("#tabs a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + pest || (pest !== "/" && !TITULO[pest] && a.getAttribute("href") === "#/mas")));
-  document.querySelectorAll("#abajo a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + (EN_MAS.includes(pest) ? "/mas" : pest)));
+  const sec = seccion(r), sub = EN_MAS.includes(pest) ? "/mas" : pest;
+  document.querySelectorAll("#tabs a, #abajo a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + sec));
   const app = $("#app");
   if (!D) return;
-  const titulo = TITULO[pest] && pest !== "/" ? `<h1 style="font-size:1.25rem;margin:4px 0 12px">${TITULO[pest]}</h1>` : "";
+  let titulo = "";
+  if (sec !== "/") {
+    titulo = `<h1 style="font-size:1.25rem;margin:4px 0 12px">${SEC[sec][0]}</h1>`;
+    if (GRUPO[sec]) titulo += `<nav class="subtabs">${GRUPO[sec].map(([h, t]) => `<a href="#${h}" class="${h === sub ? "on" : ""}">${t}</a>`).join("")}</nav>`;
+    if (sub === "/mas" && pest !== "/mas" && TITULO[pest]) titulo += `<h2 style="font-size:1.05rem;margin:0 0 10px">${TITULO[pest]}</h2>`;
+    else if (!GRUPO[sec] || pest === sub) titulo += `<div class="sub intro">${SEC[sec][1]}</div>`;
+  }
   let cuerpo;
   try {
     cuerpo = r.startsWith("/informe/") ? informe(decodeURIComponent(r.slice(9)))
@@ -1429,7 +1442,7 @@ function pintar(mantener) {
       : r === "/ranking" ? oportunidades() : r === "/bot" ? bot() : r === "/lab" ? labVista() : r === "/informes" ? informes() : r === "/candidatos" ? candidatos()
       : r === "/ayuda" ? ayuda() : r === "/vigilancia" ? resumen() : r === "/duplicar" ? duplicar() : r === "/x6" ? quintuplicar()
       : r === "/fase3" ? fase3Vista() : r === "/marcador" ? marcadorVista() : r === "/riesgo" ? riesgoVista() : r === "/estrategias" ? estrategiasVista()
-      : r === "/mas" ? masVista() : r === "/fuentes" ? fuentesVista() : hoy();
+      : r === "/mas" ? masVista() : r === "/ideas" ? ideasVista() : r === "/fuentes" ? fuentesVista() : hoy();
   } catch (e) { console.error(e); cuerpo = vacioBox("Algo ha fallado al dibujar esta parte", esc(e.message)); }
   let avisoViejo = "";
   try {
