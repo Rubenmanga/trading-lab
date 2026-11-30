@@ -364,7 +364,7 @@ function frescos() {
   });
 }
 // Sello de una vista: de dónde sale el dato y de cuándo es; en rojo/ámbar si se ha quedado viejo.
-const SELLO = { "/ranking": ["ranking", "macro"], "/vigilancia": ["precios"], "/seguimiento": ["noticias", "oric"], "/cartera": ["historial", "noticias"], "/bot": ["corto"], "/lab": ["laboratorio"], "/marcador": ["marcador"], "/": ["propuestas", "precios"] };
+const SELLO = { "/ranking": ["ranking", "macro"], "/vigilancia": ["precios"], "/seguimiento": ["noticias", "oric"], "/cartera": ["historial", "noticias"], "/bot": ["corto"], "/lab": ["laboratorio"], "/marcador": ["marcador"] };
 function sello(ids) {
   const C = { bien: "var(--ok)", regular: "var(--warn)", mal: "var(--bad)" };
   return frescos().filter((f) => ids.includes(f.id)).map((f) => `<div class="mut" style="font-size:.78rem;margin:-4px 0 10px;border-left:3px solid ${C[f.estado]};padding-left:8px"><b style="color:${C[f.estado]}">${f.estado === "bien" ? "Al día" : f.estado === "regular" ? "Con retraso" : "Desactualizado"}</b> · ${esc(f.nombre)}: ${esc(f.det)}<br>Fuente: ${esc(f.fuente)}</div>`).join("");
@@ -587,8 +587,13 @@ function bolsa() {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date()).map((x) => [x.type, x.value]));
   const m = +p.hour * 60 + +p.minute, lab = !["Sat", "Sun"].includes(p.weekday);
   if (lab && m >= 570 && m < 960) return ["var(--ok)", "Bolsa de EE. UU. abierta", "cierra a las 22:00 (España)"];
-  if (lab && m < 570) return ["var(--mut)", "Bolsa de EE. UU. cerrada", "abre hoy a las 15:30 (España)"];
-  return ["var(--mut)", "Bolsa de EE. UU. cerrada", p.weekday === "Fri" || p.weekday === "Sat" ? "abre el lunes a las 15:30 (España)" : "abre mañana a las 15:30 (España)"];
+  // antes de abrir: lo resuelve el cálculo de abajo
+  // Próxima apertura (fecha de NY) contada desde el día de España: de madrugada en España ya es «hoy».
+  const f = (tz, d = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(d);
+  const ny = new Date(f("America/New_York") + "T12:00:00Z"), dias = { Fri: 3, Sat: 2 }[p.weekday] || 1;
+  ny.setUTCDate(ny.getUTCDate() + (lab && m < 570 ? 0 : dias));
+  const dif = Math.round((ny - new Date(f("Europe/Madrid") + "T12:00:00Z")) / 864e5);
+  return ["var(--mut)", "Bolsa de EE. UU. cerrada", `abre ${dif <= 0 ? "hoy" : dif === 1 ? "mañana" : "el lunes"} a las 15:30 (España)`];
 }
 function cfgHtml(abierto) {
   return `<form id="cfg-form" class="cfg"><label>Dinero para invertir <span><input id="cfg-cap" type="number" inputmode="decimal" min="0" step="50" value="${CFG.capital ?? ""}" placeholder="p. ej. 1000"> €</span></label>
@@ -655,6 +660,7 @@ function hoy() {
   <details class="card plie"><summary><b>Empresas que vigila el agente</b> <span class="chip mini">${D.watchlist.length}</span></summary><div class="dos" style="margin-top:10px">${D.watchlist.map((w) => wlMini(w, precios[w.ticker])).join("")}</div></details>
   <details class="card plie"><summary><b>Cómo se movió tu seguimiento</b>${L?.fecha ? ` <span class="mut">${esc(diaCorto(L.fecha))}</span>` : ""}</summary><div style="margin-top:10px">${L?.mercado ? `<div class="sub" style="margin-bottom:8px">Mercado (${esc(L.mercado.ticker)}): <b class="${L.mercado.cambio_pct >= 0 ? "okt" : "badt"}">${pct(L.mercado.cambio_pct)}</b></div>` : ""}${divergentes(mov) || `<div class="sub">Sin datos.</div>`}</div></details>
   <a class="card plie" href="#/fuentes" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;flex-wrap:wrap"><b>Salud de los datos</b><span><span class="dot" style="--c:var(--ok)"></span>${F.length - mal - reg}</span><span><span class="dot" style="--c:var(--warn)"></span>${reg}</span><span><span class="dot" style="--c:var(--bad)"></span>${mal}</span><span class="sub" style="margin-left:auto">→</span></a>
+  ${(() => { const v = (D.realista?.agente_b || []).find((a) => a.clave === "valoracion"); return v ? `<a class="card" href="#/estrategias" style="display:block;text-decoration:none;color:inherit;border-left:3px solid var(--ok)"><b>¿Qué da dinero de verdad?</b><div class="sub">Lo más probado es comprar small caps baratas y aguantar: ${pct(v.anual_pct)} al año en el pasado (peor caída ${pct(v.peor_caida_pct)}) frente a un ${pct(v.iwm_pct)} del ${gl("smallcap", "índice de small caps")}. El bot del hueco sigue siendo un experimento en demo. Ver la prueba →</div></a>` : ""; })()}
   <a class="card plie" href="#/ayuda" style="display:block;text-decoration:none;color:inherit"><b>¿Cómo funciona todo esto?</b><div class="sub">Dos agentes: el A opera solo en ${gl("demo")} (bot del hueco); el B puntúa ${R ? R.analizadas : "cientos de"} ${gl("smallcap", "small caps")}, vigila y te propone ideas. Tú decides y compras a mano.</div></a>`;
   return h;
 }
