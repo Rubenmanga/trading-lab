@@ -102,7 +102,7 @@ def test_operar_y_cerrar(carpeta_tmp):
 
     et = EToroFalso()
     d = sesion.operar(CFG, AlpacaFalsa(), et, reloj=lambda: reloj[0], dormir=dormir)
-    assert len(et.ordenes) == 1 and et.ordenes[0][2] == pytest.approx(3.31 * 1.15, abs=1e-3)
+    assert len(et.ordenes) == 1 and et.ordenes[0][2] == pytest.approx(3.31 * 1.10, abs=1e-3)
     assert reloj[0] >= datetime(2026, 11, 16, 9, 35, tzinfo=NY)            # esperó a las 9:35
     assert any(f["accion"] == "abierta" for f in d.filas)
     assert (carpeta_tmp / "registro.csv").exists() and (carpeta_tmp / "aviso.md").exists()

@@ -15,7 +15,7 @@ dolares_dia_min: 200000      # que se negocie de media al menos 200.000 $ al dí
 
 # Riesgo (código sin IA; siempre manda)
 riesgo_pct: 1.0              # % del capital demo que se arriesga por operación (si salta el stop)
-stop_pct: 15                 # stop un 15 % por encima del precio de entrada
+stop_pct: 10                 # stop un 10 % por encima del precio de entrada (antes 15 %; cambio aprobado por Ruben el 30-nov-2026: en las acciones que sí se pueden cortar, +0,18 R frente a +0,07 R en 2016-2026)
 max_operaciones_dia: 3
 max_posicion_pct: 10         # una posición no pasa del 10 % del capital
 max_exposicion_pct: 30       # entre todas, como mucho el 30 % del capital
