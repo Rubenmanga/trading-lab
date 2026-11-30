@@ -21,6 +21,7 @@
 | 🔴 | Difíciles pagando un localizador del 4 % | 1730 | 160 | -0,02 R | -0,09 R a +0,05 R | +0,02 R | -0,03 R | -1,8 % | -32,4 % |
 | 🟢 | Mejora: precio ≥ 5 $, stop 10 % | 1631 | 151 | +0,32 R | +0,23 R a +0,41 R | +0,33 R | +0,32 R | +26,6 % | -9,3 % |
 | 🟡 | Mejora + solo las que se pueden vender en corto | 358 | 33 | +0,21 R | +0,04 R a +0,38 R | +0,22 R | +0,19 R | +3,4 % | -8,2 % |
+| 🟢 | Reglas actuales del bot (stop 10 %) | 2176 | 201 | +0,26 R | +0,18 R a +0,34 R | +0,28 R | +0,24 R | +28,4 % | -15,0 % |
 
 \* Arriesgando el 0,5 % de la cuenta en cada operación (si salta el stop se pierde ese 0,5 %), interés compuesto.
 

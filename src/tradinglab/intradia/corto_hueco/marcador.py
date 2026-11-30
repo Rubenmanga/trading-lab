@@ -5,7 +5,7 @@ con lo que decía el backtest 2016-hoy (investigacion/laboratorio/resumen.json, 
 y recuerda la fecha de decisión: si ese día hay menos de `ops_min` operaciones o la media es
 menor de `R_min`, el bot se apaga. Sin IA. Salida: investigacion/corto-hueco/marcador.json.
 
-R = lo que se gana o pierde medido en «riesgos»: 1 R = lo que se pierde si salta el stop (15 %).
+R = lo que se gana o pierde medido en «riesgos»: 1 R = lo que se pierde si salta el stop (stop_pct de config/corto_hueco.yaml).
 Un corto que acaba un +3 % vale +0,2 R.
 """
 from __future__ import annotations
@@ -122,8 +122,18 @@ def calcular(cfg: dict, hoy: date | None = None, base: Path | None = None) -> di
     except (OSError, ValueError):
         lab = {}
     pb = (lab.get("estrategias", {}).get("corto_hueco", {}) or {}).get("pasado_como_bot") or {}
+    periodo = lab.get("periodo_pasado")
+    # Si el stop del bot no es el del laboratorio (15 %), la referencia es la prueba de realismo
+    # (lab laboratorio realista), que simula las reglas actuales del bot con su stop.
+    try:
+        rea = json.loads((inv / "estrategias" / "realista.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        rea = {}
+    ba = (rea.get("corto_hueco") or {}).get("bot_actual") or {}
+    if ba.get("n") and int((ba.get("reglas") or {}).get("stop", 0)) == int(stop):
+        pb, periodo = ba, rea.get("periodo")
     backtest = {k: pb.get(k) for k in ("n", "R_medio", "ic95", "aciertos_pct", "ret_pct_medio", "ops_dia", "dias")}
-    backtest["periodo"] = lab.get("periodo_pasado")
+    backtest["periodo"] = periodo
     dec = cfg.get("decision") or {"fecha": "2027-02-15", "ops_min": 40, "R_min": 0.1}
     # Cuántas operaciones saldrían hasta la fecha de decisión al ritmo del backtest (operaciones por día de bolsa).
     per = backtest["periodo"] or []

@@ -90,7 +90,8 @@ def escenario(d: pd.DataFrame, *, hueco_min=0.5, precio_min=1.0, dolares_min=2e5
     out.update({
         "ret_pct_medio": round(float(ret.mean()), 2),
         "aciertos_pct": round(float((ret > 0).mean() * 100), 1),
-        "ops_anio": round(len(s) / t, 0),
+        "ops_anio": round(len(s) / t, 0), "dias": int(s["fecha"].nunique()),
+        "ops_dia": round(len(s) / max(1, s["fecha"].nunique()), 2),
         "anios_positivos": int((por_anio > 0).sum()), "anios": len(anios),
         "dentro": _stats(R[s["anio"] < CORTE_FUERA]), "fuera": _stats(R[s["anio"] >= CORTE_FUERA]),
         "anual_pct": round((float(eq.iloc[-1]) ** (1 / t) - 1) * 100, 1),
@@ -144,9 +145,24 @@ def agente_b(resultados: Path) -> list[dict]:
     return out
 
 
+def reglas_bot(raiz: Path) -> dict:
+    """Las reglas del bot de eToro (config/corto_hueco.yaml) traducidas a `escenario`."""
+    try:
+        import yaml
+        c = yaml.safe_load((raiz / "config" / "corto_hueco.yaml").read_text(encoding="utf-8")) or {}
+    except (OSError, ImportError):
+        return {}
+    stop = int(float(c.get("stop_pct", 15)))
+    if stop not in (10, 15, 25):  # solo hay simulación con esos stops
+        return {}
+    return dict(hueco_min=float(c.get("hueco_min", 0.5)), precio_min=float(c.get("precio_min", 1)),
+                dolares_min=float(c.get("dolares_dia_min", 2e5)), top=int(c.get("max_operaciones_dia", 3)), stop=stop)
+
+
 def calcular(raiz: Path, hoy: date | None = None) -> dict:
     inv = raiz / "investigacion"
     d = cargar_gainers(inv / "estrategias" / "backtest" / "datos")
+    rb = reglas_bot(raiz)
     E = {
         "bot_papel": ("Como el bot, costes del estudio", dict(coste_real=False)),
         "bot_real": ("Como el bot, con el coste real del diferencial", {}),
@@ -158,10 +174,12 @@ def calcular(raiz: Path, hoy: date | None = None) -> dict:
         "precio5_10": ("Mejora: precio ≥ 5 $, stop 10 %", dict(precio_min=5, stop=10)),
         "precio5_10_faciles": ("Mejora + solo las que se pueden vender en corto", dict(precio_min=5, stop=10, solo="faciles")),
     }
+    if rb:  # referencia del marcador del bot: sus reglas de hoy, con el coste real del diferencial
+        E["bot_actual"] = (f"Reglas actuales del bot (stop {rb['stop']} %)", rb)
     # ¿Lo puede hacer Ruben? papel = solo existe en la simulación; demo = eToro/Alpaca demo lo permiten;
     # especial = hace falta un bróker que localice acciones difíciles (y cobra por ello).
     alcance = {"bot_papel": "papel", "bot_real": "papel", "dificiles15": "papel", "precio5_10": "papel",
-               "dificiles15_loc2": "especial", "dificiles15_loc4": "especial"}
+               "dificiles15_loc2": "especial", "dificiles15_loc4": "especial", "bot_actual": "papel"}
     corto = {}
     for k, (nom, kw) in E.items():
         e = escenario(d, **kw)

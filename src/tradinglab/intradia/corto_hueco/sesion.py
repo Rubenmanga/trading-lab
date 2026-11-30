@@ -77,7 +77,7 @@ class Diario:
         if not previo:
             previo = (f"# Corto del hueco · {dia} (eToro DEMO)\n\n"
                       "*Resumen: cada día a las 9:35 de Nueva York (15:35 en España) el bot vende en corto, en la "
-                      "cuenta demo, las acciones que abren ≥ +50 % y que eToro deja vender; stop 15 % por encima "
+                      "cuenta demo, las acciones que abren ≥ +50 % y que eToro deja vender; stop por encima "
                       "y cierre de todo a las 15:45 NY (21:45 en España). Abajo, cada decisión con su motivo. "
                       "Es una prueba en demo: no es dinero real.*\n")
         md.write_text(previo.rstrip() + "\n\n" + "\n".join(lineas) + "\n", encoding="utf-8")

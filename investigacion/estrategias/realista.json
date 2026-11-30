@@ -27,6 +27,8 @@
    "ret_pct_medio": 3.5,
    "aciertos_pct": 48.9,
    "ops_anio": 201.0,
+   "dias": 1306,
+   "ops_dia": 1.67,
    "anios_positivos": 11,
    "anios": 11,
    "dentro": {
@@ -77,6 +79,8 @@
    "ret_pct_medio": 3.25,
    "aciertos_pct": 48.4,
    "ops_anio": 201.0,
+   "dias": 1306,
+   "ops_dia": 1.67,
    "anios_positivos": 11,
    "anios": 11,
    "dentro": {
@@ -125,6 +129,8 @@
    "ret_pct_medio": 1.13,
    "aciertos_pct": 47.5,
    "ops_anio": 48.0,
+   "dias": 443,
+   "ops_dia": 1.17,
    "anios_positivos": 7,
    "anios": 11,
    "dentro": {
@@ -175,6 +181,8 @@
    "ret_pct_medio": 1.84,
    "aciertos_pct": 41.9,
    "ops_anio": 48.0,
+   "dias": 443,
+   "ops_dia": 1.17,
    "anios_positivos": 9,
    "anios": 11,
    "dentro": {
@@ -226,6 +234,8 @@
    "ret_pct_medio": 3.73,
    "aciertos_pct": 48.5,
    "ops_anio": 160.0,
+   "dias": 1108,
+   "ops_dia": 1.56,
    "anios_positivos": 11,
    "anios": 11,
    "dentro": {
@@ -276,6 +286,8 @@
    "ret_pct_medio": 1.73,
    "aciertos_pct": 45.3,
    "ops_anio": 160.0,
+   "dias": 1108,
+   "ops_dia": 1.56,
    "anios_positivos": 11,
    "anios": 11,
    "dentro": {
@@ -327,6 +339,8 @@
    "ret_pct_medio": -0.27,
    "aciertos_pct": 43.4,
    "ops_anio": 160.0,
+   "dias": 1108,
+   "ops_dia": 1.56,
    "anios_positivos": 7,
    "anios": 11,
    "dentro": {
@@ -378,6 +392,8 @@
    "ret_pct_medio": 3.22,
    "aciertos_pct": 40.2,
    "ops_anio": 151.0,
+   "dias": 1091,
+   "ops_dia": 1.49,
    "anios_positivos": 11,
    "anios": 11,
    "dentro": {
@@ -429,6 +445,8 @@
    "ret_pct_medio": 2.08,
    "aciertos_pct": 42.5,
    "ops_anio": 33.0,
+   "dias": 323,
+   "ops_dia": 1.11,
    "anios_positivos": 8,
    "anios": 11,
    "dentro": {
@@ -470,6 +488,62 @@
     "solo": "faciles"
    },
    "alcance": "demo"
+  },
+  "bot_actual": {
+   "n": 2176,
+   "R_medio": 0.258,
+   "ic95": [
+    0.18,
+    0.335
+   ],
+   "ret_pct_medio": 2.58,
+   "aciertos_pct": 39.2,
+   "ops_anio": 201.0,
+   "dias": 1306,
+   "ops_dia": 1.67,
+   "anios_positivos": 11,
+   "anios": 11,
+   "dentro": {
+    "n": 708,
+    "R_medio": 0.285,
+    "ic95": [
+     0.161,
+     0.41
+    ]
+   },
+   "fuera": {
+    "n": 1468,
+    "R_medio": 0.244,
+    "ic95": [
+     0.146,
+     0.343
+    ]
+   },
+   "anual_pct": 28.4,
+   "peor_caida_pct": -15.0,
+   "por_anio": {
+    "2016": 0.558,
+    "2017": 0.507,
+    "2018": 0.362,
+    "2019": 0.369,
+    "2020": 0.141,
+    "2021": 0.347,
+    "2022": 0.477,
+    "2023": 0.371,
+    "2024": 0.321,
+    "2025": 0.206,
+    "2026": 0.102
+   },
+   "nombre": "Reglas actuales del bot (stop 10 %)",
+   "semaforo": "verde",
+   "reglas": {
+    "hueco_min": 0.5,
+    "precio_min": 1.0,
+    "dolares_min": 200000.0,
+    "top": 3,
+    "stop": 10
+   },
+   "alcance": "papel"
   }
  },
  "bot_real": {
