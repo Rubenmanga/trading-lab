@@ -41,7 +41,7 @@ def test_carpeta_dia(tmp_path):
 
 def test_sin_datos_no_falla(tmp_path):
     txt = cd.construir(date(2026, 11, 16), tmp_path, {})
-    assert txt.count("- Nada.") == 5
+    assert txt.count("- Nada.") == 6
 
 
 def test_recorta():

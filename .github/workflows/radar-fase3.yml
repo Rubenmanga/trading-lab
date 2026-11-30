@@ -1,0 +1,58 @@
+# Radar de fases III (agente B, 30-nov-2026). Biotecs pequeñas con datos de un ensayo final en 12 meses,
+# con nota de probabilidad, y backtest de lecturas pasadas. ⚠️ Apuestas binarias de alto riesgo: solo ideas.
+# Gratis y sin IA: ClinicalTrials.gov + SEC + Yahoo. Deja investigacion/fase3/ (radar.json/.md, backtest.json/.md).
+# Corre antes del agente-12m (22:30 UTC) para que la carpeta del día (hoy.md) ya lleve las lecturas próximas.
+name: Radar de fases III
+
+on:
+  schedule:
+    - cron: "10 21 * * 1-5"   # 22:10 de Madrid (invierno)
+  push:
+    branches: [main]
+    paths: ["config/fase3_casos.csv", "config/fase3.yaml", "src/tradinglab/medio_plazo/fase3*.py"]
+  workflow_dispatch:
+    inputs:
+      que:
+        description: "radar, backtest o todo"
+        default: "todo"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos-investigacion
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar lo mínimo
+        run: pip install --quiet "pyyaml>=6" "pandas>=2" "numpy>=1.24" "yfinance>=0.2.50" "python-dotenv>=1" tzdata
+      - name: Radar (censo + nota)
+        if: github.event_name != 'workflow_dispatch' || inputs.que != 'backtest'
+        env:
+          PYTHONPATH: src
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python -m tradinglab.cli medio fase3 radar
+      - name: Backtest de lecturas pasadas (lunes, al cambiar los casos o a mano)
+        if: github.event_name != 'workflow_dispatch' || inputs.que != 'radar'
+        env:
+          PYTHONPATH: src
+        run: |
+          # en el horario diario solo los lunes (los precios pasados no cambian)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then echo "hoy no toca"; exit 0; fi
+          python -m tradinglab.cli medio fase3 backtest
+      - name: Guardar (el panel se actualiza solo)
+        run: |
+          git config user.name "agente-12m"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add investigacion/fase3/ 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Radar de fases III $(date -u +%F)"
+          git pull --rebase --autostash -q || true
+          git push
