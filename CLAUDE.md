@@ -63,7 +63,7 @@ la primera vez. Escribe desde el móvil y su límite semanal de Claude es peque�
 - `README.md` largo: es para personas; este archivo ya resume lo necesario.
 
 ## Comandos
-`lab intradia demo|comprobar|backtest|sesion|cerrar-todo` · `lab corto operar|cerrar [--ensayo]|marcador` · `lab estudio universo|tramo|informe` · `lab laboratorio tramo|dia|informe` ·
+`lab intradia demo|comprobar|backtest|sesion|cerrar-todo` · `lab corto operar|cerrar [--ensayo]|marcador` · `lab estudio universo|tramo|informe` · `lab laboratorio tramo|dia|informe|realista` ·
 `lab diario` · `lab medio oportunidades|probar TICKER|fuentes TICKER|expediente [TICKER]|hoy|propuestas [RUTA]|entrada [TICKER]|regla-fuentes [RUTA]|cribado|ficha TICKER|alertas` · `lab panel`.
 
 ## Workflows de GitHub Actions (no romper sus rutas)
