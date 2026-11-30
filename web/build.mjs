@@ -129,6 +129,8 @@ const datos = {
   entradas: (() => { try { return JSON.parse(leer("investigacion", "entradas.json") || "{}"); } catch { return {}; } })(),
   marcador: (() => { try { return JSON.parse(leer("investigacion/marcador", "marcador.json") || "null"); } catch { return null; } })(),
   lab,
+  // Control de riesgo (agente A): topes de pérdida, dinero en juego y listón para dinero real (`lab corto riesgo`).
+  riesgo: (() => { try { return JSON.parse(leer("investigacion/riesgo", "estado.json") || "null"); } catch { return null; } })(),
   lab_demo: csv(leer("investigacion/laboratorio/demo", "registro.csv")),
   corto: { registro: csv(leer("investigacion/corto-hueco", "registro.csv")), config: cfgCorto,
     // Paso 9: marcador del bot (real frente al backtest) y fecha de decisión.
