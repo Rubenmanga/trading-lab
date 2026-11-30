@@ -339,15 +339,40 @@ function cortoDias() {
 }
 function cortoCerradas() { return (D.corto?.registro || []).filter((r) => r.accion === "cerrada" && !vacio(r.resultado_pct)); }
 function edadH(iso) { if (!iso) return null; const t = new Date(iso.length === 10 ? iso + "T22:00:00Z" : iso); return (Date.now() - t) / 36e5; }
+// Sesiones de bolsa de Nueva York (L-V sin festivos). Una sesión cuenta como «cerrada» desde las 21:15 UTC.
+const esBolsa = (d) => { const w = new Date(d + "T12:00:00Z").getUTCDay(); return w > 0 && w < 6 && !(D.festivos || []).includes(d); };
+const diaAnt = (d) => new Date(Date.parse(d + "T12:00:00Z") - 864e5).toISOString().slice(0, 10);
+function sesionDe(f) { // último día de bolsa que cubre un dato (fecha sola = ese día; con hora = la última sesión cerrada)
+  if (!f) return null;
+  let d = f.length === 10 ? f : (Date.parse(f) >= Date.parse(f.slice(0, 10) + "T21:15:00Z") ? f.slice(0, 10) : diaAnt(f.slice(0, 10)));
+  for (let i = 0; i < 10 && !esBolsa(d); i++) d = diaAnt(d);
+  return d;
+}
+function retraso(f) { // sesiones de bolsa cerradas después del dato
+  const s = sesionDe(f); if (!s) return null;
+  let d = sesionDe(new Date().toISOString()), n = 0;
+  while (d > s && n < 60) { if (esBolsa(d)) n++; d = diaAnt(d); }
+  return n;
+}
+function frescos() {
+  return (D.frescura || []).map((x) => {
+    const n = retraso(x.fecha), estado = n == null ? "mal" : n <= x.max ? "bien" : n === x.max + 1 ? "regular" : "mal";
+    const cuando = x.fecha ? (x.fecha.length === 10 ? diaCorto(x.fecha) : fecha(x.fecha)) : "";
+    const ses = n ? `${n} ${n === 1 ? "sesión" : "sesiones"} de bolsa` : "";
+    const det = !x.fecha ? "sin datos todavía" : `datos del ${cuando} · ${!n ? "al día" : estado === "bien" ? `${ses} desde entonces (normal)` : `${ses} sin renovar`}`;
+    return { ...x, n, estado, det };
+  });
+}
+// Sello de una vista: de dónde sale el dato y de cuándo es; en rojo/ámbar si se ha quedado viejo.
+const SELLO = { "/ranking": ["ranking", "macro"], "/vigilancia": ["precios"], "/seguimiento": ["noticias", "oric"], "/cartera": ["historial", "noticias"], "/bot": ["corto"], "/lab": ["laboratorio"], "/marcador": ["marcador"], "/": ["propuestas", "precios"] };
+function sello(ids) {
+  const C = { bien: "var(--ok)", regular: "var(--warn)", mal: "var(--bad)" };
+  return frescos().filter((f) => ids.includes(f.id)).map((f) => `<div class="mut" style="font-size:.78rem;margin:-4px 0 10px;border-left:3px solid ${C[f.estado]};padding-left:8px"><b style="color:${C[f.estado]}">${f.estado === "bien" ? "Al día" : f.estado === "regular" ? "Con retraso" : "Desactualizado"}</b> · ${esc(f.nombre)}: ${esc(f.det)}<br>Fuente: ${esc(f.fuente)}</div>`).join("");
+}
 function fuentes() {
-  const R = D.ranking, X = R?.fuentes_extra || {}, L = D.seguimiento?.lista, out = [];
-  const porEdad = (nombre, iso, que, horas = 80) => { const h = edadH(iso); out.push({ nombre, que, estado: h == null ? "mal" : h <= 36 ? "bien" : h <= horas ? "regular" : "mal", det: iso ? `datos del ${fecha(iso)}` : "sin datos todavía" }); };
-  porEdad("Ranking de small caps", R?.actualizado, "Puntúa todas las small caps cada noche");
-  if (R?.provisional) out[out.length - 1] = { ...out[out.length - 1], estado: "regular", det: `provisional: ${R.descargadas ?? R.analizadas} de ${R.universo}` };
-  porEdad("Precios y avisos de tu lista", D.estado?.actualizado, "Comprueba zona de entrada, stop y catalizadores");
-  porEdad("Seguimiento de noticias", L?.fecha, "Titulares y precios cada 2 h con la bolsa abierta", 100);
-  const dia = cortoDias()[0];
-  porEdad("Bot corto del hueco", dia?.fecha, "Decisiones del bot en eToro demo", 100);
+  const R = D.ranking, X = R?.fuentes_extra || {}, out = frescos();
+  const ir = out.find((f) => f.id === "ranking");
+  if (ir && R?.provisional && ir.estado === "bien") Object.assign(ir, { estado: "regular", det: `provisional: ${R.descargadas ?? R.analizadas} de ${R.universo} · ${ir.det}` });
   const est = (nombre, ok, det, que) => out.push({ nombre, que, estado: ok === null ? "regular" : ok ? "bien" : "mal", det });
   if (R) {
     est("Calendario de resultados", X.calendario_resultados > 0, `${X.calendario_resultados ?? 0} fechas`, "Cuándo presenta resultados cada empresa");
@@ -1029,8 +1054,8 @@ function quintuplicar() {
 }
 function fuentesVista() {
   const F = fuentes(), C = { bien: ["var(--ok)", "Bien"], regular: ["var(--warn)", "Regular"], mal: ["var(--bad)", "Mal"] };
-  return `<p class="sub" style="margin-top:0">De dónde saca el agente cada dato y si ha llegado a tiempo. Verde: al día. Ámbar: con retraso (normal en fin de semana) o incompleto. Rojo: no llega.</p>` +
-    F.map((f) => `<div class="card" style="display:flex;gap:12px;align-items:flex-start;border-left:3px solid ${C[f.estado][0]}"><span style="min-width:0;flex:1"><div class="row"><b>${esc(f.nombre)}</b><span class="chip" style="color:${C[f.estado][0]}">${C[f.estado][1]}</span></div><div class="sub">${esc(f.que)}</div><div class="mut">${esc(f.det)}</div></span></div>`).join("") +
+  return `<p class="sub" style="margin-top:0">De dónde saca el agente cada dato y si ha llegado a tiempo. Se cuentan solo días de bolsa de Nueva York (fines de semana y festivos no cuentan). Verde: al día. Ámbar: una sesión más tarde de lo normal o incompleto. Rojo: lleva varias sesiones sin renovarse o no llega.</p>` +
+    F.map((f) => `<div class="card" style="display:flex;gap:12px;align-items:flex-start;border-left:3px solid ${C[f.estado][0]}"><span style="min-width:0;flex:1"><div class="row"><b>${esc(f.nombre)}</b><span class="chip" style="color:${C[f.estado][0]}">${C[f.estado][1]}</span></div><div class="sub">${esc(f.que)}</div><div class="mut">${esc(f.det)}</div>${f.fuente ? `<div class="mut" style="font-size:.78rem">Fuente: ${esc(f.fuente)}${f.href ? ` · <a href="${f.href}">ver</a>` : ""}</div>` : ""}</span></div>`).join("") +
     (F.some((f) => f.nombre.startsWith("SEC") && f.estado === "mal") ? `<div class="card sub">La SEC pide identificarse para dar datos. Se arregla creando en GitHub el secreto <b>SEC_USER_AGENT</b> con «Nombre email». Pídeselo a Claude en el chat si quieres ayuda.</div>` : "");
 }
 function marcadorVista() {
@@ -1252,7 +1277,13 @@ function pintar(mantener) {
       : r === "/marcador" ? marcadorVista() : r === "/riesgo" ? riesgoVista()
       : r === "/mas" ? masVista() : r === "/fuentes" ? fuentesVista() : hoy();
   } catch (e) { console.error(e); cuerpo = vacioBox("Algo ha fallado al dibujar esta parte", esc(e.message)); }
-  app.innerHTML = (r.startsWith("/informe/") || r.startsWith("/empresa/") || r.startsWith("/historia/") ? "" : titulo) + cuerpo;
+  let avisoViejo = "";
+  try {
+    const viejos = frescos().filter((f) => f.estado === "mal");
+    if (viejos.length && pest !== "/fuentes" && pest !== "/") avisoViejo = `<a class="card" href="#/fuentes" style="display:block;text-decoration:none;color:inherit;border-left:3px solid var(--bad);font-size:.85rem"><b class="badt">Ojo: ${viejos.length === 1 ? "un dato está desactualizado" : `${viejos.length} datos están desactualizados`}</b> (${esc(viejos.map((f) => f.nombre).join(", "))}). No te fíes de esa parte hasta que se renueve. Ver salud de las fuentes →</a>`;
+    if (SELLO[pest] && !r.startsWith("/informe/") && !r.startsWith("/historia/")) avisoViejo += sello(SELLO[pest]);
+  } catch (e) { console.error(e); }
+  app.innerHTML = (r.startsWith("/informe/") || r.startsWith("/empresa/") || r.startsWith("/historia/") ? "" : titulo) + avisoViejo + cuerpo;
   const cf = $("#cfg-form");
   if (cf) cf.onsubmit = (e) => { e.preventDefault(); const c = +$("#cfg-cap").value, r = +$("#cfg-r").value; CFG.capital = c > 0 ? c : null; if (r > 0 && r <= 5) CFG.riesgo = r; guardarCfg(); pintar(true); };
   const fs = $("#fs");
