@@ -11,7 +11,7 @@
 
 | ticker | fecha | resultado | día | 60 ses. antes | aguantar 60→día | 20 ses. después | fármaco / ensayo |
 |---|---|---|---|---|---|---|---|
-| SMMT | 2026-11-30 | positivo | +84,8 % | -27,2 % | +34,5 % | — | ivonescimab / fase 3 pulmón |
+| SMMT | 2026-11-30 | positivo | +84,1 % | -27,2 % | +34,0 % | — | ivonescimab / fase 3 pulmón |
 | SLS | 2026-11-17 | positivo | +156,4 % | -51,7 % | +23,9 % | — | galinpepimut-S / REGAL |
 | CGON | 2026-11-06 | positivo | +17,3 % | -15,8 % | -1,3 % | — | cretostimogene / BOND-003 |
 | PRAX | 2025-10-16 | positivo | +183,7 % | +3,5 % | +193,6 % | +9,4 % | ulixacaltamide / Essential3 |
