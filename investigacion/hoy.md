@@ -1,6 +1,6 @@
 # Carpeta del día · 01/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-01 11:22 UTC. Sigues 18 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-01 12:10 UTC. Sigues 18 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.36 $ está en su zona de entrada (≤ 9.8), potencial 50% hasta objetivo
@@ -28,7 +28,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-01 11:22 UTC. Sigues 
 - 09/12 **PLAB** · Resultados 4T y previsión 2027 (9-dic-2026)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #10 **CSTL** · nota 68.5 · GARP (crecimiento a buen precio)
+- #9 **CSTL** · nota 68.6 · GARP (crecimiento a buen precio)
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

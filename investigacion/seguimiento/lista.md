@@ -195,6 +195,13 @@ Cierre 46.27 (2026-11-30) · 5 días +4.7 % · lo normal en un día: ±2.63 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 73 % de 11.
 
+## DFIN · Donnelley Financial Solutions,  — ▼ -1.2 % · volumen 1.0x lo normal
+Cierre 65.01 (2026-11-30) · 5 días +0.7 % · lo normal en un día: ±2.71 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
+- Analistas que dicen comprar: 89 % de 9.
+
 ## OPRT · Oportun Financial Corporation — ▲ +0.3 % · volumen 0.8x lo normal
 Cierre 11.14 (2026-11-30) · 5 días +8.2 % · lo normal en un día: ±7.42 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -203,13 +210,6 @@ Cierre 11.14 (2026-11-30) · 5 días +8.2 % · lo normal en un día: ±7.42 %.
 - Analistas que dicen comprar: 64 % de 11.
   - 2026-11-30 · [Sector Update: Financial Stocks Lean Lower Pre-Bell Monday](https://finnhub.io/api/news?id=95e1faf102b78d9bd609f9fab1158170d5eaab8a838f0f96c50a16297efda6f1)
   - 2026-11-30 · [Oportun Secures $372 Million in Funding Through Asset Backed Securitization](https://finnhub.io/api/news?id=96510e385da25af83dac92d85dacb0689f047b9a0a50bb7d75a1ad6726945752)
-
-## DFIN · Donnelley Financial Solutions,  — ▼ -1.2 % · volumen 1.0x lo normal
-Cierre 65.01 (2026-11-30) · 5 días +0.7 % · lo normal en un día: ±2.71 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
-- Analistas que dicen comprar: 89 % de 9.
 
 ## IBEX · IBEX Limited — ▲ +0.4 % · volumen 1.0x lo normal
 Cierre 58.84 (2026-11-30) · 5 días +8.9 % · lo normal en un día: ±4.11 %.
@@ -225,12 +225,6 @@ Cierre 33.15 (2026-11-30) · 5 días -0.9 % · lo normal en un día: ±3.1 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
   - 2026-11-30 · [JAKKS Pacific (NASDAQ:JAKK) Passes Minervini Trend Template With High Growth Momentum](https://finnhub.io/api/news?id=d69b3ce5a931f2d670206cfebf858d87964d5e28ed861129e0d970a73e98a6a9)
-
-## CCSI · Consensus Cloud Solutions, Inc. — ▼ -1.9 % · volumen 0.8x lo normal
-Cierre 40.88 (2026-11-30) · 5 días +6.0 % · lo normal en un día: ±4.79 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 90 % de 10.
 
 # Materias primas
 
