@@ -1,11 +1,39 @@
 # ORIC · notas del repaso diario (agente B)
 
 ## Resumen (5 líneas)
-1. **Estado: ATENTO.** Último cierre: **8,34 $ (viernes 27-nov, +1,1 %)**, en media sesión y con poco volumen (0,64× su media).
-2. Sigue **por encima de la EMA 9 (8,12 $)** y cerca de la zona de soporte 7,2-7,5 $: el freno de la caída aguanta una semana ya.
-3. Sin noticias de la empresa en 48 h (ni fármacos, ni ampliación de capital, ni analistas nuevos, ni del rival JNJ-6143 de J&J).
-4. Hoy sábado 28-nov no hay bolsa. El lunes 30-nov es la primera sesión «normal» tras Acción de Gracias: esa sí cuenta.
-5. Demo: la primera mitad sigue válida **solo con orden limitada ≤ 8,5 $**. Segunda mitad con señal B (dos cierres > 9,3 $). Stop 6,5 $, objetivo 13 $.
+1. **Estado: ATENTO (se acerca la señal B).** Último cierre: **9,04 $ (lunes 30-nov, +8,4 %)**, el más alto desde mediados de noviembre.
+2. Volumen flojo (~0,9 M de acciones, la mitad de su media de ~1,7 M): sube sin mucha fuerza compradora detrás.
+3. Sin noticias de la empresa en 48 h. Solo una bajada de nota automática (Wall Street Zen, 28-nov) que no cambia nada.
+4. Ya está **por encima del máximo de compra (8,5 $)** y a **un 2,9 % de la señal B (9,3 $)**.
+5. Demo: no perseguir. Primera mitad solo con orden limitada ≤ 8,5 $; segunda mitad si cierra **hoy y mañana > 9,3 $**. Stop 6,5 $, objetivo 13 $.
+
+## 1-dic-2026 · ATENTO (cerca de la señal B)
+
+**Qué ha pasado**
+- Lunes 30-nov: cierra en **9,04 $ (+8,4 %)** con unas 904.000 acciones negociadas, la mitad de lo normal (media ~1,7 M según MarketBeat).
+- El informe nocturno (`ORIC.md`) aún no recoge el lunes (se quedó en el 27-nov); el precio lo saco de stockanalysis.com.
+- Noticias en 48 h: **ninguna de la empresa** (ni rinzimetostat, ni enozertinib, ni ampliación de capital, ni del rival JNJ-6143 de J&J). Solo artículos de opinión (Seeking Alpha, 29-nov, alcista) y una bajada de nota de Wall Street Zen a «venta fuerte» (28-nov; es una nota automática, no un analista que siga la empresa).
+
+**Qué significa**
+- La tesis no cambia. El precio ha salido del suelo (7,2-7,5 $) y ya va un 24 % por encima del mínimo del 20-nov: el freno de la caída se confirma.
+- Pero una subida con **poco volumen** es menos fiable: puede devolver parte. Por eso la regla B pide **dos cierres seguidos por encima de 9,3 $**, no uno.
+- A 9,04 $ ya **no es precio de compra** según el plan (máx. 8,5 $). Comprar ahora sería perseguir el precio.
+
+**Qué haría hoy en la demo**
+- **No comprar a mercado.** Mantener la orden limitada de la primera mitad a **8,5 $ como máximo** (si vuelve a bajar, entra).
+- Si hoy (1-dic) y mañana (2-dic) cierra **por encima de 9,3 $** → SEÑAL B: entra la segunda mitad (o la primera, si no entró la de 8,5 $), con stop en 6,5 $.
+- Si vuelve a cerrar por debajo de **7,2 $** → PELIGRO, salir.
+- **Niveles del plan: sin cambios** (soporte 7,2-7,5 $ · señal B > 9,3 $ · entrada máx. 8,5 $ · stop 6,5 $ · objetivo 13 $).
+
+**Fuentes**
+| dato | valor | fuente | fecha |
+|---|---|---|---|
+| Cierre, variación y volumen | 9,04 $ · +8,39 % · 903.818 | [stockanalysis.com/stocks/oric](https://stockanalysis.com/stocks/oric/) (intermediaria) | 30-nov-2026 |
+| Volumen medio | ~1,71 M | [MarketBeat](https://www.marketbeat.com/instant-alerts/price-oric-pharmaceuticals-nasdaq-oric-stock-falls-57-should-you-sell-2026-11-25/) (intermediaria) | 25-nov-2026 |
+| Bajada de nota automática | «sell» → «strong sell» | [MarketBeat / Wall Street Zen](https://www.marketbeat.com/instant-alerts/analyst-oric-pharmaceuticals-nasdaq-oric-stock-rating-cut-to-strong-sell-at-wall-street-zen-2026-11-28/) (intermediaria) | 28-nov-2026 |
+| Fármacos / ampliación / J&J | sin novedades en 48 h | búsqueda web + stockanalysis.com | 1-dic-2026 |
+
+---
 
 ## 28-nov-2026 · ATENTO (sin cambios)
 
