@@ -1,17 +1,17 @@
-# Backtest de lecturas de fase 3 · 2026-11-30
+# Backtest de lecturas de fase 3 · 2026-12-01
 
 **Resumen en 5 líneas**
-1. 26 de 28 casos con precios: 19 éxitos y 7 fracasos.
-2. Día de la noticia: éxito +118,5 % (mediana), fracaso -72,0 %.
-3. Subida previa (60 sesiones antes): éxitos +3,5 %, fracasos -16,2 %. Comprar meses antes y vender la víspera no da una ganancia clara en esta muestra.
-4. Aguantar desde 60 sesiones antes: con 50 % de acierto, valor esperado +29,9 %; con 60 %, +49,8 %. Hace falta acertar más del 35 % para no perder.
+1. 25 de 28 casos con precios: 18 éxitos y 7 fracasos.
+2. Día de la noticia: éxito +120,1 % (mediana), fracaso -72,0 %.
+3. Subida previa (60 sesiones antes): éxitos +4,8 %, fracasos -16,2 %. Comprar meses antes y vender la víspera no da una ganancia clara en esta muestra.
+4. Aguantar desde 60 sesiones antes: con 50 % de acierto, valor esperado +43,3 %; con 60 %, +65,9 %. Hace falta acertar más del 31 % para no perder.
 5. ⚠️ Muestra pequeña y elegida de memoria (más éxitos famosos que fracasos; Yahoo no tiene las que quebraron): la realidad es peor.
 
 ## Cada caso
 
 | ticker | fecha | resultado | día | 60 ses. antes | aguantar 60→día | 20 ses. después | fármaco / ensayo |
 |---|---|---|---|---|---|---|---|
-| SMMT | 2026-11-30 | positivo | +84,1 % | -27,2 % | +34,0 % | — | ivonescimab / fase 3 pulmón |
+| SMMT | 2026-11-30 | positivo | sin precios en Yahoo | | | | ivonescimab / fase 3 pulmón |
 | SLS | 2026-11-17 | positivo | +156,4 % | -51,7 % | +23,9 % | — | galinpepimut-S / REGAL |
 | CGON | 2026-11-06 | positivo | +17,3 % | -15,8 % | -1,3 % | — | cretostimogene / BOND-003 |
 | PRAX | 2025-10-16 | positivo | +183,7 % | +3,5 % | +193,6 % | +9,4 % | ulixacaltamide / Essential3 |
