@@ -13,7 +13,7 @@ _Fuentes: ClinicalTrials.gov (fechas del ensayo), SEC (caja), Yahoo (precio y ta
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | MLTX | 81 | 62 % | 2027-04-05 | Sonelokimab, Risankizumab | Arthritis, Psoriatic | 1165 | 30 | [NCT06641089](https://clinicaltrials.gov/study/NCT06641089) |
 | 2 | XFOR | 80 | 70 % | 2028-03-15 | Mavorixafor | Neutropenia | 314 | 26 | [NCT06056297](https://clinicaltrials.gov/study/NCT06056297) |
-| 3 | IVVD | 79 | 70 % | terminado, sin fecha | COVID-19 mRNA vaccine, VYD2311 | COVID-19 | 178 | 26 | [NCT07655180](https://clinicaltrials.gov/study/NCT07655180) |
+| 3 | IVVD | 79 | 70 % | terminado, sin fecha | COVID-19 mRNA vaccine, VYD2311 | COVID-19 | 179 | 26 | [NCT07655180](https://clinicaltrials.gov/study/NCT07655180) |
 | 4 | MNOV | 78 | 52 % | 2027-07-15 | MN-166 | Amyotrophic Lateral Sclerosis | 82 | 36 | [NCT04057898](https://clinicaltrials.gov/study/NCT04057898) |
 | 5 | NAMS | 77 | 60 % | 2027-02-14 | Obicetrapib | Atherosclerotic Cardiovascular Disease | 2944 | 51 | [NCT05202509](https://clinicaltrials.gov/study/NCT05202509) |
 | 6 | LBRX | 77 | 55 % | 2027-09-14 | LB-102 (50 mg tablet), LB-102  | Schizophrenia | 1323 | 138 | [NCT07363577](https://clinicaltrials.gov/study/NCT07363577) |
