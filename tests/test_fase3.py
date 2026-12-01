@@ -66,6 +66,19 @@ def test_puntuar_y_ficha():
     assert vende["piezas"]["palanca"] == sin["piezas"]["palanca"] - 6
 
 
+def test_fecha_lectura_no_inventa_hoy():
+    assert fase3.fecha_lectura("2026-08-12", HOY) == (None, None)   # terminado sin fecha: no es «hoy»
+    assert fase3.fecha_lectura("2027-02", HOY)[0] == "2027-05-17"
+
+
+def test_ventas_toma_el_total_del_ultimo_ano():
+    facts = {"facts": {"us-gaap": {"Revenues": {"units": {"USD": [
+        {"start": "2025-01-01", "end": "2025-12-31", "val": 0},
+        {"start": "2025-01-01", "end": "2025-12-31", "val": 180e6},
+        {"start": "2020-01-01", "end": "2020-12-31", "val": 999e6}]}}}}}
+    assert fase3.ventas_musd(facts) == 180.0
+
+
 def test_fase2_auto():
     f2 = [{"farmacos": ["Ivonescimab (AK112)"], "estado": "COMPLETED", "con_resultados": True},
           {"farmacos": ["Otro"], "estado": "RECRUITING", "con_resultados": False}]
@@ -124,3 +137,18 @@ def test_casos_csv_valido():
     assert len(casos) >= 20
     assert all(c["resultado"] in ("positivo", "negativo") for c in casos)
     assert all(date.fromisoformat(c["fecha"]) for c in casos)
+
+
+def test_ya_aprobado_y_repetidos():
+    from tradinglab.medio_plazo.fase3 import aprobado_de, juntar_repetidos, puntuar
+    cfg = {"ya_aprobados": {"AKBA": {"farmacos": ["vadadustat"], "marca": "Vafseo"}}, "areas": {"otras": {"tasa": 0.58}}}
+    assert aprobado_de(["Erythropoiesis-Stimulating Agent (ESA), Vadadustat"], "AKBA", cfg)["marca"] == "Vafseo"
+    assert aprobado_de(["Risankizumab"], "MLTX", cfg) is None
+    fda = {"tenapanor": {"marca": "Ibsrela"}}
+    assert aprobado_de(["Tenapanor 50 MG"], "ARDX", {}, fda)["marca"] == "Ibsrela"
+    e = dict(area="otras", n_objetivos=1, pacientes=200, aleatorizado=True, ciego="DOUBLE", con_comparador=True)
+    con, sin = puntuar(e, cfg, dict(ya_aprobado={"marca": "X"}, cap_musd=100)), puntuar(e, cfg, dict(cap_musd=100))
+    assert con["nota"] == sin["nota"] - 25 and con["piezas"]["palanca"] == 0
+    f = dict(ticker="CLDX", nct="A", farmaco="barzolvolimab", enfermedad="Urticaria", dias=10, nota=75)
+    out = juntar_repetidos([f, dict(f, nct="B", dias=40)])
+    assert len(out) == 1 and out[0]["nct"] == "A" and out[0]["ensayos_iguales"] == 2

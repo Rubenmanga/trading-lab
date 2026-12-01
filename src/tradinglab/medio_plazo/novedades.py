@@ -83,6 +83,12 @@ def es_grande(m: dict, u: dict) -> bool:
     return bool(m.get("veces_normal") and m["veces_normal"] >= u["umbral_sigmas"] and a >= u["umbral_minimo_pct"])
 
 
+def sin_articulo(url: str) -> bool:
+    """El enlace lleva a un buscador o a una portada, no a una noticia concreta."""
+    u = (url or "").lower().rstrip("/")
+    return bool(u) and (bool(re.search(r"full-text-search|/search(\?|$)|[?&]q=|/sec-api/?$", u)) or u.count("/") <= 2)
+
+
 def es_notable(m: dict, u: dict) -> bool:
     """Movimiento que merece explicación (aunque no sea para avisar)."""
     if not m:
@@ -223,6 +229,12 @@ def analizar(t: str, info: dict, d: dict, previo: dict, u: dict, ref: dict | Non
         ya.add(k)
         todas.append(dict(fecha=n.get("fecha") or "", titulo=n.get("titulo") or "", fuente=n.get("fuente") or "",
                           url=n.get("url") or "", clave=k, nueva=k not in vistos_antes, **clasificar(n.get("titulo"))))
+    for n in todas:
+        if sin_articulo(n["url"]):
+            # Titular sin artículo detrás (p. ej. fiscal.ai enlazando a un buscador): no se puede comprobar, así que
+            # no se trata como «importante». Caso real: «SELLAS … Going Concern» (30-nov-2026), falso según la SEC.
+            n["importante"], n["alarmas"] = False, []
+            n["titulo"] = n["titulo"] + " [sin comprobar: el enlace no lleva a ninguna noticia]"
     todas.sort(key=lambda n: n["fecha"], reverse=True)
     utiles = [n for n in todas if not n["ruido"]]
     desde = m.get("fecha_anterior") or (date.today() - timedelta(days=1)).isoformat()
@@ -256,10 +268,15 @@ def analizar(t: str, info: dict, d: dict, previo: dict, u: dict, ref: dict | Non
         cambios.append(f"SEC {s['fecha']}: {s['tipo']}")
 
     catalizadores = []
+    # 1.º los comprobados a mano en la nota de la empresa o la SEC (config, con fuente y fecha de revisión)
+    for c in info.get("catalizadores") or []:
+        catalizadores.append(f"{c['que']} {c['fecha']}" + (f" ({c['fuente']})" if c.get("fuente") else ""))
     if pr:
-        catalizadores.append(f"Resultados el {pr}" + (f" ({fh['proximos_resultados_hora']})" if fh.get("proximos_resultados_hora") else ""))
+        catalizadores.append(f"Resultados (fecha estimada por Finnhub) el {pr}" + (f" ({fh['proximos_resultados_hora']})" if fh.get("proximos_resultados_hora") else ""))
     for e in ((d.get("ensayos") or {}).get("ensayos") or [])[:3]:
-        catalizadores.append(f"Ensayo {e.get('fase')} «{(e.get('titulo') or '')[:80]}»: resultado principal previsto {e.get('fecha')}")
+        # Es el fin ESTIMADO del objetivo principal en ClinicalTrials.gov, no la fecha en que se publican los datos.
+        catalizadores.append(f"Fin estimado del ensayo {e.get('fase')} «{(e.get('titulo') or '')[:60]}» el {e.get('fecha')} "
+                             "(ClinicalTrials.gov; no es fecha de datos)")
     for n in utiles[:15]:
         if "FDA / regulador" in n["causas"] and re.search(r"pdufa|target action date|decision", n["titulo"].lower()):
             catalizadores.append(f"Fecha regulatoria citada en titular: «{n['titulo'][:100]}»")
@@ -468,7 +485,9 @@ def ejecutar(cfg: dict, previo: dict | None = None, fuentes: dict | None = None,
     sec = _seguro(fu["sec"], list(emp), defecto={}, nombre="SEC") or {}
     salud = {t: i.get("nombre") for t, i in emp.items() if (i.get("sector") or "").lower().startswith("salud") and i.get("nombre")}
     ens = _seguro(fu["ensayos"], salud, defecto={}, nombre="ClinicalTrials") if salud else {}
-    res = {"fecha": mercado.get("fecha") or hoy.isoformat(), "mercado": mercado, "empresas": {}, "materias_primas": {}}
+    from datetime import datetime, timezone
+    res = {"fecha": mercado.get("fecha") or hoy.isoformat(), "hora": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+           "mercado": mercado, "empresas": {}, "materias_primas": {}}
     for t, info in emp.items():
         info = info or {}
         u = {**base, **{k: info[k] for k in DEFECTOS if k in info}}

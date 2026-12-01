@@ -120,15 +120,16 @@ def ticker_de(patrocinador: str, indice: dict[str, str]) -> str | None:
 def ventas_musd(facts: dict | None) -> float | None:
     """Ventas del último año completo (M$). Si ya vende mucho, un ensayo mueve menos la acción."""
     g = ((facts or {}).get("facts") or {}).get("us-gaap") or {}
-    mejor = None
-    for n in ("Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"):
+    anuales = []
+    for n in ("Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"):
         for v in ((g.get(n) or {}).get("units") or {}).get("USD") or []:
             ini, fin = _fecha(v.get("start")), _fecha(v.get("end"))
-            if ini and fin and 330 <= (fin - ini).days <= 380 and (mejor is None or v["end"] > mejor["end"]):
-                mejor = v
-        if mejor:
-            break
-    return round(mejor["val"] / 1e6, 1) if mejor else None
+            if ini and fin and 330 <= (fin - ini).days <= 380:
+                anuales.append(v)
+    if not anuales:
+        return None
+    ultimo = max(v["end"] for v in anuales)   # el último año; si hay trozos (segmentos), el total es el mayor
+    return round(max(v["val"] for v in anuales if v["end"] == ultimo) / 1e6, 1)
 
 
 def meses_de_caja(facts: dict | None) -> float | None:
@@ -189,6 +190,9 @@ def puntuar(e: dict, cfg: dict, extra: dict | None = None) -> dict:
     p["palanca"] = 5 if cap is None else 10 if cap < 300 else 9 if cap < 1000 else 7 if cap < 2000 else 4 if cap < 5000 else 1
     if (extra.get("ventas_musd") or 0) >= 100:   # ya vende: el ensayo no es «todo o nada»
         p["palanca"] = max(0, p["palanca"] - 6)
+    if extra.get("ya_aprobado"):                 # el fármaco ya está aprobado: es una ampliación, no un salto
+        p["palanca"] = 0
+        p["aprobado"] = -15
     nota = sum(p.values())
     ajuste = {"fuerte": 0.10, "moderada": 0.03, "debil": -0.10, "sin_fase2": -0.12}.get(f2, 0)
     return dict(nota=nota, piezas=p, prob_aprox=round(max(0.2, min(0.85, tasa + ajuste)), 2), tasa_area=tasa)
@@ -200,7 +204,7 @@ def fecha_lectura(fin_principal: str | None, hoy: date, meses: int = 3) -> tuple
         return None, None
     lect = d + timedelta(days=int(meses * 30.4))
     if lect < hoy:
-        lect = hoy   # ya terminó y no hay datos: pueden salir cualquier día
+        return None, None   # ya terminó y la empresa no ha dado fecha: NO es un evento de hoy
     return lect.isoformat(), (lect - hoy).days
 
 
@@ -232,6 +236,9 @@ def motivo(e: dict, r: dict, extra: dict, cfg: dict) -> str:
                   + (f", {e['pacientes']} pacientes" if e.get("pacientes") else ""))
     if (extra.get("ventas_musd") or 0) >= 100:
         trozos.append(f"ya vende ~{extra['ventas_musd']:.0f} M$/año: el ensayo mueve menos la acción")
+    ap = extra.get("ya_aprobado")
+    if ap:
+        trozos.append(f"⚠️ el fármaco YA está aprobado ({ap.get('marca') or 'FDA'}): este ensayo amplía su uso, no es todo o nada")
     m = extra.get("meses_caja")
     if m is not None:
         trozos.append("no quema caja" if m >= 999 else f"caja para ~{m:.0f} meses")
@@ -309,9 +316,70 @@ def caja_sec(tickers: list[str], ciks: dict[str, str], ventas: dict | None = Non
     return out
 
 
+def aprobado_de(farmacos: list[str], ticker: str, cfg: dict, fda: dict | None = None) -> dict | None:
+    """¿El fármaco del ensayo ya está aprobado por la FDA? Primero la lista a mano (config `ya_aprobados`,
+    con fuente), después lo que devolvió openFDA (`fda` = {nombre_en_minúsculas: {marca, empresa, fecha}})."""
+    a_mano = (cfg.get("ya_aprobados") or {}).get(ticker)
+    if a_mano:
+        claves = [k.lower() for k in a_mano.get("farmacos") or []]
+        if not claves or any(k in f.lower() for f in farmacos for k in claves):
+            return dict(a_mano, origen="lista revisada a mano")
+    for f in farmacos:
+        for nombre in _nombres_farmaco(f):
+            if fda and nombre in fda:
+                return dict(fda[nombre], origen="openFDA (Drugs@FDA)")
+    return None
+
+
+def _nombres_farmaco(texto: str) -> list[str]:
+    """«Erythropoiesis-Stimulating Agent (ESA), Vadadustat» → ['vadadustat', ...]: palabras de 6+ letras."""
+    return [w for w in re.findall(r"[a-z][a-z\-]{5,}", texto.lower())
+            if w not in {"tablet", "tablets", "injection", "solution", "topical", "cream", "placebo", "capsule",
+                         "capsules", "matching", "intravenous", "subcutaneous", "standard", "agent", "stimulating",
+                         "erythropoiesis-stimulating", "followed", "second", "implant", "hydrogel", "intravitreal"}]
+
+
+def fda_aprobados(ensayos: list[dict]) -> dict:
+    """Consulta gratuita a openFDA (Drugs@FDA, sin clave). Solo cuenta si la empresa que lo vende es la misma
+    del ensayo (así no marca como «aprobado» el fármaco de la competencia que se usa de comparador)."""
+    out = {}
+    for e in ensayos:
+        primera = (nombre_simple(e.get("patrocinador") or "").split() or [""])[0].lower()
+        for f in e.get("farmacos") or []:
+            for n in _nombres_farmaco(f):
+                if n in out or len(out) > 400:
+                    continue
+                q = urllib.parse.quote(f'openfda.generic_name:"{n}"')
+                d = _get(f"https://api.fda.gov/drug/drugsfda.json?search={q}&limit=5") or {}
+                for r in d.get("results") or []:
+                    emp = (r.get("sponsor_name") or "").lower()
+                    if primera and len(primera) > 3 and primera in emp:
+                        marca = ((r.get("products") or [{}])[0].get("brand_name") or "").title()
+                        out[n] = dict(marca=marca, empresa=r.get("sponsor_name"), fuente="https://open.fda.gov (Drugs@FDA)")
+                        break
+                time.sleep(0.25)
+    return out
+
+
+def juntar_repetidos(filas: list[dict]) -> list[dict]:
+    """Varios ensayos del mismo fármaco y enfermedad de una empresa = una sola lectura en la lista (antes salían
+    duplicados, p. ej. CLDX o VKTX dos veces). Se queda la de lectura más próxima y cuenta cuántos hay."""
+    grupos: dict = {}
+    for f in filas:
+        clave = (f["ticker"], (f.get("farmaco") or "").split(",")[0].strip().lower()[:30],
+                 (f.get("enfermedad") or "").split(",")[0].strip().lower()[:30])
+        grupos.setdefault(clave, []).append(f)
+    out = []
+    for g in grupos.values():
+        g.sort(key=lambda f: (f["dias"] if f["dias"] is not None else 9999, -f["nota"]))
+        prim = dict(g[0], ensayos_iguales=len(g), nct_otros=[x["nct"] for x in g[1:]])
+        out.append(prim)
+    return out
+
+
 # ------------------------------------------------------------------ montaje
 def montar(ensayos: list[dict], cfg: dict, hoy: date, info: dict[str, dict], fase2: dict[str, list[dict]],
-           caja: dict[str, float]) -> list[dict]:
+           caja: dict[str, float], fda: dict | None = None) -> list[dict]:
     """Ensayos con ticker → una fila por ensayo, con nota. Puro: recibe todo lo descargado."""
     c, fichas = cfg.get("censo") or {}, cfg.get("fichas") or {}
     filas = []
@@ -323,17 +391,20 @@ def montar(ensayos: list[dict], cfg: dict, hoy: date, info: dict[str, dict], fas
         if cap is None or not (c.get("cap_min_musd", 30) <= cap <= c.get("cap_max_musd", 8000)):
             continue
         extra = dict(cap_musd=cap, meses_caja=caja.get(t), ventas_musd=info[t].get("ventas_musd"), ficha=fichas.get(t) or {},
-                     fase2_auto=fase2_auto(fase2.get(t) or [], e.get("farmacos") or []))
+                     fase2_auto=fase2_auto(fase2.get(t) or [], e.get("farmacos") or []),
+                     ya_aprobado=aprobado_de(e.get("farmacos") or [], t, cfg, fda))
         r = puntuar(e, cfg, extra)
         lect, dias = fecha_lectura(e.get("fin_principal"), hoy, c.get("meses_hasta_datos", 3))
         filas.append(dict(ticker=t, empresa=e["patrocinador"], nct=e["nct"], titulo=e["titulo"],
                           farmaco=", ".join(e.get("farmacos") or [])[:80], area=e["area"],
                           enfermedad=", ".join(e.get("condiciones") or [])[:100], estado=e["estado"],
                           fin_principal=e["fin_principal"], lectura_estimada=lect, dias=dias,
+                          terminado_sin_fecha=lect is None and bool(e.get("fin_principal")),
                           pacientes=e.get("pacientes"), objetivo=e.get("objetivo"), cap_musd=cap,
                           precio=info[t].get("precio"), ventas_musd=info[t].get("ventas_musd"), meses_caja=caja.get(t), fase2_auto=extra["fase2_auto"],
-                          ficha=extra["ficha"] or None, **r, motivo=motivo(e, r, extra, cfg),
+                          ficha=extra["ficha"] or None, ya_aprobado=extra["ya_aprobado"], **r, motivo=motivo(e, r, extra, cfg),
                           fuente=f"https://clinicaltrials.gov/study/{e['nct']}"))
+    filas = juntar_repetidos(filas)
     # Cuántas fases 3 tiene cada empresa en la ventana: con 1 sola, el día de la lectura se juega casi todo.
     por = {}
     for f in filas:
@@ -363,7 +434,8 @@ def ejecutar(hoy: date | None = None) -> Path:
     caja = caja_sec(validos, ciks, ventas)
     for t, v in ventas.items():
         info[t]["ventas_musd"] = v
-    filas = montar(ensayos, cfg, hoy, info, fase2, caja)
+    fda = fda_aprobados([e for e in ensayos if e.get("ticker") in validos])
+    filas = montar(ensayos, cfg, hoy, info, fase2, caja, fda)
     return guardar(filas, cfg, hoy, dict(ensayos_fase3=len(ensayos), con_ticker=sum(1 for e in ensayos if e.get("ticker")),
                                          empresas=len(validos)))
 
@@ -399,12 +471,13 @@ def informe(d: dict, top: int = 25) -> str:
            f"5. Tamaño: {t.get('por_apuesta_pct', 1.5)} % del capital por apuesta, máx. {t.get('total_binarias_pct', 10)} % entre todas, "
            f"en {t.get('min_apuestas', 5)} o más lecturas distintas.", "",
            "_Fuentes: ClinicalTrials.gov (fechas del ensayo), SEC (caja), Yahoo (precio y tamaño). Sin IA. "
-           "«Lectura estimada» = fin del objetivo principal + ~3 meses: la fecha exacta la da la empresa._", "",
+           "«Lectura est.» = fin del objetivo principal + ~3 meses: es una ESTIMACIÓN, no una fecha anunciada; la fecha real la da la empresa. "
+           "«Terminado, sin fecha» = el ensayo ya acabó y la empresa no ha dicho cuándo publica._", "",
            "| # | ticker | nota | prob. aprox. | lectura est. | fármaco | enfermedad | cap. M$ | caja (meses) | ensayo |",
            "|---|---|---|---|---|---|---|---|---|---|"]
     for i, f in enumerate(filas[:top], 1):
         caja = "—" if f["meses_caja"] is None else "sin quema" if f["meses_caja"] >= 999 else f"{f['meses_caja']:.0f}"
-        lin.append(f"| {i} | {f['ticker']} | {f['nota']} | {round(f['prob_aprox'] * 100)} % | {f['lectura_estimada']} | "
+        lin.append(f"| {i} | {f['ticker']} | {f['nota']} | {round(f['prob_aprox'] * 100)} % | {f['lectura_estimada'] or 'terminado, sin fecha'} | "
                    f"{f['farmaco'][:30]} | {f['enfermedad'][:40]} | {f['cap_musd']:.0f} | {caja} | [{f['nct']}]({f['fuente']}) |")
     if d.get("fda"):
         lin += ["", "## Decisiones de la FDA ya con fecha (selección de salud 30-nov)", ""]

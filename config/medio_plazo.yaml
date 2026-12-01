@@ -87,12 +87,20 @@ lista_noticias:
     activar: false            # APAGADO (decisión de Ruben 15-nov). Para encender: true + secreto ANTHROPIC_API_KEY en GitHub
     tope_mensual_usd: 3       # al llegar a este gasto en el mes, deja de llamar a Haiku hasta el mes siguiente
   empresas:
-    ALT:  {nombre: "Altimmune", sector: salud, referencia: XBI}
-    SLS:  {nombre: "SELLAS Life Sciences", sector: salud, referencia: XBI}
-    SVRA: {nombre: "Savara", sector: salud, referencia: XBI}
+    # catalizadores: comprobados a mano en la nota de la empresa (fuente y fecha); salen antes que los automáticos.
+    # fecha "" = sin fecha anunciada (sale en la ficha, no en el calendario). Revisión 30-nov-2026.
+    ALT:  {nombre: "Altimmune", sector: salud, referencia: XBI, catalizadores: [
+            {que: "Reunión con la FDA (fin de fase 2) sobre alcoholismo: diciembre de 2026", fecha: "", fuente: "nota de resultados 3T, 12-nov-2026"},
+            {que: "Datos de la fase 2 RESTORE en daño hepático por alcohol: 2.º semestre de 2027", fecha: "", fuente: "nota de resultados 3T, 12-nov-2026"}]}
+    SLS:  {nombre: "SELLAS Life Sciences", sector: salud, referencia: XBI, catalizadores: [
+            {que: "Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic:", fecha: "2026-12-12", fuente: "nota de resultados 3T, 12-nov-2026"},
+            {que: "Petición de aprobación de GPS a la FDA: prevista en 2027, sin fecha exacta", fecha: "", fuente: "nota de SELLAS; sin fecha en la SEC"}]}
+    SVRA: {nombre: "Savara", sector: salud, referencia: XBI, catalizadores: [
+            {que: "Decisión de la FDA sobre MOLBREEVI: pasó la fecha del 22-nov sin decisión y NO hay fecha nueva", fecha: "", fuente: "nota de Savara, 20-nov-2026"}]}
     KURA: {nombre: "Kura Oncology", sector: salud, referencia: XBI}
     MAIA: {nombre: "MAIA Biotechnology", sector: salud, referencia: XBI}
-    OLMA: {nombre: "Olema Pharmaceuticals", sector: salud, referencia: XBI}
+    OLMA: {nombre: "Olema Pharmaceuticals", sector: salud, referencia: XBI, catalizadores: [
+            {que: "Resultados de la fase 3 OPERA-01 (todo o nada): «1.er trimestre de 2027», sin día", fecha: "", fuente: "nota de resultados 3T, 10-nov-2026"}]}
     # Cartera renovada el 30-nov-2026 (Ruben): solo estas 6. Todo lo demás está vendido (ver config/mi_cartera.csv).
   materias_primas:              # sin oro desde el 30-nov-2026; el euro/dólar lo usa el panel para pasar tus acciones a euros
     EURUSD: {nombre: "Euro/dólar (para pasar tus acciones de dólares a euros)", yahoo: "EURUSD=X", umbral_movimiento_pct: 3}

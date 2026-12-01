@@ -42,7 +42,7 @@ Cierre 14.06 (2026-11-30) · 5 días +3.0 % · lo normal en un día: ±35.3 %.
 - **Qué cambió:** 3 titulares nuevos.
 - **Próximos catalizadores:** Resultados el 2027-03-17 (tras el cierre); Ensayo F1/F2 «Study of SLS009 (Formerly GFH009) a Potent Highly Selective CDK9 Inhibitor in Pa»: resultado principal previsto 2026-12-30.
 - Analistas que dicen comprar: 83 % de 6.
-  - 2026-11-30 · [SELLAS Life Sciences Files 8-K Disclosing Going Concern Uncertainty](https://www.quantisnow.com/sec-api/full-text-search)
+  - 2026-11-30 · [SELLAS Life Sciences Files 8-K Disclosing Going Concern Uncertainty](https://www.quantisnow.com/sec-api/full-text-search) · ⚠️ sin comprobar: el enlace no lleva a ninguna noticia y la SEC no tiene ningún aviso así (revisado 30-nov: la última nota de SELLAS dice que tiene caja para al menos 12 meses, y después cobró 172,5 M$ de la ampliación)
   - 2026-11-30 · [SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz](https://finnhub.io/api/news?id=c53de2fbe96947fbb463da7c4d46b3f786fa486d34ba97adde894606cee8cb09) [compra o fusión, directivos]
   - 2026-11-27 · [SELLAS Life Sciences Group (SLS) Cleared A Phase 3 Hurdle, Is It Still Below Fair Value?](https://finnhub.io/api/news?id=9f3d8492a8d180f7b88c0ffff5bef264cff7c1ec1a14ff9e8f6bf05fe4ac6fc2) [ensayo clínico]
 

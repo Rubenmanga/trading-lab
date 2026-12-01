@@ -56,6 +56,16 @@ fichas:
 
 # Decisiones de la FDA ya conocidas (otra apuesta binaria, ya con fecha exacta). Vienen de la selección de salud
 # del 30-nov-2026 (investigacion/seleccion-2026-11-30/salud.md, PR #126). Fuente: pdufa.bio y notas de las empresas.
+# Fármacos que YA están aprobados por la FDA (revisado a mano el 30-nov-2026). Sus fases 3 amplían el uso:
+# no son «todo o nada». Además el radar consulta openFDA cada noche (Drugs@FDA, gratis) por si falta alguno.
+ya_aprobados:
+  AKBA: {farmacos: [vadadustat], marca: "Vafseo", fecha: "2024-03-27", fuente: "FDA (Drugs@FDA) y nota de Akebia 27-mar-2024"}
+  ARDX: {farmacos: [tenapanor], marca: "Ibsrela / Xphozah", fecha: "2019-09-12", fuente: "FDA (Drugs@FDA): Ibsrela para el colon irritable con estreñimiento, 2019"}
+  OGN:  {farmacos: [tapinarof], marca: "Vtama", fecha: "2024-12-13", fuente: "FDA (Drugs@FDA): Vtama para dermatitis atópica, dic-2024 (Dermavant, hoy de Organon)"}
+  PHAT: {farmacos: [vonoprazan], marca: "Voquezna", fecha: "2024-07-18", fuente: "FDA (Drugs@FDA): Voquezna para reflujo no erosivo, jul-2024"}
+  VRCA: {farmacos: [vp-102, to-208], marca: "Ycanth", fecha: "2023-07-21", fuente: "FDA (Drugs@FDA): Ycanth para molusco contagioso, 2023 (verrugas = uso nuevo)"}
+  LXRX: {farmacos: [sotagliflozin], marca: "Inpefa", fecha: "2023-05-26", fuente: "FDA (Drugs@FDA): Inpefa para insuficiencia cardiaca, 2023 (miocardiopatía = uso nuevo)"}
+
 fda:
   - {ticker: MLYS, fecha: "2026-12-22", que: "FDA decide sobre lorundrostat (hipertensión)", fuente: "pdufa.bio + nota de Mineralys"}
   - {ticker: DYN,  fecha: "2027-01-21", que: "FDA decide sobre z-rostudirsen (Duchenne exón 51); datos en DM1 en T1-2027", fuente: "pdufa.bio + nota de Dyne"}
