@@ -21,9 +21,10 @@ Cierre 1.57 (2026-11-30) · 5 días +18.0 % · lo normal en un día: ±5.72 %.
 ## SLS · SELLAS Life Sciences — ▲ +6.6 % · volumen 0.5x lo normal ⚠️
 Cierre 14.56 (2026-11-30) · 5 días +6.6 % · lo normal en un día: ±35.3 %.
 - **Por qué:** Causa probable: «SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz» (compra o fusión, directivos, 2026-11-30).
-- **Qué cambió:** 3 titulares nuevos.
+- **Qué cambió:** 4 titulares nuevos.
 - **Próximos catalizadores:** Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic: 2026-12-12 (nota de resultados 3T, 12-nov-2026); Petición de aprobación de GPS a la FDA: prevista en 2027, sin fecha exacta  (nota de SELLAS; sin fecha en la SEC); Resultados (fecha estimada por Finnhub) el 2027-03-17 (tras el cierre); Fin estimado del ensayo F1/F2 «Study of SLS009 (Formerly GFH009) a Potent Highly Selective » el 2026-12-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 83 % de 6.
+  - 2026-12-01 · [HC Wainwright & Co. Reiterates Buy Rating on Solaris Resources](https://www.moomoo.com/stock/SLSR-US?chain_id=Name1K9-3FXPhg.1lgetk0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A39,%22f%22%3A%22www.moomoo.com%2Fus%2Fhans%2Flearn%2Fdetail-long-diagonal-bull-call-spread-102907-230865027%22%7D) [analistas]
   - 2026-11-30 · [SELLAS Life Sciences Files 8-K Disclosing Going Concern Uncertainty (sin comprobar: el enlace no lleva a ninguna noticia)](https://www.quantisnow.com/sec-api/full-text-search)
   - 2026-11-30 · [SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz](https://finnhub.io/api/news?id=c53de2fbe96947fbb463da7c4d46b3f786fa486d34ba97adde894606cee8cb09) [compra o fusión, directivos]
   - 2026-11-27 · [SELLAS Life Sciences Group (SLS) Cleared A Phase 3 Hurdle, Is It Still Below Fair Value?](https://finnhub.io/api/news?id=9f3d8492a8d180f7b88c0ffff5bef264cff7c1ec1a14ff9e8f6bf05fe4ac6fc2) [ensayo clínico]
@@ -233,8 +234,8 @@ Cierre 40.88 (2026-11-30) · 5 días +6.0 % · lo normal en un día: ±4.79 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.4 %
-Cierre 1.09 (2026-12-01) · 5 días -0.1 % · lo normal en un día: ±0.36 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.1 %
+Cierre 1.09 (2026-12-01) · 5 días +0.1 % · lo normal en un día: ±0.36 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
