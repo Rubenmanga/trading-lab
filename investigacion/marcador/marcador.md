@@ -1,4 +1,4 @@
-# Marcador de aciertos · 2026-11-30
+# Marcador de aciertos · 2026-12-01
 
 **Resumen (5 líneas)**
 1. Predicciones en el libro: 35 (puntuadas: 21; aún pronto: 14).
@@ -10,19 +10,19 @@
 | Acción | Fecha | Veredicto | Precio | Ahora | Acción % | IWM % | Diferencia | Resultado |
 |---|---|---|---|---|---|---|---|---|
 | AEHR | 2026-11-14 | vigilar | 56.98 | 38.0 | -33.3 % | -3.1 % | -30.2 % | acierto |
-| AMSC | 2026-11-14 | comprar_en_zona | 24.13 | 24.08 | -0.2 % | -1.6 % | +1.4 % | acierto |
-| DCTH | 2026-11-14 | vigilar | 20.55 | 19.655 | -4.4 % | -1.6 % | -2.8 % | acierto |
-| FTH | 2026-11-14 | vigilar | 10.03 | 9.11 | -9.2 % | -1.6 % | -7.6 % | acierto |
-| ORIC | 2026-11-14 | vigilar | 7.86 | 8.4 | +6.9 % | -1.6 % | +8.5 % | fallo |
-| PGY | 2026-11-14 | comprar_en_zona | 16.87 | 15.0799 | -10.6 % | -1.6 % | -9.0 % | fallo |
-| REPX | 2026-11-14 | comprar_en_zona | 44.4 | 41.41 | -6.7 % | -1.6 % | -5.1 % | fallo |
+| AMSC | 2026-11-14 | comprar_en_zona | 24.13 | 23.94 | -0.8 % | -1.4 % | +0.6 % | acierto |
+| DCTH | 2026-11-14 | vigilar | 20.55 | 19.46 | -5.3 % | -1.4 % | -4.0 % | acierto |
+| FTH | 2026-11-14 | vigilar | 10.03 | 9.56 | -4.7 % | -1.4 % | -3.3 % | acierto |
+| ORIC | 2026-11-14 | vigilar | 7.86 | 8.34 | +6.1 % | -1.4 % | +7.5 % | fallo |
+| PGY | 2026-11-14 | comprar_en_zona | 16.87 | 14.93 | -11.5 % | -1.4 % | -10.2 % | fallo |
+| REPX | 2026-11-14 | comprar_en_zona | 44.4 | 41.02 | -7.6 % | -1.4 % | -6.2 % | fallo |
 | AMPX | 2026-11-16 | vigilar | 7.93 | 6.8 | -14.2 % | -1.4 % | -12.8 % | acierto |
-| FTH | 2026-11-16 | vigilar | 10.03 | 9.11 | -9.2 % | +0.1 % | -9.2 % | acierto |
-| ORIC | 2026-11-16 | vigilar | 7.86 | 8.4 | +6.9 % | +0.1 % | +6.8 % | fallo |
-| PGY | 2026-11-16 | comprar_en_zona | 16.87 | 15.0799 | -10.6 % | +0.1 % | -10.7 % | fallo |
-| POET | 2026-11-16 | mantener | 5.13 | 4.075 | -20.6 % | +0.1 % | -20.6 % | fallo |
+| FTH | 2026-11-16 | vigilar | 10.03 | 9.56 | -4.7 % | +0.3 % | -5.0 % | acierto |
+| ORIC | 2026-11-16 | vigilar | 7.86 | 8.34 | +6.1 % | +0.3 % | +5.8 % | fallo |
+| PGY | 2026-11-16 | comprar_en_zona | 16.87 | 14.93 | -11.5 % | +0.3 % | -11.8 % | fallo |
+| POET | 2026-11-16 | mantener | 5.13 | 4.04 | -21.2 % | +0.2 % | -21.5 % | fallo |
 | RCAT | 2026-11-16 | vigilar | 3.8 | 2.55 | -32.9 % | -1.4 % | -31.5 % | acierto |
-| REPX | 2026-11-16 | comprar_en_zona | 44.4 | 41.41 | -6.7 % | +0.1 % | -6.8 % | fallo |
+| REPX | 2026-11-16 | comprar_en_zona | 44.4 | 41.02 | -7.6 % | +0.2 % | -7.8 % | fallo |
 | SSII | 2026-11-16 | vigilar | 1.37 | 1.2 | -12.4 % | -1.4 % | -11.0 % | acierto |
 | SVRA | 2026-11-16 | vigilar | 4.45 | 4.1 | -7.9 % | -6.0 % | -1.9 % | acierto |
 | TE | 2026-11-16 | vigilar | 1.53 | 1.35 | -11.8 % | -1.4 % | -10.3 % | acierto |
@@ -30,8 +30,8 @@
 | SVRA | 2026-11-18 | evitar | 4.48 | 4.1 | -8.5 % | -5.0 % | -3.5 % | acierto |
 | AMPX | 2026-11-19 | evitar | 6.73 | 5.2 | -22.7 % | +1.8 % | -24.5 % | acierto |
 | TE | 2026-11-19 | vigilar | 1.39 | 1.26 | -9.3 % | -2.9 % | -6.5 % | acierto |
-| AMSC | 2026-11-23 | vigilar | 19.28 | 24.08 | +24.9 % | +2.8 % | +22.1 % | pronto |
-| SSII | 2026-11-23 | evitar | 1.27 | 1.33 | +4.7 % | +2.8 % | +1.9 % | pronto |
+| AMSC | 2026-11-23 | vigilar | 19.28 | 23.94 | +24.2 % | +3.0 % | +21.2 % | pronto |
+| SSII | 2026-11-23 | evitar | 1.27 | 1.36 | +7.1 % | +3.0 % | +4.1 % | pronto |
 | ANIP | 2026-11-30 | comprar_en_zona | 70.47 | — | — | — | — | pronto |
 | AXTI | 2026-11-30 | comprar_en_zona | 36.37 | — | — | — | — | pronto |
 | BLBD | 2026-11-30 | comprar_en_zona | 56.98 | — | — | — | — | pronto |
