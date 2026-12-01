@@ -63,6 +63,54 @@
   "ticker": "FTH",
   "origen": "copiados de `investigacion/analisis/FTH-2026-11-14.md`"
  },
+ "KURA": {
+  "malo": 5.0,
+  "normal": 9.0,
+  "bueno": 14.0,
+  "prob_malo": 20.0,
+  "prob_normal": 45.0,
+  "prob_bueno": 35.0,
+  "valor_esperado": 9.95,
+  "regla_3a1": 6.0,
+  "regla_margen": 8.46,
+  "binaria": false,
+  "entrada": 6.0,
+  "manda": "3 a 1",
+  "ticker": "KURA",
+  "origen": "copiados de `investigacion/analisis/KURA-2026-11-30.md`"
+ },
+ "MAIA": {
+  "malo": 0.4,
+  "normal": 1.0,
+  "bueno": 3.0,
+  "prob_malo": 35.0,
+  "prob_normal": 45.0,
+  "prob_bueno": 20.0,
+  "valor_esperado": 1.19,
+  "regla_3a1": 0.55,
+  "regla_margen": 1.01,
+  "binaria": false,
+  "entrada": 0.55,
+  "manda": "3 a 1",
+  "ticker": "MAIA",
+  "origen": "copiados de `investigacion/analisis/MAIA-2026-11-30.md`"
+ },
+ "OLMA": {
+  "malo": 3.0,
+  "normal": 8.0,
+  "bueno": 15.0,
+  "prob_malo": 35.0,
+  "prob_normal": 20.0,
+  "prob_bueno": 45.0,
+  "valor_esperado": 9.4,
+  "regla_3a1": 4.25,
+  "regla_margen": 7.99,
+  "binaria": false,
+  "entrada": 4.25,
+  "manda": "3 a 1",
+  "ticker": "OLMA",
+  "origen": "copiados de `investigacion/analisis/OLMA-2026-11-30.md`"
+ },
  "ORIC": {
   "malo": 5.5,
   "normal": 10.0,
@@ -110,5 +158,21 @@
   "manda": "3 a 1",
   "ticker": "REPX",
   "origen": "copiados de `investigacion/analisis/REPX-2026-11-14.md`"
+ },
+ "SLS": {
+  "malo": 5.0,
+  "normal": 17.0,
+  "bueno": 30.0,
+  "prob_malo": 25.0,
+  "prob_normal": 45.0,
+  "prob_bueno": 30.0,
+  "valor_esperado": 17.9,
+  "regla_3a1": 8.0,
+  "regla_margen": 15.21,
+  "binaria": false,
+  "entrada": 8.0,
+  "manda": "3 a 1",
+  "ticker": "SLS",
+  "origen": "copiados de `investigacion/analisis/SLS-2026-11-30.md`"
  }
 }

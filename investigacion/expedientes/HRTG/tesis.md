@@ -12,4 +12,14 @@ _(pendiente)_
 _(pendiente)_
 
 ## Escenarios y precio de entrada
-_(rellena la tabla; `lab medio entrada` calcula el precio. Si está vacía, copia la del último informe)_
+| escenario | probabilidad | precio en 12 meses | qué tiene que pasar |
+|---|---|---|---|
+| malo | | | |
+| normal | | | |
+| bueno | | | |
+
+Tipo: normal _(pon «binaria» si todo depende de un solo hecho, p. ej. una decisión de la FDA)_
+
+<!-- entrada:inicio -->
+**Calculadora:** no se puede calcular: la tabla de escenarios está vacía.
+<!-- entrada:fin -->
