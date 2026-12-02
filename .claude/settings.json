@@ -8,6 +8,9 @@
       "Read(./web/vendor/**)",
       "Read(./web/dist/**)",
       "Read(./data/**)"
+    ],
+    "allow": [
+      "Bash(gh api -X POST repos/rubenmanga/trading-lab/actions/workflows/corto-hueco.yml/dispatches *)"
     ]
   }
 }

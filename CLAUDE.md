@@ -68,6 +68,8 @@ la primera vez. Escribe desde el móvil y su límite semanal de Claude es peque�
 `lab diario` · `lab medio oportunidades|probar TICKER|fuentes TICKER|expediente [TICKER]|hoy|propuestas [RUTA]|entrada [TICKER]|regla-fuentes [RUTA]|cribado|ficha TICKER|alertas` · `lab panel`.
 
 ## Workflows de GitHub Actions (no romper sus rutas)
+- **Permiso de Ruben (2-dic-2026)**: las tareas programadas «Lanzar corto del hueco» pueden lanzar `corto-hueco.yml` (rama main, cuenta DEMO) con
+  `gh api -X POST repos/rubenmanga/trading-lab/actions/workflows/corto-hueco.yml/dispatches -f ref=main -f 'inputs[accion]=operar|cerrar' -f 'inputs[ensayo]=false'` (permitido en `.claude/settings.json`). Los cron de GitHub llegan horas tarde: no sirven de respaldo.
 - `agente-12m.yml`: L-V noche y domingo. Ranking diario, alertas, cribado → `investigacion/` (`ranking.*`,
   `estado.json`, `alertas.md`, `candidatos.csv`, `hoy.md`). Abre un issue si hay algo importante.
 - `seguimiento-noticias.yml`: L-V cada 2 h en bolsa. Lista de noticias de Ruben (`config/medio_plazo.yaml` → `lista_noticias`,
