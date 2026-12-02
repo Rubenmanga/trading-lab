@@ -15,7 +15,7 @@
 | Media 50 | 10.49 |
 | Media 200 | 10.86 |
 | RSI 14 | 51.8 |
-| Volumen frente a su media de 20 días | 0.23 |
+| Volumen frente a su media de 20 días | 0.25 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
@@ -24,6 +24,7 @@
 
 ## Noticias y analistas (últimos días)
 - Analistas que dicen comprar: 90.9 % (cambio en 3 meses: 0.9 puntos)
+- Sentimiento de directivos (MSPR 3 meses): -34.6
 - 2026-11-29 · [ORIC Pharmaceuticals: Running The Nubeqa Playbook In The PRC2 Race](https://finnhub.io/api/news?id=973aa4b3f37645b714f264da465c3e6049fe79f512b24d98bb6c58f2d6974217)
 - 2026-11-24 · [ORIC Pharmaceuticals (ORIC) Stock Is Up 12.5% Today Without Company News](https://finnhub.io/api/news?id=e836d621efbd4c21934571b435be1ccde994ee17ac71f5e11366b59633339340)
 - 2026-11-23 · [ORIC® Pharmaceuticals to Participate in Upcoming Investor Conferences](https://finnhub.io/api/news?id=e9147010e0dedfaf1fb8bd2cb4c2667df657a28735865fb2ead35ac69519889f)
@@ -34,7 +35,7 @@
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
-| 2026-12-02 | 9.24 | 51.8 | 8.61 | 0.23 | ATENTO |
+| 2026-12-02 | 9.24 | 51.8 | 8.61 | 0.25 | ATENTO |
 | 2026-11-30 | 9.04 | 49.8 | 8.3 | 0.88 | ATENTO |
 | 2026-11-27 | 8.34 | 43.0 | 8.12 | 0.64 | ATENTO |
 | 2026-11-25 | 8.25 | 42.0 | 8.06 | 1.24 | ATENTO |
