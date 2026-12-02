@@ -1,11 +1,42 @@
 # ORIC · notas del repaso diario (agente B)
 
 ## Resumen (5 líneas)
-1. **Estado: ATENTO (se acerca la señal B).** Último cierre: **9,04 $ (lunes 30-nov, +8,4 %)**, el más alto desde mediados de noviembre.
-2. Volumen flojo (~0,9 M de acciones, la mitad de su media de ~1,7 M): sube sin mucha fuerza compradora detrás.
-3. Sin noticias de la empresa en 48 h. Solo una bajada de nota automática (Wall Street Zen, 28-nov) que no cambia nada.
-4. Ya está **por encima del máximo de compra (8,5 $)** y a **un 2,9 % de la señal B (9,3 $)**.
-5. Demo: no perseguir. Primera mitad solo con orden limitada ≤ 8,5 $; segunda mitad si cierra **hoy y mañana > 9,3 $**. Stop 6,5 $, objetivo 13 $.
+1. **Estado: ATENTO (falta la señal B).** Último cierre: **9,05 $ (martes 1-dic, +0,1 %)**. Segundo día parado justo debajo de 9,3 $.
+2. Volumen muy flojo (~0,7 M de acciones, menos de la mitad de lo normal): nadie empuja ni vende fuerte.
+3. Noticia de las 48 h: charla de la empresa en la conferencia Evercore (1-dic). **Nada nuevo**: Fase 3 de próstata con resultados en el 1.er semestre de 2028, Fase 3 de pulmón en el 1.er semestre de 2027.
+4. Sigue **por encima del máximo de compra (8,5 $)** y a **un 2,8 % de la señal B (9,3 $)**.
+5. Demo: no perseguir. Orden limitada ≤ 8,5 $; la señal B solo cuenta tras **dos cierres seguidos > 9,3 $**. Stop 6,5 $, objetivo 13 $.
+
+## 2-dic-2026 · ATENTO (sin cambios)
+
+**Qué ha pasado**
+- Martes 1-dic: cierra en **9,05 $ (+0,1 %)** con unas 696.000 acciones, menos de la mitad de lo habitual (~1,7 M). Lleva dos días clavada en ~9 $.
+- El informe nocturno (`ORIC.md`) aún se queda en el 30-nov; el precio de ayer lo saco de stockanalysis.com.
+- Noticia: la empresa habló el 1-dic en la **conferencia Evercore ISI** (una reunión con inversores). Repitió lo ya sabido: la Fase 3 de rinzimetostat en próstata (Himalayas-1) dará resultados en el **1.er semestre de 2028**, sin análisis intermedio (no habrá datos antes); enozertinib entra en Fase 3 en el **1.er semestre de 2027**; si hay que gastar más, primero irá a próstata. Sobre el rival de J&J (JNJ-6143) dijo que sus datos son tempranos y que hay sitio para varios fármacos, incluso combinados.
+- Sin ampliación de capital, sin cambios de analistas, sin datos nuevos de J&J. Un fondo (Algert Global) subió algo su posición (dato de un trimestre anterior, poco importante).
+
+**Qué significa**
+- La tesis no cambia: lo dicho encaja con el plan (caja hasta 2028, Fase 3 de pulmón en 2027).
+- Ojo a una cosa: **no habrá datos de la Fase 3 de próstata hasta 2028**. Es una espera larga; hasta entonces el precio se moverá por el sentimiento, por J&J y por el inicio de la Fase 3 de pulmón.
+- En lo técnico: el rebote se ha frenado justo debajo de 9,3 $ y con poco volumen. Es normal tras subir un 24 % desde el suelo; puede devolver algo antes de decidir.
+
+**Qué haría hoy en la demo**
+- **No comprar a mercado** (9,05 $ está por encima de 8,5 $).
+- Mantener la orden limitada de la primera mitad a **8,5 $ como máximo**.
+- Si cierra **dos días seguidos por encima de 9,3 $** → SEÑAL B: entrar con stop en 6,5 $.
+- Si cierra por debajo de **7,2 $** → PELIGRO, salir.
+- **Niveles del plan: sin cambios** (soporte 7,2-7,5 $ · señal B > 9,3 $ · entrada máx. 8,5 $ · stop 6,5 $ · objetivo 13 $).
+
+**Fuentes**
+| dato | valor | fuente | fecha |
+|---|---|---|---|
+| Cierre, variación y volumen | 9,05 $ · +0,11 % · 695.620 | [stockanalysis.com/stocks/oric](https://stockanalysis.com/stocks/oric/) (intermediaria) | 1-dic-2026 |
+| Charla en Evercore ISI (fechas de Fase 3, J&J) | resultados Himalayas-1 1.er sem. 2028; Fase 3 enozertinib 1.er sem. 2027 | [Investing.com, transcripción](https://www.investing.com/news/transcripts/oric-pharmaceuticals-at-evercore-isi-healthconx-prostate-bets-loom-93CH-5059262) (intermediaria) | 1-dic-2026 |
+| Aviso de conferencias | nota de la empresa | [GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/23/3408865/0/en/oric-pharmaceuticals-to-participate-in-upcoming-investor-conferences.html) | 23-nov-2026 |
+| Fondo Algert Global | sube posición | [Defense World](https://www.defenseworld.net/2026/12/01/oric-pharmaceuticals-inc-oric-holdings-increased-by-algert-global-llc.html) (intermediaria) | 1-dic-2026 |
+| Ampliación / analistas / J&J | sin novedades en 48 h | búsqueda web + stockanalysis.com | 2-dic-2026 |
+
+---
 
 ## 1-dic-2026 · ATENTO (cerca de la señal B)
 
