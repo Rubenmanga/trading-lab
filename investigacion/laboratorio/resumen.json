@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,26 +1921,26 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 17,
-    "R_medio": 0.074,
+    "n": 22,
+    "R_medio": 0.072,
     "ic95": [
-     -0.381,
-     0.529
+     -0.341,
+     0.484
     ],
-    "R_alt_medio": 0.074,
-    "aciertos_pct": 52.9,
-    "pf": 1.2,
-    "R_total": 1.3,
-    "peor_caida_R": -2.0,
+    "R_alt_medio": 0.072,
+    "aciertos_pct": 50.0,
+    "pf": 1.18,
+    "R_total": 1.6,
+    "peor_caida_R": -2.2,
     "peor_racha": 4,
     "largos": 0,
-    "cortos": 17,
-    "dias": 7,
-    "ops_dia": 2.43,
+    "cortos": 22,
+    "dias": 8,
+    "ops_dia": 2.75,
     "por_anio": {
      "2026": {
-      "n": 17,
-      "R": 0.074
+      "n": 22,
+      "R": 0.072
      }
     },
     "anios_positivos": 1,
@@ -2501,6 +2501,10 @@
     {
      "f": "2026-11-27",
      "R": 1.26
+    },
+    {
+     "f": "2026-12-02",
+     "R": 1.58
     }
    ],
    "sombra_filtrada": {
@@ -3823,7 +3827,7 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 7,
+ "dias_sombra": 8,
  "ultimas_sombra": [
   {
    "fecha": "2026-11-16",
@@ -4062,6 +4066,76 @@
    "R": 0.19,
    "ret_pct": 2.849,
    "hueco": 0.3655
+  },
+  {
+   "fecha": "2026-12-02",
+   "estrategia": "corto_hueco",
+   "simbolo": "BSIN",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.3293,
+   "salida": 1.3807,
+   "motivo": "fin del día",
+   "hora_salida": "12:25:00",
+   "R": -0.293,
+   "ret_pct": -4.388,
+   "hueco": 0.3238
+  },
+  {
+   "fecha": "2026-12-02",
+   "estrategia": "corto_hueco",
+   "simbolo": "BYAH",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.939,
+   "salida": 2.2321,
+   "motivo": "stop",
+   "hora_salida": "11:48:00",
+   "R": -1.031,
+   "ret_pct": -15.468,
+   "hueco": 0.5292
+  },
+  {
+   "fecha": "2026-12-02",
+   "estrategia": "corto_hueco",
+   "simbolo": "TWG",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 3.3183,
+   "salida": 2.7714,
+   "motivo": "fin del día",
+   "hora_salida": "12:25:00",
+   "R": 1.084,
+   "ret_pct": 16.264,
+   "hueco": 1.3861
+  },
+  {
+   "fecha": "2026-12-02",
+   "estrategia": "corto_hueco",
+   "simbolo": "AIXI",
+   "lado": "venta",
+   "hora_entrada": "09:37",
+   "entrada": 2.7036,
+   "salida": 2.061,
+   "motivo": "fin del día",
+   "hora_salida": "12:25:00",
+   "R": 1.567,
+   "ret_pct": 23.498,
+   "hueco": 0.625
+  },
+  {
+   "fecha": "2026-12-02",
+   "estrategia": "corto_hueco",
+   "simbolo": "JEM",
+   "lado": "venta",
+   "hora_entrada": "09:38",
+   "entrada": 19.5002,
+   "salida": 22.4477,
+   "motivo": "stop",
+   "hora_salida": "09:51:00",
+   "R": -1.01,
+   "ret_pct": -15.143,
+   "hueco": 0.5167
   }
  ]
 }
