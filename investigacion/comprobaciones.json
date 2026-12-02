@@ -1,22 +1,37 @@
 {
- "fecha": "2026-12-01T12:25Z",
- "graves": 0,
- "avisos": 3,
+ "fecha": "2026-12-02T18:19Z",
+ "graves": 1,
+ "avisos": 5,
  "problemas": [
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-01",
-   "problema": "REPX: entrada 39.75 distinta de la selección (41.0); el panel avisa"
+   "donde": "Ideas 2026-12-02",
+   "problema": "AXTI: entrada 37.96 distinta de la selección (38.0); el panel avisa"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-01",
-   "problema": "PGY ya no se sigue (el panel la oculta)"
+   "donde": "Ideas 2026-12-02",
+   "problema": "ZVRA: entrada 9.36 distinta de la selección (9.8); el panel avisa"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-01",
-   "problema": "SSII ya no se sigue (el panel la oculta)"
+   "donde": "Ideas 2026-12-02",
+   "problema": "ANIP: entrada 69.42 distinta de la selección (72.0); el panel avisa"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Ideas 2026-12-02",
+   "problema": "GSL: entrada 40.18 distinta de la selección (40.5); el panel avisa"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Ideas 2026-12-02",
+   "problema": "BLBD: entrada 55.83 distinta de la selección (58.0); el panel avisa"
+  },
+  {
+   "gravedad": "grave",
+   "donde": "Fases III KOD",
+   "problema": "«datos hoy» calculado para un ensayo que terminó el 2026-09-02"
   }
  ]
 }

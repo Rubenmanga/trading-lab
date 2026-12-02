@@ -1,30 +1,29 @@
-# Seguimiento diario de ORIC · 2026-11-30
+# Seguimiento diario de ORIC · 2026-12-02
 
 ## Resumen (5 líneas)
 1. **Estado: ATENTO.** Se acerca el momento: está en soporte o empieza a frenar. Aún falta la señal; mirar cada día.
-2. Cierre 9.04 $ (+8.4 % en el día). RSI 49.8 · EMA 9 8.3 $ · media 50 10.65 $.
-3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -2.8 %).
-4. Pistas de hoy: cierra por encima de la EMA 9 (primer síntoma de freno); divergencia alcista del RSI; está en la zona de soporte 7.2-7.5 $.
-5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 39.1 %) · objetivo 13 $ (potencial 43.8 %).
+2. Cierre 9.24 $ (+2.1 % en el día). RSI 51.8 · EMA 9 8.61 $ · media 50 10.49 $.
+3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -0.6 %).
+4. Pistas de hoy: cierra por encima de la EMA 9 (primer síntoma de freno).
+5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 42.2 %) · objetivo 13 $ (potencial 40.7 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
-| Cierre ($) | 9.04 |
-| EMA 9 | 8.3 |
-| Media 50 | 10.65 |
-| Media 200 | 10.87 |
-| RSI 14 | 49.8 |
-| Volumen frente a su media de 20 días | 0.88 |
+| Cierre ($) | 9.24 |
+| EMA 9 | 8.61 |
+| Media 50 | 10.49 |
+| Media 200 | 10.86 |
+| RSI 14 | 51.8 |
+| Volumen frente a su media de 20 días | 0.23 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
-| ¿En zona de soporte? | sí |
-| ¿Vela de giro? | sí |
-| ¿Divergencia alcista del RSI? | sí |
+| ¿En zona de soporte? | no |
+| ¿Vela de giro? | no |
+| ¿Divergencia alcista del RSI? | no |
 
 ## Noticias y analistas (últimos días)
-- Analistas que dicen comprar: 90.9 % (cambio en 3 meses: 0.4 puntos)
-- Sentimiento de directivos (MSPR 3 meses): -34.6
+- Analistas que dicen comprar: 90.9 % (cambio en 3 meses: 0.9 puntos)
 - 2026-11-29 · [ORIC Pharmaceuticals: Running The Nubeqa Playbook In The PRC2 Race](https://finnhub.io/api/news?id=973aa4b3f37645b714f264da465c3e6049fe79f512b24d98bb6c58f2d6974217)
 - 2026-11-24 · [ORIC Pharmaceuticals (ORIC) Stock Is Up 12.5% Today Without Company News](https://finnhub.io/api/news?id=e836d621efbd4c21934571b435be1ccde994ee17ac71f5e11366b59633339340)
 - 2026-11-23 · [ORIC® Pharmaceuticals to Participate in Upcoming Investor Conferences](https://finnhub.io/api/news?id=e9147010e0dedfaf1fb8bd2cb4c2667df657a28735865fb2ead35ac69519889f)
@@ -35,6 +34,7 @@
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
+| 2026-12-02 | 9.24 | 51.8 | 8.61 | 0.23 | ATENTO |
 | 2026-11-30 | 9.04 | 49.8 | 8.3 | 0.88 | ATENTO |
 | 2026-11-27 | 8.34 | 43.0 | 8.12 | 0.64 | ATENTO |
 | 2026-11-25 | 8.25 | 42.0 | 8.06 | 1.24 | ATENTO |
