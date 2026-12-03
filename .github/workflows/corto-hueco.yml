@@ -3,6 +3,9 @@
 # de GitHub). Solo la que cae entre las 9:00 y las 9:50 de Nueva York trabaja; las demás salen en segundos.
 # Cierre: a partir de las 15:45 NY. A mano: Actions -> "Corto del hueco" -> Run workflow (ensayo = sin órdenes).
 # Desde el 19-nov una tarea programada de Claude lo lanza a mano (8:41 y 15:36 NY), porque los cron de GitHub llegan con horas de retraso.
+# Desde el 2-dic (Claude bloqueado dos días) los cron también sirven aunque lleguen tarde: la que llega entre las 4:00 y las 9:50 NY
+# espera dentro hasta las 9:35 y opera; si abrió algo, otros dos trabajos esperan y cierran a las 15:45 NY (un trabajo dura máx. 6 h).
+# Con el cron, antes de las 12:00 NY se opera y después se cierra, sea cual sea la hora que GitHub tenía prevista.
 name: Corto del hueco
 
 on:
@@ -14,6 +17,7 @@ on:
     - cron: "47-59/4 19 * * 1-5"   # cierre, verano (15:47-15:59 NY)
     - cron: "47-59/4 20 * * 1-5"   # cierre, invierno (15:47-15:59 NY) / repaso del de verano
     - cron: "7-59/13 21 * * 1-5"   # repaso del cierre (por si las anteriores no llegaron)
+    - cron: "11 0-12 * * 1-5"      # madrugadores: si llegan (o se retrasan) a 4:00-9:50 NY, esperan y operan a las 9:35
   workflow_dispatch:
     inputs:
       accion:
@@ -48,7 +52,9 @@ env:
 jobs:
   corto:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 360
+    outputs:
+      abiertas: ${{ steps.lab.outputs.abiertas }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -56,12 +62,21 @@ jobs:
           python-version: "3.12"
       - run: pip install --quiet "pyyaml>=6" "pandas>=2" requests "python-dotenv>=1" tzdata
       - name: Operar o cerrar
+        id: lab
         env:
-          ACCION: ${{ github.event_name == 'schedule' && (contains(github.event.schedule, ' 19 ') || contains(github.event.schedule, ' 20 ') || contains(github.event.schedule, ' 21 ')) && 'cerrar' || inputs.accion || 'operar' }}
+          ACCION: ${{ inputs.accion || 'operar' }}
           ENSAYO: ${{ github.event_name == 'workflow_dispatch' && inputs.ensayo || 'false' }}
           SIMBOLOS: ${{ inputs.simbolos }}
         run: |
           git pull -q --rebase origin main || true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            [ "$(TZ=America/New_York date +%H)" -lt 12 ] && ACCION=operar || ACCION=cerrar
+          fi
+          # Cerrar lanzado entre 15:00 y 15:45 NY (p. ej. la tarea de Claude de las 15:36): espera a las 15:45 en vez de salir.
+          if [ "$ACCION" = cerrar ] && [ "$ENSAYO" != "true" ]; then
+            hasta=$(TZ=America/New_York date -d "15:45:30" +%s); ahora=$(date +%s)
+            [ "$(TZ=America/New_York date +%H)" -ge 15 ] && [ "$hasta" -gt "$ahora" ] && sleep $((hasta - ahora)) || true
+          fi
           args="$ACCION"
           [ "$ENSAYO" = "true" ] && args="$args --ensayo"
           [ -n "$SIMBOLOS" ] && args="$args --simbolos $SIMBOLOS"
@@ -69,6 +84,9 @@ jobs:
           python -m tradinglab.cli corto $args | tee -a "$GITHUB_STEP_SUMMARY"
           python -m tradinglab.cli corto marcador | tee -a "$GITHUB_STEP_SUMMARY" || true
           python -m tradinglab.cli corto riesgo | tee -a "$GITHUB_STEP_SUMMARY" || true
+          n=0
+          [ "$ACCION" = operar ] && [ "$ENSAYO" != "true" ] && n=$(jq '.abiertas // [] | length' investigacion/corto-hueco/estado.json 2>/dev/null || echo 0)
+          echo "abiertas=$n" >> "$GITHUB_OUTPUT"
       - name: Aviso al móvil (issue) si hay algo que contar
         if: always()
         env:
@@ -88,4 +106,52 @@ jobs:
           git add investigacion/corto-hueco investigacion/riesgo 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Corto del hueco (demo): registro $(TZ=America/New_York date '+%F %H:%M') NY"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q && break; sleep $((i*5)); done
+
+  # Si se abrió algo, se cierra a las 15:45 NY sin depender de otro lanzamiento. Dos trabajos porque cada uno dura máx. 6 h.
+  pausa:
+    needs: corto
+    if: needs.corto.outputs.abiertas != '' && needs.corto.outputs.abiertas != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: Esperar hasta las 12:30 NY
+        run: |
+          hasta=$(TZ=America/New_York date -d "12:30" +%s); ahora=$(date +%s)
+          [ "$hasta" -gt "$ahora" ] && sleep $((hasta - ahora)) || true
+
+  cierre:
+    needs: pausa
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "pyyaml>=6" "pandas>=2" requests "python-dotenv>=1" tzdata
+      - name: Esperar a las 15:45 NY y cerrar
+        run: |
+          hasta=$(TZ=America/New_York date -d "15:45:30" +%s); ahora=$(date +%s)
+          [ "$hasta" -gt "$ahora" ] && sleep $((hasta - ahora)) || true
+          git pull -q --rebase origin main || true
+          python -m tradinglab.cli corto cerrar | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Aviso al móvil (issue) si hay algo que contar
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f=investigacion/corto-hueco/aviso.md
+          if [ -f "$f" ]; then
+            gh issue create --title "Corto del hueco (demo) · cierre $(TZ=America/New_York date +%F)" --body-file "$f" --label corto-hueco || true
+            rm -f "$f"
+          fi
+      - name: Guardar registro en el repo
+        if: always()
+        run: |
+          git config user.name "corto-hueco"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add investigacion/corto-hueco investigacion/riesgo 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Corto del hueco (demo): cierre $(TZ=America/New_York date '+%F %H:%M') NY"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q && break; sleep $((i*5)); done
