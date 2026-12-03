@@ -1,10 +1,10 @@
-# Autopsias de resultados · 2026-12-02
+# Autopsias de resultados · 2026-12-03
 
 1. **2 autopsias** (2 con reacción medida). Con tan pocas, los patrones son pistas, no reglas.
 2. Previsión recortada, retirada o retrasada: reacción media **-20,4 %** (2 casos); mantenida o subida: **—** (0).
 3. «Supera y cae»: 0 de 0 que superaron (el radar ya vio un 42 %).
 4. Stops de tesis rotos tras resultados: 1.
-5. Pendientes de autopsia: 22.
+5. Pendientes de autopsia: 24.
 
 Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué salió, qué dijo la empresa del futuro y cómo reaccionó el precio. Sirve para entender **por qué unas acciones caen con buenos resultados y otras suben**.
 
@@ -23,6 +23,7 @@ Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué 
 - AMSC · 2026-11-04 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/880807/000143774926034935/amsc20260818_8k.htm)
 - ANIP · 2026-11-05 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1023024/000102302426000077/ani-20261105.htm)
 - AXTI · 2026-10-29 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1051627/000143774926033941/axti20260905_8k.htm)
+- BLBD · 2026-12-02 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/blbd-20261202.htm)
 - COHU · 2026-10-28 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/21535/000143774926033788/cohu20261026_8k.htm)
 - CSTL · 2026-11-05 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1447362/000162828026071030/cstl-20261105.htm)
 - DCTH · 2026-11-09 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/872912/000162828026071894/dcth-20261109.htm)
@@ -38,6 +39,7 @@ Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué 
 - RAPP · 2026-11-04 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/2012593/000119312526446202/rapp-20261104.htm)
 - SLS · 2026-11-12 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/sls-20261112.htm)
 - TE · 2026-11-12 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1992243/000121390026118327/ea0311994-8k_t1energy.htm)
+- ZURA · 2026-10-27 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1855644/000185564426000012/zura-20261027.htm)
 - ZVRA · 2026-11-03 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103.htm)
 
 Fuentes: notas de resultados en la SEC (enlace en cada autopsia); consenso de webs intermediarias (dicho en cada caso); precios de Yahoo. Reacción = cierre N sesiones después ÷ último cierre antes de los resultados − 1.
