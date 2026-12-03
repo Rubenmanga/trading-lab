@@ -189,12 +189,6 @@ Cierre 32.0 (2026-12-03) · 5 días +1.5 % · lo normal en un día: ±1.64 %.
 
 # Mejores ideas del buscador
 
-## ASC · Ardmore Shipping Corporation — ▼ -1.2 % · volumen 0.8x lo normal
-Cierre 17.99 (2026-12-03) · 5 días -0.2 % · lo normal en un día: ±2.96 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 86 % de 7.
-
 ## DCTH · Delcath Systems, Inc. — ▲ +1.5 % · volumen 0.7x lo normal
 Cierre 20.7 (2026-12-03) · 5 días +7.8 % · lo normal en un día: ±8.34 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -203,18 +197,25 @@ Cierre 20.7 (2026-12-03) · 5 días +7.8 % · lo normal en un día: ±8.34 %.
 - Analistas que dicen comprar: 92 % de 12.
   - 2026-12-02 · [Here's Why You Should Retain Baxter Stock in Your Portfolio for Now](https://finnhub.io/api/news?id=0217411641b6f4c2ebe4256dd57020c2116e800c38d7ad30c29da02447960391)
 
+## ASC · Ardmore Shipping Corporation — ▼ -1.2 % · volumen 0.8x lo normal
+Cierre 17.99 (2026-12-03) · 5 días -0.2 % · lo normal en un día: ±2.96 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 86 % de 7.
+
 ## AII · American Integrity Insurance Gr — ▲ +2.3 % · volumen 1.1x lo normal
 Cierre 29.72 (2026-12-03) · 5 días +2.6 % · lo normal en un día: ±2.65 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 80 % de 10.
 
-## IBEX · IBEX Limited — ▼ -0.5 % · volumen 0.8x lo normal
-Cierre 60.39 (2026-12-03) · 5 días +4.5 % · lo normal en un día: ±4.05 %.
+## LPG · Dorian LPG Ltd. — ▼ -1.0 % · volumen 0.8x lo normal
+Cierre 46.2 (2026-12-03) · 5 días +1.0 % · lo normal en un día: ±2.37 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
+- Analistas que dicen comprar: 73 % de 11.
+  - 2026-11-28 · [Dorian LPG (NYSE:LPG): A GARP Screen for Growth at a Reasonable Price](https://finnhub.io/api/news?id=44df06e3fa762ba6ef2e28af9ddc9d7784be79e826acc1fcc8b489f4a071f4a4)
 
 ## DFIN · Donnelley Financial Solutions,  — ▲ +0.1 % · volumen 1.5x lo normal
 Cierre 64.73 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±1.71 %.
@@ -224,12 +225,12 @@ Cierre 64.73 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±1.71 %.
 - Analistas que dicen comprar: 89 % de 9.
   - 2026-12-03 · [Donnelley Financial Solution (NYSE:DFIN): A GARP Case Built on Profitable Growth](https://finnhub.io/api/news?id=2bcda313bce68ff6592bb2674168805a492ad6c610960b12b867f4ca7aadc1fc)
 
-## OPRT · Oportun Financial Corporation — ▼ -5.5 % · volumen 0.6x lo normal
-Cierre 10.57 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±7.41 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
+## IBEX · IBEX Limited — ▼ -0.5 % · volumen 0.8x lo normal
+Cierre 60.39 (2026-12-03) · 5 días +4.5 % · lo normal en un día: ±4.05 %.
+- **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
-- Analistas que dicen comprar: 70 % de 10.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
 
 ## JAKK · JAKKS Pacific, Inc. — ▼ -4.3 % · volumen 1.1x lo normal
 Cierre 30.91 (2026-12-03) · 5 días -5.5 % · lo normal en un día: ±3.13 %.
@@ -240,16 +241,17 @@ Cierre 30.91 (2026-12-03) · 5 días -5.5 % · lo normal en un día: ±3.13 %.
   - 2026-12-02 · [Can Hasbro Sustain Magic's 2027 Growth Outlook Despite a Q4 Decline?](https://finnhub.io/api/news?id=ee420be37efe283026955e982428618c2765d472322eb575b84bf2bbc2ab1afa)
   - 2026-11-30 · [JAKKS Pacific (NASDAQ:JAKK) Passes Minervini Trend Template With High Growth Momentum](https://finnhub.io/api/news?id=d69b3ce5a931f2d670206cfebf858d87964d5e28ed861129e0d970a73e98a6a9)
 
-## CCSI · Consensus Cloud Solutions, Inc. — ▲ +1.5 % · volumen 0.7x lo normal
-Cierre 42.05 (2026-12-03) · 5 días +2.1 % · lo normal en un día: ±4.72 %.
-- **Por qué:** Movimiento normal para esta acción.
+## OPRT · Oportun Financial Corporation — ▼ -5.5 % · volumen 0.6x lo normal
+Cierre 10.57 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±7.41 %.
+- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 90 % de 10.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
 
 # Materias primas
 
 ## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.3 %
-Cierre 1.08 (2026-12-03) · 5 días -1.3 % · lo normal en un día: ±0.35 %.
+Cierre 1.08 (2026-12-03) · 5 días -1.4 % · lo normal en un día: ±0.35 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 

@@ -1,6 +1,6 @@
 # Alertas de medio plazo
 
-_Actualizado: 2026-12-03T22:00:41+00:00_
+_Actualizado: 2026-12-03T22:19:20+00:00_
 
 - **CATALIZADOR CERCA** · PLAB: 'Resultados 4T y previsión 2027 (9-dic-2026)' el 2026-12-09 (en 6 días)
 - **TESIS EN PELIGRO** · BLBD a 43.78 $ ha caído bajo el stop de tesis (50.0). Revisar.

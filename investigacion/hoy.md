@@ -1,6 +1,6 @@
 # Carpeta del día · 03/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-03 22:00 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-03 22:19 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **CATALIZADOR CERCA** · PLAB: 'Resultados 4T y previsión 2027 (9-dic-2026)' el 2026-12-09 (en 6 días)
@@ -29,7 +29,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-03 22:00 UTC. Sigues 
 - 09/12 **PLAB** · Resultados 4T y previsión 2027 (9-dic-2026)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #5 **LPG** · nota 69.6 · Mixta
+- #4 **LPG** · nota 70.2 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)
