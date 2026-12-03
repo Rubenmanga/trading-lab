@@ -1,8 +1,8 @@
 # Tu lista de seguimiento · 2026-12-03
 
 ## Resumen (5 líneas)
-1. Mercado (S&P 500, SPY): +0.1 % hoy.
-2. Movimientos grandes: LAES +17.3 %, OONEF +33.3 %, BLBD -24.2 %.
+1. Mercado (S&P 500, SPY): +0.0 % hoy.
+2. Movimientos grandes: LAES +17.3 %, OONEF +32.2 %, BLBD -24.2 %.
 3. Noticias importantes nuevas: SLS, BLBD.
 4. Resultados en los próximos 14 días: PLAB (2026-12-09).
 5. Datos: todas las empresas se leyeron bien.
@@ -40,7 +40,7 @@ Cierre 8.57 (2026-12-03) · 5 días +2.6 % · lo normal en un día: ±7.57 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-03 (tras el cierre).
 - Analistas que dicen comprar: 91 % de 22.
 
-## MAIA · MAIA Biotechnology — ▼ -4.6 % · volumen 0.6x lo normal
+## MAIA · MAIA Biotechnology — ▼ -4.6 % · volumen 0.7x lo normal
 Cierre 1.24 (2026-12-03) · 5 días -3.1 % · lo normal en un día: ±7.34 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
@@ -56,7 +56,7 @@ Cierre 9.36 (2026-12-03) · 5 días +14.1 % · lo normal en un día: ±5.08 %.
   - 2026-12-02 · [Olema Oncology Announces Inducement Grants for New Employees](https://www.globenewswire.com/news-release/2026/12/02/3414358/0/en/olema-oncology-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html)
   - 2026-12-02 · [Olema Oncology Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)](https://finnhub.io/api/news?id=ee3d8596191c2391224c51833dc0d50126a2db4cb4248ff95a6339e273fcdea6)
 
-## LAES · SEALSQ — ▲ +17.3 % · volumen 9.8x lo normal ⚠️
+## LAES · SEALSQ — ▲ +17.3 % · volumen 9.9x lo normal ⚠️
 Cierre 3.53 (2026-12-03) · 5 días +229.9 % · lo normal en un día: ±14.32 %.
 - **Por qué:** Hay noticia («Trading Halt: Halt status updated at 8:55:00 AM ET: Quotation Resumption: News and Resumption Times», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.
 - **Qué cambió:** 17 titulares nuevos.
@@ -86,8 +86,8 @@ Cierre 1.02 (2026-12-03) · 5 días +18.1 % · lo normal en un día: ±16.66 %.
 - Analistas que dicen comprar: 93 % de 14.
   - 2026-12-03 · [Canaccord Genuity Initiates Coverage of Zura Bio with Hold Rating](https://www.marketscreener.com/news/canaccord-genuity-initiates-zura-bio-at-hold-with-2-price-target-ce7851ddda8af626) [analistas]
 
-## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▲ +33.3 % · volumen 4.5x lo normal ⚠️
-Cierre 0.4 (2026-12-03) · 5 días +90.5 % · lo normal en un día: ±8.02 %.
+## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▲ +32.2 % · volumen 4.5x lo normal ⚠️
+Cierre 0.4 (2026-12-03) · 5 días +88.9 % · lo normal en un día: ±8.02 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-01-20.
@@ -132,7 +132,7 @@ Cierre 27.86 (2026-12-03) · 5 días +11.3 % · lo normal en un día: ±5.13 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2026-12-09 (antes de abrir).
 - Analistas que dicen comprar: 90 % de 10.
 
-## CSTL · Castle Biosciences — ▼ -4.5 % · volumen 0.8x lo normal
+## CSTL · Castle Biosciences — ▼ -4.5 % · volumen 0.9x lo normal
 Cierre 35.92 (2026-12-03) · 5 días +10.4 % · lo normal en un día: ±3.53 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** 1 titular nuevo.
@@ -158,14 +158,14 @@ Cierre 27.98 (2026-12-03) · 5 días -0.6 % · lo normal en un día: ±3.1 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
 
-## REPX · Riley Exploration Permian — ▼ -6.6 % · volumen 1.2x lo normal
-Cierre 39.38 (2026-12-03) · 5 días -0.4 % · lo normal en un día: ±3.14 %.
+## REPX · Riley Exploration Permian — ▼ -6.8 % · volumen 1.2x lo normal
+Cierre 39.28 (2026-12-03) · 5 días -0.7 % · lo normal en un día: ±3.14 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-02 (tras el cierre).
 - Analistas que dicen comprar: 91 % de 11.
 
-## GSL · Global Ship Lease — ▼ -0.2 % · volumen 0.6x lo normal
+## GSL · Global Ship Lease — ▼ -0.2 % · volumen 0.8x lo normal
 Cierre 40.4 (2026-12-03) · 5 días +0.5 % · lo normal en un día: ±2.12 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** 1 titular nuevo.
@@ -173,14 +173,14 @@ Cierre 40.4 (2026-12-03) · 5 días +0.5 % · lo normal en un día: ±2.12 %.
 - Analistas que dicen comprar: 88 % de 8.
   - 2026-12-02 · [These Dividend Stocks Are Top Of The Class For December 2026](https://finnhub.io/api/news?id=4a4b3ccd6e94c417e28d703fadc2ff9947cb15e73e0b78abf8a0ff3864b38a3c)
 
-## ANIP · ANI Pharmaceuticals — ▲ +0.8 % · volumen 0.6x lo normal
+## ANIP · ANI Pharmaceuticals — ▲ +0.8 % · volumen 0.8x lo normal
 Cierre 72.27 (2026-12-03) · 5 días +3.7 % · lo normal en un día: ±2.16 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre).
 - Analistas que dicen comprar: 79 % de 14.
 
-## HRTG · Heritage Insurance — ▲ +0.2 % · volumen 0.8x lo normal
+## HRTG · Heritage Insurance — ▲ +0.2 % · volumen 1.0x lo normal
 Cierre 32.0 (2026-12-03) · 5 días +1.5 % · lo normal en un día: ±1.64 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
@@ -189,13 +189,13 @@ Cierre 32.0 (2026-12-03) · 5 días +1.5 % · lo normal en un día: ±1.64 %.
 
 # Mejores ideas del buscador
 
-## ASC · Ardmore Shipping Corporation — ▼ -1.2 % · volumen 0.6x lo normal
+## ASC · Ardmore Shipping Corporation — ▼ -1.2 % · volumen 0.8x lo normal
 Cierre 17.99 (2026-12-03) · 5 días -0.2 % · lo normal en un día: ±2.96 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
-## DCTH · Delcath Systems, Inc. — ▲ +1.5 % · volumen 0.6x lo normal
+## DCTH · Delcath Systems, Inc. — ▲ +1.5 % · volumen 0.7x lo normal
 Cierre 20.7 (2026-12-03) · 5 días +7.8 % · lo normal en un día: ±8.34 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** 1 titular nuevo.
@@ -203,8 +203,8 @@ Cierre 20.7 (2026-12-03) · 5 días +7.8 % · lo normal en un día: ±8.34 %.
 - Analistas que dicen comprar: 92 % de 12.
   - 2026-12-02 · [Here's Why You Should Retain Baxter Stock in Your Portfolio for Now](https://finnhub.io/api/news?id=0217411641b6f4c2ebe4256dd57020c2116e800c38d7ad30c29da02447960391)
 
-## AII · American Integrity Insurance Gr — ▲ +2.5 % · volumen 0.9x lo normal
-Cierre 29.77 (2026-12-03) · 5 días +2.7 % · lo normal en un día: ±2.65 %.
+## AII · American Integrity Insurance Gr — ▲ +2.3 % · volumen 1.1x lo normal
+Cierre 29.72 (2026-12-03) · 5 días +2.6 % · lo normal en un día: ±2.65 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 80 % de 10.
@@ -216,15 +216,15 @@ Cierre 60.39 (2026-12-03) · 5 días +4.5 % · lo normal en un día: ±4.05 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
-## DFIN · Donnelley Financial Solutions,  — ▲ +0.1 % · volumen 1.1x lo normal
-Cierre 64.71 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±1.71 %.
+## DFIN · Donnelley Financial Solutions,  — ▲ +0.1 % · volumen 1.5x lo normal
+Cierre 64.73 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±1.71 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
   - 2026-12-03 · [Donnelley Financial Solution (NYSE:DFIN): A GARP Case Built on Profitable Growth](https://finnhub.io/api/news?id=2bcda313bce68ff6592bb2674168805a492ad6c610960b12b867f4ca7aadc1fc)
 
-## OPRT · Oportun Financial Corporation — ▼ -5.5 % · volumen 0.5x lo normal
+## OPRT · Oportun Financial Corporation — ▼ -5.5 % · volumen 0.6x lo normal
 Cierre 10.57 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±7.41 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
@@ -248,8 +248,8 @@ Cierre 42.05 (2026-12-03) · 5 días +2.1 % · lo normal en un día: ±4.72 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.4 %
-Cierre 1.08 (2026-12-03) · 5 días -1.4 % · lo normal en un día: ±0.35 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.3 %
+Cierre 1.08 (2026-12-03) · 5 días -1.3 % · lo normal en un día: ±0.35 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
