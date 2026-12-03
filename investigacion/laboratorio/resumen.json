@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,29 +1921,29 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 22,
-    "R_medio": 0.072,
+    "n": 32,
+    "R_medio": -0.023,
     "ic95": [
-     -0.341,
-     0.484
+     -0.343,
+     0.297
     ],
-    "R_alt_medio": 0.072,
-    "aciertos_pct": 50.0,
-    "pf": 1.18,
-    "R_total": 1.6,
-    "peor_caida_R": -2.2,
-    "peor_racha": 4,
+    "R_alt_medio": -0.023,
+    "aciertos_pct": 43.8,
+    "pf": 0.94,
+    "R_total": -0.7,
+    "peor_caida_R": -4.5,
+    "peor_racha": 7,
     "largos": 0,
-    "cortos": 22,
-    "dias": 8,
-    "ops_dia": 2.75,
+    "cortos": 32,
+    "dias": 9,
+    "ops_dia": 3.56,
     "por_anio": {
      "2026": {
-      "n": 22,
-      "R": 0.072
+      "n": 32,
+      "R": -0.023
      }
     },
-    "anios_positivos": 1,
+    "anios_positivos": 0,
     "anios": 1,
     "semaforo": "amarillo"
    },
@@ -2505,6 +2505,10 @@
     {
      "f": "2026-12-02",
      "R": 1.58
+    },
+    {
+     "f": "2026-12-03",
+     "R": -0.73
     }
    ],
    "sombra_filtrada": {
@@ -3827,7 +3831,7 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 8,
+ "dias_sombra": 9,
  "ultimas_sombra": [
   {
    "fecha": "2026-11-16",
@@ -4136,6 +4140,146 @@
    "R": -1.01,
    "ret_pct": -15.143,
    "hueco": 0.5167
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "ARQQ",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 27.2764,
+   "salida": 26.4732,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": 0.194,
+   "ret_pct": 2.917,
+   "hueco": 0.3239
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "ISPC",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 3.5682,
+   "salida": 3.1216,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": 0.821,
+   "ret_pct": 12.315,
+   "hueco": 0.3442
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "LAES",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 4.1729,
+   "salida": 3.4117,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": 1.204,
+   "ret_pct": 18.065,
+   "hueco": 0.314
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "LICN",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.999,
+   "salida": 2.3011,
+   "motivo": "stop",
+   "hora_salida": "11:00:00",
+   "R": -1.03,
+   "ret_pct": -15.457,
+   "hueco": 0.4889
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "MSTZ",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 8.2359,
+   "salida": 8.5693,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": -0.275,
+   "ret_pct": -4.131,
+   "hueco": 0.2556
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "QNC",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.8198,
+   "salida": 1.921,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": -0.396,
+   "ret_pct": -5.941,
+   "hueco": 0.3333
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "SMST",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 38.9805,
+   "salida": 40.6803,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": -0.292,
+   "ret_pct": -4.376,
+   "hueco": 0.2523
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "WQEY",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 9.568,
+   "salida": 11.0142,
+   "motivo": "stop",
+   "hora_salida": "13:05:00",
+   "R": -1.012,
+   "ret_pct": -15.181,
+   "hueco": 0.2921
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "RGTIW",
+   "lado": "venta",
+   "hora_entrada": "09:36",
+   "entrada": 1.9372,
+   "salida": 2.2411,
+   "motivo": "stop",
+   "hora_salida": "10:26:00",
+   "R": -1.069,
+   "ret_pct": -16.04,
+   "hueco": 0.3217
+  },
+  {
+   "fecha": "2026-12-03",
+   "estrategia": "corto_hueco",
+   "simbolo": "XQTM",
+   "lado": "venta",
+   "hora_entrada": "09:37",
+   "entrada": 8.3058,
+   "salida": 8.8544,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:57:00",
+   "R": -0.446,
+   "ret_pct": -6.686,
+   "hueco": 0.2511
   }
  ]
 }
