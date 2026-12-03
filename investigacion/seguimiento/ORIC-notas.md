@@ -1,11 +1,42 @@
 # ORIC · notas del repaso diario (agente B)
 
 ## Resumen (5 líneas)
-1. **Estado: ATENTO (falta la señal B).** Último cierre: **9,05 $ (martes 1-dic, +0,1 %)**. Segundo día parado justo debajo de 9,3 $.
-2. Volumen muy flojo (~0,7 M de acciones, menos de la mitad de lo normal): nadie empuja ni vende fuerte.
-3. Noticia de las 48 h: charla de la empresa en la conferencia Evercore (1-dic). **Nada nuevo**: Fase 3 de próstata con resultados en el 1.er semestre de 2028, Fase 3 de pulmón en el 1.er semestre de 2027.
-4. Sigue **por encima del máximo de compra (8,5 $)** y a **un 2,8 % de la señal B (9,3 $)**.
+1. **Estado: ATENTO (falta la señal B).** Último cierre: **9,24 $ (miércoles 2-dic, +2,1 %)**. A solo un 0,6 % de 9,3 $, pero aún por debajo.
+2. Volumen muy flojo (0,25 veces lo normal): la subida no tiene fuerza detrás. RSI 52 (neutro), por encima de su media de 9 días (8,61 $).
+3. Noticia de las 48 h: charla en la **conferencia de Citi (2-dic)**. Nada que rompa la tesis; dato a vigilar: **Pfizer retrasa sus datos rivales (MEVPRO-1) al 1.er trimestre de 2027**.
+4. Sigue **por encima del máximo de compra (8,5 $)**; sin ampliación de capital (caja 345 M$, hasta 2.º semestre de 2028).
 5. Demo: no perseguir. Orden limitada ≤ 8,5 $; la señal B solo cuenta tras **dos cierres seguidos > 9,3 $**. Stop 6,5 $, objetivo 13 $.
+
+## 3-dic-2026 · ATENTO (a un paso de la señal B)
+
+**Qué ha pasado**
+- Miércoles 2-dic: cierra en **9,24 $ (+2,1 %)**, con muy poco volumen (una cuarta parte de lo normal). Tercer día rondando los 9 $, sin pasar de 9,3 $.
+- La empresa habló en la **conferencia de Citi** (reunión con inversores en Miami). Repitió lo sabido (datos de la Fase 3 de próstata en el 1.er semestre de 2028; Fase 3 de pulmón, llamada REDWOOD-1, arranca en el 1.er semestre de 2027; caja hasta el 2.º semestre de 2028) y añadió detalles:
+  - **Caja: 345 M$** (30-sep). Dice que no necesita pedir dinero a corto plazo → riesgo de ampliación de capital (vender acciones nuevas, que baja el precio) bajo por ahora.
+  - **Pfizer** (rival con un fármaco parecido, mevrometostat) **retrasa sus datos de Fase 3 (MEVPRO-1) del 4.º trimestre de 2026 al 1.er trimestre de 2027**. ORIC esperará a ver esos datos.
+  - Enozertinib (pulmón): 84 % de respuesta en 1.ª línea (ESMO 2026, unos 25 pacientes). Datos intermedios de exón 20 a mediados de 2027.
+- Sin cambios de analistas en 48 h. Sin noticias nuevas del rival de J&J (JNJ-6143).
+
+**Qué significa**
+- La tesis no cambia. Lo nuevo importante es una **fecha**: los datos de Pfizer en el 1.er trimestre de 2027 serán un **catalizador** (noticia que mueve mucho el precio) también para ORIC, porque ambos fármacos atacan la misma diana (PRC2/EZH2). Si a Pfizer le va bien, suele arrastrar al alza a ORIC; si le va mal, al revés. Apuntado para vigilar.
+- En lo técnico: el precio aprieta contra 9,3 $, pero con muy poco volumen. Una rotura sin volumen se da la vuelta con frecuencia; por eso pedimos **dos cierres**.
+
+**Qué haría hoy en la demo**
+- **No comprar a mercado** (9,24 $ > 8,5 $).
+- Mantener la orden limitada de la primera mitad a **8,5 $ como máximo**.
+- Si hoy (3-dic) y mañana (4-dic) cierra **por encima de 9,3 $** → SEÑAL B: entrar con stop en 6,5 $.
+- Si cierra por debajo de **7,2 $** → PELIGRO, salir.
+- **Niveles del plan: sin cambios** (soporte 7,2-7,5 $ · señal B > 9,3 $ · entrada máx. 8,5 $ · stop 6,5 $ · objetivo 13 $).
+
+**Fuentes**
+| dato | valor | fuente | fecha |
+|---|---|---|---|
+| Cierre, RSI, EMA 9, volumen relativo | 9,24 $ · 51,8 · 8,61 $ · 0,25 | [ORIC.md](ORIC.md) (informe nocturno, datos Yahoo) | 2-dic-2026 |
+| Charla en Citi (caja, Pfizer, enozertinib) | 345 M$; MEVPRO-1 pasa a 1T 2027; ORR 84 % | [Investing.com, resumen de la charla](https://www.investing.com/news/transcripts/oric-pharmaceuticals-at-citi-conference-two-latestage-drugs-in-focus-93CH-5062633) (intermediaria) | 2-dic-2026 |
+| Aviso de conferencias | nota de la empresa | [GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/23/3408865/0/en/oric-pharmaceuticals-to-participate-in-upcoming-investor-conferences.html) | 23-nov-2026 |
+| Ampliación / analistas / J&J | sin novedades en 48 h | búsqueda web | 3-dic-2026 |
+
+---
 
 ## 2-dic-2026 · ATENTO (sin cambios)
 
