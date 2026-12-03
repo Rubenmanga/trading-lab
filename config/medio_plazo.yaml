@@ -101,6 +101,10 @@ lista_noticias:
     MAIA: {nombre: "MAIA Biotechnology", sector: salud, referencia: XBI}
     OLMA: {nombre: "Olema Pharmaceuticals", sector: salud, referencia: XBI, catalizadores: [
             {que: "Resultados de la fase 3 OPERA-01 (todo o nada): «1.er trimestre de 2027», sin día", fecha: "", fuente: "nota de resultados 3T, 10-nov-2026"}]}
-    # Cartera renovada el 30-nov-2026 (Ruben): solo estas 6. Todo lo demás está vendido (ver config/mi_cartera.csv).
+    LAES: {nombre: "SEALSQ", sector: tecnologia, referencia: QQQ}
+    BTQ:  {nombre: "BTQ Technologies", sector: tecnologia, referencia: QQQ}
+    ZURA: {nombre: "Zura Bio", sector: salud, referencia: XBI}
+    OONEF: {nombre: "01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE)", sector: tecnologia, referencia: QQQ}
+    # Cartera al 3-dic-2026 (capturas de Ruben): estas 10. Todo lo demás está vendido (ver config/mi_cartera.csv).
   materias_primas:              # sin oro desde el 30-nov-2026; el euro/dólar lo usa el panel para pasar tus acciones a euros
     EURUSD: {nombre: "Euro/dólar (para pasar tus acciones de dólares a euros)", yahoo: "EURUSD=X", umbral_movimiento_pct: 3}

@@ -46,6 +46,7 @@ la primera vez. Escribe desde el móvil y su límite semanal de Claude es peque�
 | B · **calculadora del precio de entrada** (3 escenarios malo/normal/bueno de `tesis.md`; entrada = mín(regla 3 a 1, valor esperado −15 %); «todo o nada» → sin precio) | `medio_plazo/entrada.py`, `lab medio entrada [TICKER]`, `investigacion/entradas.json` (usa `jq`), dentro de `agente-12m.yml`; en el panel, `#/historia/TICKER` |
 | B · **autopsias de resultados** (tras cada presentación: esperado vs. real, previsión, 20 sesiones antes, reacción 1/5/20, predicción del libro y su stop, lección; `autopsias.csv` solo-añadir, lo escribe Claude con fuente SEC) | `medio_plazo/autopsia.py`, `lab medio autopsias`, dentro de `expedientes.yml`, `investigacion/autopsias/` (`resumen.md` = patrones por trimestre + pendientes), `expedientes/TICKER/autopsias.md`; en el panel, `#/historia/TICKER` |
 | B · **radar de fases III** (todas las fases 3 de empresas < 8.000 M$ con datos en 12 meses, ClinicalTrials.gov + SEC + Yahoo; nota 0-100 en 7 piezas; fichas a mano y fechas FDA en `config/fase3.yaml`; backtest de lecturas pasadas en `config/fase3_casos.csv`). ⚠️ binarias | `medio_plazo/fase3.py`, `fase3_backtest.py`, `lab medio fase3 [radar o backtest]`, workflow `radar-fase3.yml`, `investigacion/fase3/` (`radar.json`: usa `jq`); en el panel, `#/fase3` |
+| B · **repaso diario de tu cartera** (tarea programada de Claude L-V 8:17 España: las acciones de `config/mi_cartera.csv`, lee «Tus acciones» de `seguimiento/lista.md` + noticias 48 h con fuente; estado TRANQUILA/ATENTO/BUENA NOTICIA/PELIGRO y qué significa para Ruben). Sustituye al repaso de ORIC | skill `repaso-cartera`, `investigacion/cartera/AAAA-MM-DD.md` |
 | B · perfiles («¿puede duplicar?», «+500 %») | `src/tradinglab/perfiles/`, `investigacion/duplicar/`, `investigacion/quintuplicar/` |
 | Código común (datos, almacén) | `src/tradinglab/common/` |
 | Diario del agente A | `diario/`, `src/tradinglab/diario.py` |
@@ -88,7 +89,7 @@ la primera vez. Escribe desde el móvil y su límite semanal de Claude es peque�
 
 ## Skills (`.claude/skills/`)
 Propias: `sesion-intradia`, `revisor-senal-intradia`, `investigar-estrategias-intradia`, `diario-operaciones`,
-`oportunidades-12m`, `investigador-diario`, `buscar-small-caps`, `analizar-empresa-12m`, `revisar-cartera-12m`, `duplicar-12m`.
+`oportunidades-12m`, `investigador-diario`, `repaso-cartera`, `buscar-small-caps`, `analizar-empresa-12m`, `revisar-cartera-12m`, `duplicar-12m`.
 De tradermonty (MIT): `position-sizer`, `drawdown-circuit-breaker`, `pre-trade-discipline-gate`,
 `market-environment-analysis`, `us-stock-analysis`, `market-news-analyst`, `trader-memory-core`.
 
