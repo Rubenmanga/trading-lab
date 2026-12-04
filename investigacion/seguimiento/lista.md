@@ -89,9 +89,10 @@ Cierre 1.02 (2026-12-03) · 5 días +18.1 % · lo normal en un día: ±16.66 %.
 
 ## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▲ +30.0 % · volumen 13.9x lo normal ⚠️
 Cierre 0.39 (2026-12-03) · 5 días +85.7 % · lo normal en un día: ±8.02 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** 1 titular nuevo.
+- **Por qué:** Causa probable: «01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades» (analistas, 2026-12-04).
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-01-20.
+  - 2026-12-04 · [01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades](https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400) [analistas]
   - 2026-12-03 · [01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape](https://finnhub.io/api/news?id=4be36bcdff2d1344188aee7d3496e9e8f7727da19bda9d17d2afda06cd62eb36)
 
 # Tu lista de vigilancia
@@ -260,7 +261,7 @@ Cierre 10.57 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±7.41 %.
 # Materias primas
 
 ## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.4 %
-Cierre 1.08 (2026-12-04) · 5 días -1.5 % · lo normal en un día: ±0.34 %.
+Cierre 1.08 (2026-12-04) · 5 días -1.6 % · lo normal en un día: ±0.34 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 

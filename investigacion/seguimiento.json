@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T09:06:48+00:00",
+ "actualizado": "2026-12-04T10:45:23+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -162,7 +162,7 @@
  },
  "lista": {
   "fecha": "2026-12-03",
-  "hora": "2026-12-04T09:04Z",
+  "hora": "2026-12-04T10:42Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-03",
@@ -1247,10 +1247,10 @@
     "veces_normal": 3.7,
     "volumen_rel": 13.9,
     "grande": true,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "porque": "Causa probable: «01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades» (analistas, 2026-12-04).",
+    "resumen": "Causa probable: «01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades» (analistas, 2026-12-04).",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-01-20"
@@ -1258,12 +1258,13 @@
     "avisos": [
      {
       "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+30.0 % hoy (3.7x lo normal), volumen 13.9x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
+      "texto": "+30.0 % hoy (3.7x lo normal), volumen 13.9x. Causa probable: «01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades» (analistas, 2026-12-04)."
      }
     ],
     "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|+26.7 % hoy (3.3x lo normal), volumen 4.0x. No hay",
+     "MOVIMIENTO GRANDE|+30.0 % hoy (3.7x lo normal), volumen 13.9x. Causa",
      "MOVIMIENTO GRANDE|+30.0 % hoy (3.7x lo normal), volumen 13.9x. No ha",
      "MOVIMIENTO GRANDE|+32.2 % hoy (4.0x lo normal), volumen 4.5x. No hay",
      "MOVIMIENTO GRANDE|+33.3 % hoy (4.2x lo normal), volumen 4.5x. No hay"
@@ -1287,6 +1288,17 @@
     },
     "titulares": [
      {
+      "fecha": "2026-12-04",
+      "titulo": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
+      "causas": [
+       "analistas"
+      ],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-03",
       "titulo": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
       "fuente": "Yahoo",
@@ -1297,7 +1309,8 @@
      }
     ],
     "vistos": [
-     "01 quantum ahead of the curve as ai reshapes the global cybersecurity"
+     "01 quantum ahead of the curve as ai reshapes the global cybersecurity",
+     "01 quantum says its quantumsafe products are ready as nsa urges faster"
     ],
     "sec_vistos": [],
     "anterior": {
@@ -3295,10 +3308,10 @@
     "fecha": "2026-12-04",
     "fecha_anterior": "2026-12-03",
     "cierre": 1.08,
-    "cambio_pct": -0.36,
-    "cambio_5d_pct": -1.5,
+    "cambio_pct": -0.44,
+    "cambio_5d_pct": -1.6,
     "sigma_pct": 0.34,
-    "veces_normal": 1.1,
+    "veces_normal": 1.3,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
