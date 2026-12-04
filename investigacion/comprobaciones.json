@@ -1,32 +1,87 @@
 {
- "fecha": "2026-12-03T22:36Z",
- "graves": 0,
- "avisos": 5,
+ "fecha": "2026-12-04T11:45Z",
+ "graves": 1,
+ "avisos": 15,
  "problemas": [
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-03",
-   "problema": "ZVRA: entrada 9.59 distinta de la selección (9.8); el panel avisa"
+   "donde": "Selección ZVRA",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-03",
-   "problema": "AXTI: entrada 37.59 distinta de la selección (38.0); el panel avisa"
+   "donde": "Selección COHU",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-03",
-   "problema": "CCSI ya no se sigue (el panel la oculta)"
+   "donde": "Selección AXTI",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-03",
-   "problema": "PLAB: entrada 27.13 distinta de la selección (25.0); el panel avisa"
+   "donde": "Selección PSIX",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-03",
-   "problema": "IRON ya no se sigue (el panel la oculta)"
+   "donde": "Selección PLAB",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Selección CSTL",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Selección BLBD",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Selección PRDO",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Selección REPX",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Selección GSL",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Selección ANIP",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Selección HRTG",
+   "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Ideas 2026-12-04",
+   "problema": "REPX: entrada 39.75 distinta de la selección (41.0); el panel avisa"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Ideas 2026-12-04",
+   "problema": "ORIC ya no se sigue (el panel la oculta)"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Ideas 2026-12-04",
+   "problema": "LPG ya no se sigue (el panel la oculta)"
+  },
+  {
+   "gravedad": "grave",
+   "donde": "Fases III VNDA",
+   "problema": "«datos hoy» calculado para un ensayo que terminó el 2026-09-04"
   }
  ]
 }
