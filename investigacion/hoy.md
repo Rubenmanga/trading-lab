@@ -1,6 +1,6 @@
 # Carpeta del día · 04/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-04 11:32 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-04 11:48 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **CATALIZADOR CERCA** · PLAB: 'Resultados 4T y previsión 2027 (9-dic-2026)' el 2026-12-09 (en 5 días)
@@ -28,7 +28,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-04 11:32 UTC. Sigues 
 - 18/12 **ANIP** · Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #9 **CCSI** · nota 68.7 · Calidad barata
+- #10 **CCSI** · nota 68.3 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

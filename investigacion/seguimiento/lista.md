@@ -213,6 +213,14 @@ Cierre 17.99 (2026-12-03) · 5 días -0.2 % · lo normal en un día: ±2.96 %.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
+## DFIN · Donnelley Financial Solutions,  — ▲ +0.1 % · volumen 1.5x lo normal
+Cierre 64.73 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±1.71 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
+- Analistas que dicen comprar: 89 % de 9.
+  - 2026-12-03 · [Donnelley Financial Solution (NYSE:DFIN): A GARP Case Built on Profitable Growth](https://finnhub.io/api/news?id=2bcda313bce68ff6592bb2674168805a492ad6c610960b12b867f4ca7aadc1fc)
+
 ## LPG · Dorian LPG Ltd. — ▼ -1.0 % · volumen 0.9x lo normal
 Cierre 46.2 (2026-12-03) · 5 días +1.0 % · lo normal en un día: ±2.37 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -221,12 +229,6 @@ Cierre 46.2 (2026-12-03) · 5 días +1.0 % · lo normal en un día: ±2.37 %.
 - Analistas que dicen comprar: 73 % de 11.
   - 2026-12-04 · [Dorian (LPG) Stock May Be Overvalued As Earnings Durability Faces Scrutiny](https://finnhub.io/api/news?id=5c86d38146efb3b1dc6bbfe4602dd6ad249c056073f8509976a2a95fb674d8e4)
 
-## AII · American Integrity Insurance Gr — ▲ +2.3 % · volumen 1.1x lo normal
-Cierre 29.72 (2026-12-03) · 5 días +2.6 % · lo normal en un día: ±2.65 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
-
 ## IBEX · IBEX Limited — ▼ -0.5 % · volumen 0.8x lo normal
 Cierre 60.39 (2026-12-03) · 5 días +4.5 % · lo normal en un día: ±4.05 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -234,13 +236,11 @@ Cierre 60.39 (2026-12-03) · 5 días +4.5 % · lo normal en un día: ±4.05 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
-## DFIN · Donnelley Financial Solutions,  — ▲ +0.1 % · volumen 1.5x lo normal
-Cierre 64.73 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±1.71 %.
+## AII · American Integrity Insurance Gr — ▲ +2.3 % · volumen 1.1x lo normal
+Cierre 29.72 (2026-12-03) · 5 días +2.6 % · lo normal en un día: ±2.65 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
-- Analistas que dicen comprar: 89 % de 9.
-  - 2026-12-03 · [Donnelley Financial Solution (NYSE:DFIN): A GARP Case Built on Profitable Growth](https://finnhub.io/api/news?id=2bcda313bce68ff6592bb2674168805a492ad6c610960b12b867f4ca7aadc1fc)
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 80 % de 10.
 
 ## JAKK · JAKKS Pacific, Inc. — ▼ -4.3 % · volumen 1.3x lo normal
 Cierre 30.91 (2026-12-03) · 5 días -5.5 % · lo normal en un día: ±3.13 %.
@@ -250,6 +250,12 @@ Cierre 30.91 (2026-12-03) · 5 días -5.5 % · lo normal en un día: ±3.13 %.
 - Analistas que dicen comprar: 88 % de 8.
   - 2026-12-02 · [Can Hasbro Sustain Magic's 2027 Growth Outlook Despite a Q4 Decline?](https://finnhub.io/api/news?id=ee420be37efe283026955e982428618c2765d472322eb575b84bf2bbc2ab1afa)
   - 2026-11-30 · [JAKKS Pacific (NASDAQ:JAKK) Passes Minervini Trend Template With High Growth Momentum](https://finnhub.io/api/news?id=d69b3ce5a931f2d670206cfebf858d87964d5e28ed861129e0d970a73e98a6a9)
+
+## CCSI · Consensus Cloud Solutions, Inc. — ▲ +1.5 % · volumen 0.7x lo normal
+Cierre 42.05 (2026-12-03) · 5 días +2.1 % · lo normal en un día: ±4.72 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 90 % de 10.
 
 ## OPRT · Oportun Financial Corporation — ▼ -5.5 % · volumen 0.6x lo normal
 Cierre 10.57 (2026-12-03) · 5 días -1.5 % · lo normal en un día: ±7.41 %.
