@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T22:19:20+00:00",
+ "actualizado": "2026-12-04T09:06:48+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -162,7 +162,7 @@
  },
  "lista": {
   "fecha": "2026-12-03",
-  "hora": "2026-12-03T22:19Z",
+  "hora": "2026-12-04T09:04Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-03",
@@ -305,7 +305,7 @@
     "porque": "Causa probable: «This Growth Stock Exploded 156% After a Major Cancer Trial Breakthrough» (ensayo clínico, 2026-12-02).",
     "resumen": "Causa probable: «This Growth Stock Exploded 156% After a Major Cancer Trial Breakthrough» (ensayo clínico, 2026-12-02).",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic: 2026-12-12 (nota de resultados 3T, 12-nov-2026)",
@@ -341,6 +341,15 @@
      "volumen_rel": 0.5
     },
     "titulares": [
+     {
+      "fecha": "2026-12-04",
+      "titulo": "SLS Stock Slips Overnight As 3 Directors Disclose Planned Share Sales — Bulls Bet A Second AML Drug Can Steal The Show At ASH",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5e10d17c2ee3611dcb5fb49831607894851d19c792422d61fd027573e7152058",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-02",
       "titulo": "This Growth Stock Exploded 156% After a Major Cancer Trial Breakthrough",
@@ -409,6 +418,7 @@
      "sellas life sciences group sls cleared a phase 3 hurdle is it still be",
      "sellas life sciences group sls stock looks pricey after a very large r",
      "sellas life sciences sls climbs 14 ahead of a big moment",
+     "sls stock slips overnight as 3 directors disclose planned share sales",
      "sls stock tracks best month since june after leukemia vaccine win  sel",
      "this growth stock exploded 156 after a major cancer trial breakthrough"
     ],
@@ -756,12 +766,12 @@
     "cambio_5d_pct": 229.9,
     "sigma_pct": 14.32,
     "veces_normal": 1.2,
-    "volumen_rel": 9.9,
+    "volumen_rel": 10.1,
     "grande": true,
-    "porque": "Hay noticia («Trading Halt: Halt status updated at 8:55:00 AM ET: Quotation Resumption: News and Resumption Times», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
-    "resumen": "Hay noticia («Trading Halt: Halt status updated at 8:55:00 AM ET: Quotation Resumption: News and Resumption Times», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
+    "porque": "Causa probable: «SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs» (compra o fusión, 2026-12-04).",
+    "resumen": "Causa probable: «SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs» (compra o fusión, 2026-12-04).",
     "cambios": [
-     "17 titulares nuevos"
+     "25 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-29"
@@ -769,14 +779,20 @@
     "avisos": [
      {
       "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+17.3 % hoy (1.2x lo normal), volumen 9.9x. Hay noticia («Trading Halt: Halt status updated at 8:55:00 AM ET: Quotation Resumption: News and Resumption Times», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
+      "texto": "+17.3 % hoy (1.2x lo normal), volumen 10.1x. Causa probable: «SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs» (compra o fusión, 2026-12-04)."
+     },
+     {
+      "tipo": "NOTICIA IMPORTANTE",
+      "texto": "compra o fusión: «SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs»"
      }
     ],
     "avisos_nuevos": [],
     "avisados": [
+     "MOVIMIENTO GRANDE|+17.3 % hoy (1.2x lo normal), volumen 10.1x. Causa",
      "MOVIMIENTO GRANDE|+17.3 % hoy (1.2x lo normal), volumen 9.8x. Hay no",
      "MOVIMIENTO GRANDE|+17.3 % hoy (1.2x lo normal), volumen 9.9x. Hay no",
-     "MOVIMIENTO GRANDE|+28.6 % hoy (2.0x lo normal), volumen 7.3x. Hay no"
+     "MOVIMIENTO GRANDE|+28.6 % hoy (2.0x lo normal), volumen 7.3x. Hay no",
+     "NOTICIA IMPORTANTE|compra o fusión: «SEALSQ Provides Update regarding"
     ],
     "problemas": [],
     "nombre_fuente": "Sealsq Corp",
@@ -797,10 +813,93 @@
     },
     "titulares": [
      {
+      "fecha": "2026-12-04",
+      "titulo": "SEALSQ and Partners Advance Autonomous Energy Transaction Capabilities",
+      "fuente": "fiscal.ai",
+      "url": "https://www.newsfilecorp.com/release/327044/Eco-Wave-Power-SEALCOIN-SEALSQ-and-WISeQey-Advance-Toward-EndtoEnd-Autonomous-Energy-Transactions-Following-Quantum-Days-Demonstration",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "titulo": "SEALSQ Lists on Euronext Growth Paris",
+      "fuente": "fiscal.ai",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/wiseqey-aktie-zieht-krafitg-an-tochter-sealsq-startet-boersenhandel-in-paris-1036818300",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "titulo": "SEALSQ Announces Distribution of Quantum Shield QS7001 Evaluation Kits",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414638/0/en/sealsq-to-provide-qs7001-post-quantum-evaluation-kits-to-partners-as-u-s-industry-urges-faster-migration.html",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "titulo": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a5c4476ec8665ee3b36bab2d96ea6f23f9b0a037c1f8e72c293a5e7e75005c9d",
+      "causas": [
+       "compra o fusión"
+      ],
+      "nueva": true,
+      "importante": true
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Most Active Stocks: December 3, 2026",
+      "fuente": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=f3a1fda9ef1b7df725e443b4e108151c1f250233f7345f7a0b1722a135584ad3",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "SEALSQ to Supply QS7001 Post-Quantum Evaluation Kits as US Technology Industry Calls for Faster Cryptographic Migration",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b49223840a5575ad6e66d0f7f19e76d8bae1fc02c7801d98bed0ea2d9c0e0ddc",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "BC-Most Active Stocks",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=42c316e06eab03f72522a3d4afec2013c7bcd020dcf3b05f263567e2a6ea4e68",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-03",
       "titulo": "Premarket Movers for Dec. 3, 2026: Gainers and Losers",
       "fuente": "ChartMill",
       "url": "https://finnhub.io/api/news?id=e0bea0542c2df2c85f5fb4864ede62180cb2826b4189a50d105e28e3fd2926f7",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Eco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=84d6325d5b454f52be13c2b9aa0dca249f2c2af204e1f221a63f67f16090f5b9",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "SEALSQ to Provide QS7001 Post-Quantum Evaluation Kits to Partners as U.S. Industry Urges Faster Migration",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5acb120e176c7338899e58a075afca8c860d33338d41f2907fd230c38f7be625",
       "causas": [],
       "nueva": true,
       "importante": false
@@ -849,87 +948,6 @@
       "causas": [],
       "nueva": true,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "12 Information Technology Stocks Moving In Thursday's Pre-Market Session",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=61c468ea683814ad3a7313e3ab4977a7318d7b01811730649a30cee189f4255e",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "IonQ Stock Is Soaring Thursday: What's Going On?",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=903d509f416a6f6ab93bab0a81638c52976255f0f1e1bb08a3a60e887de932f4",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "Shares of semiconductor and chip companies are trading lower due to volatility initiated from South Korea after Samsung and SK Hynix fell, dragging down the KOPSI and U.S. peers. Also, weakness within the industry may result from growing energy costs after the U.S. and Iran exchanged blows and President Trump's recent comments.",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=1670beef4ee4fb5f5fc8204f1e90ac023b43f181ff3d4ebb999904052ffb4d10",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "D-Wave Quantum Stock Is Surging Thursday: What's Going On?",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=a1274a8e40786380da42962d9fe3e59fdeb9ff45323209ac0d9827f5a7658c97",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4fa9326f9edb7078f7ca32eb27ea9760dacfd3879b11151e5435cef80ca26f2b",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "SEALSQ Celebrates Listing and Commencement of Trading on Euronext Growth Paris",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=fde6937f7c075d802e23120cb55b2ee5c668d69edacdb170b57b30e3c3571797",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Today's US Market Movers: Top Gainers and Losers",
-      "fuente": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=33b233ac58ae42377d24e9daf5d997676a6255ce4bd5507acbcea6509babf4e0",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Most Active US Stocks on December 2, 2026: High Volume in Decliners and Gainers",
-      "fuente": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=ab4f280785d0de02ed536fe2c0da1490905cd7a8a393764deb1e31d71a5bcae8",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Arqit To Collaborate With Rad On Quantum-Safe Encryption",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=ae10efa389d5d17c11f93a8e9e60e917c7a1170077c455bc0b306ee76c401d87",
-      "causas": [],
-      "nueva": true,
-      "importante": false
      }
     ],
     "vistos": [
@@ -942,7 +960,9 @@
      "bcmost active stocks",
      "bitcoin crashes 12 on ai encryption scare cloudflare palo alto and qua",
      "dwave quantum stock is surging thursday whats going on",
+     "eco wave power sealcoin sealsq and wiseqey advance toward endtoend aut",
      "ionq stock is soaring thursday whats going on",
+     "most active stocks december 3 2026",
      "most active us stocks on december 2 2026 high volume in decliners and",
      "most active us stocks today penny stocks show wide swings as large cap",
      "november 30 2026 gap stocks notable gapups and gapdowns",
@@ -950,12 +970,18 @@
      "premarket movers for dec 3 2026 gainers and losers",
      "premarket movers for nov 30 2026 gainers and losers",
      "quantum computing stocks bounce but narrow speculative rally points to",
+     "sealsq and partners advance autonomous energy transaction capabilities",
+     "sealsq announces distribution of quantum shield qs7001 evaluation kits",
      "sealsq celebrates listing and commencement of trading on euronext grow",
      "sealsq finds no practical impact on its products from anthropics postq",
      "sealsq issues assessment of anthropic research on latticebased cryptog",
+     "sealsq lists on euronext growth paris",
+     "sealsq provides update regarding its loi to acquire quintessencelabs",
      "sealsq to participate in maxim groups emerging quantum technology conf",
      "sealsq to present quantum highway strategy at maxim groups emerging qu",
+     "sealsq to provide qs7001 postquantum evaluation kits to partners as us",
      "sealsq to provide quantum shield qs7001 evaluation kits to partners de",
+     "sealsq to supply qs7001 postquantum evaluation kits as us technology i",
      "sealsq wiseqey and wecan group collaborate on postquantum security for",
      "shares of semiconductor and chip companies are trading lower due to vo",
      "shares of several semiconductor stocks are trading lower in possible s",
@@ -992,7 +1018,7 @@
     "cambio_5d_pct": 160.1,
     "sigma_pct": 14.18,
     "veces_normal": 0.4,
-    "volumen_rel": 11.3,
+    "volumen_rel": 11.4,
     "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
@@ -1214,28 +1240,31 @@
     "grupo": "cartera",
     "fecha": "2026-12-03",
     "fecha_anterior": "2026-12-02",
-    "cierre": 0.4,
-    "cambio_pct": 32.2,
-    "cambio_5d_pct": 88.9,
+    "cierre": 0.39,
+    "cambio_pct": 30.0,
+    "cambio_5d_pct": 85.7,
     "sigma_pct": 8.02,
-    "veces_normal": 4.0,
-    "volumen_rel": 4.5,
+    "veces_normal": 3.7,
+    "volumen_rel": 13.9,
     "grande": true,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "cambios": [],
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-01-20"
     ],
     "avisos": [
      {
       "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+32.2 % hoy (4.0x lo normal), volumen 4.5x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
+      "texto": "+30.0 % hoy (3.7x lo normal), volumen 13.9x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
     "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|+26.7 % hoy (3.3x lo normal), volumen 4.0x. No hay",
+     "MOVIMIENTO GRANDE|+30.0 % hoy (3.7x lo normal), volumen 13.9x. No ha",
      "MOVIMIENTO GRANDE|+32.2 % hoy (4.0x lo normal), volumen 4.5x. No hay",
      "MOVIMIENTO GRANDE|+33.3 % hoy (4.2x lo normal), volumen 4.5x. No hay"
     ],
@@ -1256,8 +1285,20 @@
      "veces_normal": 0.3,
      "volumen_rel": 0.6
     },
-    "titulares": [],
-    "vistos": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-03",
+      "titulo": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4be36bcdff2d1344188aee7d3496e9e8f7727da19bda9d17d2afda06cd62eb36",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "01 quantum ahead of the curve as ai reshapes the global cybersecurity"
+    ],
     "sec_vistos": [],
     "anterior": {
      "fecha": null,
@@ -1335,7 +1376,7 @@
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-10 (tras el cierre)"
@@ -1351,6 +1392,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Netlist Announces Participation in 15th Annual NYC Summit",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=990e480afea0a280e39d85b5b3f31733a19dc03ca297264df09a68c6435085b9",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-02",
       "titulo": "Cohu to Participate in the 15th Annual NYC Summit Investor Conference",
@@ -1385,6 +1435,7 @@
      "cohu and delta design file trade secret misappropriation lawsuit again",
      "cohu to participate in the 15th annual nyc summit investor conference",
      "does cohu cohu trade at a discount as legal risks loom",
+     "netlist announces participation in 15th annual nyc summit",
      "why is cohu cohu down 292 since last earnings report"
     ],
     "sec_vistos": [
@@ -1560,15 +1611,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-11-28",
-      "titulo": "AXT Inc. (AXTI) Joins the Market’s Biggest Winners",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c1f62b05c7b645f080ca71062c8348b6f34c8486b793a6ec4afe8860a49eaa77",
-      "causas": [],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
@@ -1722,8 +1764,10 @@
     "volumen_rel": 1.0,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2026-12-09 (antes de abrir)"
     ],
@@ -1739,6 +1783,15 @@
     "referencia": null,
     "titulares": [
      {
+      "fecha": "2026-12-03",
+      "titulo": "Netlist Announces Participation in 15th Annual NYC Summit",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=990e480afea0a280e39d85b5b3f31733a19dc03ca297264df09a68c6435085b9",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-01",
       "titulo": "Samsung Electronics Increases Photomask Procurement Prices for Suppliers Including Photronics",
       "fuente": "fiscal.ai",
@@ -1749,6 +1802,7 @@
      }
     ],
     "vistos": [
+     "netlist announces participation in 15th annual nyc summit",
      "samsung electronics increases photomask procurement prices for supplie",
      "wall street bulls look optimistic about photronics plab should you buy"
     ],
@@ -1787,7 +1841,7 @@
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "cambios": [
-     "1 titular nuevo"
+     "3 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre)"
@@ -1805,6 +1859,24 @@
     "titulares": [
      {
       "fecha": "2026-12-03",
+      "titulo": "Castle Biosciences Issues Letter to Stockholders Ahead of 2026 Annual Meeting",
+      "fuente": "fiscal.ai",
+      "url": "https://www.newswire.com/newsroom?page=2",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Wall Street Analysts Think Castle Biosciences (CSTL) Could Surge 29.08%: Read This Before Placing a Bet",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d7eb6c3ee6f6df70ceb734fd31a9e7110cb1d167a1df4deabfb036f2530e7e72",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
       "titulo": "Castle Biosciences (CSTL) Stock May Be Undervalued Given Its Sales Story",
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=277dddbb418885c5735108cb47eedf520201af57389896a0d9eb20b69ec9cce2",
@@ -1814,7 +1886,9 @@
      }
     ],
     "vistos": [
-     "castle biosciences cstl stock may be undervalued given its sales story"
+     "castle biosciences cstl stock may be undervalued given its sales story",
+     "castle biosciences issues letter to stockholders ahead of 2026 annual",
+     "wall street analysts think castle biosciences cstl could surge 2908 re"
     ],
     "sec_vistos": [],
     "anterior": {
@@ -1842,7 +1916,7 @@
     "porque": "Hay noticia («Blue Bird (BLBD) Beats Q4 Earnings and Revenue Estimates», resultados) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
     "resumen": "Hay noticia («Blue Bird (BLBD) Beats Q4 Earnings and Revenue Estimates», resultados) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
     "cambios": [
-     "21 titulares nuevos",
+     "28 titulares nuevos",
      "fecha de resultados cambiada: 2027-02-02",
      "resultados del 2026-12-02: BPA 1.48 (esperado 1.4612), ventas 603.0 M (esperadas 560.3 M)"
     ],
@@ -1885,6 +1959,35 @@
     "referencia": null,
     "titulares": [
      {
+      "fecha": "2026-12-04",
+      "titulo": "What’s Driving Investors Away From Blue Bird (BLBD)",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0f8ab40aeac4373118eeed72f11c6bcf3d59881a12181479f3d732a00ec7d240",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Blue Bird (BLBD) Dropped, So What Is Driving Attention Now?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7c64fc4eebd782dbcb49956fb704790dac578d276106d624082867147558f306",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Blue Bird Corporation Issues Fiscal 2027 Outlook and Receives Analyst Price Target Adjustments",
+      "fuente": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-blue-bird-price-target-to-67-from-82-maintains-buy-rating-ce7851dddd81fe26",
+      "causas": [
+       "analistas"
+      ],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-03",
       "titulo": "BofA Securities Adjusts Blue Bird Price Target to $67 From $82, Maintains Buy Rating",
       "fuente": "fiscal.ai",
@@ -1897,9 +2000,36 @@
      },
      {
       "fecha": "2026-12-03",
+      "titulo": "Blue Bird: 3 Key Takeaways for Long-Term Investors",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=383ca039f4093a4a6c397bd0535be017ca54a4d02c6a7176c4ccd0662676d257",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Why Blue Bird Corporation Stock Crashed Today",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ede86b6f5bf925f519e70b8a2f3b3a515b54bbbbd68b3e48ff97f4545708befb",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
       "titulo": "Premarket Movers for Dec. 3, 2026: Gainers and Losers",
       "fuente": "ChartMill",
       "url": "https://finnhub.io/api/news?id=e0bea0542c2df2c85f5fb4864ede62180cb2826b4189a50d105e28e3fd2926f7",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Why Is Blue Bird Stock Falling Today Despite Record Annual Results?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=30ab0fab844b47e18889b1c21493904e9bcb8f63f45fc1bcda77d638c1ddf54a",
       "causas": [],
       "nueva": true,
       "importante": false
@@ -1957,81 +2087,23 @@
      },
      {
       "fecha": "2026-12-03",
+      "titulo": "Blue Bird (BLBD) Q4 2026 Earnings Call Transcript",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=728b071a08c726d63b8e1ca5082b403e1b86b8850e944b68e3f3e4d211f9d149",
+      "causas": [
+       "resultados"
+      ],
+      "nueva": true,
+      "importante": true
+     },
+     {
+      "fecha": "2026-12-03",
       "titulo": "BTIG Maintains Buy on Blue Bird, Lowers Price Target to $60",
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=db09975641cc7df489f9e0bebae6ad12b0d6a2f539ad8ebf427839702dc3c675",
       "causas": [
        "analistas"
       ],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "Why Netskope Shares Are Trading Higher By Over 18%; Here Are 20 Stocks Moving Premarket",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4fa9326f9edb7078f7ca32eb27ea9760dacfd3879b11151e5435cef80ca26f2b",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "Blue Bird Q4 Earnings Call Highlights",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ea5b4b45ad7256d1c5f1cbb43b50242b5aa81e41c438ef0ae3389c720cfaf141",
-      "causas": [
-       "resultados"
-      ],
-      "nueva": true,
-      "importante": true
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Blue Bird Corporation Reports Fiscal 2026 Fourth Quarter Financial Results",
-      "fuente": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/blue-bird-fiscal-q4-adjusted-earnings-revenue-rise-ce7851dcd18dfe27",
-      "causas": [
-       "resultados"
-      ],
-      "nueva": true,
-      "importante": true
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Blue Bird Corp (BLBD) Q4 2026 Earnings Call Highlights: Record Fiscal 2026 Results, Micro Bird ...",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=90073883a0c04727aa1d88640916001c0b1a938316a9f117c0da0d7d3904e8d5",
-      "causas": [
-       "resultados"
-      ],
-      "nueva": true,
-      "importante": true
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Blue Bird Corp (NASDAQ:BLBD) Slumps After Revenue Beat as Fiscal 2027 Investment Plan Clouds Outlook",
-      "fuente": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=3aa2f14ca904902114d222db2a67e3c2f9b09c4f653d6494d2da71f33a93fac9",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Blue Bird Calls 2027 an Investment Year, Stock Drops 16%: Rapid Earnings Reaction",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=88dbd93583d64469639fc805b6696cf96e082ac2526aa6e2d34f4fd9b56d2996",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Blue Bird stock sinks amid 2027 \"investment year\" outlook",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f823d25868eb1964024aeb707cbca88ceda978b2b18a9eae4c61246e7a7a2220",
-      "causas": [],
       "nueva": true,
       "importante": false
      }
@@ -2042,12 +2114,16 @@
      "15 smallcap stocks trade at less than half the sp 500s sales multiple",
      "afterhours market movers dec 2 2026 session",
      "american eagle posts mixed q3 results joins blue bird c3ai and other b",
+     "blue bird 3 key takeaways for longterm investors",
      "blue bird analysts slash their forecasts following q4 results",
      "blue bird blbd beats q4 earnings and revenue estimates",
+     "blue bird blbd dropped so what is driving attention now",
+     "blue bird blbd q4 2026 earnings call transcript",
      "blue bird blbd stock still looks undervalued after its 207 run",
      "blue bird calls 2027 an investment year stock drops 16 rapid earnings",
      "blue bird corp blbd q4 2026 earnings call highlights record fiscal 202",
      "blue bird corp nasdaqblbd slumps after revenue beat as fiscal 2027 inv",
+     "blue bird corporation issues fiscal 2027 outlook and receives analyst",
      "blue bird corporation reports fiscal 2026 fourth quarter financial res",
      "blue bird fiscal q4 earnings snapshot",
      "blue bird q4 earnings call highlights",
@@ -2061,6 +2137,9 @@
      "needham maintains buy on blue bird lowers price target to 62",
      "premarket movers for dec 3 2026 gainers and losers",
      "wall street analysts think blue bird blbd is a good investment is it",
+     "whats driving investors away from blue bird blbd",
+     "why blue bird corporation stock crashed today",
+     "why is blue bird stock falling today despite record annual results",
      "why netskope shares are trading higher by over 18 here are 20 stocks m"
     ],
     "sec_vistos": [
@@ -2093,7 +2172,7 @@
     "cambio_5d_pct": -0.6,
     "sigma_pct": 3.1,
     "veces_normal": 0.2,
-    "volumen_rel": 0.8,
+    "volumen_rel": 1.1,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2144,7 +2223,9 @@
     "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "cambios": [],
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-02 (tras el cierre)"
     ],
@@ -2159,6 +2240,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Riley Exploration Permian (REPX) is an Incredible Growth Stock: 3 Reasons Why",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6e320fa67e1a19387557d00cc02060c9a61e12ea8c783f4267052adac8d82ef2",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-01",
       "titulo": "Riley Exploration Permian Insider Sells Shares",
@@ -2196,6 +2286,7 @@
      "is the options market predicting a spike in riley exploration permian",
      "riley exploration permian delivers 20 oil production growth in q3 2026",
      "riley exploration permian insider sells shares",
+     "riley exploration permian repx is an incredible growth stock 3 reasons",
      "should value investors buy ring energy rei stock",
      "truist securities lowers price target for riley exploration permian in",
      "zackscom featured highlights include jabil vista energy and riley expl",
@@ -2340,8 +2431,10 @@
     "volumen_rel": 1.0,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-08"
     ],
@@ -2356,6 +2449,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Heritage Insurance Holdings, Inc. Announces Departure of Timothy Moura",
+      "fuente": "Fintel",
+      "url": "https://finnhub.io/api/news?id=87273574b388fc0d425a68f2130e9d57b967bdc96a67b1e20546b76111dcb9ee",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-01",
       "titulo": "Heritage: 3 Key Takeaways for Long-Term Investors",
@@ -2395,6 +2497,7 @@
     ],
     "vistos": [
      "heritage 3 key takeaways for longterm investors",
+     "heritage insurance holdings inc announces departure of timothy moura",
      "hrtg falls 119 in a month as pricing weakens is there value ahead",
      "hrtg sets 50 million buyback for 2027 as capital allocation matters",
      "is hrtg worth buying at a discount with earnings risks still ahead"
@@ -2430,7 +2533,7 @@
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre)",
@@ -2457,6 +2560,15 @@
      "volumen_rel": 0.5
     },
     "titulares": [
+     {
+      "fecha": "2026-12-03",
+      "titulo": "Here's Why You Should Add RadNet Stock to Your Portfolio Now",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=280d6d17b0f833aea1ef9583e365152296426a515f10e290233fe32209c06e6c",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-02",
       "titulo": "Here's Why You Should Retain Baxter Stock in Your Portfolio for Now",
@@ -2525,6 +2637,7 @@
      "delcath systems to be featured on health uncensored with dr drew",
      "delcath systems to be featured on health uncensored with dr drew in se",
      "heres why you should add glaukos stock to your portfolio now",
+     "heres why you should add radnet stock to your portfolio now",
      "heres why you should add revvity stock to your portfolio now",
      "heres why you should retain baxter stock in your portfolio for now",
      "heres why you should retain davita stock in your portfolio for now",
@@ -2681,6 +2794,71 @@
      "resultados_recientes": null
     }
    },
+   "LPG": {
+    "nombre": "Dorian LPG Ltd.",
+    "sector": "Energy",
+    "grupo": "ideas",
+    "fecha": "2026-12-03",
+    "fecha_anterior": "2026-12-02",
+    "cierre": 46.2,
+    "cambio_pct": -1.03,
+    "cambio_5d_pct": 1.0,
+    "sigma_pct": 2.37,
+    "veces_normal": 0.4,
+    "volumen_rel": 0.9,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-03"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Dorian LPG Ltd.",
+    "recs_pct_compra": 72.7,
+    "recs_n": 11,
+    "proximos_resultados": "2027-02-03",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLE",
+     "fecha": "2026-12-03",
+     "fecha_anterior": "2026-12-02",
+     "cierre": 62.83,
+     "cambio_pct": -1.27,
+     "cambio_5d_pct": 3.2,
+     "sigma_pct": 1.74,
+     "veces_normal": 0.7,
+     "volumen_rel": 0.6
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Dorian (LPG) Stock May Be Overvalued As Earnings Durability Faces Scrutiny",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5c86d38146efb3b1dc6bbfe4602dd6ad249c056073f8509976a2a95fb674d8e4",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "dorian lpg stock may be overvalued as earnings durability faces scruti"
+    ],
+    "sec_vistos": [],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
    "AII": {
     "nombre": "American Integrity Insurance Gr",
     "sector": "Financial Services",
@@ -2796,17 +2974,17 @@
      "resultados_recientes": null
     }
    },
-   "LPG": {
-    "nombre": "Dorian LPG Ltd.",
-    "sector": "Energy",
+   "IBEX": {
+    "nombre": "IBEX Limited",
+    "sector": "Technology",
     "grupo": "ideas",
     "fecha": "2026-12-03",
     "fecha_anterior": "2026-12-02",
-    "cierre": 46.2,
-    "cambio_pct": -1.03,
-    "cambio_5d_pct": 1.0,
-    "sigma_pct": 2.37,
-    "veces_normal": 0.4,
+    "cierre": 60.39,
+    "cambio_pct": -0.48,
+    "cambio_5d_pct": 4.5,
+    "sigma_pct": 4.05,
+    "veces_normal": 0.1,
     "volumen_rel": 0.8,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
@@ -2819,43 +2997,39 @@
     "avisos_nuevos": [],
     "avisados": [],
     "problemas": [],
-    "nombre_fuente": "Dorian LPG Ltd.",
-    "recs_pct_compra": 72.7,
-    "recs_n": 11,
+    "nombre_fuente": "Ibex Ltd",
+    "recs_pct_compra": 0.0,
+    "recs_n": 7,
     "proximos_resultados": "2027-02-03",
     "resultados_recientes": null,
     "referencia": {
-     "ticker": "XLE",
+     "ticker": "QQQ",
      "fecha": "2026-12-03",
      "fecha_anterior": "2026-12-02",
-     "cierre": 62.83,
-     "cambio_pct": -1.27,
-     "cambio_5d_pct": 3.2,
-     "sigma_pct": 1.74,
-     "veces_normal": 0.7,
+     "cierre": 672.16,
+     "cambio_pct": 0.89,
+     "cambio_5d_pct": 6.0,
+     "sigma_pct": 2.96,
+     "veces_normal": 0.3,
      "volumen_rel": 0.6
     },
-    "titulares": [
-     {
-      "fecha": "2026-11-28",
-      "titulo": "Dorian LPG (NYSE:LPG): A GARP Screen for Growth at a Reasonable Price",
-      "fuente": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=44df06e3fa762ba6ef2e28af9ddc9d7784be79e826acc1fcc8b489f4a071f4a4",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     }
-    ],
+    "titulares": [],
     "vistos": [
-     "dorian lpg nyselpg a garp screen for growth at a reasonable price"
+     "ibex nasdaqibex a peter lynchstyle garp opportunity"
     ],
-    "sec_vistos": [],
+    "sec_vistos": [
+     "2026-11-16Fondo grande >5 % (13G)"
+    ],
     "anterior": {
-     "fecha": null,
-     "vistos": null,
-     "sec_vistos": null,
-     "recs_pct_compra": null,
-     "proximos_resultados": null,
+     "fecha": "2026-12-02",
+     "vistos": [
+      "ibex nasdaqibex a peter lynchstyle garp opportunity"
+     ],
+     "sec_vistos": [
+      "2026-11-16Fondo grande >5 % (13G)"
+     ],
+     "recs_pct_compra": 0.0,
+     "proximos_resultados": "2027-02-03",
      "resultados_recientes": null
     }
    },
@@ -2955,65 +3129,6 @@
      "resultados_recientes": null
     }
    },
-   "IBEX": {
-    "nombre": "IBEX Limited",
-    "sector": "Technology",
-    "grupo": "ideas",
-    "fecha": "2026-12-03",
-    "fecha_anterior": "2026-12-02",
-    "cierre": 60.39,
-    "cambio_pct": -0.48,
-    "cambio_5d_pct": 4.5,
-    "sigma_pct": 4.05,
-    "veces_normal": 0.1,
-    "volumen_rel": 0.8,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-03"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Ibex Ltd",
-    "recs_pct_compra": 0.0,
-    "recs_n": 7,
-    "proximos_resultados": "2027-02-03",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "QQQ",
-     "fecha": "2026-12-03",
-     "fecha_anterior": "2026-12-02",
-     "cierre": 672.16,
-     "cambio_pct": 0.89,
-     "cambio_5d_pct": 6.0,
-     "sigma_pct": 2.96,
-     "veces_normal": 0.3,
-     "volumen_rel": 0.6
-    },
-    "titulares": [],
-    "vistos": [
-     "ibex nasdaqibex a peter lynchstyle garp opportunity"
-    ],
-    "sec_vistos": [
-     "2026-11-16Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-02",
-     "vistos": [
-      "ibex nasdaqibex a peter lynchstyle garp opportunity"
-     ],
-     "sec_vistos": [
-      "2026-11-16Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 0.0,
-     "proximos_resultados": "2027-02-03",
-     "resultados_recientes": null
-    }
-   },
    "JAKK": {
     "nombre": "JAKKS Pacific, Inc.",
     "sector": "Consumer Cyclical",
@@ -3025,7 +3140,7 @@
     "cambio_5d_pct": -5.5,
     "sigma_pct": 3.13,
     "veces_normal": 1.4,
-    "volumen_rel": 1.1,
+    "volumen_rel": 1.3,
     "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
@@ -3177,13 +3292,13 @@
    "EURUSD": {
     "nombre": "Euro/dólar (para pasar tus acciones de dólares a euros)",
     "sector": "materia prima",
-    "fecha": "2026-12-03",
-    "fecha_anterior": "2026-12-02",
+    "fecha": "2026-12-04",
+    "fecha_anterior": "2026-12-03",
     "cierre": 1.08,
-    "cambio_pct": -0.34,
-    "cambio_5d_pct": -1.4,
-    "sigma_pct": 0.35,
-    "veces_normal": 1.0,
+    "cambio_pct": -0.36,
+    "cambio_5d_pct": -1.5,
+    "sigma_pct": 0.34,
+    "veces_normal": 1.1,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
