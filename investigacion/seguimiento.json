@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T02:59:37+00:00",
+ "actualizado": "2026-12-05T04:06:29+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -14,39 +14,30 @@
     "tamano_max": "2 %",
     "informe": "investigacion/analisis/ORIC-2026-11-14.md"
    },
-   "fecha": "2026-12-03",
-   "cierre": 9.44,
-   "cambio_dia_pct": 0.6,
-   "ema9": 8.8,
-   "ma50": 10.41,
-   "ma200": 10.85,
-   "rsi": 53.6,
-   "volumen_rel": 0.89,
+   "fecha": "2026-12-04",
+   "cierre": 9.06,
+   "cambio_dia_pct": -4.0,
+   "ema9": 8.85,
+   "ma50": 10.33,
+   "ma200": 10.84,
+   "rsi": 49.5,
+   "volumen_rel": 0.61,
    "minimo_52s": 7.23,
    "maximo_52s": 14.68,
    "divergencia": false,
    "toca_soporte": false,
-   "vela_giro": true,
-   "estado": "SEÑAL DE ENTRADA",
-   "senales": [
-    {
-     "tipo": "B",
-     "texto": "dos cierres seguidos por encima de 9.3 $ (confirmación de cambio de tendencia)"
-    }
-   ],
-   "avisos": [
-    {
-     "tipo": "SEÑAL DE ENTRADA",
-     "texto": "señal B: dos cierres seguidos por encima de 9.3 $ (confirmación de cambio de tendencia)"
-    }
-   ],
+   "vela_giro": false,
+   "estado": "ATENTO",
+   "senales": [],
+   "avisos": [],
    "pistas": [
-    "cierra por encima de la EMA 9 (primer síntoma de freno)"
+    "cierra por encima de la EMA 9 (primer síntoma de freno)",
+    "baja con poco volumen (la venta se está secando)"
    ],
-   "distancia_entrada_pct": 11.1,
-   "distancia_stop_pct": 45.2,
-   "distancia_confirmacion_pct": 1.5,
-   "potencial_pct": 37.7,
+   "distancia_entrada_pct": 6.6,
+   "distancia_stop_pct": 39.4,
+   "distancia_confirmacion_pct": -2.6,
+   "potencial_pct": 43.5,
    "proximos_resultados": null,
    "historial": [
     {
@@ -150,19 +141,28 @@
     },
     {
      "fecha": "2026-12-03",
-     "cierre": 9.44,
-     "rsi": 53.6,
-     "ema9": 8.8,
-     "ma50": 10.41,
-     "volumen_rel": 0.89,
+     "cierre": "9.44",
+     "rsi": "53.6",
+     "ema9": "8.8",
+     "ma50": "10.41",
+     "volumen_rel": "0.89",
      "estado": "SEÑAL DE ENTRADA"
+    },
+    {
+     "fecha": "2026-12-04",
+     "cierre": 9.06,
+     "rsi": 49.5,
+     "ema9": 8.85,
+     "ma50": 10.33,
+     "volumen_rel": 0.61,
+     "estado": "ATENTO"
     }
    ]
   }
  },
  "lista": {
   "fecha": "2026-12-04",
-  "hora": "2026-12-05T02:57Z",
+  "hora": "2026-12-05T04:06Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-04",
