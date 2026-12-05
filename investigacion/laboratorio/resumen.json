@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,26 +1921,26 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 32,
-    "R_medio": -0.023,
+    "n": 34,
+    "R_medio": -0.014,
     "ic95": [
-     -0.343,
-     0.297
+     -0.33,
+     0.302
     ],
-    "R_alt_medio": -0.023,
-    "aciertos_pct": 43.8,
-    "pf": 0.94,
-    "R_total": -0.7,
+    "R_alt_medio": -0.014,
+    "aciertos_pct": 44.1,
+    "pf": 0.97,
+    "R_total": -0.5,
     "peor_caida_R": -4.5,
     "peor_racha": 7,
     "largos": 0,
-    "cortos": 32,
-    "dias": 9,
-    "ops_dia": 3.56,
+    "cortos": 34,
+    "dias": 10,
+    "ops_dia": 3.4,
     "por_anio": {
      "2026": {
-      "n": 32,
-      "R": -0.023
+      "n": 34,
+      "R": -0.014
      }
     },
     "anios_positivos": 0,
@@ -2509,6 +2509,10 @@
     {
      "f": "2026-12-03",
      "R": -0.73
+    },
+    {
+     "f": "2026-12-04",
+     "R": -0.47
     }
    ],
    "sombra_filtrada": {
@@ -3831,7 +3835,7 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 9,
+ "dias_sombra": 10,
  "ultimas_sombra": [
   {
    "fecha": "2026-11-16",
@@ -4280,6 +4284,34 @@
    "R": -0.446,
    "ret_pct": -6.686,
    "hueco": 0.2511
+  },
+  {
+   "fecha": "2026-12-04",
+   "estrategia": "corto_hueco",
+   "simbolo": "CHPT",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 11.7891,
+   "salida": 9.5348,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": 1.27,
+   "ret_pct": 19.053,
+   "hueco": 0.2962
+  },
+  {
+   "fecha": "2026-12-04",
+   "estrategia": "corto_hueco",
+   "simbolo": "SXTC",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 4.8075,
+   "salida": 5.5342,
+   "motivo": "stop",
+   "hora_salida": "12:12:00",
+   "R": -1.017,
+   "ret_pct": -15.253,
+   "hueco": 0.5516
   }
  ]
 }
