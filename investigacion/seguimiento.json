@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T04:06:29+00:00",
+ "actualizado": "2026-12-05T04:43:46+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -162,7 +162,7 @@
  },
  "lista": {
   "fecha": "2026-12-04",
-  "hora": "2026-12-05T04:06Z",
+  "hora": "2026-12-05T04:44Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-04",
@@ -1361,10 +1361,10 @@
     "fecha": "2026-12-04",
     "fecha_anterior": "2026-12-03",
     "cierre": 0.35,
-    "cambio_pct": -11.15,
-    "cambio_5d_pct": 57.5,
+    "cambio_pct": -10.26,
+    "cambio_5d_pct": 59.1,
     "sigma_pct": 10.17,
-    "veces_normal": 1.1,
+    "veces_normal": 1.0,
     "volumen_rel": 2.2,
     "grande": true,
     "porque": "Hay noticia («01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades», analistas) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
@@ -1376,11 +1376,12 @@
     "avisos": [
      {
       "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-11.2 % hoy (1.1x lo normal), volumen 2.2x. Hay noticia («01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades», analistas) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
+      "texto": "-10.3 % hoy (1.0x lo normal), volumen 2.2x. Hay noticia («01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades», analistas) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
      }
     ],
     "avisos_nuevos": [],
     "avisados": [
+     "MOVIMIENTO GRANDE|-10.3 % hoy (1.0x lo normal), volumen 2.2x. Hay no",
      "MOVIMIENTO GRANDE|-11.2 % hoy (1.1x lo normal), volumen 2.2x. Hay no"
     ],
     "problemas": [],
@@ -3022,6 +3023,91 @@
      "resultados_recientes": null
     }
    },
+   "OPRT": {
+    "nombre": "Oportun Financial Corporation",
+    "sector": "Financial Services",
+    "grupo": "ideas",
+    "fecha": "2026-12-04",
+    "fecha_anterior": "2026-12-03",
+    "cierre": 11.39,
+    "cambio_pct": 7.76,
+    "cambio_5d_pct": 2.5,
+    "sigma_pct": 3.52,
+    "veces_normal": 2.2,
+    "volumen_rel": 0.9,
+    "grande": false,
+    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-24"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Oportun Financial Corp",
+    "recs_pct_compra": 70.0,
+    "recs_n": 10,
+    "proximos_resultados": "2027-02-24",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLF",
+     "fecha": "2026-12-04",
+     "fecha_anterior": "2026-12-03",
+     "cierre": 56.45,
+     "cambio_pct": -0.27,
+     "cambio_5d_pct": -1.2,
+     "sigma_pct": 1.24,
+     "veces_normal": 0.2,
+     "volumen_rel": 0.9
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-04",
+      "titulo": "5 Value Stocks to Buy as the December Rally Faces Hurdles",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1c7cfde88f277806c67c000a27763aae4ec2bd7c70535c43a97a1e3f8358ce1e",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-11-30",
+      "titulo": "Sector Update: Financial Stocks Lean Lower Pre-Bell Monday",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=95e1faf102b78d9bd609f9fab1158170d5eaab8a838f0f96c50a16297efda6f1",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-11-30",
+      "titulo": "Oportun Secures $372 Million in Funding Through Asset Backed Securitization",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=96510e385da25af83dac92d85dacb0689f047b9a0a50bb7d75a1ad6726945752",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "5 value stocks to buy as the december rally faces hurdles",
+     "oportun secures 372 million in funding through asset backed securitiza",
+     "sector update financial stocks lean lower prebell monday"
+    ],
+    "sec_vistos": [],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
    "LPG": {
     "nombre": "Dorian LPG Ltd.",
     "sector": "Energy",
@@ -3194,6 +3280,88 @@
      "resultados_recientes": null
     }
    },
+   "JAKK": {
+    "nombre": "JAKKS Pacific, Inc.",
+    "sector": "Consumer Cyclical",
+    "grupo": "ideas",
+    "fecha": "2026-12-04",
+    "fecha_anterior": "2026-12-03",
+    "cierre": 32.26,
+    "cambio_pct": 4.37,
+    "cambio_5d_pct": -2.7,
+    "sigma_pct": 2.78,
+    "veces_normal": 1.6,
+    "volumen_rel": 0.8,
+    "grande": false,
+    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "cambios": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-17"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "JAKKS Pacific Inc",
+    "recs_pct_compra": 87.5,
+    "recs_n": 8,
+    "proximos_resultados": "2027-02-17",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLY",
+     "fecha": "2026-12-04",
+     "fecha_anterior": "2026-12-03",
+     "cierre": 119.95,
+     "cambio_pct": -0.68,
+     "cambio_5d_pct": -0.0,
+     "sigma_pct": 1.85,
+     "veces_normal": 0.4,
+     "volumen_rel": 0.7
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-02",
+      "titulo": "Can Hasbro Sustain Magic's 2027 Growth Outlook Despite a Q4 Decline?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ee420be37efe283026955e982428618c2765d472322eb575b84bf2bbc2ab1afa",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     },
+     {
+      "fecha": "2026-11-30",
+      "titulo": "JAKKS Pacific (NASDAQ:JAKK) Passes Minervini Trend Template With High Growth Momentum",
+      "fuente": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=d69b3ce5a931f2d670206cfebf858d87964d5e28ed861129e0d970a73e98a6a9",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "can hasbro sustain magics 2027 growth outlook despite a q4 decline",
+     "jakks pacific nasdaqjakk passes minervini trend template with high gro"
+    ],
+    "sec_vistos": [
+     "2026-07-14Fondo grande >5 % (13G)",
+     "2026-07-28Fondo grande >5 % (13G)"
+    ],
+    "anterior": {
+     "fecha": "2026-12-03",
+     "vistos": [
+      "can hasbro sustain magics 2027 growth outlook despite a q4 decline",
+      "jakks pacific nasdaqjakk passes minervini trend template with high gro"
+     ],
+     "sec_vistos": [
+      "2026-07-14Fondo grande >5 % (13G)",
+      "2026-07-28Fondo grande >5 % (13G)"
+     ],
+     "recs_pct_compra": 87.5,
+     "proximos_resultados": "2027-02-17",
+     "resultados_recientes": null
+    }
+   },
    "AII": {
     "nombre": "American Integrity Insurance Gr",
     "sector": "Financial Services",
@@ -3356,151 +3524,6 @@
      ],
      "recs_pct_compra": 0.0,
      "proximos_resultados": "2027-02-03",
-     "resultados_recientes": null
-    }
-   },
-   "JAKK": {
-    "nombre": "JAKKS Pacific, Inc.",
-    "sector": "Consumer Cyclical",
-    "grupo": "ideas",
-    "fecha": "2026-12-04",
-    "fecha_anterior": "2026-12-03",
-    "cierre": 32.26,
-    "cambio_pct": 4.37,
-    "cambio_5d_pct": -2.7,
-    "sigma_pct": 2.78,
-    "veces_normal": 1.6,
-    "volumen_rel": 0.8,
-    "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-17"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "JAKKS Pacific Inc",
-    "recs_pct_compra": 87.5,
-    "recs_n": 8,
-    "proximos_resultados": "2027-02-17",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "XLY",
-     "fecha": "2026-12-04",
-     "fecha_anterior": "2026-12-03",
-     "cierre": 119.95,
-     "cambio_pct": -0.68,
-     "cambio_5d_pct": -0.0,
-     "sigma_pct": 1.85,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.7
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-02",
-      "titulo": "Can Hasbro Sustain Magic's 2027 Growth Outlook Despite a Q4 Decline?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ee420be37efe283026955e982428618c2765d472322eb575b84bf2bbc2ab1afa",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-11-30",
-      "titulo": "JAKKS Pacific (NASDAQ:JAKK) Passes Minervini Trend Template With High Growth Momentum",
-      "fuente": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=d69b3ce5a931f2d670206cfebf858d87964d5e28ed861129e0d970a73e98a6a9",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "can hasbro sustain magics 2027 growth outlook despite a q4 decline",
-     "jakks pacific nasdaqjakk passes minervini trend template with high gro"
-    ],
-    "sec_vistos": [
-     "2026-07-14Fondo grande >5 % (13G)",
-     "2026-07-28Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-03",
-     "vistos": [
-      "can hasbro sustain magics 2027 growth outlook despite a q4 decline",
-      "jakks pacific nasdaqjakk passes minervini trend template with high gro"
-     ],
-     "sec_vistos": [
-      "2026-07-14Fondo grande >5 % (13G)",
-      "2026-07-28Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 87.5,
-     "proximos_resultados": "2027-02-17",
-     "resultados_recientes": null
-    }
-   },
-   "CCSI": {
-    "nombre": "Consensus Cloud Solutions, Inc.",
-    "sector": "Technology",
-    "grupo": "ideas",
-    "fecha": "2026-12-04",
-    "fecha_anterior": "2026-12-03",
-    "cierre": 42.71,
-    "cambio_pct": 1.57,
-    "cambio_5d_pct": 2.5,
-    "sigma_pct": 4.69,
-    "veces_normal": 0.3,
-    "volumen_rel": 0.7,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Movimiento normal para esta acción.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
-    "catalizadores": [],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Consensus Cloud Solutions Inc",
-    "recs_pct_compra": 90.0,
-    "recs_n": 10,
-    "proximos_resultados": null,
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "QQQ",
-     "fecha": "2026-12-04",
-     "fecha_anterior": "2026-12-03",
-     "cierre": 654.41,
-     "cambio_pct": -2.64,
-     "cambio_5d_pct": 0.5,
-     "sigma_pct": 2.96,
-     "veces_normal": 0.9,
-     "volumen_rel": 0.9
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-04",
-      "titulo": "Are Computer and Technology Stocks Lagging  Axcelis Technologies (ACLS) This Year?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ffabd42bfebc2c1e3eeb37ccd751e33da92106a596982a340534eeff97c3da1b",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "are computer and technology stocks lagging  axcelis technologies acls"
-    ],
-    "sec_vistos": [],
-    "anterior": {
-     "fecha": "2026-12-03",
-     "vistos": [],
-     "sec_vistos": [],
-     "recs_pct_compra": 90.0,
-     "proximos_resultados": null,
      "resultados_recientes": null
     }
    }

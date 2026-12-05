@@ -2,7 +2,7 @@
 
 ## Resumen (5 líneas)
 1. Mercado (S&P 500, SPY): -1.5 % hoy.
-2. Movimientos grandes: BTQ -14.1 %, OONEF -11.2 %, AXTI -11.3 %.
+2. Movimientos grandes: BTQ -14.1 %, OONEF -10.3 %, AXTI -11.3 %.
 3. Noticias importantes nuevas: COHU, BLBD.
 4. Resultados en los próximos 14 días: PLAB (2026-12-09).
 5. Datos: todas las empresas se leyeron bien.
@@ -85,8 +85,8 @@ Cierre 1.0 (2026-12-04) · 5 días +13.5 % · lo normal en un día: ±16.63 %.
   - 2026-12-04 · [Zura Bio Limited Furnishes Updated Corporate Presentation](https://www.nasdaq.com/articles/zura-bio-limited-provided-corporate-presentation-dated-december-3-2026)
   - 2026-12-03 · [Canaccord Genuity Initiates Coverage On Zura Bio with Hold Rating, Announces Price Target of $2](https://finnhub.io/api/news?id=8be24649f417c8d342be361daf06d1c4a8fb7c0a9b06d1a7caa932d0d8c19062) [analistas]
 
-## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -11.2 % · volumen 2.2x lo normal ⚠️
-Cierre 0.35 (2026-12-04) · 5 días +57.5 % · lo normal en un día: ±10.17 %.
+## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -10.3 % · volumen 2.2x lo normal ⚠️
+Cierre 0.35 (2026-12-04) · 5 días +59.1 % · lo normal en un día: ±10.17 %.
 - **Por qué:** Hay noticia («01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades», analistas) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-01-20.
@@ -201,6 +201,16 @@ Cierre 18.18 (2026-12-04) · 5 días +0.7 % · lo normal en un día: ±2.85 %.
 - Analistas que dicen comprar: 86 % de 7.
   - 2026-12-04 · [Deutsche Bank Research Raises Price Target for ASOS plc](https://www.finanzen.ch/analyse/asos-buy-1124562) [analistas]
 
+## OPRT · Oportun Financial Corporation — ▲ +7.8 % · volumen 0.9x lo normal
+Cierre 11.39 (2026-12-04) · 5 días +2.5 % · lo normal en un día: ±3.52 %.
+- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
+  - 2026-12-04 · [5 Value Stocks to Buy as the December Rally Faces Hurdles](https://finnhub.io/api/news?id=1c7cfde88f277806c67c000a27763aae4ec2bd7c70535c43a97a1e3f8358ce1e)
+  - 2026-11-30 · [Sector Update: Financial Stocks Lean Lower Pre-Bell Monday](https://finnhub.io/api/news?id=95e1faf102b78d9bd609f9fab1158170d5eaab8a838f0f96c50a16297efda6f1)
+  - 2026-11-30 · [Oportun Secures $372 Million in Funding Through Asset Backed Securitization](https://finnhub.io/api/news?id=96510e385da25af83dac92d85dacb0689f047b9a0a50bb7d75a1ad6726945752)
+
 ## LPG · Dorian LPG Ltd. — ▲ +0.5 % · volumen 0.8x lo normal
 Cierre 46.42 (2026-12-04) · 5 días +1.3 % · lo normal en un día: ±2.15 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -216,6 +226,13 @@ Cierre 64.36 (2026-12-04) · 5 días -2.2 % · lo normal en un día: ±1.62 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
 
+## JAKK · JAKKS Pacific, Inc. — ▲ +4.4 % · volumen 0.8x lo normal
+Cierre 32.26 (2026-12-04) · 5 días -2.7 % · lo normal en un día: ±2.78 %.
+- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
+- Analistas que dicen comprar: 88 % de 8.
+
 ## AII · American Integrity Insurance Gr — ▲ +0.2 % · volumen 0.7x lo normal
 Cierre 29.78 (2026-12-04) · 5 días +2.5 % · lo normal en un día: ±2.68 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -228,20 +245,6 @@ Cierre 61.51 (2026-12-04) · 5 días +4.9 % · lo normal en un día: ±4.07 %.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
-
-## JAKK · JAKKS Pacific, Inc. — ▲ +4.4 % · volumen 0.8x lo normal
-Cierre 32.26 (2026-12-04) · 5 días -2.7 % · lo normal en un día: ±2.78 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
-- Analistas que dicen comprar: 88 % de 8.
-
-## CCSI · Consensus Cloud Solutions, Inc. — ▲ +1.6 % · volumen 0.7x lo normal
-Cierre 42.71 (2026-12-04) · 5 días +2.5 % · lo normal en un día: ±4.69 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
-- Analistas que dicen comprar: 90 % de 10.
-  - 2026-12-04 · [Are Computer and Technology Stocks Lagging  Axcelis Technologies (ACLS) This Year?](https://finnhub.io/api/news?id=ffabd42bfebc2c1e3eeb37ccd751e33da92106a596982a340534eeff97c3da1b)
 
 # Materias primas
 

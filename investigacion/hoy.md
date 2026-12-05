@@ -1,6 +1,6 @@
 # Carpeta del día · 05/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-05 04:06 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-05 04:43 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · AXTI a 36.70 $ está en su zona de entrada (≤ 38.0), potencial 63% hasta objetivo
@@ -27,7 +27,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-05 04:06 UTC. Sigues 
 - 18/12 **ANIP** · Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #4 **OPRT** · nota 70.0 · GARP (crecimiento a buen precio)
+- #6 **OPRT** · nota 69.6 · GARP (crecimiento a buen precio)
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)
