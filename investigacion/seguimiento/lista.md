@@ -36,10 +36,11 @@ Cierre 4.47 (2026-12-04) · 5 días -4.1 % · lo normal en un día: ±6.14 %.
 ## KURA · Kura Oncology — ▼ -3.5 % · volumen 0.5x lo normal
 Cierre 8.27 (2026-12-04) · 5 días -1.7 % · lo normal en un día: ±5.52 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-03 (tras el cierre).
 - Analistas que dicen comprar: 91 % de 22.
   - 2026-12-04 · [Kura Oncology Announces Inducement Grants for New Employees](https://www.globenewswire.com/news-release/2026/12/04/3415466/35186/en/kura-oncology-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html)
+  - 2026-12-04 · [Kura Oncology Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)](https://finnhub.io/api/news?id=a5649d56e42c27d8c874a3f1d2fa293a4d73953247441c83b82836ffd62099e0)
 
 ## MAIA · MAIA Biotechnology — ▼ -4.0 % · volumen 0.3x lo normal
 Cierre 1.19 (2026-12-04) · 5 días +0.8 % · lo normal en un día: ±7.37 %.
@@ -58,9 +59,10 @@ Cierre 9.6 (2026-12-04) · 5 días +13.3 % · lo normal en un día: ±5.07 %.
 ## LAES · SEALSQ — ▼ -4.5 % · volumen 2.0x lo normal
 Cierre 3.37 (2026-12-04) · 5 días +146.0 % · lo normal en un día: ±14.56 %.
 - **Por qué:** Causa probable: «SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs» (compra o fusión, 2026-12-04). Se movió en línea con su sector (QQQ -2.6 %).
-- **Qué cambió:** 3 titulares nuevos.
+- **Qué cambió:** 4 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-29.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-04 · [Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound](https://finnhub.io/api/news?id=cd3903957cb6f05a7989b90e951728612f3a217371ae71d764ef2ef25d1d4692)
   - 2026-12-03 · [12 Information Technology Stocks Moving In Thursday's Intraday Session](https://finnhub.io/api/news?id=67d948d066ebf32d0b1f27f1a31ee34e293262d885727ce575e15003df8f329e)
   - 2026-12-03 · [SAIC, Sealsq, Zscaler And Other Big Stocks Moving Higher On Thursday](https://finnhub.io/api/news?id=034744b488a114197fbfd7d3bf3c9bb59c16beec7b3009bf0eb38b6ee9e84d3a)
   - 2026-12-03 · [Arqit, SEALSQ Surge: Here’s How Their Quantum Security Differs](https://finnhub.io/api/news?id=3ab36edcb313d485a6caaea87a5de7c9d872dac7c2f49416093ab1ebf916b52f)
@@ -162,11 +164,13 @@ Cierre 39.34 (2026-12-04) · 5 días -2.3 % · lo normal en un día: ±2.92 %.
 ## GSL · Global Ship Lease — ▲ +2.2 % · volumen 0.7x lo normal
 Cierre 41.3 (2026-12-04) · 5 días +2.8 % · lo normal en un día: ±2.12 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir).
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-04 · [Capital Link Shipping Sectors Webinar Series - December 2026](https://finnhub.io/api/news?id=54f2bea1f741ca2d662d1ac5aaf64abb0ebd2e06956ac29802a36b0c2d036d8f)
+  - 2026-12-04 · [Global Ship Lease (GSL) Stock Still Looks Undervalued Following Its 172% Run](https://finnhub.io/api/news?id=04aa5a8baa87f40c57503c95d74258649218ad632f4fb58a44c81b3f0939f8f2)
 
-## ANIP · ANI Pharmaceuticals — ▲ +1.7 % · volumen 1.0x lo normal
+## ANIP · ANI Pharmaceuticals — ▲ +1.7 % · volumen 1.3x lo normal
 Cierre 73.5 (2026-12-04) · 5 días +4.3 % · lo normal en un día: ±2.15 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
@@ -185,9 +189,10 @@ Cierre 31.07 (2026-12-04) · 5 días -0.9 % · lo normal en un día: ±1.64 %.
 ## DCTH · Delcath Systems, Inc. — ▲ +0.9 % · volumen 0.7x lo normal
 Cierre 20.88 (2026-12-04) · 5 días +7.3 % · lo normal en un día: ±8.34 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 92 % de 12.
+  - 2026-12-04 · [Here's Why You Should Retain BDX Stock in Your Portfolio for Now](https://finnhub.io/api/news?id=414fcf7cd65d68b2cee9d26fc5505466765dc1869e1c5e9a99701d2305e4c3f4)
 
 ## ASC · Ardmore Shipping Corporation — ▲ +1.1 % · volumen 0.6x lo normal
 Cierre 18.18 (2026-12-04) · 5 días +0.7 % · lo normal en un día: ±2.85 %.
@@ -196,12 +201,13 @@ Cierre 18.18 (2026-12-04) · 5 días +0.7 % · lo normal en un día: ±2.85 %.
 - Analistas que dicen comprar: 86 % de 7.
   - 2026-12-04 · [Deutsche Bank Research Raises Price Target for ASOS plc](https://www.finanzen.ch/analyse/asos-buy-1124562) [analistas]
 
-## LPG · Dorian LPG Ltd. — ▲ +0.5 % · volumen 0.6x lo normal
+## LPG · Dorian LPG Ltd. — ▲ +0.5 % · volumen 0.8x lo normal
 Cierre 46.42 (2026-12-04) · 5 días +1.3 % · lo normal en un día: ±2.15 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 73 % de 11.
+  - 2026-12-04 · [Capital Link Shipping Sectors Webinar Series - December 2026](https://finnhub.io/api/news?id=54f2bea1f741ca2d662d1ac5aaf64abb0ebd2e06956ac29802a36b0c2d036d8f)
 
 ## DFIN · Donnelley Financial Solutions,  — ▼ -0.6 % · volumen 0.9x lo normal
 Cierre 64.36 (2026-12-04) · 5 días -2.2 % · lo normal en un día: ±1.62 %.
@@ -233,13 +239,14 @@ Cierre 32.26 (2026-12-04) · 5 días -2.7 % · lo normal en un día: ±2.78 %.
 ## CCSI · Consensus Cloud Solutions, Inc. — ▲ +1.6 % · volumen 0.7x lo normal
 Cierre 42.71 (2026-12-04) · 5 días +2.5 % · lo normal en un día: ±4.69 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-04 · [Are Computer and Technology Stocks Lagging  Axcelis Technologies (ACLS) This Year?](https://finnhub.io/api/news?id=ffabd42bfebc2c1e3eeb37ccd751e33da92106a596982a340534eeff97c3da1b)
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.1 %
-Cierre 1.08 (2026-12-04) · 5 días -1.3 % · lo normal en un día: ±0.34 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.3 %
+Cierre 1.08 (2026-12-04) · 5 días -1.4 % · lo normal en un día: ±0.34 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 

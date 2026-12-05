@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T22:16:36+00:00",
+ "actualizado": "2026-12-05T02:59:37+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -162,7 +162,7 @@
  },
  "lista": {
   "fecha": "2026-12-04",
-  "hora": "2026-12-04T22:14Z",
+  "hora": "2026-12-05T02:57Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-04",
@@ -172,7 +172,7 @@
    "cambio_5d_pct": -0.0,
    "sigma_pct": 1.93,
    "veces_normal": 0.8,
-   "volumen_rel": 0.8
+   "volumen_rel": 0.9
   },
   "empresas": {
    "ALT": {
@@ -383,15 +383,6 @@
      },
      {
       "fecha": "2026-11-30",
-      "titulo": "SELLAS Life Sciences Files 8-K Disclosing Going Concern Uncertainty [sin comprobar: el enlace no lleva a ninguna noticia]",
-      "fuente": "fiscal.ai",
-      "url": "https://www.quantisnow.com/sec-api/full-text-search",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-11-30",
       "titulo": "SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win — Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz",
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=c53de2fbe96947fbb463da7c4d46b3f786fa486d34ba97adde894606cee8cb09",
@@ -586,7 +577,7 @@
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-03 (tras el cierre)"
@@ -620,10 +611,20 @@
       "causas": [],
       "nueva": true,
       "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Kura Oncology Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a5649d56e42c27d8c874a3f1d2fa293a4d73953247441c83b82836ffd62099e0",
+      "causas": [],
+      "nueva": true,
+      "importante": false
      }
     ],
     "vistos": [
-     "kura oncology announces inducement grants for new employees"
+     "kura oncology announces inducement grants for new employees",
+     "kura oncology reports inducement grants under nasdaq listing rule 5635"
     ],
     "sec_vistos": [
      "2026-11-10Registro para vender acciones (S-3ASR)"
@@ -791,7 +792,7 @@
     "porque": "Causa probable: «SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs» (compra o fusión, 2026-12-04). Se movió en línea con su sector (QQQ -2.6 %).",
     "resumen": "Causa probable: «SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs» (compra o fusión, 2026-12-04). Se movió en línea con su sector (QQQ -2.6 %).",
     "cambios": [
-     "3 titulares nuevos"
+     "4 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-29"
@@ -842,6 +843,15 @@
       "url": "https://www.globenewswire.com/news-release/2026/12/03/3414638/0/en/sealsq-to-provide-qs7001-post-quantum-evaluation-kits-to-partners-as-u-s-industry-urges-faster-migration.html",
       "causas": [],
       "nueva": false,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cd3903957cb6f05a7989b90e951728612f3a217371ae71d764ef2ef25d1d4692",
+      "causas": [],
+      "nueva": true,
       "importante": false
      },
      {
@@ -944,15 +954,6 @@
       "causas": [],
       "nueva": true,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-03",
-      "titulo": "Why Is SEALSQ Stock Soaring Thursday?",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=87bf2c2106e8e85ae56b9fc85efd3866e09f378aef85b7bd44e6bc53ff560196",
-      "causas": [],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
@@ -997,6 +998,7 @@
      "todays us market movers top gainers and losers",
      "top midday gainers",
      "trading halt halt status updated at 85500 am et quotation resumption n",
+     "unusual options activity big january 2028 bull call spreads target arg",
      "why is arqit quantum stock skyrocketing thursday",
      "why is sealsq stock soaring thursday",
      "why netskope shares are trading higher by over 18 here are 20 stocks m",
@@ -1088,12 +1090,7 @@
       "texto": "-14.1 % hoy (1.0x lo normal), volumen 2.0x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-14.1 % hoy (1.0x lo normal), volumen 2.0x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-14.1 % hoy (1.0x lo normal), volumen 2.0x. No hay"
     ],
@@ -1382,12 +1379,7 @@
       "texto": "-11.2 % hoy (1.1x lo normal), volumen 2.2x. Hay noticia («01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades», analistas) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-11.2 % hoy (1.1x lo normal), volumen 2.2x. Hay noticia («01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades», analistas) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-11.2 % hoy (1.1x lo normal), volumen 2.2x. Hay no"
     ],
@@ -1525,12 +1517,7 @@
       "texto": "resultados: «UiPath Posts Downbeat Q3 Results, Joins Guidewire Software, Veeva Systems And Other Big Stocks Moving Lower In Friday’s Pre-Market Session»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «UiPath Posts Downbeat Q3 Results, Joins Guidewire Software, Veeva Systems And Other Big Stocks Moving Lower In Friday’s Pre-Market Session»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|resultados: «UiPath Posts Downbeat Q3 Results, Joi"
     ],
@@ -1647,12 +1634,7 @@
       "texto": "-11.3 % hoy (1.0x lo normal), volumen 0.8x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-11.3 % hoy (1.0x lo normal), volumen 0.8x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-11.3 % hoy (1.0x lo normal), volumen 0.8x. No hay"
     ],
@@ -2102,12 +2084,7 @@
       "texto": "resultados: «Blue Bird Corporation Q4 2026 Earnings Call Summary»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Blue Bird Corporation Q4 2026 Earnings Call Summary»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|resultados: «Blue Bird Corporation Q4 2026 Earning"
     ],
@@ -2539,8 +2516,10 @@
     "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "2 titulares nuevos"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir)"
     ],
@@ -2556,6 +2535,24 @@
     "referencia": null,
     "titulares": [
      {
+      "fecha": "2026-12-04",
+      "titulo": "Capital Link Shipping Sectors Webinar Series - December 2026",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=54f2bea1f741ca2d662d1ac5aaf64abb0ebd2e06956ac29802a36b0c2d036d8f",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Global Ship Lease (GSL) Stock Still Looks Undervalued Following Its 172% Run",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=04aa5a8baa87f40c57503c95d74258649218ad632f4fb58a44c81b3f0939f8f2",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-02",
       "titulo": "These Dividend Stocks Are Top Of The Class For December 2026",
       "fuente": "Yahoo",
@@ -2566,6 +2563,8 @@
      }
     ],
     "vistos": [
+     "capital link shipping sectors webinar series  december 2026",
+     "global ship lease gsl stock still looks undervalued following its 172",
      "these dividend stocks are top of the class for december 2026"
     ],
     "sec_vistos": [],
@@ -2591,7 +2590,7 @@
     "cambio_5d_pct": 4.3,
     "sigma_pct": 2.15,
     "veces_normal": 0.8,
-    "volumen_rel": 1.0,
+    "volumen_rel": 1.3,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2734,8 +2733,10 @@
     "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre)",
      "Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos)"
@@ -2761,6 +2762,15 @@
      "volumen_rel": 0.9
     },
     "titulares": [
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Here's Why You Should Retain BDX Stock in Your Portfolio for Now",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=414fcf7cd65d68b2cee9d26fc5505466765dc1869e1c5e9a99701d2305e4c3f4",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-03",
       "titulo": "Here's Why You Should Add RadNet Stock to Your Portfolio Now",
@@ -2841,6 +2851,7 @@
      "heres why you should add radnet stock to your portfolio now",
      "heres why you should add revvity stock to your portfolio now",
      "heres why you should retain baxter stock in your portfolio for now",
+     "heres why you should retain bdx stock in your portfolio for now",
      "heres why you should retain davita stock in your portfolio for now",
      "heres why you should retain wat stock in your portfolio for now",
      "is brightspring health services inc btsg stock outpacing its medical p",
@@ -3022,11 +3033,13 @@
     "cambio_5d_pct": 1.3,
     "sigma_pct": 2.15,
     "veces_normal": 0.2,
-    "volumen_rel": 0.6,
+    "volumen_rel": 0.8,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-03"
     ],
@@ -3053,6 +3066,15 @@
     "titulares": [
      {
       "fecha": "2026-12-04",
+      "titulo": "Capital Link Shipping Sectors Webinar Series - December 2026",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=54f2bea1f741ca2d662d1ac5aaf64abb0ebd2e06956ac29802a36b0c2d036d8f",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-04",
       "titulo": "Dorian (LPG) Stock May Be Overvalued As Earnings Durability Faces Scrutiny",
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=5c86d38146efb3b1dc6bbfe4602dd6ad249c056073f8509976a2a95fb674d8e4",
@@ -3062,6 +3084,7 @@
      }
     ],
     "vistos": [
+     "capital link shipping sectors webinar series  december 2026",
      "dorian lpg stock may be overvalued as earnings durability faces scruti"
     ],
     "sec_vistos": [],
@@ -3241,15 +3264,6 @@
       "titulo": "HRTG Falls 11.9% in a Month as Pricing Weakens, Is There Value Ahead?",
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=494c708b657b406795065d07be2e032c16cd5fa873765bd3cd95304e63dd09f7",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-11-30",
-      "titulo": "Keefe, Bruyette & Woods Analyst Updates Rating for American Integrity Insurance Group",
-      "fuente": "fiscal.ai",
-      "url": "https://www.moomoo.com/stock/AII-US?chain_id=Name1K9-3FXPhg.1kvvik0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2F688599-SH%22%7D",
       "causas": [],
       "nueva": false,
       "importante": false
@@ -3441,8 +3455,10 @@
     "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [],
     "avisos": [],
     "avisos_nuevos": [],
@@ -3464,8 +3480,20 @@
      "veces_normal": 0.9,
      "volumen_rel": 0.9
     },
-    "titulares": [],
-    "vistos": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-04",
+      "titulo": "Are Computer and Technology Stocks Lagging  Axcelis Technologies (ACLS) This Year?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ffabd42bfebc2c1e3eeb37ccd751e33da92106a596982a340534eeff97c3da1b",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "are computer and technology stocks lagging  axcelis technologies acls"
+    ],
     "sec_vistos": [],
     "anterior": {
      "fecha": "2026-12-03",
@@ -3484,10 +3512,10 @@
     "fecha": "2026-12-04",
     "fecha_anterior": "2026-12-03",
     "cierre": 1.08,
-    "cambio_pct": -0.13,
-    "cambio_5d_pct": -1.3,
+    "cambio_pct": -0.29,
+    "cambio_5d_pct": -1.4,
     "sigma_pct": 0.34,
-    "veces_normal": 0.4,
+    "veces_normal": 0.8,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
