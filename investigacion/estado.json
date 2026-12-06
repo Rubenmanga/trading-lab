@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T04:43:46+00:00",
+ "actualizado": "2026-12-06T18:06:14+00:00",
  "alertas": [
   {
    "ticker": "AXTI",
@@ -10,7 +10,7 @@
   {
    "ticker": "PLAB",
    "tipo": "CATALIZADOR CERCA",
-   "mensaje": "PLAB: 'Resultados 4T y previsión 2027 (9-dic-2026)' el 2026-12-09 (en 4 días)",
+   "mensaje": "PLAB: 'Resultados 4T y previsión 2027 (9-dic-2026)' el 2026-12-09 (en 3 días)",
    "precio": 26.329999923706055
   },
   {
@@ -24,6 +24,13 @@
    "tipo": "ZONA DE ENTRADA",
    "mensaje": "REPX a 39.34 $ está en su zona de entrada (≤ 41.0), potencial 32% hasta objetivo",
    "precio": 39.34000015258789
+  },
+  {
+   "ticker": "COHU",
+   "tipo": "NOTICIA IMPORTANTE",
+   "precio": 44.33,
+   "seguimiento": true,
+   "mensaje": "COHU (2026-12-04): ensayo clínico: «Ainos shares are trading lower. The company announced interim results from its ongoing multi-dose clinical trial evaluating VELDONA for the » Ver pestaña Seguimiento del panel."
   }
  ],
  "precios": [
