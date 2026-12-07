@@ -1,4 +1,4 @@
-# Control de riesgo · 2026-12-05
+# Control de riesgo · 2026-12-07
 
 - **¿Puede abrir hoy?** Sí
 - Hoy +0.00 % · semana +0.00 % · total +0.00 %
