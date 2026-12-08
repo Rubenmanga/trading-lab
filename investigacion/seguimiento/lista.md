@@ -89,7 +89,7 @@ Cierre 0.95 (2026-12-07) · 5 días +0.0 % · lo normal en un día: ±16.62 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-17 (antes de abrir); Fin estimado del ensayo F2 «Tibulizumab Systemic Sclerosis Understanding and Response Ev» el 2027-05 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 93 % de 14.
 
-## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -8.6 % ⚠️
+## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -8.6 % · volumen 1.0x lo normal ⚠️
 Cierre 0.32 (2026-12-07) · 5 días +23.1 % · lo normal en un día: ±10.51 %.
 - **Por qué:** Hay noticia («01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades», analistas) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.
 - **Qué cambió:** nada nuevo.
@@ -255,8 +255,8 @@ Cierre 42.46 (2026-12-07) · 5 días +3.9 % · lo normal en un día: ±4.66 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.4 %
-Cierre 1.09 (2026-12-08) · 5 días -0.1 % · lo normal en un día: ±0.32 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.5 %
+Cierre 1.09 (2026-12-08) · 5 días -0.0 % · lo normal en un día: ±0.32 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
