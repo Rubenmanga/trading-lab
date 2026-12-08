@@ -1,14 +1,14 @@
-# Expedientes por acción (2026-12-05)
+# Expedientes por acción (2026-12-08)
 
-1. 22 empresas seguidas, 928 hechos guardados en total.
-2. Hoy se han añadido 3 hechos nuevos.
+1. 22 empresas seguidas, 934 hechos guardados en total.
+2. Hoy se han añadido 6 hechos nuevos.
 3. Cada hecho trae su fuente (SEC o Yahoo), su fecha y cómo reaccionó el precio a 1, 5 y 20 sesiones.
 4. Sin datos hoy: ninguna.
 5. Los expedientes solo crecen: nada se borra. Es información, no una recomendación.
 
 | Empresa | Grupo | Hechos | Último hecho |
 |---|---|---|---|
-| [ALT](ALT/eventos.csv) | cartera | 62 | 2026-12-02 · 1 aviso de compra/venta de directivos (Form 4) |
+| [ALT](ALT/eventos.csv) | cartera | 64 | 2026-12-07 · 1 aviso de compra/venta de directivos (Form 4) |
 | [ANIP](ANIP/eventos.csv) | vigilancia | 57 | 2026-12-04 · 1 aviso de compra/venta de directivos (Form 4) |
 | [AXTI](AXTI/eventos.csv) | vigilancia | 62 | 2026-12-02 · Fondo grande pasa del 5 % (13G) |
 | [BLBD](BLBD/eventos.csv) | vigilancia | 40 | 2026-12-03 · Cae 24.2 % en un día (8.1 veces lo normal, volumen x12.7 su media) |
@@ -22,10 +22,10 @@
 | [MAIA](MAIA/eventos.csv) | cartera | 50 | 2026-11-17 · Sube 23.8 % en un día (6.5 veces lo normal, volumen x7.7 su media) |
 | [OLMA](OLMA/eventos.csv) | cartera | 43 | 2026-11-12 · Aviso oficial de hecho relevante (8-K 5.03,7.01,8.01,9.01) |
 | [OONEF](OONEF/eventos.csv) | cartera | 10 | 2026-12-03 · Sube 32.2 % en un día (4.0 veces lo normal, volumen x4.5 su media) |
-| [PLAB](PLAB/eventos.csv) | vigilancia | 52 | 2026-11-23 · Sube 10.2 % en un día (2.5 veces lo normal, volumen x1.3 su media) |
+| [PLAB](PLAB/eventos.csv) | vigilancia | 54 | 2026-12-07 · 4 avisos de compra/venta de directivos (Form 4) |
 | [PRDO](PRDO/eventos.csv) | vigilancia | 29 | 2026-11-05 · Resultados del trimestre (8-K 2.02) |
-| [PSIX](PSIX/eventos.csv) | vigilancia | 35 | 2026-12-01 · Cambio de directivos o consejeros (8-K 5.02) |
-| [REPX](REPX/eventos.csv) | vigilancia | 49 | 2026-11-30 · 1 aviso de compra/venta de directivos (Form 4) |
+| [PSIX](PSIX/eventos.csv) | vigilancia | 36 | 2026-12-07 · Cambio de directivos o consejeros (8-K 5.02) |
+| [REPX](REPX/eventos.csv) | vigilancia | 50 | 2026-12-07 · 1 aviso de compra/venta de directivos (Form 4) |
 | [SLS](SLS/eventos.csv) | cartera | 42 | 2026-12-04 · 6 avisos de compra/venta de directivos (Form 4) |
 | [SVRA](SVRA/eventos.csv) | cartera | 27 | 2026-11-20 · Cae 18.2 % en un día (3.6 veces lo normal, volumen x4.7 su media) |
 | [ZURA](ZURA/eventos.csv) | cartera | 47 | 2026-12-03 · Aviso oficial de hecho relevante (8-K 7.01,9.01) |
