@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T07:12:43+00:00",
+ "actualizado": "2026-12-08T08:10:35+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -14,30 +14,30 @@
     "tamano_max": "2 %",
     "informe": "investigacion/analisis/ORIC-2026-11-14.md"
    },
-   "fecha": "2026-12-04",
-   "cierre": 9.06,
-   "cambio_dia_pct": -4.0,
-   "ema9": 8.85,
-   "ma50": 10.33,
-   "ma200": 10.84,
-   "rsi": 49.5,
-   "volumen_rel": 0.61,
+   "fecha": "2026-12-07",
+   "cierre": 8.8,
+   "cambio_dia_pct": -2.9,
+   "ema9": 8.84,
+   "ma50": 10.24,
+   "ma200": 10.83,
+   "rsi": 46.9,
+   "volumen_rel": 0.54,
    "minimo_52s": 7.23,
    "maximo_52s": 14.68,
    "divergencia": false,
    "toca_soporte": false,
    "vela_giro": false,
-   "estado": "ATENTO",
+   "estado": "ESPERAR",
    "senales": [],
    "avisos": [],
    "pistas": [
-    "cierra por encima de la EMA 9 (primer síntoma de freno)",
+    "sigue por debajo de la EMA 9 (la caída no ha frenado)",
     "baja con poco volumen (la venta se está secando)"
    ],
-   "distancia_entrada_pct": 6.6,
-   "distancia_stop_pct": 39.4,
-   "distancia_confirmacion_pct": -2.6,
-   "potencial_pct": 43.5,
+   "distancia_entrada_pct": 3.5,
+   "distancia_stop_pct": 35.4,
+   "distancia_confirmacion_pct": -5.4,
+   "potencial_pct": 47.7,
    "proximos_resultados": null,
    "historial": [
     {
@@ -150,19 +150,28 @@
     },
     {
      "fecha": "2026-12-04",
-     "cierre": 9.06,
-     "rsi": 49.5,
-     "ema9": 8.85,
-     "ma50": 10.33,
-     "volumen_rel": 0.61,
+     "cierre": "9.06",
+     "rsi": "49.5",
+     "ema9": "8.85",
+     "ma50": "10.33",
+     "volumen_rel": "0.61",
      "estado": "ATENTO"
+    },
+    {
+     "fecha": "2026-12-07",
+     "cierre": 8.8,
+     "rsi": 46.9,
+     "ema9": 8.84,
+     "ma50": 10.24,
+     "volumen_rel": 0.54,
+     "estado": "ESPERAR"
     }
    ]
   }
  },
  "lista": {
   "fecha": "2026-12-07",
-  "hora": "2026-12-08T07:10Z",
+  "hora": "2026-12-08T08:10Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-07",
@@ -3389,10 +3398,10 @@
     "fecha": "2026-12-08",
     "fecha_anterior": "2026-12-07",
     "cierre": 1.09,
-    "cambio_pct": 0.52,
-    "cambio_5d_pct": -0.0,
+    "cambio_pct": 0.42,
+    "cambio_5d_pct": -0.1,
     "sigma_pct": 0.32,
-    "veces_normal": 1.6,
+    "veces_normal": 1.3,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

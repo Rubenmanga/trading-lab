@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-06T18:21Z",
- "graves": 0,
+ "fecha": "2026-12-08T08:24Z",
+ "graves": 1,
  "avisos": 15,
  "problemas": [
   {
@@ -65,18 +65,23 @@
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-04",
+   "donde": "Ideas 2026-12-08",
    "problema": "REPX: entrada 39.75 distinta de la selección (41.0); el panel avisa"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-04",
-   "problema": "ORIC ya no se sigue (el panel la oculta)"
+   "donde": "Ideas 2026-12-08",
+   "problema": "PLAB: entrada 26.33 distinta de la selección (25.0); el panel avisa"
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-04",
-   "problema": "LPG ya no se sigue (el panel la oculta)"
+   "donde": "Ideas 2026-12-08",
+   "problema": "CRDL ya no se sigue (el panel la oculta)"
+  },
+  {
+   "gravedad": "grave",
+   "donde": "Fases III IRON",
+   "problema": "«datos hoy» calculado para un ensayo que terminó el 2026-09-08"
   }
  ]
 }

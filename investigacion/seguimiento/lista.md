@@ -255,8 +255,8 @@ Cierre 42.46 (2026-12-07) · 5 días +3.9 % · lo normal en un día: ±4.66 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.5 %
-Cierre 1.09 (2026-12-08) · 5 días -0.0 % · lo normal en un día: ±0.32 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.4 %
+Cierre 1.09 (2026-12-08) · 5 días -0.1 % · lo normal en un día: ±0.32 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
