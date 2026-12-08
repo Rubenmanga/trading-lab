@@ -2,7 +2,7 @@
 
 ## Resumen (5 líneas)
 1. Mercado (S&P 500, SPY): -0.9 % hoy.
-2. Movimientos grandes: ALT -9.1 %, LAES +10.4 %, OONEF -8.6 %, AXTI -8.1 %, LPG +4.5 %.
+2. Movimientos grandes: ALT -9.1 %, LAES +10.4 %, OONEF -8.6 %, AXTI -8.1 %.
 3. Noticias importantes nuevas: SLS, SVRA.
 4. Resultados en los próximos 14 días: PLAB (2026-12-09).
 5. Datos: todas las empresas se leyeron bien.
@@ -210,26 +210,6 @@ Cierre 18.77 (2026-12-07) · 5 días +2.1 % · lo normal en un día: ±2.3 %.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
-## DFIN · Donnelley Financial Solutions,  — ▼ -0.3 % · volumen 0.8x lo normal
-Cierre 64.18 (2026-12-07) · 5 días -1.3 % · lo normal en un día: ±1.46 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
-- Analistas que dicen comprar: 89 % de 9.
-
-## AII · American Integrity Insurance Gr — ▲ +0.8 % · volumen 0.6x lo normal
-Cierre 30.03 (2026-12-07) · 5 días +3.6 % · lo normal en un día: ±2.12 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
-
-## LPG · Dorian LPG Ltd. — ▲ +4.5 % · volumen 1.0x lo normal
-Cierre 48.49 (2026-12-07) · 5 días +4.8 % · lo normal en un día: ±1.56 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 73 % de 11.
-
 ## OPRT · Oportun Financial Corporation — ▼ -2.0 % · volumen 0.6x lo normal
 Cierre 11.16 (2026-12-07) · 5 días +0.2 % · lo normal en un día: ±3.23 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -238,6 +218,20 @@ Cierre 11.16 (2026-12-07) · 5 días +0.2 % · lo normal en un día: ±3.23 %.
 - Analistas que dicen comprar: 70 % de 10.
   - 2026-12-07 · [Oportun to Present at Upcoming Investor Conferences](https://www.globenewswire.com/news-release/2026/12/07/3416210/0/en/oportun-to-present-at-upcoming-investor-conferences.html)
   - 2026-12-07 · [2027 Forecast: Value Heating Up As Investors Tire Of The Tech Ride](https://finnhub.io/api/news?id=3c1b587f51ca058d92a331214fdad53c316300f7220dc28336139184ec50d200)
+
+## DFIN · Donnelley Financial Solutions,  — ▼ -0.3 % · volumen 0.8x lo normal
+Cierre 64.18 (2026-12-07) · 5 días -1.3 % · lo normal en un día: ±1.46 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
+- Analistas que dicen comprar: 89 % de 9.
+
+## JAKK · JAKKS Pacific, Inc. — ▲ +0.5 % · volumen 0.8x lo normal
+Cierre 32.43 (2026-12-07) · 5 días -2.2 % · lo normal en un día: ±2.9 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
+- Analistas que dicen comprar: 88 % de 8.
 
 ## IBEX · IBEX Limited — ▼ -0.5 % · volumen 0.8x lo normal
 Cierre 61.21 (2026-12-07) · 5 días +4.0 % · lo normal en un día: ±3.88 %.
@@ -253,10 +247,26 @@ Cierre 42.46 (2026-12-07) · 5 días +3.9 % · lo normal en un día: ±4.66 %.
 - Analistas que dicen comprar: 90 % de 10.
   - 2026-12-04 · [Are Computer and Technology Stocks Lagging  Axcelis Technologies (ACLS) This Year?](https://finnhub.io/api/news?id=ffabd42bfebc2c1e3eeb37ccd751e33da92106a596982a340534eeff97c3da1b)
 
+## PGY · Pagaya Technologies Ltd. — ▼ -0.9 % · volumen 0.7x lo normal
+Cierre 14.81 (2026-12-07) · 5 días -0.8 % · lo normal en un día: ±3.82 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
+- Analistas que dicen comprar: 94 % de 16.
+  - 2026-12-07 · [Pagaya (PGY) Was Claude’s Dullest Pick. It Still Beat the Market](https://finnhub.io/api/news?id=c13d2afbe267932853481c1250a9735e1c298b35f4086220150e9eb969cd9ea6)
+  - 2026-12-03 · [Pagaya: 3 Key Takeaways for Long-Term Investors](https://finnhub.io/api/news?id=698702d933c48e61632ba5be9474f310e2cdd644252da445eb83fa812eb88b49)
+  - 2026-12-03 · [Top Fintech Stocks Poised to Ride the AI and Digital Innovation Wave](https://finnhub.io/api/news?id=89a4de8557c3a5eaf693516145cac8914af825ecc1ccb43bf3388823da1582cc)
+
+## AII · American Integrity Insurance Gr — ▲ +0.8 % · volumen 0.6x lo normal
+Cierre 30.03 (2026-12-07) · 5 días +3.6 % · lo normal en un día: ±2.12 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 80 % de 10.
+
 # Materias primas
 
 ## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.4 %
-Cierre 1.09 (2026-12-08) · 5 días -0.1 % · lo normal en un día: ±0.32 %.
+Cierre 1.09 (2026-12-08) · 5 días -0.2 % · lo normal en un día: ±0.32 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 

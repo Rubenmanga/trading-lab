@@ -1,6 +1,6 @@
 # Alertas de medio plazo
 
-_Actualizado: 2026-12-08T08:10:35+00:00_
+_Actualizado: 2026-12-08T08:33:53+00:00_
 
 - **ZONA DE ENTRADA** · ZVRA a 9.58 $ está en su zona de entrada (≤ 9.8), potencial 46% hasta objetivo
 - **ZONA DE ENTRADA** · AXTI a 33.72 $ está en su zona de entrada (≤ 38.0), potencial 78% hasta objetivo
