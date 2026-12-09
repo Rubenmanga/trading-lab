@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T05:46:53+00:00",
+ "actualizado": "2026-12-09T07:16:42+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -14,14 +14,14 @@
     "tamano_max": "2 %",
     "informe": "investigacion/analisis/ORIC-2026-11-14.md"
    },
-   "fecha": "2026-12-07",
-   "cierre": 8.8,
-   "cambio_dia_pct": -2.9,
-   "ema9": 8.84,
-   "ma50": 10.24,
-   "ma200": 10.83,
-   "rsi": 46.9,
-   "volumen_rel": 0.54,
+   "fecha": "2026-12-08",
+   "cierre": 8.36,
+   "cambio_dia_pct": -5.0,
+   "ema9": 8.74,
+   "ma50": 10.14,
+   "ma200": 10.81,
+   "rsi": 42.8,
+   "volumen_rel": 0.74,
    "minimo_52s": 7.23,
    "maximo_52s": 14.68,
    "divergencia": false,
@@ -31,13 +31,12 @@
    "senales": [],
    "avisos": [],
    "pistas": [
-    "sigue por debajo de la EMA 9 (la caída no ha frenado)",
-    "baja con poco volumen (la venta se está secando)"
+    "sigue por debajo de la EMA 9 (la caída no ha frenado)"
    ],
-   "distancia_entrada_pct": 3.5,
-   "distancia_stop_pct": 35.4,
-   "distancia_confirmacion_pct": -5.4,
-   "potencial_pct": 47.7,
+   "distancia_entrada_pct": -1.6,
+   "distancia_stop_pct": 28.6,
+   "distancia_confirmacion_pct": -10.1,
+   "potencial_pct": 55.5,
    "proximos_resultados": null,
    "historial": [
     {
@@ -159,11 +158,20 @@
     },
     {
      "fecha": "2026-12-07",
-     "cierre": 8.8,
-     "rsi": 46.9,
-     "ema9": 8.84,
-     "ma50": 10.24,
-     "volumen_rel": 0.54,
+     "cierre": "8.8",
+     "rsi": "46.9",
+     "ema9": "8.84",
+     "ma50": "10.24",
+     "volumen_rel": "0.54",
+     "estado": "ESPERAR"
+    },
+    {
+     "fecha": "2026-12-08",
+     "cierre": 8.36,
+     "rsi": 42.8,
+     "ema9": 8.74,
+     "ma50": 10.14,
+     "volumen_rel": 0.74,
      "estado": "ESPERAR"
     }
    ]
@@ -171,7 +179,7 @@
  },
  "lista": {
   "fecha": "2026-12-08",
-  "hora": "2026-12-09T05:44Z",
+  "hora": "2026-12-09T07:17Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-08",
@@ -212,12 +220,7 @@
       "texto": "-9.0 % hoy (1.4x lo normal), volumen 0.5x. Causa probable: «Altimmune, Inc. Appoints Jay Edelberg, M.D., Ph.D. to Board of Directors» (directivos, 2026-12-07)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-9.0 % hoy (1.4x lo normal), volumen 0.5x. Causa probable: «Altimmune, Inc. Appoints Jay Edelberg, M.D., Ph.D. to Board of Directors» (directivos, 2026-12-07)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-9.0 % hoy (1.4x lo normal), volumen 0.5x. Causa p"
     ],
@@ -878,12 +881,7 @@
       "texto": "-21.2 % hoy (1.5x lo normal), volumen 1.7x. Hay noticia («Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-21.2 % hoy (1.5x lo normal), volumen 1.7x. Hay noticia («Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-21.2 % hoy (1.5x lo normal), volumen 1.7x. Hay no"
     ],
@@ -1203,12 +1201,7 @@
       "texto": "-13.5 % hoy (1.0x lo normal), volumen 1.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-13.5 % hoy (1.0x lo normal), volumen 1.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-13.5 % hoy (1.0x lo normal), volumen 1.4x. No hay"
     ],
@@ -2355,10 +2348,10 @@
     "referencia": null,
     "titulares": [
      {
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "titulo": "Global Ship Lease Declares Quarterly Dividend on its 8.75% Series B Cumulative Redeemable Perpetual Preferred Shares",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ec478201f3a56c345e3fa02e71d10a4137807236bb641f1929474d24eea9e128",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417786/0/en/global-ship-lease-declares-quarterly-dividend-on-its-8-75-series-b-cumulative-redeemable-perpetual-preferred-shares.html",
       "causas": [],
       "nueva": true,
       "importante": false
@@ -3393,10 +3386,10 @@
     "fecha": "2026-12-09",
     "fecha_anterior": "2026-12-08",
     "cierre": 1.09,
-    "cambio_pct": -0.06,
-    "cambio_5d_pct": 0.1,
+    "cambio_pct": -0.09,
+    "cambio_5d_pct": 0.0,
     "sigma_pct": 0.3,
-    "veces_normal": 0.2,
+    "veces_normal": 0.3,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

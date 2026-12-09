@@ -154,7 +154,7 @@ Cierre 42.43 (2026-12-08) · 5 días +4.9 % · lo normal en un día: ±2.0 %.
 - **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir).
 - Analistas que dicen comprar: 88 % de 8.
-  - 2026-12-08 · [Global Ship Lease Declares Quarterly Dividend on its 8.75% Series B Cumulative Redeemable Perpetual Preferred Shares](https://finnhub.io/api/news?id=ec478201f3a56c345e3fa02e71d10a4137807236bb641f1929474d24eea9e128)
+  - 2026-12-09 · [Global Ship Lease Declares Quarterly Dividend on its 8.75% Series B Cumulative Redeemable Perpetual Preferred Shares](https://www.globenewswire.com/news-release/2026/12/08/3417786/0/en/global-ship-lease-declares-quarterly-dividend-on-its-8-75-series-b-cumulative-redeemable-perpetual-preferred-shares.html)
 
 ## ANIP · ANI Pharmaceuticals — ▼ -0.7 % · volumen 0.9x lo normal
 Cierre 71.02 (2026-12-08) · 5 días +3.5 % · lo normal en un día: ±2.04 %.
@@ -239,7 +239,7 @@ Cierre 30.57 (2026-12-08) · 5 días +5.8 % · lo normal en un día: ±2.11 %.
 # Materias primas
 
 ## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.1 %
-Cierre 1.09 (2026-12-09) · 5 días +0.1 % · lo normal en un día: ±0.3 %.
+Cierre 1.09 (2026-12-09) · 5 días +0.0 % · lo normal en un día: ±0.3 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
