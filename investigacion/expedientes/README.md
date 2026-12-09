@@ -1,7 +1,7 @@
-# Expedientes por acción (2026-12-08)
+# Expedientes por acción (2026-12-09)
 
-1. 22 empresas seguidas, 934 hechos guardados en total.
-2. Hoy se han añadido 6 hechos nuevos.
+1. 22 empresas seguidas, 938 hechos guardados en total.
+2. Hoy se han añadido 4 hechos nuevos.
 3. Cada hecho trae su fuente (SEC o Yahoo), su fecha y cómo reaccionó el precio a 1, 5 y 20 sesiones.
 4. Sin datos hoy: ninguna.
 5. Los expedientes solo crecen: nada se borra. Es información, no una recomendación.
@@ -10,11 +10,11 @@
 |---|---|---|---|
 | [ALT](ALT/eventos.csv) | cartera | 64 | 2026-12-07 · 1 aviso de compra/venta de directivos (Form 4) |
 | [ANIP](ANIP/eventos.csv) | vigilancia | 57 | 2026-12-04 · 1 aviso de compra/venta de directivos (Form 4) |
-| [AXTI](AXTI/eventos.csv) | vigilancia | 62 | 2026-12-02 · Fondo grande pasa del 5 % (13G) |
-| [BLBD](BLBD/eventos.csv) | vigilancia | 40 | 2026-12-03 · Cae 24.2 % en un día (8.1 veces lo normal, volumen x12.7 su media) |
+| [AXTI](AXTI/eventos.csv) | vigilancia | 64 | 2026-12-02 · Fondo grande pasa del 5 % (13G) |
+| [BLBD](BLBD/eventos.csv) | vigilancia | 41 | 2026-12-08 · 4 avisos de compra/venta de directivos (Form 4) |
 | [BTQ](BTQ/eventos.csv) | cartera | 19 | 2026-12-02 · Sube 32.4 % en un día (2.6 veces lo normal, volumen x3.8 su media) |
 | [COHU](COHU/eventos.csv) | vigilancia | 44 | 2026-11-17 · 1 aviso de compra/venta de directivos (Form 4) |
-| [CSTL](CSTL/eventos.csv) | vigilancia | 77 | 2026-12-03 · 1 aviso de compra/venta de directivos (Form 4) |
+| [CSTL](CSTL/eventos.csv) | vigilancia | 78 | 2026-12-08 · Fondo grande pasa del 5 % (13G) |
 | [GSL](GSL/eventos.csv) | vigilancia | 9 | 2026-10-15 · 1 aviso de compra/venta de directivos (Form 4) |
 | [HRTG](HRTG/eventos.csv) | vigilancia | 45 | 2026-12-03 · Cambio de directivos o consejeros (8-K 5.02) |
 | [KURA](KURA/eventos.csv) | cartera | 47 | 2026-11-19 · 1 aviso de compra/venta de directivos (Form 4) |
