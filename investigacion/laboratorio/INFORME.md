@@ -1,4 +1,4 @@
-# Laboratorio intradía · 2026-12-08
+# Laboratorio intradía · 2026-12-09
 
 **Resumen**
 
