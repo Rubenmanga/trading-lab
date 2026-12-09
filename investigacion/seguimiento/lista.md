@@ -188,6 +188,13 @@ Cierre 19.46 (2026-12-08) · 5 días +6.0 % · lo normal en un día: ±2.36 %.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
+## OPRT · Oportun Financial Corporation — ▼ -1.2 % · volumen 1.0x lo normal
+Cierre 11.02 (2026-12-08) · 5 días -1.3 % · lo normal en un día: ±3.21 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
+
 ## DFIN · Donnelley Financial Solutions,  — ▲ +1.3 % · volumen 0.8x lo normal
 Cierre 65.0 (2026-12-08) · 5 días +0.9 % · lo normal en un día: ±1.46 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -202,6 +209,12 @@ Cierre 61.69 (2026-12-08) · 5 días +4.8 % · lo normal en un día: ±2.43 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
+## AII · American Integrity Insurance Gr — ▲ +1.8 % · volumen 0.9x lo normal
+Cierre 30.57 (2026-12-08) · 5 días +5.8 % · lo normal en un día: ±2.11 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 80 % de 10.
+
 ## JAKK · JAKKS Pacific, Inc. — ▲ +1.9 % · volumen 0.7x lo normal
 Cierre 33.03 (2026-12-08) · 5 días +3.1 % · lo normal en un día: ±2.87 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -210,36 +223,16 @@ Cierre 33.03 (2026-12-08) · 5 días +3.1 % · lo normal en un día: ±2.87 %.
 - Analistas que dicen comprar: 88 % de 8.
   - 2026-12-08 · [Hasbro Bets on Entertainment-Driven Toys: Is Its Strategy Paying Off?](https://finnhub.io/api/news?id=c6787161e5157ce9f09c4b61049c5eaa15e498b452f8a88d49d399dae62880ab)
 
-## OPRT · Oportun Financial Corporation — ▼ -1.2 % · volumen 1.0x lo normal
-Cierre 11.02 (2026-12-08) · 5 días -1.3 % · lo normal en un día: ±3.21 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
-- Analistas que dicen comprar: 70 % de 10.
-
 ## CCSI · Consensus Cloud Solutions, Inc. — ▲ +1.6 % · volumen 1.0x lo normal
 Cierre 43.14 (2026-12-08) · 5 días +3.7 % · lo normal en un día: ±2.39 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 90 % de 10.
 
-## PGY · Pagaya Technologies Ltd. — ▲ +0.6 % · volumen 0.6x lo normal
-Cierre 14.9 (2026-12-08) · 5 días -1.5 % · lo normal en un día: ±3.81 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
-- Analistas que dicen comprar: 94 % de 16.
-
-## AII · American Integrity Insurance Gr — ▲ +1.8 % · volumen 0.9x lo normal
-Cierre 30.57 (2026-12-08) · 5 días +5.8 % · lo normal en un día: ±2.11 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
-
 # Materias primas
 
 ## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.1 %
-Cierre 1.09 (2026-12-09) · 5 días +0.0 % · lo normal en un día: ±0.3 %.
+Cierre 1.09 (2026-12-09) · 5 días +0.1 % · lo normal en un día: ±0.3 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
