@@ -44,18 +44,25 @@
    "precio": 71.48999786376953
   },
   {
-   "ticker": "SLS",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 17.27,
+   "ticker": "ALT",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 1.41,
    "seguimiento": true,
-   "mensaje": "SLS (2026-12-07): FDA / regulador: «SLS Stock Climbs Overnight: Sellas Has Reportedly Settled On A Leukemia Vaccine Price Before Filing For FDA Approval» Ver pestaña Seguimiento del panel."
+   "mensaje": "ALT (2026-12-08): -9.0 % hoy (1.4x lo normal), volumen 0.5x. Causa probable: «Altimmune, Inc. Appoints Jay Edelberg, M.D., Ph.D. to Board of Directors» (directivos, 2026-12-07). Ver pestaña Seguimiento del panel."
   },
   {
-   "ticker": "OLMA",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 9.5,
+   "ticker": "LAES",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 2.93,
    "seguimiento": true,
-   "mensaje": "OLMA (2026-12-07): ensayo clínico: «Olema Oncology Announces Clinical Data for Palazestrant and OP-3136 at 2026 San Antonio Breast Cancer Symposium» Ver pestaña Seguimiento del panel."
+   "mensaje": "LAES (2026-12-08): -21.2 % hoy (1.5x lo normal), volumen 1.7x. Hay noticia («Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra. Ver pestaña Seguimiento del panel."
+  },
+  {
+   "ticker": "BTQ",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 2.12,
+   "seguimiento": true,
+   "mensaje": "BTQ (2026-12-08): -13.5 % hoy (1.0x lo normal), volumen 1.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa. Ver pestaña Seguimiento del panel."
   }
  ],
  "precios": [
