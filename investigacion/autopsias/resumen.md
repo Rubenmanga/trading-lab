@@ -1,10 +1,10 @@
-# Autopsias de resultados · 2026-12-09
+# Autopsias de resultados · 2026-12-10
 
 1. **2 autopsias** (2 con reacción medida). Con tan pocas, los patrones son pistas, no reglas.
 2. Previsión recortada, retirada o retrasada: reacción media **-20,4 %** (2 casos); mantenida o subida: **—** (0).
 3. «Supera y cae»: 0 de 0 que superaron (el radar ya vio un 42 %).
 4. Stops de tesis rotos tras resultados: 1.
-5. Pendientes de autopsia: 24.
+5. Pendientes de autopsia: 25.
 
 Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué salió, qué dijo la empresa del futuro y cómo reaccionó el precio. Sirve para entender **por qué unas acciones caen con buenos resultados y otras suben**.
 
@@ -34,6 +34,7 @@ Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué 
 - OLMA · 2026-11-10 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1750284/000119312526454403/olma-20261110.htm)
 - ORIC · 2026-11-16 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1796280/000119312526463506/oric-20261116.htm)
 - PGY · 2026-10-29 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1883085/000188308526000062/pgy-20261029.htm)
+- PLAB · 2026-12-09 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/plab-20261209.htm)
 - PRDO · 2026-11-05 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1046568/000119312526449720/prdo-20261105.htm)
 - PSIX · 2026-11-05 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1137091/000162828026071095/psix-20261105.htm)
 - RAPP · 2026-11-04 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/2012593/000119312526446202/rapp-20261104.htm)
