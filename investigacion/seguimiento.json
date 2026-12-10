@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T09:37:12+00:00",
+ "actualizado": "2026-12-10T10:58:09+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -14,29 +14,29 @@
     "tamano_max": "2 %",
     "informe": "investigacion/analisis/ORIC-2026-11-14.md"
    },
-   "fecha": "2026-12-08",
-   "cierre": 8.36,
-   "cambio_dia_pct": -5.0,
+   "fecha": "2026-12-09",
+   "cierre": 8.7,
+   "cambio_dia_pct": 4.1,
    "ema9": 8.74,
-   "ma50": 10.14,
-   "ma200": 10.81,
-   "rsi": 42.8,
-   "volumen_rel": 0.74,
+   "ma50": 10.05,
+   "ma200": 10.79,
+   "rsi": 46.7,
+   "volumen_rel": 0.68,
    "minimo_52s": 7.23,
    "maximo_52s": 14.68,
    "divergencia": false,
    "toca_soporte": false,
-   "vela_giro": false,
+   "vela_giro": true,
    "estado": "ESPERAR",
    "senales": [],
    "avisos": [],
    "pistas": [
     "sigue por debajo de la EMA 9 (la caída no ha frenado)"
    ],
-   "distancia_entrada_pct": -1.6,
-   "distancia_stop_pct": 28.6,
-   "distancia_confirmacion_pct": -10.1,
-   "potencial_pct": 55.5,
+   "distancia_entrada_pct": 2.4,
+   "distancia_stop_pct": 33.8,
+   "distancia_confirmacion_pct": -6.5,
+   "potencial_pct": 49.4,
    "proximos_resultados": null,
    "historial": [
     {
@@ -167,11 +167,20 @@
     },
     {
      "fecha": "2026-12-08",
-     "cierre": 8.36,
-     "rsi": 42.8,
+     "cierre": "8.36",
+     "rsi": "42.8",
+     "ema9": "8.74",
+     "ma50": "10.14",
+     "volumen_rel": "0.74",
+     "estado": "ESPERAR"
+    },
+    {
+     "fecha": "2026-12-09",
+     "cierre": 8.7,
+     "rsi": 46.7,
      "ema9": 8.74,
-     "ma50": 10.14,
-     "volumen_rel": 0.74,
+     "ma50": 10.05,
+     "volumen_rel": 0.68,
      "estado": "ESPERAR"
     }
    ]
@@ -179,7 +188,7 @@
  },
  "lista": {
   "fecha": "2026-12-09",
-  "hora": "2026-12-10T09:34Z",
+  "hora": "2026-12-10T10:58Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-09",
@@ -348,16 +357,30 @@
     "grande": false,
     "porque": "Causa probable: «SLS Stock Climbs Overnight: Sellas Has Reportedly Settled On A Leukemia Vaccine Price Before Filing For FDA Approval» (FDA / regulador, 2026-12-08).",
     "resumen": "Causa probable: «SLS Stock Climbs Overnight: Sellas Has Reportedly Settled On A Leukemia Vaccine Price Before Filing For FDA Approval» (FDA / regulador, 2026-12-08).",
-    "cambios": [],
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic: 2026-12-12 (nota de resultados 3T, 12-nov-2026)",
      "Petición de aprobación de GPS a la FDA: prevista en 2027, sin fecha exacta  (nota de SELLAS; sin fecha en la SEC)",
      "Resultados (fecha estimada por Finnhub) el 2027-03-17 (tras el cierre)",
      "Fin estimado del ensayo F1/F2 «Study of SLS009 (Formerly GFH009) a Potent Highly Selective » el 2026-12-30 (ClinicalTrials.gov; no es fecha de datos)"
     ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
+    "avisos": [
+     {
+      "tipo": "NOTICIA IMPORTANTE",
+      "texto": "ensayo clínico: «SLS Stock Snaps 2-Day Losing Streak: Short Interest Hit 2026 Low After Sellas’ Leukemia Vaccine Trial Win»"
+     }
+    ],
+    "avisos_nuevos": [
+     {
+      "tipo": "NOTICIA IMPORTANTE",
+      "texto": "ensayo clínico: «SLS Stock Snaps 2-Day Losing Streak: Short Interest Hit 2026 Low After Sellas’ Leukemia Vaccine Trial Win»"
+     }
+    ],
+    "avisados": [
+     "NOTICIA IMPORTANTE|ensayo clínico: «SLS Stock Snaps 2-Day Losing Stre"
+    ],
     "problemas": [],
     "nombre_fuente": "Sellas Life Sciences Group Inc",
     "recs_pct_compra": 83.3,
@@ -376,6 +399,17 @@
      "volumen_rel": 0.7
     },
     "titulares": [
+     {
+      "fecha": "2026-12-10",
+      "titulo": "SLS Stock Snaps 2-Day Losing Streak: Short Interest Hit 2026 Low After Sellas’ Leukemia Vaccine Trial Win",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1969b4f0712c8462b1b7a68065253799b1dec038983b54357e1461924ebea167",
+      "causas": [
+       "ensayo clínico"
+      ],
+      "nueva": true,
+      "importante": true
+     },
      {
       "fecha": "2026-12-08",
       "titulo": "SLS Stock Climbs Overnight: Sellas Has Reportedly Settled On A Leukemia Vaccine Price Before Filing For FDA Approval",
@@ -441,6 +475,7 @@
      "sls stock climbs overnight sellas has reportedly settled on a leukemia",
      "sls stock extends 6day rally overnight traders await ash leukemia tria",
      "sls stock slips overnight as 3 directors disclose planned share sales",
+     "sls stock snaps 2day losing streak short interest hit 2026 low after s",
      "sls stock tracks best month since june after leukemia vaccine win  sel",
      "this growth stock exploded 156 after a major cancer trial breakthrough"
     ],
@@ -1871,12 +1906,7 @@
       "texto": "resultados: «Photronics, Inc. Reports Fiscal Year 2026 Financial Results»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Photronics, Inc. 2026 Q4 - Results - Earnings Call Presentation»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-22.9 % hoy (4.8x lo normal), volumen 7.6x. Hay no",
      "NOTICIA IMPORTANTE|resultados: «Photronics, Inc. 2026 Q4 - Results - ",
@@ -3503,10 +3533,10 @@
     "fecha": "2026-12-10",
     "fecha_anterior": "2026-12-09",
     "cierre": 1.09,
-    "cambio_pct": 0.0,
-    "cambio_5d_pct": 0.2,
+    "cambio_pct": 0.09,
+    "cambio_5d_pct": 0.3,
     "sigma_pct": 0.29,
-    "veces_normal": 0.0,
+    "veces_normal": 0.3,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

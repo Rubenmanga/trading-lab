@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-09T08:11Z",
+ "fecha": "2026-12-10T11:12Z",
  "graves": 0,
- "avisos": 13,
+ "avisos": 14,
  "problemas": [
   {
    "gravedad": "aviso",
@@ -65,8 +65,13 @@
   },
   {
    "gravedad": "aviso",
-   "donde": "Ideas 2026-12-09",
+   "donde": "Ideas 2026-12-10",
    "problema": "REPX: entrada 39.75 distinta de la selección (41.0); el panel avisa"
+  },
+  {
+   "gravedad": "aviso",
+   "donde": "Ideas 2026-12-10",
+   "problema": "IVA ya no se sigue (el panel la oculta)"
   }
  ]
 }

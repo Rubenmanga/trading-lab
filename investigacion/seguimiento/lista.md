@@ -3,7 +3,7 @@
 ## Resumen (5 líneas)
 1. Mercado (S&P 500, SPY): +0.1 % hoy.
 2. Movimientos grandes: OONEF -9.7 %, PLAB -22.9 %.
-3. Noticias importantes nuevas: KURA, COHU, PLAB.
+3. Noticias importantes nuevas: SLS, KURA, COHU, PLAB.
 4. Resultados en los próximos 14 días: ninguno.
 5. Datos: todas las empresas se leyeron bien.
 
@@ -18,12 +18,13 @@ Cierre 1.44 (2026-12-09) · 5 días -15.8 % · lo normal en un día: ±6.63 %.
 - **Próximos catalizadores:** Reunión con la FDA (fin de fase 2) sobre alcoholismo: diciembre de 2026  (nota de resultados 3T, 12-nov-2026); Datos de la fase 2 RESTORE en daño hepático por alcohol: 2.º semestre de 2027  (nota de resultados 3T, 12-nov-2026); Resultados (fecha estimada por Finnhub) el 2027-03-03 (tras el cierre); Fin estimado del ensayo F2 «RESTORE TRIAL: Study of the Efficacy and Safety of Pemviduti» el 2027-09-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 85 % de 13.
 
-## SLS · SELLAS Life Sciences — ▲ +5.5 % · volumen 0.5x lo normal
+## SLS · SELLAS Life Sciences — ▲ +5.5 % · volumen 0.5x lo normal ⚠️
 Cierre 17.62 (2026-12-09) · 5 días +5.7 % · lo normal en un día: ±34.94 %.
 - **Por qué:** Causa probable: «SLS Stock Climbs Overnight: Sellas Has Reportedly Settled On A Leukemia Vaccine Price Before Filing For FDA Approval» (FDA / regulador, 2026-12-08).
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic: 2026-12-12 (nota de resultados 3T, 12-nov-2026); Petición de aprobación de GPS a la FDA: prevista en 2027, sin fecha exacta  (nota de SELLAS; sin fecha en la SEC); Resultados (fecha estimada por Finnhub) el 2027-03-17 (tras el cierre); Fin estimado del ensayo F1/F2 «Study of SLS009 (Formerly GFH009) a Potent Highly Selective » el 2026-12-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 83 % de 6.
+  - 2026-12-10 · [SLS Stock Snaps 2-Day Losing Streak: Short Interest Hit 2026 Low After Sellas’ Leukemia Vaccine Trial Win](https://finnhub.io/api/news?id=1969b4f0712c8462b1b7a68065253799b1dec038983b54357e1461924ebea167) [ensayo clínico]
 
 ## SVRA · Savara — ▼ -2.2 % · volumen 0.8x lo normal
 Cierre 3.94 (2026-12-09) · 5 días -15.6 % · lo normal en un día: ±5.72 %.
@@ -245,8 +246,8 @@ Cierre 42.96 (2026-12-09) · 5 días +3.7 % · lo normal en un día: ±2.41 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — = +0.0 %
-Cierre 1.09 (2026-12-10) · 5 días +0.2 % · lo normal en un día: ±0.29 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.1 %
+Cierre 1.09 (2026-12-10) · 5 días +0.3 % · lo normal en un día: ±0.29 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
