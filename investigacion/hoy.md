@@ -1,6 +1,6 @@
 # Carpeta del día · 10/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-10 10:58 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-10 11:33 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.50 $ está en su zona de entrada (≤ 9.8), potencial 47% hasta objetivo
@@ -9,7 +9,6 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-10 10:58 UTC. Sigues 
 - **TESIS EN PELIGRO** · BLBD a 43.36 $ ha caído bajo el stop de tesis (50.0). Revisar.
 - **ZONA DE ENTRADA** · REPX a 38.91 $ está en su zona de entrada (≤ 41.0), potencial 34% hasta objetivo
 - **CATALIZADOR CERCA** · ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 8 días)
-- … y 1 más
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
 - 09/12 **LAES** · 4 avisos de compra/venta de directivos (Form 4) (1 día: 4.44 %)
@@ -31,7 +30,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-10 10:58 UTC. Sigues 
 - 18/12 **ANIP** · Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #8 **PGY** · nota 68.9 · Calidad barata
+- #9 **PGY** · nota 68.5 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

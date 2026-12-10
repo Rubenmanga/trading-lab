@@ -200,6 +200,13 @@ Cierre 19.52 (2026-12-09) · 5 días +7.2 % · lo normal en un día: ±2.45 %.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
+## IBEX · IBEX Limited — ▼ -1.2 % · volumen 0.8x lo normal
+Cierre 60.96 (2026-12-09) · 5 días +0.5 % · lo normal en un día: ±2.43 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
+
 ## DFIN · Donnelley Financial Solutions,  — ▼ -1.0 % · volumen 0.9x lo normal
 Cierre 64.36 (2026-12-09) · 5 días -0.4 % · lo normal en un día: ±1.48 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -209,33 +216,19 @@ Cierre 64.36 (2026-12-09) · 5 días -0.4 % · lo normal en un día: ±1.48 %.
   - 2026-12-10 · [How Investors May Respond To Donnelley Financial Solutions Stock AI Filing Tools](https://finnhub.io/api/news?id=2f549e7df5b7ad31c5a4804166be87c129caac0066f5b5bf4c5475eb3424f1a5)
   - 2026-12-09 · [DFIN vs. TYL: Which Stock Is the Better Value Option?](https://finnhub.io/api/news?id=8556e334f2b016a5995b9601359645f5a0d2826cb8986a592e316d99e03f264e)
 
-## IBEX · IBEX Limited — ▼ -1.2 % · volumen 0.8x lo normal
-Cierre 60.96 (2026-12-09) · 5 días +0.5 % · lo normal en un día: ±2.43 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
-
-## JAKK · JAKKS Pacific, Inc. — ▲ +2.0 % · volumen 0.5x lo normal
-Cierre 33.69 (2026-12-09) · 5 días +4.3 % · lo normal en un día: ±2.58 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
-- Analistas que dicen comprar: 88 % de 8.
-  - 2026-12-09 · [Hasbro Up 30% in 3 Months: Do Rising Estimates Signal More Upside?](https://finnhub.io/api/news?id=21610908fb69d859977117c20740118f55be629afe573f1d107a4a94f0f5f212)
-
-## OPRT · Oportun Financial Corporation — ▲ +2.1 % · volumen 0.8x lo normal
-Cierre 11.25 (2026-12-09) · 5 días +0.5 % · lo normal en un día: ±3.16 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
-- Analistas que dicen comprar: 70 % de 10.
-
 ## AII · American Integrity Insurance Gr — ▼ -1.1 % · volumen 0.8x lo normal
 Cierre 30.25 (2026-12-09) · 5 días +4.1 % · lo normal en un día: ±2.05 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 80 % de 10.
+
+## PGY · Pagaya Technologies Ltd. — ▲ +4.0 % · volumen 1.2x lo normal
+Cierre 15.49 (2026-12-09) · 5 días +0.5 % · lo normal en un día: ±3.67 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
+- Analistas que dicen comprar: 94 % de 16.
+  - 2026-12-07 · [Pagaya (PGY) Was Claude’s Dullest Pick. It Still Beat the Market](https://finnhub.io/api/news?id=c13d2afbe267932853481c1250a9735e1c298b35f4086220150e9eb969cd9ea6)
 
 ## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.4 % · volumen 1.2x lo normal
 Cierre 42.96 (2026-12-09) · 5 días +3.7 % · lo normal en un día: ±2.41 %.
@@ -244,10 +237,17 @@ Cierre 42.96 (2026-12-09) · 5 días +3.7 % · lo normal en un día: ±2.41 %.
 - Analistas que dicen comprar: 90 % de 10.
   - 2026-12-09 · [What Consensus Cloud Solutions Holders Got Right Before A 99% Run](https://finnhub.io/api/news?id=9f2611dd3f6a44a51e8d9b7384224729c63302a0456ae5945568aabe9b69d31e)
 
+## OPRT · Oportun Financial Corporation — ▲ +2.1 % · volumen 0.8x lo normal
+Cierre 11.25 (2026-12-09) · 5 días +0.5 % · lo normal en un día: ±3.16 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
+
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.1 %
-Cierre 1.09 (2026-12-10) · 5 días +0.3 % · lo normal en un día: ±0.29 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.0 %
+Cierre 1.09 (2026-12-10) · 5 días +0.2 % · lo normal en un día: ±0.29 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
