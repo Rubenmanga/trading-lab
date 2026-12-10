@@ -1,238 +1,250 @@
-# Tu lista de seguimiento · 2026-12-08
+# Tu lista de seguimiento · 2026-12-09
 
 ## Resumen (5 líneas)
-1. Mercado (S&P 500, SPY): +0.5 % hoy.
-2. Movimientos grandes: ALT -9.0 %, LAES -21.2 %, BTQ -13.5 %.
-3. Noticias importantes nuevas: ninguna.
-4. Resultados en los próximos 14 días: PLAB (2026-12-09).
+1. Mercado (S&P 500, SPY): +0.1 % hoy.
+2. Movimientos grandes: OONEF -9.7 %, PLAB -22.9 %.
+3. Noticias importantes nuevas: KURA, COHU, PLAB.
+4. Resultados en los próximos 14 días: ninguno.
 5. Datos: todas las empresas se leyeron bien.
 
 > Información, no recomendación de compra o venta. Lo calcula un programa con reglas fijas (sin IA).
 
 # Tus acciones
 
-## ALT · Altimmune — ▼ -9.0 % · volumen 0.5x lo normal ⚠️
-Cierre 1.41 (2026-12-08) · 5 días -8.1 % · lo normal en un día: ±6.46 %.
-- **Por qué:** Causa probable: «Altimmune, Inc. Appoints Jay Edelberg, M.D., Ph.D. to Board of Directors» (directivos, 2026-12-07).
+## ALT · Altimmune — ▲ +1.8 % · volumen 0.6x lo normal
+Cierre 1.44 (2026-12-09) · 5 días -15.8 % · lo normal en un día: ±6.63 %.
+- **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Reunión con la FDA (fin de fase 2) sobre alcoholismo: diciembre de 2026  (nota de resultados 3T, 12-nov-2026); Datos de la fase 2 RESTORE en daño hepático por alcohol: 2.º semestre de 2027  (nota de resultados 3T, 12-nov-2026); Resultados (fecha estimada por Finnhub) el 2027-03-03 (tras el cierre); Fin estimado del ensayo F2 «RESTORE TRIAL: Study of the Efficacy and Safety of Pemviduti» el 2027-09-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 85 % de 13.
 
-## SLS · SELLAS Life Sciences — ▼ -3.3 % · volumen 0.4x lo normal
-Cierre 16.7 (2026-12-08) · 5 días +0.3 % · lo normal en un día: ±34.88 %.
-- **Por qué:** Movimiento normal para esta acción.
+## SLS · SELLAS Life Sciences — ▲ +5.5 % · volumen 0.5x lo normal
+Cierre 17.62 (2026-12-09) · 5 días +5.7 % · lo normal en un día: ±34.94 %.
+- **Por qué:** Causa probable: «SLS Stock Climbs Overnight: Sellas Has Reportedly Settled On A Leukemia Vaccine Price Before Filing For FDA Approval» (FDA / regulador, 2026-12-08).
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic: 2026-12-12 (nota de resultados 3T, 12-nov-2026); Petición de aprobación de GPS a la FDA: prevista en 2027, sin fecha exacta  (nota de SELLAS; sin fecha en la SEC); Resultados (fecha estimada por Finnhub) el 2027-03-17 (tras el cierre); Fin estimado del ensayo F1/F2 «Study of SLS009 (Formerly GFH009) a Potent Highly Selective » el 2026-12-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 83 % de 6.
 
-## SVRA · Savara — ▼ -2.9 % · volumen 0.4x lo normal
-Cierre 4.03 (2026-12-08) · 5 días -11.4 % · lo normal en un día: ±5.83 %.
+## SVRA · Savara — ▼ -2.2 % · volumen 0.8x lo normal
+Cierre 3.94 (2026-12-09) · 5 días -15.6 % · lo normal en un día: ±5.72 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Decisión de la FDA sobre MOLBREEVI: pasó la fecha del 22-nov sin decisión y NO hay fecha nueva  (nota de Savara, 20-nov-2026); Resultados (fecha estimada por Finnhub) el 2027-03-11 (tras el cierre); Fin estimado del ensayo F3 «Inhaled Molgramostim in Pediatric Participants With Autoimmu» el 2027-06 (ClinicalTrials.gov; no es fecha de datos); Fecha regulatoria citada en titular: «FDA Decision Watch: Vanda Awaits Regulatory Decision On GPP Treatment – Why Investors Are Also Track».
 - Analistas que dicen comprar: 93 % de 15.
 
-## KURA · Kura Oncology — ▼ -6.9 % · volumen 0.8x lo normal
-Cierre 7.33 (2026-12-08) · 5 días -12.0 % · lo normal en un día: ±4.95 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** nada nuevo.
+## KURA · Kura Oncology — ▲ +1.9 % · volumen 1.1x lo normal ⚠️
+Cierre 7.47 (2026-12-09) · 5 días -13.2 % · lo normal en un día: ±5.12 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** SEC 2026-12-09: Registro para vender acciones (S-3).
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-03 (tras el cierre).
 - Analistas que dicen comprar: 91 % de 22.
 
-## MAIA · MAIA Biotechnology — ▼ -0.9 % · volumen 0.4x lo normal
-Cierre 1.13 (2026-12-08) · 5 días -8.1 % · lo normal en un día: ±7.22 %.
+## MAIA · MAIA Biotechnology — ▲ +1.8 % · volumen 0.3x lo normal
+Cierre 1.15 (2026-12-09) · 5 días -11.5 % · lo normal en un día: ±7.21 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-22 (tras el cierre); Fin estimado del ensayo F3 «A Phase III Study With THIO + Cemiplimab vs Chemotherapy as » el 2027-07-31 (ClinicalTrials.gov; no es fecha de datos); Fin estimado del ensayo F2 «THIO Sequenced With Cemiplimab in Advanced NSCLC» el 2027-09-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 86 % de 7.
 
-## OLMA · Olema Pharmaceuticals — ▼ -6.5 % · volumen 1.8x lo normal
-Cierre 8.88 (2026-12-08) · 5 días -0.9 % · lo normal en un día: ±4.09 %.
-- **Por qué:** Causa probable: «Olema Oncology Announces Clinical Data for Palazestrant and OP-3136 at 2026 San Antonio Breast Cancer Symposium» (ensayo clínico, 2026-12-08).
-- **Qué cambió:** 2 titulares nuevos.
+## OLMA · Olema Pharmaceuticals — ▼ -0.1 % · volumen 1.1x lo normal
+Cierre 8.87 (2026-12-09) · 5 días -3.6 % · lo normal en un día: ±4.44 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados de la fase 3 OPERA-01 (todo o nada): «1.er trimestre de 2027», sin día  (nota de resultados 3T, 10-nov-2026); Resultados (fecha estimada por Finnhub) el 2027-03-15 (tras el cierre).
 - Analistas que dicen comprar: 89 % de 18.
-  - 2026-12-08 · [Olema Oncology Reports Encouraging Early Data for Breast Cancer Drug Candidates](https://finnhub.io/api/news?id=a65145d94c013851a77be2cb72313dbe3291e9fa159bc881b684f767073d275f)
-  - 2026-12-08 · [Olema Oncology Announces Data Highlighting Advancement of Palazestrant and OP-3136 Programs at the 2026 San Antonio Breast Cancer Symposium](https://finnhub.io/api/news?id=928f6dd328b6d3527e604f049fce18c08109b7fd4235af48413fde0670341b2f)
 
-## LAES · SEALSQ — ▼ -21.2 % · volumen 1.7x lo normal ⚠️
-Cierre 2.93 (2026-12-08) · 5 días +32.0 % · lo normal en un día: ±14.1 %.
-- **Por qué:** Hay noticia («Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.
-- **Qué cambió:** nada nuevo.
+## LAES · SEALSQ — ▲ +4.4 % · volumen 1.1x lo normal
+Cierre 3.06 (2026-12-09) · 5 días +1.7 % · lo normal en un día: ±15.27 %.
+- **Por qué:** Causa probable: «Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers» (noticia, 2026-12-08).
+- **Qué cambió:** 5 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-29.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-09 · [SEALSQ Corp Faces Short Report Allegations](https://www.moomoo.com/news/post/1007000704/unusual-options-activity-sealsq-corp-down-8-3-the-most)
+  - 2026-12-09 · [SEALSQ Signs Long-Term Purchase, License and Development Agreements  with Texas Instruments](https://finnhub.io/api/news?id=c204522e38d22ecd4bc87f98cdc9ebaa2e77ced10de0729858280e0d3db0fa68) [contrato o pedido]
+  - 2026-12-09 · [WISeQey Announces SEALSQ’s Long-Term Purchase, License and Development Agreements with Texas Instruments](https://finnhub.io/api/news?id=c9f20b81e7d05a609ea163fcba54e9ef690107257e35febd006321c5546ed173) [contrato o pedido]
+  - 2026-12-09 · [SEALSQ's Wecan Group Named to the RegTech100 for 2027 as Financial Institutions Face New Urgency to Migrate to Post-Quantum Cryptography](https://finnhub.io/api/news?id=ad9bcb3f47202f33804a1c95440a5ce4a342212b70dd4c62b48c2dcf29f97dd3)
 
-## BTQ · BTQ Technologies — ▼ -13.5 % · volumen 1.4x lo normal ⚠️
-Cierre 2.12 (2026-12-08) · 5 días +2.4 % · lo normal en un día: ±14.09 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
+## BTQ · BTQ Technologies — ▲ +2.4 % · volumen 0.8x lo normal
+Cierre 2.17 (2026-12-09) · 5 días -20.8 % · lo normal en un día: ±14.5 %.
+- **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-29.
 - Analistas que dicen comprar: 83 % de 6.
 
-## ZURA · Zura Bio — ▼ -2.1 % · volumen 0.3x lo normal
-Cierre 0.93 (2026-12-08) · 5 días -5.3 % · lo normal en un día: ±16.31 %.
+## ZURA · Zura Bio — ▲ +0.2 % · volumen 0.3x lo normal
+Cierre 0.93 (2026-12-09) · 5 días -13.1 % · lo normal en un día: ±6.57 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-17 (antes de abrir); Fin estimado del ensayo F2 «Tibulizumab Systemic Sclerosis Understanding and Response Ev» el 2027-05 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 93 % de 14.
 
-## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -3.1 % · volumen 0.2x lo normal
-Cierre 0.31 (2026-12-08) · 5 días +24.0 % · lo normal en un día: ±10.72 %.
-- **Por qué:** Movimiento normal para esta acción.
+## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -9.7 % · volumen 0.5x lo normal ⚠️
+Cierre 0.28 (2026-12-09) · 5 días -6.7 % · lo normal en un día: ±10.66 %.
+- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-01-20.
 
 # Tu lista de vigilancia
 
-## ZVRA · Zevra Therapeutics — ▼ -2.5 % · volumen 0.5x lo normal
-Cierre 9.34 (2026-12-08) · 5 días -0.1 % · lo normal en un día: ±4.92 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-08 (tras el cierre).
-- Analistas que dicen comprar: 93 % de 15.
-
-## COHU · Cohu — ▼ -0.8 % · volumen 0.7x lo normal
-Cierre 41.84 (2026-12-08) · 5 días -3.8 % · lo normal en un día: ±6.23 %.
+## ZVRA · Zevra Therapeutics — ▲ +1.7 % · volumen 1.1x lo normal
+Cierre 9.5 (2026-12-09) · 5 días -1.6 % · lo normal en un día: ±4.76 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-08 (tras el cierre).
+- Analistas que dicen comprar: 93 % de 15.
+  - 2026-12-09 · [Zevra Therapeutics (ZVRA) Stock Fair Value Moves Lower As Analysts Flag Miplyffa Execution Questions](https://finnhub.io/api/news?id=b187b7008820689f33ae5576a0a765aee88864f420b9b026ece942448a9c8ef2)
+
+## COHU · Cohu — ▼ -0.7 % · volumen 0.7x lo normal ⚠️
+Cierre 41.55 (2026-12-09) · 5 días -7.3 % · lo normal en un día: ±5.58 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 4 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-10 (tras el cierre).
 - Analistas que dicen comprar: 93 % de 14.
-  - 2026-12-08 · [Aehr Test Systems Just Fell 7% and Is Down 20% in a Month, but Still Up 112% This Year. Here’s Why the Chip-Testing Stock Has Been So Volatile](https://finnhub.io/api/news?id=00936d5db75a28559e7eaca90ea1cf1351198e6a0697bb0f7e4df2672f6bf092)
+  - 2026-12-09 · [Cohu, Inc. Acquires Oasis Materials Company LLC](https://www.businesswire.com/newsroom/industry/technology/semiconductor) [compra o fusión]
+  - 2026-12-09 · [Needham Adjusts Price Target on Cohu to $48 From $65, Maintains Buy Rating](https://www.marketscreener.com/news/needham-adjusts-price-target-on-cohu-to-48-from-65-maintains-buy-rating-ce7850dad081f021) [analistas]
+  - 2026-12-09 · [Cohu Acquires Oasis Materials, Expanding Thermal Portfolio and Securing Critical Heater Supply for HPC Test Platforms](https://finnhub.io/api/news?id=b4980896a0fd30325e37bd0c2290b4a5377b1bec77f65290c41887a5a422c20c) [compra o fusión]
+  - 2026-12-09 · [Needham Maintains Buy on Cohu, Lowers Price Target to $48](https://finnhub.io/api/news?id=38924b21b0cf878d8a4cb81abc734480117661bf56ccae79d273afc8075f7b87) [analistas]
 
-## AXTI · AXT Inc — ▼ -1.1 % · volumen 0.4x lo normal
-Cierre 33.36 (2026-12-08) · 5 días -16.7 % · lo normal en un día: ±10.64 %.
+## AXTI · AXT Inc — ▲ +3.8 % · volumen 0.7x lo normal
+Cierre 34.62 (2026-12-09) · 5 días -10.0 % · lo normal en un día: ±10.36 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 82 % de 11.
 
-## PSIX · Power Solutions International — ▲ +1.8 % · volumen 0.4x lo normal
-Cierre 36.34 (2026-12-08) · 5 días -9.9 % · lo normal en un día: ±6.25 %.
+## PSIX · Power Solutions International — ▼ -0.8 % · volumen 0.4x lo normal
+Cierre 36.03 (2026-12-09) · 5 días -11.1 % · lo normal en un día: ±6.21 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-01.
 - Analistas que dicen comprar: 89 % de 9.
 
-## PLAB · Photronics — ▲ +1.0 % · volumen 1.5x lo normal
-Cierre 25.3 (2026-12-08) · 5 días -9.7 % · lo normal en un día: ±4.92 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2026-12-09 (antes de abrir).
+## PLAB · Photronics — ▼ -22.9 % · volumen 7.6x lo normal ⚠️
+Cierre 19.5 (2026-12-09) · 5 días -27.7 % · lo normal en un día: ±4.74 %.
+- **Por qué:** Hay noticia («Photronics (PLAB) Q4 Earnings and Revenues Top Estimates», resultados) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.
+- **Qué cambió:** 22 titulares nuevos; fecha de resultados cambiada: 2027-02-23; resultados del 2026-12-09: BPA 0.55 (esperado 0.4862), ventas 220.3 M (esperadas 221.3 M).
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23.
 - Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-09 · [Photronics, Inc. Reports Fiscal Year 2026 Financial Results](https://www.globenewswire.com/news-release/2026/12/09/3418103/0/en/photronics-reports-full-year-and-fourth-quarter-fiscal-2026-results.html) [resultados]
+  - 2026-12-09 · [Photronics (PLAB) Posted Mixed Earnings, Is The 39% Undervalued View Justified?](https://finnhub.io/api/news?id=3c9b6198cb62ba39729012121e63ff0b96c0f04628f90c469ead854cbe787d05)
+  - 2026-12-09 · [Top US Market Movers for Dec. 9, 2026: XHG Gains 144.0% as WFF Falls 55.84%](https://finnhub.io/api/news?id=523c6cf1804de14d00e47395f8574617459b579b48c7ec57ed41b94ab60454c3)
+  - 2026-12-09 · [Why Photronics Stock Is Crashing Today](https://finnhub.io/api/news?id=3337f6876811f19e81c27a182a2648699285d206ced5e48abf6d708dc490217e)
 
-## CSTL · Castle Biosciences — ▲ +1.4 % · volumen 0.4x lo normal
-Cierre 37.31 (2026-12-08) · 5 días +7.0 % · lo normal en un día: ±3.34 %.
+## CSTL · Castle Biosciences — ▼ -1.9 % · volumen 0.7x lo normal
+Cierre 36.62 (2026-12-09) · 5 días -2.7 % · lo normal en un día: ±3.14 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre).
 - Analistas que dicen comprar: 94 % de 16.
 
-## BLBD · Blue Bird — ▼ -2.0 % · volumen 1.5x lo normal
-Cierre 40.89 (2026-12-08) · 5 días -29.8 % · lo normal en un día: ±5.88 %.
-- **Por qué:** Movimiento normal para esta acción.
+## BLBD · Blue Bird — ▲ +6.0 % · volumen 2.2x lo normal
+Cierre 43.36 (2026-12-09) · 5 días -24.9 % · lo normal en un día: ±5.76 %.
+- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-02.
 - Analistas que dicen comprar: 93 % de 15.
 
-## PRDO · Perdoceo Education — ▲ +1.4 % · volumen 0.7x lo normal
-Cierre 28.3 (2026-12-08) · 5 días +2.2 % · lo normal en un día: ±1.71 %.
+## PRDO · Perdoceo Education — ▼ -1.6 % · volumen 0.9x lo normal
+Cierre 27.86 (2026-12-09) · 5 días +0.1 % · lo normal en un día: ±1.68 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
 
-## REPX · Riley Exploration Permian — ▼ -2.6 % · volumen 1.4x lo normal
-Cierre 38.53 (2026-12-08) · 5 días -7.4 % · lo normal en un día: ±2.49 %.
+## REPX · Riley Exploration Permian — ▲ +1.0 % · volumen 1.5x lo normal
+Cierre 38.91 (2026-12-09) · 5 días -7.7 % · lo normal en un día: ±2.53 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-02 (tras el cierre).
 - Analistas que dicen comprar: 91 % de 11.
 
-## GSL · Global Ship Lease — ▲ +1.3 % · volumen 0.6x lo normal
-Cierre 42.43 (2026-12-08) · 5 días +4.9 % · lo normal en un día: ±2.0 %.
+## GSL · Global Ship Lease — ▼ -0.4 % · volumen 0.6x lo normal
+Cierre 42.25 (2026-12-09) · 5 días +4.3 % · lo normal en un día: ±1.63 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir).
 - Analistas que dicen comprar: 88 % de 8.
-  - 2026-12-09 · [Global Ship Lease Declares Quarterly Dividend on its 8.75% Series B Cumulative Redeemable Perpetual Preferred Shares](https://www.globenewswire.com/news-release/2026/12/08/3417786/0/en/global-ship-lease-declares-quarterly-dividend-on-its-8-75-series-b-cumulative-redeemable-perpetual-preferred-shares.html)
+  - 2026-12-10 · [Global Ship Lease, Inc. Declares Quarterly Dividend on its 8.75% Series B Cumulative Redeemable Perpetual Preferred Shares](https://finnhub.io/api/news?id=73b6d99e2ee212f8e57d57b1e511db48a696d67303d4d2843c9d405dff68cbff)
+  - 2026-12-09 · [REMINDER: Capital Link Shipping Sectors Webinar Series - December 2026 Dry Bulk, Container, Crude Tanker, Product Tanker, LNG & LPG Shipping Join the Live (Zoom) Discussions on December 9th, 10th, 15th & 16th, 2026](https://finnhub.io/api/news?id=7957e7aee0bb9fc3fdd8ab91430c09e60db7ea19c95da079777e02f4292404f9)
 
-## ANIP · ANI Pharmaceuticals — ▼ -0.7 % · volumen 0.9x lo normal
-Cierre 71.02 (2026-12-08) · 5 días +3.5 % · lo normal en un día: ±2.04 %.
+## ANIP · ANI Pharmaceuticals — ▲ +1.6 % · volumen 0.7x lo normal
+Cierre 72.18 (2026-12-09) · 5 días +0.7 % · lo normal en un día: ±2.05 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre).
 - Analistas que dicen comprar: 79 % de 14.
 
-## HRTG · Heritage Insurance — ▲ +0.9 % · volumen 0.8x lo normal
-Cierre 31.97 (2026-12-08) · 5 días -0.7 % · lo normal en un día: ±1.35 %.
+## HRTG · Heritage Insurance — ▼ -0.6 % · volumen 1.0x lo normal
+Cierre 31.77 (2026-12-09) · 5 días -0.5 % · lo normal en un día: ±1.37 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 2 titulares nuevos.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-08.
 - Analistas que dicen comprar: 70 % de 10.
-  - 2026-12-08 · [Sidoti Events, LLC's December Year-End Virtual Investor Conference](https://finnhub.io/api/news?id=bec116e2e3621294294522acbce6defd74d4df1e8364811bfa02cf173457afc5)
-  - 2026-12-08 · [Can Lower Reinsurance Costs Strengthen HRTG's Profitability?](https://finnhub.io/api/news?id=8aad918d7660aa5bea3128d7939e68d34a8b3129db43693698cf7baf679a2c29)
+  - 2026-12-09 · [Heritage to Present at Sidoti Virtual Year End Conference](https://finnhub.io/api/news?id=f61dfb9231dc40bba53c7236ce4dc0c05bf1ffb5d1f4369e5476d6e5e5975e7b)
 
 # Mejores ideas del buscador
 
-## DCTH · Delcath Systems, Inc. — ▼ -0.8 % · volumen 0.5x lo normal
-Cierre 19.9 (2026-12-08) · 5 días -0.8 % · lo normal en un día: ±8.39 %.
+## DCTH · Delcath Systems, Inc. — ▲ +2.5 % · volumen 0.8x lo normal
+Cierre 20.4 (2026-12-09) · 5 días +0.0 % · lo normal en un día: ±3.11 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 92 % de 12.
-  - 2026-12-08 · [5 Stocks With Recent Price Strength Defying Severe Market Volatility](https://finnhub.io/api/news?id=9aff52b4caf0f1b7e9932334b8acae1c85ebb8f9cae7d8c90354ea27c98870f7)
+  - 2026-12-09 · [Zacks.com featured highlights include Fennec, Delcath, Fossil Group, Transcat   and Apogee](https://finnhub.io/api/news?id=2ea1750e9653cd2f1b87d4de06e6fd3320d71fd9eb1a6371d0e70acd73b24243)
 
-## ASC · Ardmore Shipping Corporation — ▲ +3.7 % · volumen 0.8x lo normal
-Cierre 19.46 (2026-12-08) · 5 días +6.0 % · lo normal en un día: ±2.36 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
+## ASC · Ardmore Shipping Corporation — ▲ +0.3 % · volumen 0.8x lo normal
+Cierre 19.52 (2026-12-09) · 5 días +7.2 % · lo normal en un día: ±2.45 %.
+- **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
-## OPRT · Oportun Financial Corporation — ▼ -1.2 % · volumen 1.0x lo normal
-Cierre 11.02 (2026-12-08) · 5 días -1.3 % · lo normal en un día: ±3.21 %.
+## DFIN · Donnelley Financial Solutions,  — ▼ -1.0 % · volumen 0.9x lo normal
+Cierre 64.36 (2026-12-09) · 5 días -0.4 % · lo normal en un día: ±1.48 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
-- Analistas que dicen comprar: 70 % de 10.
-
-## DFIN · Donnelley Financial Solutions,  — ▲ +1.3 % · volumen 0.8x lo normal
-Cierre 65.0 (2026-12-08) · 5 días +0.9 % · lo normal en un día: ±1.46 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
+  - 2026-12-09 · [DFIN vs. TYL: Which Stock Is the Better Value Option?](https://finnhub.io/api/news?id=8556e334f2b016a5995b9601359645f5a0d2826cb8986a592e316d99e03f264e)
 
-## IBEX · IBEX Limited — ▲ +0.8 % · volumen 0.9x lo normal
-Cierre 61.69 (2026-12-08) · 5 días +4.8 % · lo normal en un día: ±2.43 %.
+## IBEX · IBEX Limited — ▼ -1.2 % · volumen 0.8x lo normal
+Cierre 60.96 (2026-12-09) · 5 días +0.5 % · lo normal en un día: ±2.43 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
-## AII · American Integrity Insurance Gr — ▲ +1.8 % · volumen 0.9x lo normal
-Cierre 30.57 (2026-12-08) · 5 días +5.8 % · lo normal en un día: ±2.11 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
-
-## JAKK · JAKKS Pacific, Inc. — ▲ +1.9 % · volumen 0.7x lo normal
-Cierre 33.03 (2026-12-08) · 5 días +3.1 % · lo normal en un día: ±2.87 %.
+## JAKK · JAKKS Pacific, Inc. — ▲ +2.0 % · volumen 0.5x lo normal
+Cierre 33.69 (2026-12-09) · 5 días +4.3 % · lo normal en un día: ±2.58 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
-  - 2026-12-08 · [Hasbro Bets on Entertainment-Driven Toys: Is Its Strategy Paying Off?](https://finnhub.io/api/news?id=c6787161e5157ce9f09c4b61049c5eaa15e498b452f8a88d49d399dae62880ab)
+  - 2026-12-09 · [Hasbro Up 30% in 3 Months: Do Rising Estimates Signal More Upside?](https://finnhub.io/api/news?id=21610908fb69d859977117c20740118f55be629afe573f1d107a4a94f0f5f212)
 
-## CCSI · Consensus Cloud Solutions, Inc. — ▲ +1.6 % · volumen 1.0x lo normal
-Cierre 43.14 (2026-12-08) · 5 días +3.7 % · lo normal en un día: ±2.39 %.
+## OPRT · Oportun Financial Corporation — ▲ +2.1 % · volumen 0.8x lo normal
+Cierre 11.25 (2026-12-09) · 5 días +0.5 % · lo normal en un día: ±3.16 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
+
+## AII · American Integrity Insurance Gr — ▼ -1.1 % · volumen 0.8x lo normal
+Cierre 30.25 (2026-12-09) · 5 días +4.1 % · lo normal en un día: ±2.05 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 80 % de 10.
+
+## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.4 % · volumen 1.2x lo normal
+Cierre 42.96 (2026-12-09) · 5 días +3.7 % · lo normal en un día: ±2.41 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
 - Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-09 · [What Consensus Cloud Solutions Holders Got Right Before A 99% Run](https://finnhub.io/api/news?id=9f2611dd3f6a44a51e8d9b7384224729c63302a0456ae5945568aabe9b69d31e)
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.1 %
-Cierre 1.09 (2026-12-09) · 5 días +0.1 % · lo normal en un día: ±0.3 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.2 %
+Cierre 1.09 (2026-12-10) · 5 días +0.4 % · lo normal en un día: ±0.29 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
