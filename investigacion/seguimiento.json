@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T05:23:26+00:00",
+ "actualizado": "2026-12-10T09:37:12+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -179,7 +179,7 @@
  },
  "lista": {
   "fecha": "2026-12-09",
-  "hora": "2026-12-10T05:21Z",
+  "hora": "2026-12-10T09:34Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-09",
@@ -625,12 +625,7 @@
       "texto": "Documento nuevo en la SEC para vender acciones nuevas (posible dilución)"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "Documento nuevo en la SEC para vender acciones nuevas (posible dilución)"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|Documento nuevo en la SEC para vender acciones nue"
     ],
@@ -843,7 +838,7 @@
     "porque": "Causa probable: «Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers» (noticia, 2026-12-08).",
     "resumen": "Causa probable: «Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers» (noticia, 2026-12-08).",
     "cambios": [
-     "5 titulares nuevos"
+     "8 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-29"
@@ -869,6 +864,33 @@
      "volumen_rel": 0.8
     },
     "titulares": [
+     {
+      "fecha": "2026-12-10",
+      "titulo": "SEALSQ Enters Long-Term Agreements with Texas Instruments",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418773/0/fr/sealsq-signe-des-accords-de-long-terme-d-achat-de-licence-et-de-d%C3%A9veloppement-avec-texas-instruments.html",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-10",
+      "titulo": "SEALSQ's Wecan Group Selected for RegTech100 2027",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418711/0/en/sealsq-s-wecan-group-named-to-the-regtech100-for-2027-as-financial-institutions-face-new-urgency-to-migrate-to-post-quantum-cryptography.html",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-10",
+      "titulo": "Why Is LAES Stock Surging 14% Overnight?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9499f850703a30846d8d6da979dca0363db60d530906b0ba46cb06a9b4fd0601",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-09",
       "titulo": "SEALSQ Corp Faces Short Report Allegations",
@@ -982,37 +1004,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-07",
-      "titulo": "Watching SEALSQ; Fugazi Research Issues Report On Co Titled, ‘LAES: A Quantum Mirage and Retail Massacre’",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=8ebcda5af3e3e9c3f217d92e2e1c917c4de0a6e8919e4f0c725c848e09b64800",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-07",
-      "titulo": "WISeQey and SEALCOIN Outline “From Silicon to Settlement” Approach: Delivering Integrated Advantage in the Post-Quantum Machine Economy",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=89312611833e415ae9b898d62a86a19d716517fa280a5d9834d05dc4ae3c3b31",
-      "causas": [
-       "legal"
-      ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-07",
-      "titulo": "WISeQey's SEALCOIN Outlines Post-Quantum Security And Autonomous Machine Transaction Ecosystem With Hedera Collaboration",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=1d8e30669f14afcb4fe7146cc41437c28aa1bd2a638634ea9fde09b5ed068f10",
-      "causas": [
-       "contrato o pedido"
-      ],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
@@ -1046,6 +1037,7 @@
      "sealsq announces distribution of quantum shield qs7001 evaluation kits",
      "sealsq celebrates listing and commencement of trading on euronext grow",
      "sealsq corp faces short report allegations",
+     "sealsq enters longterm agreements with texas instruments",
      "sealsq finds no practical impact on its products from anthropics postq",
      "sealsq issues assessment of anthropic research on latticebased cryptog",
      "sealsq lists on euronext growth paris",
@@ -1061,6 +1053,7 @@
      "sealsq to supply qs7001 postquantum evaluation kits as us technology i",
      "sealsq wiseqey and wecan group collaborate on postquantum security for",
      "sealsqs wecan group named to the regtech100 for 2027 as financial inst",
+     "sealsqs wecan group selected for regtech100 2027",
      "shares of semiconductor and chip companies are trading lower due to vo",
      "shares of several semiconductor stocks are trading lower in possible s",
      "successful commissioning of fossasat2e27 satellite featuring sealsq te",
@@ -1070,6 +1063,7 @@
      "unusual options activity big january 2028 bull call spreads target arg",
      "watching sealsq fugazi research issues report on co titled laes a quan",
      "why is arqit quantum stock skyrocketing thursday",
+     "why is laes stock surging 14 overnight",
      "why is sealsq stock soaring thursday",
      "why netskope shares are trading higher by over 18 here are 20 stocks m",
      "why sealsq shares are surging on monday",
@@ -1362,12 +1356,7 @@
       "texto": "-9.7 % hoy (0.9x lo normal), volumen 0.5x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-9.7 % hoy (0.9x lo normal), volumen 0.5x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-9.7 % hoy (0.9x lo normal), volumen 0.5x. No hay "
     ],
@@ -1525,16 +1514,7 @@
       "texto": "compra o fusión: «Cohu Acquires Oasis Materials, Expanding Thermal Portfolio and Securing Critical Heater Supply for HPC Test Platforms»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "compra o fusión: «Cohu, Inc. Acquires Oasis Materials Company LLC»"
-     },
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "compra o fusión: «Cohu Acquires Oasis Materials, Expanding Thermal Portfolio and Securing Critical Heater Supply for HPC Test Platforms»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|compra o fusión: «Cohu Acquires Oasis Materials, E",
      "NOTICIA IMPORTANTE|compra o fusión: «Cohu, Inc. Acquires Oasis Materi"
@@ -1870,7 +1850,7 @@
     "porque": "Hay noticia («Photronics (PLAB) Q4 Earnings and Revenues Top Estimates», resultados) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
     "resumen": "Hay noticia («Photronics (PLAB) Q4 Earnings and Revenues Top Estimates», resultados) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
     "cambios": [
-     "22 titulares nuevos",
+     "23 titulares nuevos",
      "fecha de resultados cambiada: 2027-02-23",
      "resultados del 2026-12-09: BPA 0.55 (esperado 0.4862), ventas 220.3 M (esperadas 221.3 M)"
     ],
@@ -1884,29 +1864,22 @@
      },
      {
       "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Photronics, Inc. Reports Fiscal Year 2026 Financial Results»"
+      "texto": "resultados: «Photronics, Inc. 2026 Q4 - Results - Earnings Call Presentation»"
      },
      {
       "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Photronics, Inc. Q4 2026 Earnings Call Summary»"
+      "texto": "resultados: «Photronics, Inc. Reports Fiscal Year 2026 Financial Results»"
      }
     ],
     "avisos_nuevos": [
      {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-22.9 % hoy (4.8x lo normal), volumen 7.6x. Hay noticia («Photronics (PLAB) Q4 Earnings and Revenues Top Estimates», resultados) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
-     },
-     {
       "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Photronics, Inc. Reports Fiscal Year 2026 Financial Results»"
-     },
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Photronics, Inc. Q4 2026 Earnings Call Summary»"
+      "texto": "resultados: «Photronics, Inc. 2026 Q4 - Results - Earnings Call Presentation»"
      }
     ],
     "avisados": [
      "MOVIMIENTO GRANDE|-22.9 % hoy (4.8x lo normal), volumen 7.6x. Hay no",
+     "NOTICIA IMPORTANTE|resultados: «Photronics, Inc. 2026 Q4 - Results - ",
      "NOTICIA IMPORTANTE|resultados: «Photronics, Inc. Q4 2026 Earnings Cal",
      "NOTICIA IMPORTANTE|resultados: «Photronics, Inc. Reports Fiscal Year "
     ],
@@ -1924,6 +1897,17 @@
     },
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-10",
+      "titulo": "Photronics, Inc. 2026 Q4 - Results - Earnings Call Presentation",
+      "fuente": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=4139829b2254d25c171eac50c0e34dbee5e6e4ced87973154ef640c2944765b8",
+      "causas": [
+       "resultados"
+      ],
+      "nueva": true,
+      "importante": true
+     },
      {
       "fecha": "2026-12-09",
       "titulo": "Photronics, Inc. Reports Fiscal Year 2026 Financial Results",
@@ -2065,15 +2049,6 @@
       ],
       "nueva": true,
       "importante": true
-     },
-     {
-      "fecha": "2026-12-09",
-      "titulo": "Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=73c6ab513fd9d00c70ba887eecf84dc7cf3dee3a8eda1f8b4067424bb27040ea",
-      "causas": [],
-      "nueva": true,
-      "importante": false
      }
     ],
     "vistos": [
@@ -2081,6 +2056,7 @@
      "broadcom adobe on deck wednesday as ai demand creative ai face test",
      "netlist announces participation in 15th annual nyc summit",
      "photronics fiscal q4 earnings snapshot",
+     "photronics inc 2026 q4  results  earnings call presentation",
      "photronics inc plab q4 2026 earnings call highlights record highend ic",
      "photronics inc plab q4 2026 earnings call transcript",
      "photronics inc q4 2026 earnings call summary",
@@ -2586,8 +2562,10 @@
     "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre)"
     ],
@@ -2602,6 +2580,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-10",
+      "titulo": "ANI Pharmaceuticals (ANIP) Stock May Be Undervalued On Fresh Acquisition Approval News",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=48c5b6447ecb85b78d7eaa150f01083d84f0ff45a63f8f08753d7ccca0ffc82f",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-07",
       "titulo": "Barclays Downgrades ANI Pharmaceuticals to Equalweight",
@@ -2644,6 +2631,7 @@
      }
     ],
     "vistos": [
+     "ani pharmaceuticals anip stock may be undervalued on fresh acquisition",
      "ani pharmaceuticals inc form 4 filing",
      "ani pharmaceuticals the cortrophin cut is not a demand problem",
      "barclays downgrades ani pharmaceuticals to equalweight",
@@ -3036,7 +3024,7 @@
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir)"
@@ -3062,6 +3050,15 @@
      "volumen_rel": 0.8
     },
     "titulares": [
+     {
+      "fecha": "2026-12-10",
+      "titulo": "How Investors May Respond To Donnelley Financial Solutions Stock AI Filing Tools",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2f549e7df5b7ad31c5a4804166be87c129caac0066f5b5bf4c5475eb3424f1a5",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-09",
       "titulo": "DFIN vs. TYL: Which Stock Is the Better Value Option?",
@@ -3099,6 +3096,7 @@
      "donnelley financial solutions inc announces officer status changes for",
      "donnelley financial solutions named 1 technology company on bpis most",
      "donnelley financial solutions named to 2026 americas top 100 most love",
+     "how investors may respond to donnelley financial solutions stock ai fi",
      "zacks industry outlook highlights red violet and donnelley financial"
     ],
     "sec_vistos": [
@@ -3505,10 +3503,10 @@
     "fecha": "2026-12-10",
     "fecha_anterior": "2026-12-09",
     "cierre": 1.09,
-    "cambio_pct": 0.19,
-    "cambio_5d_pct": 0.4,
+    "cambio_pct": 0.0,
+    "cambio_5d_pct": 0.2,
     "sigma_pct": 0.29,
-    "veces_normal": 0.6,
+    "veces_normal": 0.0,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

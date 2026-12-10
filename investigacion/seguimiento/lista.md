@@ -56,13 +56,13 @@ Cierre 8.87 (2026-12-09) · 5 días -3.6 % · lo normal en un día: ±4.44 %.
 ## LAES · SEALSQ — ▲ +4.4 % · volumen 1.1x lo normal
 Cierre 3.06 (2026-12-09) · 5 días +1.7 % · lo normal en un día: ±15.27 %.
 - **Por qué:** Causa probable: «Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers» (noticia, 2026-12-08).
-- **Qué cambió:** 5 titulares nuevos.
+- **Qué cambió:** 8 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-29.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-10 · [SEALSQ Enters Long-Term Agreements with Texas Instruments](https://www.globenewswire.com/news-release/2026/12/09/3418773/0/fr/sealsq-signe-des-accords-de-long-terme-d-achat-de-licence-et-de-d%C3%A9veloppement-avec-texas-instruments.html)
+  - 2026-12-10 · [SEALSQ's Wecan Group Selected for RegTech100 2027](https://www.globenewswire.com/news-release/2026/12/09/3418711/0/en/sealsq-s-wecan-group-named-to-the-regtech100-for-2027-as-financial-institutions-face-new-urgency-to-migrate-to-post-quantum-cryptography.html)
+  - 2026-12-10 · [Why Is LAES Stock Surging 14% Overnight?](https://finnhub.io/api/news?id=9499f850703a30846d8d6da979dca0363db60d530906b0ba46cb06a9b4fd0601)
   - 2026-12-09 · [SEALSQ Corp Faces Short Report Allegations](https://www.moomoo.com/news/post/1007000704/unusual-options-activity-sealsq-corp-down-8-3-the-most)
-  - 2026-12-09 · [SEALSQ Signs Long-Term Purchase, License and Development Agreements  with Texas Instruments](https://finnhub.io/api/news?id=c204522e38d22ecd4bc87f98cdc9ebaa2e77ced10de0729858280e0d3db0fa68) [contrato o pedido]
-  - 2026-12-09 · [WISeQey Announces SEALSQ’s Long-Term Purchase, License and Development Agreements with Texas Instruments](https://finnhub.io/api/news?id=c9f20b81e7d05a609ea163fcba54e9ef690107257e35febd006321c5546ed173) [contrato o pedido]
-  - 2026-12-09 · [SEALSQ's Wecan Group Named to the RegTech100 for 2027 as Financial Institutions Face New Urgency to Migrate to Post-Quantum Cryptography](https://finnhub.io/api/news?id=ad9bcb3f47202f33804a1c95440a5ce4a342212b70dd4c62b48c2dcf29f97dd3)
 
 ## BTQ · BTQ Technologies — ▲ +2.4 % · volumen 0.8x lo normal
 Cierre 2.17 (2026-12-09) · 5 días -20.8 % · lo normal en un día: ±14.5 %.
@@ -122,13 +122,13 @@ Cierre 36.03 (2026-12-09) · 5 días -11.1 % · lo normal en un día: ±6.21 %.
 ## PLAB · Photronics — ▼ -22.9 % · volumen 7.6x lo normal ⚠️
 Cierre 19.5 (2026-12-09) · 5 días -27.7 % · lo normal en un día: ±4.74 %.
 - **Por qué:** Hay noticia («Photronics (PLAB) Q4 Earnings and Revenues Top Estimates», resultados) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.
-- **Qué cambió:** 22 titulares nuevos; fecha de resultados cambiada: 2027-02-23; resultados del 2026-12-09: BPA 0.55 (esperado 0.4862), ventas 220.3 M (esperadas 221.3 M).
+- **Qué cambió:** 23 titulares nuevos; fecha de resultados cambiada: 2027-02-23; resultados del 2026-12-09: BPA 0.55 (esperado 0.4862), ventas 220.3 M (esperadas 221.3 M).
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23.
 - Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-10 · [Photronics, Inc. 2026 Q4 - Results - Earnings Call Presentation](https://finnhub.io/api/news?id=4139829b2254d25c171eac50c0e34dbee5e6e4ced87973154ef640c2944765b8) [resultados]
   - 2026-12-09 · [Photronics, Inc. Reports Fiscal Year 2026 Financial Results](https://www.globenewswire.com/news-release/2026/12/09/3418103/0/en/photronics-reports-full-year-and-fourth-quarter-fiscal-2026-results.html) [resultados]
   - 2026-12-09 · [Photronics (PLAB) Posted Mixed Earnings, Is The 39% Undervalued View Justified?](https://finnhub.io/api/news?id=3c9b6198cb62ba39729012121e63ff0b96c0f04628f90c469ead854cbe787d05)
   - 2026-12-09 · [Top US Market Movers for Dec. 9, 2026: XHG Gains 144.0% as WFF Falls 55.84%](https://finnhub.io/api/news?id=523c6cf1804de14d00e47395f8574617459b579b48c7ec57ed41b94ab60454c3)
-  - 2026-12-09 · [Why Photronics Stock Is Crashing Today](https://finnhub.io/api/news?id=3337f6876811f19e81c27a182a2648699285d206ced5e48abf6d708dc490217e)
 
 ## CSTL · Castle Biosciences — ▼ -1.9 % · volumen 0.7x lo normal
 Cierre 36.62 (2026-12-09) · 5 días -2.7 % · lo normal en un día: ±3.14 %.
@@ -170,9 +170,10 @@ Cierre 42.25 (2026-12-09) · 5 días +4.3 % · lo normal en un día: ±1.63 %.
 ## ANIP · ANI Pharmaceuticals — ▲ +1.6 % · volumen 0.7x lo normal
 Cierre 72.18 (2026-12-09) · 5 días +0.7 % · lo normal en un día: ±2.05 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre).
 - Analistas que dicen comprar: 79 % de 14.
+  - 2026-12-10 · [ANI Pharmaceuticals (ANIP) Stock May Be Undervalued On Fresh Acquisition Approval News](https://finnhub.io/api/news?id=48c5b6447ecb85b78d7eaa150f01083d84f0ff45a63f8f08753d7ccca0ffc82f)
 
 ## HRTG · Heritage Insurance — ▼ -0.6 % · volumen 1.0x lo normal
 Cierre 31.77 (2026-12-09) · 5 días -0.5 % · lo normal en un día: ±1.37 %.
@@ -201,9 +202,10 @@ Cierre 19.52 (2026-12-09) · 5 días +7.2 % · lo normal en un día: ±2.45 %.
 ## DFIN · Donnelley Financial Solutions,  — ▼ -1.0 % · volumen 0.9x lo normal
 Cierre 64.36 (2026-12-09) · 5 días -0.4 % · lo normal en un día: ±1.48 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
+  - 2026-12-10 · [How Investors May Respond To Donnelley Financial Solutions Stock AI Filing Tools](https://finnhub.io/api/news?id=2f549e7df5b7ad31c5a4804166be87c129caac0066f5b5bf4c5475eb3424f1a5)
   - 2026-12-09 · [DFIN vs. TYL: Which Stock Is the Better Value Option?](https://finnhub.io/api/news?id=8556e334f2b016a5995b9601359645f5a0d2826cb8986a592e316d99e03f264e)
 
 ## IBEX · IBEX Limited — ▼ -1.2 % · volumen 0.8x lo normal
@@ -243,8 +245,8 @@ Cierre 42.96 (2026-12-09) · 5 días +3.7 % · lo normal en un día: ±2.41 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.2 %
-Cierre 1.09 (2026-12-10) · 5 días +0.4 % · lo normal en un día: ±0.29 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — = +0.0 %
+Cierre 1.09 (2026-12-10) · 5 días +0.2 % · lo normal en un día: ±0.29 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
