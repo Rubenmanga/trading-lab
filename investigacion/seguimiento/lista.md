@@ -195,14 +195,6 @@ Cierre 19.29 (2026-12-10) · 5 días +7.2 % · lo normal en un día: ±2.35 %.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
-## IBEX · IBEX Limited — ▼ -1.4 % · volumen 0.7x lo normal
-Cierre 60.14 (2026-12-10) · 5 días -0.4 % · lo normal en un día: ±2.39 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
-  - 2026-12-10 · [IBEX Limited CEO Robert Thomas Dechant Sells Shares](https://www.moomoo.com/news/post/1007159795/ibex-insider-sold-shares-worth-1215558-according-to-a-recent) [directivos]
-
 ## DFIN · Donnelley Financial Solutions,  — ▼ -4.5 % · volumen 0.7x lo normal
 Cierre 61.45 (2026-12-10) · 5 días -5.1 % · lo normal en un día: ±1.48 %.
 - **Por qué:** Se movió en línea con su sector (QQQ -3.2 %).
@@ -211,11 +203,13 @@ Cierre 61.45 (2026-12-10) · 5 días -5.1 % · lo normal en un día: ±1.48 %.
 - Analistas que dicen comprar: 89 % de 9.
   - 2026-12-10 · [3 Small-Cap Value Stocks for 2027 as Financing Risks Shape the Outlook](https://finnhub.io/api/news?id=38403b83b44e9fbee966748c616cf410dc9008dc993489ece24c13318f3ff570)
 
-## AII · American Integrity Insurance Gr — ▼ -3.9 % · volumen 0.6x lo normal
-Cierre 29.07 (2026-12-10) · 5 días -2.2 % · lo normal en un día: ±2.07 %.
-- **Por qué:** Se movió en línea con su sector (XLF -2.7 %).
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
+## IBEX · IBEX Limited — ▼ -1.4 % · volumen 0.7x lo normal
+Cierre 60.14 (2026-12-10) · 5 días -0.4 % · lo normal en un día: ±2.39 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
+  - 2026-12-10 · [IBEX Limited CEO Robert Thomas Dechant Sells Shares](https://www.moomoo.com/news/post/1007159795/ibex-insider-sold-shares-worth-1215558-according-to-a-recent) [directivos]
 
 ## JAKK · JAKKS Pacific, Inc. — ▼ -2.7 % · volumen 0.4x lo normal
 Cierre 32.77 (2026-12-10) · 5 días +6.0 % · lo normal en un día: ±2.57 %.
@@ -226,13 +220,6 @@ Cierre 32.77 (2026-12-10) · 5 días +6.0 % · lo normal en un día: ±2.57 %.
   - 2026-12-09 · [Hasbro Up 30% in 3 Months: Do Rising Estimates Signal More Upside?](https://finnhub.io/api/news?id=21610908fb69d859977117c20740118f55be629afe573f1d107a4a94f0f5f212)
   - 2026-12-08 · [Hasbro Bets on Entertainment-Driven Toys: Is Its Strategy Paying Off?](https://finnhub.io/api/news?id=c6787161e5157ce9f09c4b61049c5eaa15e498b452f8a88d49d399dae62880ab)
 
-## PGY · Pagaya Technologies Ltd. — ▼ -5.0 % · volumen 1.6x lo normal
-Cierre 14.71 (2026-12-10) · 5 días -2.9 % · lo normal en un día: ±3.67 %.
-- **Por qué:** Se movió en línea con su sector (QQQ -3.2 %).
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
-- Analistas que dicen comprar: 94 % de 16.
-
 ## CCSI · Consensus Cloud Solutions, Inc. — ▼ -4.9 % · volumen 0.9x lo normal
 Cierre 40.86 (2026-12-10) · 5 días -2.8 % · lo normal en un día: ±2.42 %.
 - **Por qué:** Se movió en línea con su sector (QQQ -3.2 %).
@@ -240,6 +227,19 @@ Cierre 40.86 (2026-12-10) · 5 días -2.8 % · lo normal en un día: ±2.42 %.
 - Analistas que dicen comprar: 90 % de 10.
   - 2026-12-10 · [CharmHealth Integrates Consensus Cloud Solutions' eFax Clarity AI](https://ayondo.com/en/bwr/US20848V1052/consensus-cloud/charmhealth-ehr-adds-efax-clarity-ai-to-streamline-document-management-for-providers-20261210803406r1)
   - 2026-12-10 · [CharmHealth EHR Adds eFax Clarity AI to Streamline Document Management for Providers](https://finnhub.io/api/news?id=217f3fcfcd1fc08c3463d33c960fc34ae9e6f4ba24a3a60c60801d96e2be5553)
+
+## AII · American Integrity Insurance Gr — ▼ -3.9 % · volumen 0.6x lo normal
+Cierre 29.07 (2026-12-10) · 5 días -2.2 % · lo normal en un día: ±2.07 %.
+- **Por qué:** Se movió en línea con su sector (XLF -2.7 %).
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 80 % de 10.
+
+## PGY · Pagaya Technologies Ltd. — ▼ -5.0 % · volumen 1.6x lo normal
+Cierre 14.71 (2026-12-10) · 5 días -2.9 % · lo normal en un día: ±3.67 %.
+- **Por qué:** Se movió en línea con su sector (QQQ -3.2 %).
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
+- Analistas que dicen comprar: 94 % de 16.
 
 # Materias primas
 

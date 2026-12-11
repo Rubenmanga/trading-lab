@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T12:03:15+00:00",
+ "actualizado": "2026-12-11T12:20:36+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -198,7 +198,7 @@
  },
  "lista": {
   "fecha": "2026-12-10",
-  "hora": "2026-12-11T12:03Z",
+  "hora": "2026-12-11T12:20Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-10",
@@ -3151,80 +3151,6 @@
      "resultados_recientes": null
     }
    },
-   "IBEX": {
-    "nombre": "IBEX Limited",
-    "sector": "Technology",
-    "grupo": "ideas",
-    "fecha": "2026-12-10",
-    "fecha_anterior": "2026-12-09",
-    "cierre": 60.14,
-    "cambio_pct": -1.35,
-    "cambio_5d_pct": -0.4,
-    "sigma_pct": 2.39,
-    "veces_normal": 0.6,
-    "volumen_rel": 0.7,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Movimiento normal para esta acción.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-03"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Ibex Ltd",
-    "recs_pct_compra": 0.0,
-    "recs_n": 7,
-    "proximos_resultados": "2027-02-03",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "QQQ",
-     "fecha": "2026-12-10",
-     "fecha_anterior": "2026-12-09",
-     "cierre": 632.6,
-     "cambio_pct": -3.23,
-     "cambio_5d_pct": -5.9,
-     "sigma_pct": 2.53,
-     "veces_normal": 1.3,
-     "volumen_rel": 1.1
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-10",
-      "titulo": "IBEX Limited CEO Robert Thomas Dechant Sells Shares",
-      "fuente": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1007159795/ibex-insider-sold-shares-worth-1215558-according-to-a-recent",
-      "causas": [
-       "directivos"
-      ],
-      "nueva": true,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "ibex limited ceo robert thomas dechant sells shares",
-     "ibex nasdaqibex a peter lynchstyle garp opportunity"
-    ],
-    "sec_vistos": [
-     "2026-11-16Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-09",
-     "vistos": [
-      "ibex nasdaqibex a peter lynchstyle garp opportunity"
-     ],
-     "sec_vistos": [
-      "2026-11-16Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 0.0,
-     "proximos_resultados": "2027-02-03",
-     "resultados_recientes": null
-    }
-   },
    "DFIN": {
     "nombre": "Donnelley Financial Solutions, ",
     "sector": "Technology",
@@ -3367,72 +3293,77 @@
      "resultados_recientes": null
     }
    },
-   "AII": {
-    "nombre": "American Integrity Insurance Gr",
-    "sector": "Financial Services",
+   "IBEX": {
+    "nombre": "IBEX Limited",
+    "sector": "Technology",
     "grupo": "ideas",
     "fecha": "2026-12-10",
     "fecha_anterior": "2026-12-09",
-    "cierre": 29.07,
-    "cambio_pct": -3.9,
-    "cambio_5d_pct": -2.2,
-    "sigma_pct": 2.07,
-    "veces_normal": 1.9,
-    "volumen_rel": 0.6,
+    "cierre": 60.14,
+    "cambio_pct": -1.35,
+    "cambio_5d_pct": -0.4,
+    "sigma_pct": 2.39,
+    "veces_normal": 0.6,
+    "volumen_rel": 0.7,
     "grande": false,
-    "porque": "Se movió en línea con su sector (XLF -2.7 %).",
-    "resumen": "Se movió en línea con su sector (XLF -2.7 %).",
-    "cambios": [],
-    "catalizadores": [],
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-03"
+    ],
     "avisos": [],
     "avisos_nuevos": [],
     "avisados": [],
     "problemas": [],
-    "nombre_fuente": "American Integrity Insurance Group Inc",
-    "recs_pct_compra": 80.0,
-    "recs_n": 10,
-    "proximos_resultados": null,
+    "nombre_fuente": "Ibex Ltd",
+    "recs_pct_compra": 0.0,
+    "recs_n": 7,
+    "proximos_resultados": "2027-02-03",
     "resultados_recientes": null,
     "referencia": {
-     "ticker": "XLF",
+     "ticker": "QQQ",
      "fecha": "2026-12-10",
      "fecha_anterior": "2026-12-09",
-     "cierre": 54.67,
-     "cambio_pct": -2.72,
-     "cambio_5d_pct": -3.4,
-     "sigma_pct": 1.02,
-     "veces_normal": 2.7,
-     "volumen_rel": 1.3
+     "cierre": 632.6,
+     "cambio_pct": -3.23,
+     "cambio_5d_pct": -5.9,
+     "sigma_pct": 2.53,
+     "veces_normal": 1.3,
+     "volumen_rel": 1.1
     },
-    "titulares": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-10",
+      "titulo": "IBEX Limited CEO Robert Thomas Dechant Sells Shares",
+      "fuente": "fiscal.ai",
+      "url": "https://www.moomoo.com/news/post/1007159795/ibex-insider-sold-shares-worth-1215558-according-to-a-recent",
+      "causas": [
+       "directivos"
+      ],
+      "nueva": true,
+      "importante": false
+     }
+    ],
     "vistos": [
-     "aimia provides update on its share buybacks for november",
-     "american integrity insurance group consensus price target raised 1150",
-     "hrtg falls 119 in a month as pricing weakens is there value ahead",
-     "hrtg sets 50 million buyback for 2027 as capital allocation matters",
-     "is hrtg worth buying at a discount with earnings risks still ahead",
-     "keefe bruyette  woods analyst updates rating for american integrity in",
-     "raymond james maintains outperform on american integrity raises price"
+     "ibex limited ceo robert thomas dechant sells shares",
+     "ibex nasdaqibex a peter lynchstyle garp opportunity"
     ],
     "sec_vistos": [
-     "2026-10-02Registro para vender acciones (S-3)"
+     "2026-11-16Fondo grande >5 % (13G)"
     ],
     "anterior": {
      "fecha": "2026-12-09",
      "vistos": [
-      "aimia provides update on its share buybacks for november",
-      "american integrity insurance group consensus price target raised 1150",
-      "hrtg falls 119 in a month as pricing weakens is there value ahead",
-      "hrtg sets 50 million buyback for 2027 as capital allocation matters",
-      "is hrtg worth buying at a discount with earnings risks still ahead",
-      "keefe bruyette  woods analyst updates rating for american integrity in",
-      "raymond james maintains outperform on american integrity raises price"
+      "ibex nasdaqibex a peter lynchstyle garp opportunity"
      ],
      "sec_vistos": [
-      "2026-10-02Registro para vender acciones (S-3)"
+      "2026-11-16Fondo grande >5 % (13G)"
      ],
-     "recs_pct_compra": 80.0,
-     "proximos_resultados": null,
+     "recs_pct_compra": 0.0,
+     "proximos_resultados": "2027-02-03",
      "resultados_recientes": null
     }
    },
@@ -3511,75 +3442,6 @@
      "sec_vistos": null,
      "recs_pct_compra": null,
      "proximos_resultados": null,
-     "resultados_recientes": null
-    }
-   },
-   "PGY": {
-    "nombre": "Pagaya Technologies Ltd.",
-    "sector": "Technology",
-    "grupo": "ideas",
-    "fecha": "2026-12-10",
-    "fecha_anterior": "2026-12-09",
-    "cierre": 14.71,
-    "cambio_pct": -5.04,
-    "cambio_5d_pct": -2.9,
-    "sigma_pct": 3.67,
-    "veces_normal": 1.4,
-    "volumen_rel": 1.6,
-    "grande": false,
-    "porque": "Se movió en línea con su sector (QQQ -3.2 %).",
-    "resumen": "Se movió en línea con su sector (QQQ -3.2 %).",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre)"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Pagaya Technologies Ltd.",
-    "recs_pct_compra": 93.8,
-    "recs_n": 16,
-    "proximos_resultados": "2027-02-03",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "QQQ",
-     "fecha": "2026-12-10",
-     "fecha_anterior": "2026-12-09",
-     "cierre": 632.6,
-     "cambio_pct": -3.23,
-     "cambio_5d_pct": -5.9,
-     "sigma_pct": 2.53,
-     "veces_normal": 1.3,
-     "volumen_rel": 1.1
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-07",
-      "titulo": "Pagaya (PGY) Was Claude’s Dullest Pick. It Still Beat the Market",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c13d2afbe267932853481c1250a9735e1c298b35f4086220150e9eb969cd9ea6",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "pagaya pgy was claudes dullest pick it still beat the market"
-    ],
-    "sec_vistos": [
-     "2026-11-16Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-09",
-     "vistos": [
-      "pagaya pgy was claudes dullest pick it still beat the market"
-     ],
-     "sec_vistos": [
-      "2026-11-16Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 93.8,
-     "proximos_resultados": "2027-02-03",
      "resultados_recientes": null
     }
    },
@@ -3669,6 +3531,144 @@
      "proximos_resultados": null,
      "resultados_recientes": null
     }
+   },
+   "AII": {
+    "nombre": "American Integrity Insurance Gr",
+    "sector": "Financial Services",
+    "grupo": "ideas",
+    "fecha": "2026-12-10",
+    "fecha_anterior": "2026-12-09",
+    "cierre": 29.07,
+    "cambio_pct": -3.9,
+    "cambio_5d_pct": -2.2,
+    "sigma_pct": 2.07,
+    "veces_normal": 1.9,
+    "volumen_rel": 0.6,
+    "grande": false,
+    "porque": "Se movió en línea con su sector (XLF -2.7 %).",
+    "resumen": "Se movió en línea con su sector (XLF -2.7 %).",
+    "cambios": [],
+    "catalizadores": [],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "American Integrity Insurance Group Inc",
+    "recs_pct_compra": 80.0,
+    "recs_n": 10,
+    "proximos_resultados": null,
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLF",
+     "fecha": "2026-12-10",
+     "fecha_anterior": "2026-12-09",
+     "cierre": 54.67,
+     "cambio_pct": -2.72,
+     "cambio_5d_pct": -3.4,
+     "sigma_pct": 1.02,
+     "veces_normal": 2.7,
+     "volumen_rel": 1.3
+    },
+    "titulares": [],
+    "vistos": [
+     "aimia provides update on its share buybacks for november",
+     "american integrity insurance group consensus price target raised 1150",
+     "hrtg falls 119 in a month as pricing weakens is there value ahead",
+     "hrtg sets 50 million buyback for 2027 as capital allocation matters",
+     "is hrtg worth buying at a discount with earnings risks still ahead",
+     "keefe bruyette  woods analyst updates rating for american integrity in",
+     "raymond james maintains outperform on american integrity raises price"
+    ],
+    "sec_vistos": [
+     "2026-10-02Registro para vender acciones (S-3)"
+    ],
+    "anterior": {
+     "fecha": "2026-12-09",
+     "vistos": [
+      "aimia provides update on its share buybacks for november",
+      "american integrity insurance group consensus price target raised 1150",
+      "hrtg falls 119 in a month as pricing weakens is there value ahead",
+      "hrtg sets 50 million buyback for 2027 as capital allocation matters",
+      "is hrtg worth buying at a discount with earnings risks still ahead",
+      "keefe bruyette  woods analyst updates rating for american integrity in",
+      "raymond james maintains outperform on american integrity raises price"
+     ],
+     "sec_vistos": [
+      "2026-10-02Registro para vender acciones (S-3)"
+     ],
+     "recs_pct_compra": 80.0,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
+   "PGY": {
+    "nombre": "Pagaya Technologies Ltd.",
+    "sector": "Technology",
+    "grupo": "ideas",
+    "fecha": "2026-12-10",
+    "fecha_anterior": "2026-12-09",
+    "cierre": 14.71,
+    "cambio_pct": -5.04,
+    "cambio_5d_pct": -2.9,
+    "sigma_pct": 3.67,
+    "veces_normal": 1.4,
+    "volumen_rel": 1.6,
+    "grande": false,
+    "porque": "Se movió en línea con su sector (QQQ -3.2 %).",
+    "resumen": "Se movió en línea con su sector (QQQ -3.2 %).",
+    "cambios": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre)"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Pagaya Technologies Ltd.",
+    "recs_pct_compra": 93.8,
+    "recs_n": 16,
+    "proximos_resultados": "2027-02-03",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "QQQ",
+     "fecha": "2026-12-10",
+     "fecha_anterior": "2026-12-09",
+     "cierre": 632.6,
+     "cambio_pct": -3.23,
+     "cambio_5d_pct": -5.9,
+     "sigma_pct": 2.53,
+     "veces_normal": 1.3,
+     "volumen_rel": 1.1
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-07",
+      "titulo": "Pagaya (PGY) Was Claude’s Dullest Pick. It Still Beat the Market",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c13d2afbe267932853481c1250a9735e1c298b35f4086220150e9eb969cd9ea6",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "pagaya pgy was claudes dullest pick it still beat the market"
+    ],
+    "sec_vistos": [
+     "2026-11-16Fondo grande >5 % (13G)"
+    ],
+    "anterior": {
+     "fecha": "2026-12-09",
+     "vistos": [
+      "pagaya pgy was claudes dullest pick it still beat the market"
+     ],
+     "sec_vistos": [
+      "2026-11-16Fondo grande >5 % (13G)"
+     ],
+     "recs_pct_compra": 93.8,
+     "proximos_resultados": "2027-02-03",
+     "resultados_recientes": null
+    }
    }
   },
   "materias_primas": {
@@ -3678,10 +3678,10 @@
     "fecha": "2026-12-11",
     "fecha_anterior": "2026-12-10",
     "cierre": 1.08,
-    "cambio_pct": -0.57,
+    "cambio_pct": -0.55,
     "cambio_5d_pct": 0.2,
     "sigma_pct": 0.27,
-    "veces_normal": 2.1,
+    "veces_normal": 2.0,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
