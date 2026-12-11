@@ -57,13 +57,13 @@ Cierre 8.12 (2026-12-10) · 5 días -13.2 % · lo normal en un día: ±4.42 %.
 ## LAES · SEALSQ — ▲ +10.8 % · volumen 1.7x lo normal ⚠️
 Cierre 3.39 (2026-12-10) · 5 días -4.0 % · lo normal en un día: ±15.2 %.
 - **Por qué:** Causa probable: «SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to “Offer Discrete Security Products”» (contrato o pedido, 2026-12-10).
-- **Qué cambió:** 9 titulares nuevos.
+- **Qué cambió:** 11 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-29.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-11 · [SEALSQ Updates FY2026 Revenue Guidance and Provides FY2027 Outlook](https://www.globenewswire.com/news-release/2026/12/10/3419693/0/en/sealsq-expects-fy2026-revenue-of-at-least-28-5-million-increasing-by-56-as-compared-to-fy2025-announced-initial-fy2027-guidance-with-revenue-expected-to-be-between-45-million-and-5.html)
+  - 2026-12-11 · [LAES Stock Heads For Best Week Since December 2024: SEALSQ Sees Up To 93% Revenue Growth In 2027 As Post-Quantum Security Demand Builds](https://finnhub.io/api/news?id=efba8ce96840b4b81ca745933c1280c6314caeed8f361f6aa380e208a3c30ab8)
   - 2026-12-10 · [SEALSQ Expects FY2026 Revenue of At Least $28.5 Million Increasing by 56% as Compared to FY2025; Announced Initial FY2027 Guidance, with Revenue Expected to be Between $45 Million and $55 Million](https://finnhub.io/api/news?id=98cccb9351bf81cc9d4f25b21cd55a7b447474b47531968eae7637ae5975354e)
   - 2026-12-10 · [Cybersecurity Stock Craze Goes Global. Some Names to Watch.](https://finnhub.io/api/news?id=f6d0e80392d63e291b1f9fa26387a6b4c11b78b16fe5ceb7cc9dffd31b92a690)
-  - 2026-12-10 · [SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to “Offer Discrete Security Products”](https://finnhub.io/api/news?id=7e0400771a7cf3c30127b13320d54f0efcdea929250af913ce4e6c829c22194f) [contrato o pedido]
-  - 2026-12-10 · [Gap-Up and Gap-Down Stocks in Today's Session](https://finnhub.io/api/news?id=264b5ba17ba8b8baa6ab221caa5b84dcd3fd82a9fb5b96e979e5b4d828b5c44f)
 
 ## BTQ · BTQ Technologies — ▲ +0.9 % · volumen 1.1x lo normal
 Cierre 2.19 (2026-12-10) · 5 días -24.5 % · lo normal en un día: ±14.4 %.
@@ -98,16 +98,18 @@ Cierre 9.14 (2026-12-10) · 5 días -8.0 % · lo normal en un día: ±4.8 %.
 ## COHU · Cohu — ▼ -6.4 % · volumen 0.6x lo normal
 Cierre 38.88 (2026-12-10) · 5 días -17.1 % · lo normal en un día: ±5.58 %.
 - **Por qué:** Causa probable: «Cohu, Inc. Acquires Oasis Materials Company LLC» (compra o fusión, 2026-12-09).
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-10 (tras el cierre).
 - Analistas que dicen comprar: 93 % de 14.
+  - 2026-12-11 · [Cohu (COHU) Stock Sees Fair Value Cut As Analyst Views Split On Execution](https://finnhub.io/api/news?id=d0250c898541798ba97608337d9aa2fe5fe5a962deca2af811df65f8a6562c9e)
 
 ## AXTI · AXT Inc — ▼ -5.6 % · volumen 0.4x lo normal
 Cierre 32.67 (2026-12-10) · 5 días -21.0 % · lo normal en un día: ±10.25 %.
 - **Por qué:** Se movió en línea con el mercado (SPY -2.9 %).
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 82 % de 11.
+  - 2026-12-11 · [Top 3 Automation Stocks With Earnings Growth Over 49% To Watch](https://finnhub.io/api/news?id=218956a53abbd492cc7756874536a2584f0f8231d941fbfe42fc72324ad2f6b9)
 
 ## PSIX · Power Solutions International — ▼ -11.8 % · volumen 1.4x lo normal ⚠️
 Cierre 31.79 (2026-12-10) · 5 días -17.8 % · lo normal en un día: ±6.18 %.
@@ -119,11 +121,11 @@ Cierre 31.79 (2026-12-10) · 5 días -17.8 % · lo normal en un día: ±6.18 %.
 ## PLAB · Photronics — ▲ +0.3 % · volumen 2.3x lo normal
 Cierre 19.56 (2026-12-10) · 5 días -29.8 % · lo normal en un día: ±6.8 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 2 titulares nuevos.
+- **Qué cambió:** 3 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23.
 - Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-11 · [Photronics (PLAB) Stock May Be 47% Undervalued Despite Expansion Spending](https://finnhub.io/api/news?id=cc70921c09c1e4b1966f7c1a9fa957c7a6fbf54e317292d5b03419e5ab9622cc)
   - 2026-12-10 · [Photronics: 3 Key Takeaways for Long-Term Investors](https://finnhub.io/api/news?id=0c4d7f70b306ccdb5189f5a53189fc34546584ce46c279ceeaed27225773c588)
-  - 2026-12-09 · [12 Information Technology Stocks Moving In Wednesday's Intraday Session](https://finnhub.io/api/news?id=1eddd16b1e037c399990f54a34bde41107c6078a13ea49157d905a4efa38ac1f)
 
 ## CSTL · Castle Biosciences — ▼ -1.4 % · volumen 0.9x lo normal
 Cierre 36.11 (2026-12-10) · 5 días +0.5 % · lo normal en un día: ±3.18 %.
@@ -241,8 +243,8 @@ Cierre 40.86 (2026-12-10) · 5 días -2.8 % · lo normal en un día: ±2.42 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.9 %
-Cierre 1.08 (2026-12-11) · 5 días -0.2 % · lo normal en un día: ±0.27 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.5 %
+Cierre 1.08 (2026-12-11) · 5 días +0.2 % · lo normal en un día: ±0.27 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 

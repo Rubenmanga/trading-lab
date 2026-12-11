@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T07:24:53+00:00",
+ "actualizado": "2026-12-11T10:59:29+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -188,7 +188,7 @@
  },
  "lista": {
   "fecha": "2026-12-10",
-  "hora": "2026-12-11T07:22Z",
+  "hora": "2026-12-11T10:57Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-10",
@@ -770,12 +770,7 @@
       "texto": "-8.5 % hoy (1.9x lo normal), volumen 1.1x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-8.5 % hoy (1.9x lo normal), volumen 1.1x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-8.5 % hoy (1.9x lo normal), volumen 1.1x. No hay "
     ],
@@ -876,7 +871,7 @@
     "porque": "Causa probable: «SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to “Offer Discrete Security Products”» (contrato o pedido, 2026-12-10).",
     "resumen": "Causa probable: «SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to “Offer Discrete Security Products”» (contrato o pedido, 2026-12-10).",
     "cambios": [
-     "9 titulares nuevos"
+     "11 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-29"
@@ -887,12 +882,7 @@
       "texto": "+10.8 % hoy (0.7x lo normal), volumen 1.7x. Causa probable: «SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to “Offer Discrete Security Products”» (contrato o pedido, 2026-12-10)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+10.8 % hoy (0.7x lo normal), volumen 1.7x. Causa probable: «SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to “Offer Discrete Security Products”» (contrato o pedido, 2026-12-10)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|+10.8 % hoy (0.7x lo normal), volumen 1.7x. Causa "
     ],
@@ -914,6 +904,24 @@
      "volumen_rel": 1.1
     },
     "titulares": [
+     {
+      "fecha": "2026-12-11",
+      "titulo": "SEALSQ Updates FY2026 Revenue Guidance and Provides FY2027 Outlook",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419693/0/en/sealsq-expects-fy2026-revenue-of-at-least-28-5-million-increasing-by-56-as-compared-to-fy2025-announced-initial-fy2027-guidance-with-revenue-expected-to-be-between-45-million-and-5.html",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-11",
+      "titulo": "LAES Stock Heads For Best Week Since December 2024: SEALSQ Sees Up To 93% Revenue Growth In 2027 As Post-Quantum Security Demand Builds",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=efba8ce96840b4b81ca745933c1280c6314caeed8f361f6aa380e208a3c30ab8",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-10",
       "titulo": "SEALSQ Enters Long-Term Agreements with Texas Instruments",
@@ -1034,26 +1042,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-09",
-      "titulo": "SEALSQ Corp Faces Short Report Allegations",
-      "fuente": "fiscal.ai",
-      "url": "https://www.moomoo.com/news/post/1007000704/unusual-options-activity-sealsq-corp-down-8-3-the-most",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-09",
-      "titulo": "SEALSQ Signs Long-Term Purchase, License and Development Agreements  with Texas Instruments",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c204522e38d22ecd4bc87f98cdc9ebaa2e77ced10de0729858280e0d3db0fa68",
-      "causas": [
-       "contrato o pedido"
-      ],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
@@ -1073,6 +1061,7 @@
      "eco wave power sealcoin sealsq and wiseqey advance toward endtoend aut",
      "gapup and gapdown stocks in todays session",
      "ionq stock is soaring thursday whats going on",
+     "laes stock heads for best week since december 2024 sealsq sees up to 9",
      "most active stocks december 3 2026",
      "most active stocks heavy volume and sharp swings on december 7 2026",
      "most active us stocks on december 2 2026 high volume in decliners and",
@@ -1106,6 +1095,7 @@
      "sealsq to provide qs7001 postquantum evaluation kits to partners as us",
      "sealsq to provide quantum shield qs7001 evaluation kits to partners de",
      "sealsq to supply qs7001 postquantum evaluation kits as us technology i",
+     "sealsq updates fy2026 revenue guidance and provides fy2027 outlook",
      "sealsq wiseqey and wecan group collaborate on postquantum security for",
      "sealsqs wecan group named to the regtech100 for 2027 as financial inst",
      "sealsqs wecan group selected for regtech100 2027",
@@ -1362,12 +1352,7 @@
       "texto": "ensayo clínico, directivos: «North Immunology Transitions to a Clinical-Stage Company with First Subject Dosed in Phase 1 Study of NOR-101, Ahead of Guidance; Appoints R»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "ensayo clínico, directivos: «North Immunology Transitions to a Clinical-Stage Company with First Subject Dosed in Phase 1 Study of NOR-101, Ahead of Guidance; Appoints R»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|ensayo clínico, directivos: «North Immunology Tran"
     ],
@@ -1585,7 +1570,9 @@
     "grande": false,
     "porque": "Causa probable: «Cohu, Inc. Acquires Oasis Materials Company LLC» (compra o fusión, 2026-12-09).",
     "resumen": "Causa probable: «Cohu, Inc. Acquires Oasis Materials Company LLC» (compra o fusión, 2026-12-09).",
-    "cambios": [],
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-10 (tras el cierre)"
     ],
@@ -1600,6 +1587,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-11",
+      "titulo": "Cohu (COHU) Stock Sees Fair Value Cut As Analyst Views Split On Execution",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d0250c898541798ba97608337d9aa2fe5fe5a962deca2af811df65f8a6562c9e",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-09",
       "titulo": "Cohu, Inc. Acquires Oasis Materials Company LLC",
@@ -1683,6 +1679,7 @@
      "baird downgrades cohu to neutral lowers price target to 49",
      "cohu acquires oasis materials expanding thermal portfolio and securing",
      "cohu and delta design file trade secret misappropriation lawsuit again",
+     "cohu cohu stock sees fair value cut as analyst views split on executio",
      "cohu inc acquires oasis materials company llc",
      "cohu to participate in the 15th annual nyc summit investor conference",
      "does cohu cohu trade at a discount as legal risks loom",
@@ -1738,7 +1735,9 @@
     "grande": false,
     "porque": "Se movió en línea con el mercado (SPY -2.9 %).",
     "resumen": "Se movió en línea con el mercado (SPY -2.9 %).",
-    "cambios": [],
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
     ],
@@ -1753,6 +1752,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-11",
+      "titulo": "Top 3 Automation Stocks With Earnings Growth Over 49% To Watch",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=218956a53abbd492cc7756874536a2584f0f8231d941fbfe42fc72324ad2f6b9",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-08",
       "titulo": "AXT, Inc. Director Files Form 144 for Stock Sale",
@@ -1803,6 +1811,7 @@
      "shares of several semiconductor stocks are trading lower in possible s",
      "should you buy sell or hold axti stock after a 220 surge in a year",
      "these 5 tech stocks were novembers biggest losers",
+     "top 3 automation stocks with earnings growth over 49 to watch",
      "zackscom featured highlights include axt arrow electronics and viavi s"
     ],
     "sec_vistos": [
@@ -1871,12 +1880,7 @@
       "texto": "-11.8 % hoy (1.9x lo normal), volumen 1.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-11.8 % hoy (1.9x lo normal), volumen 1.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-11.8 % hoy (1.9x lo normal), volumen 1.4x. No hay"
     ],
@@ -1939,7 +1943,7 @@
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "2 titulares nuevos"
+     "3 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-23"
@@ -1961,6 +1965,15 @@
     },
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-11",
+      "titulo": "Photronics (PLAB) Stock May Be 47% Undervalued Despite Expansion Spending",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cc70921c09c1e4b1966f7c1a9fa957c7a6fbf54e317292d5b03419e5ab9622cc",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-10",
       "titulo": "Photronics: 3 Key Takeaways for Long-Term Investors",
@@ -2100,15 +2113,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-09",
-      "titulo": "12 Information Technology Stocks Moving In Wednesday's Intraday Session",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=1eddd16b1e037c399990f54a34bde41107c6078a13ea49157d905a4efa38ac1f",
-      "causas": [],
-      "nueva": true,
-      "importante": false
      }
     ],
     "vistos": [
@@ -2126,6 +2130,7 @@
      "photronics plab posted mixed earnings is the 39 undervalued view justi",
      "photronics plab q4 2026 earnings call transcript",
      "photronics plab q4 earnings and revenues top estimates",
+     "photronics plab stock may be 47 undervalued despite expansion spending",
      "photronics q4 adj eps 055 beats 048 estimate sales 220330m beat 216940",
      "photronics q4 earnings call highlights",
      "photronics q4 review not the best close to the year",
@@ -2286,12 +2291,7 @@
       "texto": "-8.4 % hoy (1.4x lo normal), volumen 1.1x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-8.4 % hoy (1.4x lo normal), volumen 1.1x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-8.4 % hoy (1.4x lo normal), volumen 1.1x. No hay "
     ],
@@ -2802,12 +2802,7 @@
       "texto": "-4.1 % hoy (3.1x lo normal), volumen 0.9x. Causa probable: «Oppenheimer Initiates Coverage on Heritage Insurance at Market Perform» (analistas, 2026-12-10). Se movió en línea con el mercado (SPY -2.9 %)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-4.1 % hoy (3.1x lo normal), volumen 0.9x. Causa probable: «Oppenheimer Initiates Coverage on Heritage Insurance at Market Perform» (analistas, 2026-12-10). Se movió en línea con el mercado (SPY -2.9 %)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-4.1 % hoy (3.1x lo normal), volumen 0.9x. Causa p"
     ],
@@ -3673,10 +3668,10 @@
     "fecha": "2026-12-11",
     "fecha_anterior": "2026-12-10",
     "cierre": 1.08,
-    "cambio_pct": -0.93,
-    "cambio_5d_pct": -0.2,
+    "cambio_pct": -0.51,
+    "cambio_5d_pct": 0.2,
     "sigma_pct": 0.27,
-    "veces_normal": 3.4,
+    "veces_normal": 1.9,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
