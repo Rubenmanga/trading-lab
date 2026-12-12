@@ -1,6 +1,6 @@
 # Carpeta del día · 12/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-12 12:17 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-12 12:35 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.21 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo
@@ -33,7 +33,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-12 12:17 UTC. Sigues 
 - 18/12 **ANIP** · Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #9 **PGY** · nota 68.4 · Calidad barata
+- #9 **PGY** · nota 68.3 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

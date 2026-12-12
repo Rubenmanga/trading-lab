@@ -196,13 +196,6 @@ Cierre 17.99 (2026-12-11) · 5 días -1.0 % · lo normal en un día: ±2.32 %.
 - Analistas que dicen comprar: 86 % de 7.
   - 2026-12-11 · [Ardmore: 3 Key Takeaways for Long-Term Investors](https://finnhub.io/api/news?id=f8b0a007131ff517be113b371587ee51571fb51194e8243d66da065f5e7029e9)
 
-## IBEX · IBEX Limited — ▲ +3.3 % · volumen 2.7x lo normal
-Cierre 62.11 (2026-12-11) · 5 días +1.0 % · lo normal en un día: ±2.12 %.
-- **Por qué:** Causa probable: «IBEX Limited CEO Robert Thomas Dechant Sells Shares» (directivos, 2026-12-10).
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
-
 ## DFIN · Donnelley Financial Solutions,  — ▲ +0.3 % · volumen 1.4x lo normal
 Cierre 61.64 (2026-12-11) · 5 días -4.2 % · lo normal en un día: ±1.71 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -220,22 +213,27 @@ Cierre 33.65 (2026-12-11) · 5 días +4.3 % · lo normal en un día: ±2.6 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
 
+## IBEX · IBEX Limited — ▲ +3.3 % · volumen 2.7x lo normal
+Cierre 62.11 (2026-12-11) · 5 días +1.0 % · lo normal en un día: ±2.12 %.
+- **Por qué:** Causa probable: «IBEX Limited CEO Robert Thomas Dechant Sells Shares» (directivos, 2026-12-10).
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
+
 ## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.9 % · volumen 1.5x lo normal
 Cierre 40.48 (2026-12-11) · 5 días -5.2 % · lo normal en un día: ±2.48 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 90 % de 10.
 
-## SBC · SBC Medical Group Holdings Inco — ▲ +5.1 % · volumen 1.4x lo normal
-Cierre 6.42 (2026-12-11) · 5 días -3.0 % · lo normal en un día: ±10.59 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
+## PGY · Pagaya Technologies Ltd. — ▲ +0.8 % · volumen 7.5x lo normal
+Cierre 14.82 (2026-12-11) · 5 días -0.9 % · lo normal en un día: ±3.8 %.
+- **Por qué:** Se movió en línea con su sector (QQQ +1.3 %).
 - **Qué cambió:** 1 titular nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
-- Analistas que dicen comprar: 86 % de 7.
-  - 2026-12-12 · [SBC Medical Group Holdings (NASDAQ:SBC) Shows High-Growth Leadership and Momentum](https://finnhub.io/api/news?id=c05a540a59e025381c5bcac3e4e1d066bc5fb6d4c2d66e84156f14e8b325145d)
-  - 2026-12-09 · [Presenting on Emerging Growth Conference 98 Day 2 on December 10; Register to live stream](https://finnhub.io/api/news?id=2fcc5b4c80758f91976731fb3a0ceba2c7d1fc6a1354ae4298d5b524d4a9b1ac)
-  - 2026-12-08 · [Sidoti Events, LLC's December Year-End Virtual Investor Conference](https://finnhub.io/api/news?id=781487ccc7354d09d290d8048b5b1f2a628ec998b80d3f9cc451f4d16aa817b6)
-  - 2026-12-08 · [SBC Medical Group Holdings I (NASDAQ:SBC): Strong Trend Template, Setup Still Needs Work](https://finnhub.io/api/news?id=acf18e080b72d3988cce2b917d4243fdeaa314afd29f0909c3f8b10131b7766f)
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
+- Analistas que dicen comprar: 94 % de 16.
+  - 2026-12-10 · [Veea  Announces The Open-Source Release Of Lobster Trap; Co. Teams Up With NativelyAI To Advance Secure Agent Deployment](https://finnhub.io/api/news?id=e5b80449a74fcfd8ffa9730a35087577d5a2728b59918b38381c9f45fddcbd0f)
+  - 2026-12-07 · [Pagaya (PGY) Was Claude’s Dullest Pick. It Still Beat the Market](https://finnhub.io/api/news?id=c13d2afbe267932853481c1250a9735e1c298b35f4086220150e9eb969cd9ea6)
 
 ## AII · American Integrity Insurance Gr — ▼ -0.9 % · volumen 1.2x lo normal
 Cierre 28.8 (2026-12-11) · 5 días -3.3 % · lo normal en un día: ±2.04 %.
