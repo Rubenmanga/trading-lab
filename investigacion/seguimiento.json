@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T11:07:54+00:00",
+ "actualizado": "2026-12-12T12:17:45+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -14,30 +14,29 @@
     "tamano_max": "2 %",
     "informe": "investigacion/analisis/ORIC-2026-11-14.md"
    },
-   "fecha": "2026-12-10",
-   "cierre": 8.39,
-   "cambio_dia_pct": -3.6,
-   "ema9": 8.67,
-   "ma50": 9.95,
-   "ma200": 10.77,
-   "rsi": 43.8,
-   "volumen_rel": 0.54,
+   "fecha": "2026-12-11",
+   "cierre": 8.46,
+   "cambio_dia_pct": 0.8,
+   "ema9": 8.63,
+   "ma50": 9.87,
+   "ma200": 10.74,
+   "rsi": 44.6,
+   "volumen_rel": 1.21,
    "minimo_52s": 7.23,
    "maximo_52s": 14.68,
    "divergencia": false,
    "toca_soporte": false,
-   "vela_giro": false,
+   "vela_giro": true,
    "estado": "ESPERAR",
    "senales": [],
    "avisos": [],
    "pistas": [
-    "sigue por debajo de la EMA 9 (la caída no ha frenado)",
-    "baja con poco volumen (la venta se está secando)"
+    "sigue por debajo de la EMA 9 (la caída no ha frenado)"
    ],
-   "distancia_entrada_pct": -1.3,
-   "distancia_stop_pct": 29.1,
-   "distancia_confirmacion_pct": -9.8,
-   "potencial_pct": 54.9,
+   "distancia_entrada_pct": -0.5,
+   "distancia_stop_pct": 30.2,
+   "distancia_confirmacion_pct": -9.0,
+   "potencial_pct": 53.7,
    "proximos_resultados": null,
    "historial": [
     {
@@ -186,11 +185,20 @@
     },
     {
      "fecha": "2026-12-10",
-     "cierre": 8.39,
-     "rsi": 43.8,
-     "ema9": 8.67,
-     "ma50": 9.95,
-     "volumen_rel": 0.54,
+     "cierre": "8.39",
+     "rsi": "43.8",
+     "ema9": "8.67",
+     "ma50": "9.95",
+     "volumen_rel": "0.54",
+     "estado": "ESPERAR"
+    },
+    {
+     "fecha": "2026-12-11",
+     "cierre": 8.46,
+     "rsi": 44.6,
+     "ema9": 8.63,
+     "ma50": 9.87,
+     "volumen_rel": 1.21,
      "estado": "ESPERAR"
     }
    ]
@@ -198,7 +206,7 @@
  },
  "lista": {
   "fecha": "2026-12-11",
-  "hora": "2026-12-12T11:05Z",
+  "hora": "2026-12-12T12:18Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-11",
@@ -2547,7 +2555,7 @@
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "2 titulares nuevos"
+     "3 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
@@ -2563,6 +2571,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-12",
+      "titulo": "How Investors May Respond To Perdoceo Education (PRDO) Strong Value Rating",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a65f58ed61a81549f62352b9aa4de92ce23bc3b2eb5d2d6f38d3129d177f5c82",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-12",
       "titulo": "Perdoceo Education: Deep Value At 3.8x EV/EBITDA Ahead Of A Self-Funded Acquisition",
@@ -2583,6 +2600,7 @@
      }
     ],
     "vistos": [
+     "how investors may respond to perdoceo education prdo strong value rati",
      "is perdoceo education prdo stock undervalued right now",
      "perdoceo education corporations drop offers a great buying opportunity",
      "perdoceo education deep value at 38x evebitda ahead of a selffunded ac",

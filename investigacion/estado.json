@@ -1,145 +1,145 @@
 {
- "actualizado": "2026-12-11T12:20:36+00:00",
+ "actualizado": "2026-12-12T12:17:45+00:00",
  "alertas": [
   {
    "ticker": "ZVRA",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ZVRA a 9.14 $ está en su zona de entrada (≤ 9.8), potencial 53% hasta objetivo",
-   "precio": 9.140000343322754
+   "mensaje": "ZVRA a 9.21 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo",
+   "precio": 9.210000038146973
   },
   {
    "ticker": "COHU",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "COHU a 38.88 $ está en su zona de entrada (≤ 40.0), potencial 49% hasta objetivo",
-   "precio": 38.880001068115234
+   "mensaje": "COHU a 39.16 $ está en su zona de entrada (≤ 40.0), potencial 48% hasta objetivo",
+   "precio": 39.15999984741211
   },
   {
    "ticker": "AXTI",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "AXTI a 32.67 $ está en su zona de entrada (≤ 38.0), potencial 84% hasta objetivo",
-   "precio": 32.66999816894531
+   "mensaje": "AXTI a 33.66 $ está en su zona de entrada (≤ 38.0), potencial 78% hasta objetivo",
+   "precio": 33.65999984741211
   },
   {
    "ticker": "PSIX",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "PSIX a 31.79 $ está en su zona de entrada (≤ 35.0), potencial 51% hasta objetivo",
-   "precio": 31.790000915527344
+   "mensaje": "PSIX a 32.49 $ está en su zona de entrada (≤ 35.0), potencial 48% hasta objetivo",
+   "precio": 32.4900016784668
   },
   {
    "ticker": "PLAB",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "PLAB a 19.56 $ ha caído bajo el stop de tesis (21.0). Revisar.",
-   "precio": 19.559999465942383
+   "mensaje": "PLAB a 19.63 $ ha caído bajo el stop de tesis (21.0). Revisar.",
+   "precio": 19.6299991607666
   },
   {
    "ticker": "BLBD",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "BLBD a 39.72 $ ha caído bajo el stop de tesis (50.0). Revisar.",
-   "precio": 39.71500015258789
+   "mensaje": "BLBD a 39.41 $ ha caído bajo el stop de tesis (50.0). Revisar.",
+   "precio": 39.40999984741211
   },
   {
    "ticker": "REPX",
-   "tipo": "ZONA DE ENTRADA",
-   "mensaje": "REPX a 37.89 $ está en su zona de entrada (≤ 41.0), potencial 37% hasta objetivo",
-   "precio": 37.88999938964844
+   "tipo": "TESIS EN PELIGRO",
+   "mensaje": "REPX a 35.25 $ ha caído bajo el stop de tesis (35.5). Revisar.",
+   "precio": 35.25
   },
   {
    "ticker": "ANIP",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ANIP a 70.16 $ está en su zona de entrada (≤ 72.0), potencial 35% hasta objetivo",
-   "precio": 70.16000366210938
+   "mensaje": "ANIP a 70.70 $ está en su zona de entrada (≤ 72.0), potencial 34% hasta objetivo",
+   "precio": 70.69999694824219
   },
   {
    "ticker": "ANIP",
    "tipo": "CATALIZADOR CERCA",
-   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 7 días)",
-   "precio": 70.16000366210938
+   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 6 días)",
+   "precio": 70.69999694824219
   }
  ],
  "precios": [
   {
    "ticker": "ZVRA",
-   "precio": 9.140000343322754,
-   "distancia_zona_pct": -6.7,
-   "potencial_pct": 53.2,
-   "distancia_stop_pct": 18.7
+   "precio": 9.210000038146973,
+   "distancia_zona_pct": -6.0,
+   "potencial_pct": 52.0,
+   "distancia_stop_pct": 19.6
   },
   {
    "ticker": "COHU",
-   "precio": 38.880001068115234,
-   "distancia_zona_pct": -2.8,
-   "potencial_pct": 49.2,
-   "distancia_stop_pct": 25.4
+   "precio": 39.15999984741211,
+   "distancia_zona_pct": -2.1,
+   "potencial_pct": 48.1,
+   "distancia_stop_pct": 26.3
   },
   {
    "ticker": "AXTI",
-   "precio": 32.66999816894531,
-   "distancia_zona_pct": -14.0,
-   "potencial_pct": 83.7,
-   "distancia_stop_pct": 16.7
+   "precio": 33.65999984741211,
+   "distancia_zona_pct": -11.4,
+   "potencial_pct": 78.3,
+   "distancia_stop_pct": 20.2
   },
   {
    "ticker": "PSIX",
-   "precio": 31.790000915527344,
-   "distancia_zona_pct": -9.2,
-   "potencial_pct": 51.0,
-   "distancia_stop_pct": 9.6
+   "precio": 32.4900016784668,
+   "distancia_zona_pct": -7.2,
+   "potencial_pct": 47.7,
+   "distancia_stop_pct": 12.0
   },
   {
    "ticker": "PLAB",
-   "precio": 19.559999465942383,
-   "distancia_zona_pct": -21.8,
-   "potencial_pct": 78.9,
-   "distancia_stop_pct": -6.9
+   "precio": 19.6299991607666,
+   "distancia_zona_pct": -21.5,
+   "potencial_pct": 78.3,
+   "distancia_stop_pct": -6.5
   },
   {
    "ticker": "CSTL",
-   "precio": 36.11000061035156,
-   "distancia_zona_pct": 9.4,
-   "potencial_pct": 24.6,
-   "distancia_stop_pct": 29.0
+   "precio": 35.65999984741211,
+   "distancia_zona_pct": 8.1,
+   "potencial_pct": 26.2,
+   "distancia_stop_pct": 27.4
   },
   {
    "ticker": "BLBD",
-   "precio": 39.71500015258789,
-   "distancia_zona_pct": -31.5,
-   "potencial_pct": 88.8,
-   "distancia_stop_pct": -20.6
+   "precio": 39.40999984741211,
+   "distancia_zona_pct": -32.1,
+   "potencial_pct": 90.3,
+   "distancia_stop_pct": -21.2
   },
   {
    "ticker": "PRDO",
-   "precio": 27.219999313354492,
-   "distancia_zona_pct": 8.9,
-   "potencial_pct": 24.9,
-   "distancia_stop_pct": 25.1
+   "precio": 26.889999389648438,
+   "distancia_zona_pct": 7.6,
+   "potencial_pct": 26.4,
+   "distancia_stop_pct": 23.6
   },
   {
    "ticker": "REPX",
-   "precio": 37.88999938964844,
-   "distancia_zona_pct": -7.6,
-   "potencial_pct": 37.2,
-   "distancia_stop_pct": 6.7
+   "precio": 35.25,
+   "distancia_zona_pct": -14.0,
+   "potencial_pct": 47.5,
+   "distancia_stop_pct": -0.7
   },
   {
    "ticker": "GSL",
-   "precio": 41.72999954223633,
-   "distancia_zona_pct": 3.0,
-   "potencial_pct": 19.8,
-   "distancia_stop_pct": 14.3
+   "precio": 40.970001220703125,
+   "distancia_zona_pct": 1.2,
+   "potencial_pct": 22.0,
+   "distancia_stop_pct": 12.2
   },
   {
    "ticker": "ANIP",
-   "precio": 70.16000366210938,
-   "distancia_zona_pct": -2.6,
-   "potencial_pct": 35.4,
-   "distancia_stop_pct": 13.2
+   "precio": 70.69999694824219,
+   "distancia_zona_pct": -1.8,
+   "potencial_pct": 34.4,
+   "distancia_stop_pct": 14.0
   },
   {
    "ticker": "HRTG",
-   "precio": 30.479999542236328,
-   "distancia_zona_pct": 10.8,
-   "potencial_pct": 24.7,
-   "distancia_stop_pct": 27.4
+   "precio": 30.09000015258789,
+   "distancia_zona_pct": 9.4,
+   "potencial_pct": 26.3,
+   "distancia_stop_pct": 25.7
   }
  ]
 }

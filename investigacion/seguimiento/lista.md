@@ -145,9 +145,10 @@ Cierre 39.41 (2026-12-11) · 5 días -8.4 % · lo normal en un día: ±6.14 %.
 ## PRDO · Perdoceo Education — ▼ -1.2 % · volumen 0.8x lo normal
 Cierre 26.89 (2026-12-11) · 5 días -3.9 % · lo normal en un día: ±1.33 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 2 titulares nuevos.
+- **Qué cambió:** 3 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-12 · [How Investors May Respond To Perdoceo Education (PRDO) Strong Value Rating](https://finnhub.io/api/news?id=a65f58ed61a81549f62352b9aa4de92ce23bc3b2eb5d2d6f38d3129d177f5c82)
   - 2026-12-12 · [Perdoceo Education: Deep Value At 3.8x EV/EBITDA Ahead Of A Self-Funded Acquisition](https://finnhub.io/api/news?id=2e6750a35e2321ff39821c6a1afb1f4c579ada76fa65df64a81655bacdfa5b98)
   - 2026-12-11 · [Is Perdoceo Education (PRDO) Stock Undervalued Right Now?](https://finnhub.io/api/news?id=458dd4bfd9a96cded2b3e4d4fc69d3fef9a342d32156f0c8cd28df7c72e2d0fb)
 

@@ -1,25 +1,25 @@
-# Seguimiento diario de ORIC · 2026-12-10
+# Seguimiento diario de ORIC · 2026-12-11
 
 ## Resumen (5 líneas)
 1. **Estado: ESPERAR.** La caída no ha frenado. Esperar a una de las dos señales del plan.
-2. Cierre 8.39 $ (-3.6 % en el día). RSI 43.8 · EMA 9 8.67 $ · media 50 9.95 $.
-3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -9.8 %).
-4. Pistas de hoy: sigue por debajo de la EMA 9 (la caída no ha frenado); baja con poco volumen (la venta se está secando).
-5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 29.1 %) · objetivo 13 $ (potencial 54.9 %).
+2. Cierre 8.46 $ (+0.8 % en el día). RSI 44.6 · EMA 9 8.63 $ · media 50 9.87 $.
+3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -9.0 %).
+4. Pistas de hoy: sigue por debajo de la EMA 9 (la caída no ha frenado).
+5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 30.2 %) · objetivo 13 $ (potencial 53.7 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
-| Cierre ($) | 8.39 |
-| EMA 9 | 8.67 |
-| Media 50 | 9.95 |
-| Media 200 | 10.77 |
-| RSI 14 | 43.8 |
-| Volumen frente a su media de 20 días | 0.54 |
+| Cierre ($) | 8.46 |
+| EMA 9 | 8.63 |
+| Media 50 | 9.87 |
+| Media 200 | 10.74 |
+| RSI 14 | 44.6 |
+| Volumen frente a su media de 20 días | 1.21 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
-| ¿Vela de giro? | no |
+| ¿Vela de giro? | sí |
 | ¿Divergencia alcista del RSI? | no |
 
 ## Noticias y analistas (últimos días)
@@ -35,6 +35,7 @@
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
+| 2026-12-11 | 8.46 | 44.6 | 8.63 | 1.21 | ESPERAR |
 | 2026-12-10 | 8.39 | 43.8 | 8.67 | 0.54 | ESPERAR |
 | 2026-12-09 | 8.7 | 46.7 | 8.74 | 0.68 | ESPERAR |
 | 2026-12-08 | 8.36 | 42.8 | 8.74 | 0.74 | ESPERAR |
@@ -49,7 +50,6 @@
 | 2026-11-23 | 7.54 | 33.8 | 7.92 | 1.05 | ATENTO |
 | 2026-11-20 | 7.36 | 31.6 | 8.02 | 0.74 | ATENTO |
 | 2026-11-18 | 7.65 | 33.0 | 8.3 | 0.7 | ATENTO |
-| 2026-11-17 | 8.0 | 34.9 | 8.47 | 1.01 | SEÑAL DE ENTRADA |
 
 Plan completo: [investigacion/analisis/ORIC-2026-11-14.md](../../investigacion/analisis/ORIC-2026-11-14.md)
 

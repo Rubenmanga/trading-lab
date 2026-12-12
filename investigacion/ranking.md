@@ -1,47 +1,47 @@
 # Ranking de oportunidades (small caps EE. UU.)
 
-_Actualizado: 2026-12-11T12:36:56+00:00 · universo 1152 · analizadas 1137_
+_Actualizado: 2026-12-12T12:31:48+00:00 · universo 1166 · analizadas 890_
 
 **Semáforo macro para small caps: 🟡 Ambiente mixto: ir con cuidado y escalonar las compras.**
 
-- Diferencial del crédito de riesgo (high yield), %: 3.65 (ambar)
-- Curva de tipos (10 años menos 2 años), puntos: 0.15 (verde)
+- Diferencial del crédito de riesgo (high yield), %: 3.76 (ambar)
+- Curva de tipos (10 años menos 2 años), puntos: 0.14 (verde)
 - Condiciones financieras (Fed de Chicago; >0 = más duras que la media): -0.42 (verde)
-- Small caps (Russell 2000, IWM) frente a su media de 200 días, %: -5.43 (rojo)
+- Small caps (Russell 2000, IWM) frente a su media de 200 días, %: -5.75 (rojo)
 
-_¿Acierta el ranking? Las 20 mejores de hace 1 semana: -2.1 % frente a -4.0 % de la mediana (ver validacion.md)._
+_¿Acierta el ranking? Las 20 mejores de hace 1 semana: -2.9 % frente a -4.0 % de la mediana (ver validacion.md)._
 
 Nota 0-100 = suma ponderada de 8 factores comparando cada empresa con las demás, menos penalizaciones por banderas rojas. **No es una recomendación**: es la lista de las que merecen un análisis a fondo.
 
 | # | Ticker | Sector | Nota | Tipo | Calidad | Crec. | Valor. | Revis. | Momentum | Solidez | Banderas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | REPX | Energy | **74** | GARP (crecimiento a buen precio) | 82 | 84 | 79 | 78 | 74 | 62 | 0 |
-| 2 | DCTH | Healthcare | **72** | Crecimiento fuerte | 84 | 85 | 31 | 79 | 93 | 67 | 0 |
-| 3 | ASC | Industrials | **71** | Calidad barata | 83 | 41 | 77 | 84 | 89 | 62 | 0 |
-| 4 | CSTL | Healthcare | **70** | GARP (crecimiento a buen precio) | 66 | 60 | 66 | 88 | 77 | 70 | 0 |
-| 5 | IBEX | Technology | **69** | Líder en tendencia | 69 | 52 | 61 | 79 | 95 | 73 | 0 |
-| 6 | DFIN | Technology | **69** | Calidad barata | 77 | 50 | 67 | 75 | 88 | 66 | 0 |
-| 7 | JAKK | Consumer Cyclical | **69** | Líder en tendencia | 50 | 71 | 63 | 79 | 92 | 60 | 0 |
-| 8 | CCSI | Technology | **68** | Calidad barata | 90 | 38 | 74 | 70 | 87 | 57 | 0 |
-| 9 | SBC | Industrials | **68** | GARP (crecimiento a buen precio) | 82 | 61 | 62 | 71 | 90 | 65 | 0 |
-| 10 | AII | Financial Services | **68** | Calidad barata | 77 | 51 | 85 | 79 | 92 | 62 | 1 |
-| 11 | PGY | Technology | **68** | Calidad barata | 82 | 57 | 95 | 66 | 41 | 57 | 0 |
-| 12 | OPRT | Financial Services | **68** | Líder en tendencia | 57 | 58 | 81 | 76 | 92 | 47 | 0 |
-| 13 | HIPO | Financial Services | **67** | Crecimiento fuerte | 42 | 82 | 42 | 80 | 83 | 80 | 0 |
-| 14 | SIBN | Healthcare | **66** | GARP (crecimiento a buen precio) | 66 | 63 | 57 | 75 | 90 | 59 | 0 |
-| 15 | FCBM | Financial Services | **66** | GARP (crecimiento a buen precio) | 50 | 77 | 57 | 81 | 70 | 73 | 0 |
-| 16 | UVE | Financial Services | **66** | Calidad barata | 74 | 29 | 80 | 79 | 84 | 82 | 1 |
-| 17 | MTW | Industrials | **66** | Líder en tendencia | 46 | 66 | 67 | 84 | 95 | 62 | 0 |
-| 18 | HCSG | Healthcare | **66** | Calidad barata | 77 | 51 | 67 | 61 | 86 | 70 | 0 |
-| 19 | HRTG | Financial Services | **66** | Calidad barata | 69 | 24 | 92 | 65 | 78 | 80 | 0 |
-| 20 | GDYN | Technology | **65** | Líder en tendencia | 48 | 59 | 35 | 84 | 96 | 74 | 0 |
-| 21 | GSL | Industrials | **65** | Calidad barata | 90 | 24 | 82 | 68 | 79 | 67 | 0 |
-| 22 | WWW | Consumer Cyclical | **65** | Líder en tendencia | 81 | 48 | 49 | 81 | 86 | 54 | 0 |
-| 23 | TASK | Technology | **65** | Calidad barata | 78 | 37 | 84 | 63 | 89 | 53 | 0 |
-| 24 | PUBM | Technology | **65** | Líder en tendencia | 51 | 70 | 29 | 81 | 98 | 66 | 0 |
-| 25 | CRON | Healthcare | **64** | GARP (crecimiento a buen precio) | 70 | 74 | 67 | 71 | 74 | 83 | 1 |
-| 26 | DCOM | Financial Services | **64** | GARP (crecimiento a buen precio) | 52 | 70 | 78 | 66 | 57 | 68 | 0 |
-| 27 | OSPN | Technology | **64** | Líder en tendencia | 73 | 35 | 43 | 70 | 96 | 65 | 0 |
-| 28 | RDVT | Technology | **64** | Líder en tendencia | 77 | 62 | 21 | 78 | 81 | 73 | 0 |
-| 29 | AMN | Healthcare | **64** | Calidad barata | 75 | 40 | 71 | 71 | 74 | 54 | 0 |
-| 30 | RSKD | Technology | **64** | Líder en tendencia | 51 | 77 | 35 | 77 | 95 | 61 | 0 |
+| 1 | REPX | Energy | **73** | GARP (crecimiento a buen precio) | 79 | 85 | 79 | 79 | 68 | 61 | 0 |
+| 2 | DCTH | Healthcare | **72** | Crecimiento fuerte | 84 | 85 | 31 | 79 | 96 | 66 | 0 |
+| 3 | ASC | Industrials | **70** | Calidad barata | 82 | 41 | 76 | 84 | 83 | 61 | 0 |
+| 4 | CSTL | Healthcare | **70** | GARP (crecimiento a buen precio) | 66 | 61 | 65 | 88 | 77 | 70 | 0 |
+| 5 | DFIN | Technology | **70** | Calidad barata | 75 | 51 | 68 | 75 | 89 | 66 | 0 |
+| 6 | JAKK | Consumer Cyclical | **69** | GARP (crecimiento a buen precio) | 52 | 72 | 60 | 80 | 94 | 59 | 0 |
+| 7 | IBEX | Technology | **69** | Líder en tendencia | 67 | 53 | 60 | 80 | 96 | 72 | 0 |
+| 8 | CCSI | Technology | **69** | Calidad barata | 90 | 38 | 75 | 71 | 87 | 56 | 0 |
+| 9 | PGY | Technology | **68** | Calidad barata | 81 | 58 | 96 | 66 | 45 | 56 | 0 |
+| 10 | AII | Financial Services | **68** | Calidad barata | 77 | 52 | 85 | 79 | 92 | 61 | 1 |
+| 11 | OPRT | Financial Services | **68** | Líder en tendencia | 58 | 59 | 81 | 77 | 91 | 47 | 0 |
+| 12 | HIPO | Financial Services | **67** | Crecimiento fuerte | 42 | 83 | 40 | 80 | 85 | 80 | 0 |
+| 13 | FCBM | Financial Services | **66** | Mixta | 50 | 78 | 55 | 82 | 72 | 73 | 0 |
+| 14 | HRTG | Financial Services | **66** | Calidad barata | 69 | 24 | 92 | 66 | 79 | 79 | 0 |
+| 15 | MTW | Industrials | **66** | Líder en tendencia | 46 | 67 | 64 | 85 | 95 | 61 | 0 |
+| 16 | HCSG | Healthcare | **66** | Líder en tendencia | 78 | 52 | 65 | 61 | 86 | 70 | 0 |
+| 17 | CRCT | Technology | **65** | Líder en tendencia | 79 | 39 | 45 | 74 | 97 | 58 | 0 |
+| 18 | ACEL | Consumer Cyclical | **65** | Líder en tendencia | 72 | 46 | 64 | 59 | 82 | 69 | 0 |
+| 19 | PBAM | Financial Services | **65** | Mixta | 54 | 54 | 62 | 66 | 74 | 89 | 0 |
+| 20 | GDYN | Technology | **65** | Líder en tendencia | 46 | 60 | 34 | 85 | 95 | 73 | 0 |
+| 21 | GSL | Industrials | **65** | Calidad barata | 89 | 24 | 81 | 69 | 79 | 67 | 0 |
+| 22 | CRON | Healthcare | **64** | GARP (crecimiento a buen precio) | 69 | 74 | 65 | 72 | 75 | 82 | 1 |
+| 23 | DCOM | Financial Services | **64** | GARP (crecimiento a buen precio) | 52 | 71 | 77 | 67 | 55 | 67 | 0 |
+| 24 | OSPN | Technology | **64** | Líder en tendencia | 72 | 36 | 42 | 71 | 95 | 64 | 0 |
+| 25 | EVTC | Technology | **64** | Calidad barata | 76 | 57 | 70 | 69 | 75 | 53 | 0 |
+| 26 | AMN | Healthcare | **64** | Calidad barata | 75 | 40 | 70 | 72 | 72 | 53 | 0 |
+| 27 | ANIP | Healthcare | **64** | GARP (crecimiento a buen precio) | 85 | 61 | 82 | 56 | 49 | 56 | 0 |
+| 28 | GCMG | Financial Services | **64** | Mixta | 71 | 58 | 59 | 68 | 80 | 64 | 0 |
+| 29 | HSTM | Healthcare | **63** | Mixta | 80 | 50 | 53 | 70 | 62 | 63 | 0 |
+| 30 | IA | Industrials | **63** | Mixta | 79 | 55 | 33 | 82 | 76 | 56 | 0 |
