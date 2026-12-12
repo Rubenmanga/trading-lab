@@ -121,9 +121,10 @@ Cierre 32.49 (2026-12-11) · 5 días -11.7 % · lo normal en un día: ±6.38 %.
 ## PLAB · Photronics — ▲ +0.4 % · volumen 1.8x lo normal
 Cierre 19.63 (2026-12-11) · 5 días -25.4 % · lo normal en un día: ±6.73 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23.
 - Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-12 · [Learn Why The Bull Case For Photronics (PLAB) Could Change Following Full Year Earnings](https://finnhub.io/api/news?id=4ca1feaa37d6cf9a2ad41aa1388c3be83ddfa737c6db68ce0dcdc7013a7055a0)
 
 ## CSTL · Castle Biosciences — ▼ -1.2 % · volumen 0.9x lo normal ⚠️
 Cierre 35.66 (2026-12-11) · 5 días -2.9 % · lo normal en un día: ±3.19 %.
@@ -144,9 +145,10 @@ Cierre 39.41 (2026-12-11) · 5 días -8.4 % · lo normal en un día: ±6.14 %.
 ## PRDO · Perdoceo Education — ▼ -1.2 % · volumen 0.8x lo normal
 Cierre 26.89 (2026-12-11) · 5 días -3.9 % · lo normal en un día: ±1.33 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-12 · [Perdoceo Education: Deep Value At 3.8x EV/EBITDA Ahead Of A Self-Funded Acquisition](https://finnhub.io/api/news?id=2e6750a35e2321ff39821c6a1afb1f4c579ada76fa65df64a81655bacdfa5b98)
   - 2026-12-11 · [Is Perdoceo Education (PRDO) Stock Undervalued Right Now?](https://finnhub.io/api/news?id=458dd4bfd9a96cded2b3e4d4fc69d3fef9a342d32156f0c8cd28df7c72e2d0fb)
 
 ## REPX · Riley Exploration Permian — ▼ -7.0 % · volumen 2.1x lo normal ⚠️
@@ -203,9 +205,10 @@ Cierre 62.11 (2026-12-11) · 5 días +1.0 % · lo normal en un día: ±2.12 %.
 ## DFIN · Donnelley Financial Solutions,  — ▲ +0.3 % · volumen 1.4x lo normal
 Cierre 61.64 (2026-12-11) · 5 días -4.2 % · lo normal en un día: ±1.71 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 2 titulares nuevos.
+- **Qué cambió:** 3 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
+  - 2026-12-12 · [Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run](https://finnhub.io/api/news?id=48d3c2a953e402735fe8bc05f7c55f91c4bad64a06e453591e8e767d51cec59b)
   - 2026-12-11 · [The Zacks Analyst Blog Highlights Donnelley, Tactile and EVERTEC](https://finnhub.io/api/news?id=a042dca9306544cf3dec68cfdf11f8e7cad3f31c4ee433f0f112a340bef7f4db)
   - 2026-12-11 · [Donnelley Financial Solutions (DFIN) Dropped, So What Is Behind The Latest Attention?](https://finnhub.io/api/news?id=a97d80a7e524397c1cd7edff9ef73530888a40840d6153f87573a1f3416f969a)
 
@@ -225,9 +228,10 @@ Cierre 40.48 (2026-12-11) · 5 días -5.2 % · lo normal en un día: ±2.48 %.
 ## SBC · SBC Medical Group Holdings Inco — ▲ +5.1 % · volumen 1.4x lo normal
 Cierre 6.42 (2026-12-11) · 5 días -3.0 % · lo normal en un día: ±10.59 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
 - Analistas que dicen comprar: 86 % de 7.
+  - 2026-12-12 · [SBC Medical Group Holdings (NASDAQ:SBC) Shows High-Growth Leadership and Momentum](https://finnhub.io/api/news?id=c05a540a59e025381c5bcac3e4e1d066bc5fb6d4c2d66e84156f14e8b325145d)
   - 2026-12-09 · [Presenting on Emerging Growth Conference 98 Day 2 on December 10; Register to live stream](https://finnhub.io/api/news?id=2fcc5b4c80758f91976731fb3a0ceba2c7d1fc6a1354ae4298d5b524d4a9b1ac)
   - 2026-12-08 · [Sidoti Events, LLC's December Year-End Virtual Investor Conference](https://finnhub.io/api/news?id=781487ccc7354d09d290d8048b5b1f2a628ec998b80d3f9cc451f4d16aa817b6)
   - 2026-12-08 · [SBC Medical Group Holdings I (NASDAQ:SBC): Strong Trend Template, Setup Still Needs Work](https://finnhub.io/api/news?id=acf18e080b72d3988cce2b917d4243fdeaa314afd29f0909c3f8b10131b7766f)

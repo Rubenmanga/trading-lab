@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T07:20:44+00:00",
+ "actualizado": "2026-12-12T11:07:54+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -198,7 +198,7 @@
  },
  "lista": {
   "fecha": "2026-12-11",
-  "hora": "2026-12-12T07:18Z",
+  "hora": "2026-12-12T11:05Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-11",
@@ -920,12 +920,7 @@
       "texto": "resultados: «Gold Down Over 1%; Ciena Shares Tumble After Q4 Results»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Gold Down Over 1%; Ciena Shares Tumble After Q4 Results»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|resultados: «Gold Down Over 1%; Ciena Shares Tumbl"
     ],
@@ -1287,12 +1282,7 @@
       "texto": "-13.0 % hoy (0.9x lo normal), volumen 0.7x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-13.0 % hoy (0.9x lo normal), volumen 0.7x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-13.0 % hoy (0.9x lo normal), volumen 0.7x. No hay"
     ],
@@ -2015,8 +2005,10 @@
     "volumen_rel": 1.8,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-23"
     ],
@@ -2037,6 +2029,15 @@
     },
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-12",
+      "titulo": "Learn Why The Bull Case For Photronics (PLAB) Could Change Following Full Year Earnings",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4ca1feaa37d6cf9a2ad41aa1388c3be83ddfa737c6db68ce0dcdc7013a7055a0",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-11",
       "titulo": "Photronics (PLAB) Stock May Be 47% Undervalued Despite Expansion Spending",
@@ -2176,21 +2177,13 @@
       ],
       "nueva": false,
       "importante": true
-     },
-     {
-      "fecha": "2026-12-09",
-      "titulo": "Photronics Stock Sinks as Ongoing Memory Crunch Claims Another Victim",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b72578db44d4fad3e0a8885f34e28e71b0fbcd803458659987dbcac91fe0906e",
-      "causas": [],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
      "12 information technology stocks moving in wednesdays intraday session",
      "12 information technology stocks moving in wednesdays premarket sessio",
      "broadcom adobe on deck wednesday as ai demand creative ai face test",
+     "learn why the bull case for photronics plab could change following ful",
      "netlist announces participation in 15th annual nyc summit",
      "photronics 3 key takeaways for longterm investors",
      "photronics fiscal q4 earnings snapshot",
@@ -2297,12 +2290,7 @@
       "texto": "resultados: «Qiagen shares are trading lower after the company reported mixed Q4 financial results.»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Qiagen shares are trading lower after the company reported mixed Q4 financial results.»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|resultados: «Qiagen shares are trading lower after"
     ],
@@ -2391,12 +2379,7 @@
       "texto": "resultados: «Earnings Beat Might Change The Case For Blue Bird Stock»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "resultados: «Earnings Beat Might Change The Case For Blue Bird Stock»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|resultados: «Earnings Beat Might Change The Case F"
     ],
@@ -2564,7 +2547,7 @@
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
@@ -2581,6 +2564,15 @@
     "referencia": null,
     "titulares": [
      {
+      "fecha": "2026-12-12",
+      "titulo": "Perdoceo Education: Deep Value At 3.8x EV/EBITDA Ahead Of A Self-Funded Acquisition",
+      "fuente": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=2e6750a35e2321ff39821c6a1afb1f4c579ada76fa65df64a81655bacdfa5b98",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-11",
       "titulo": "Is Perdoceo Education (PRDO) Stock Undervalued Right Now?",
       "fuente": "Yahoo",
@@ -2593,6 +2585,7 @@
     "vistos": [
      "is perdoceo education prdo stock undervalued right now",
      "perdoceo education corporations drop offers a great buying opportunity",
+     "perdoceo education deep value at 38x evebitda ahead of a selffunded ac",
      "perdoceo education prdo stock may still trade at a discount on earning",
      "prdo or uti which is the better value stock right now"
     ],
@@ -2635,12 +2628,7 @@
       "texto": "-7.0 % hoy (3.0x lo normal), volumen 2.1x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-7.0 % hoy (3.0x lo normal), volumen 2.1x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-7.0 % hoy (3.0x lo normal), volumen 2.1x. No hay "
     ],
@@ -3348,7 +3336,7 @@
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "2 titulares nuevos"
+     "3 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir)"
@@ -3374,6 +3362,15 @@
      "volumen_rel": 1.0
     },
     "titulares": [
+     {
+      "fecha": "2026-12-12",
+      "titulo": "Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=48d3c2a953e402735fe8bc05f7c55f91c4bad64a06e453591e8e767d51cec59b",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-11",
       "titulo": "The Zacks Analyst Blog Highlights Donnelley, Tactile and EVERTEC",
@@ -3455,6 +3452,7 @@
      "donnelley financial nysedfin screens well on growth at a reasonable pr",
      "donnelley financial solution nysedfin a garp case built on profitable",
      "donnelley financial solutions dfin dropped so what is behind the lates",
+     "donnelley financial solutions dfin stock looks fairly priced despite i",
      "donnelley financial solutions inc announces officer status changes for",
      "donnelley financial solutions named 1 technology company on bpis most",
      "donnelley financial solutions named to 2026 americas top 100 most love",
@@ -3679,7 +3677,9 @@
     "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "cambios": [],
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-25"
     ],
@@ -3704,6 +3704,15 @@
      "volumen_rel": 0.8
     },
     "titulares": [
+     {
+      "fecha": "2026-12-12",
+      "titulo": "SBC Medical Group Holdings (NASDAQ:SBC) Shows High-Growth Leadership and Momentum",
+      "fuente": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=c05a540a59e025381c5bcac3e4e1d066bc5fb6d4c2d66e84156f14e8b325145d",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-09",
       "titulo": "Presenting on Emerging Growth Conference 98 Day 2 on December 10; Register to live stream",
@@ -3735,6 +3744,7 @@
     "vistos": [
      "presenting on emerging growth conference 98 day 2 on december 10 regis",
      "sbc medical group holdings i nasdaqsbc strong trend template setup sti",
+     "sbc medical group holdings nasdaqsbc shows highgrowth leadership and m",
      "sidoti events llcs december yearend virtual investor conference"
     ],
     "sec_vistos": [],
