@@ -1,6 +1,6 @@
-# Carpeta del día · 12/12/2026
+# Carpeta del día · 14/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-12 12:35 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-14 01:03 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.21 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo
@@ -9,7 +9,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-12 12:35 UTC. Sigues 
 - **ZONA DE ENTRADA** · PSIX a 32.49 $ está en su zona de entrada (≤ 35.0), potencial 48% hasta objetivo
 - **TESIS EN PELIGRO** · PLAB a 19.63 $ ha caído bajo el stop de tesis (21.0). Revisar.
 - **TESIS EN PELIGRO** · BLBD a 39.41 $ ha caído bajo el stop de tesis (50.0). Revisar.
-- … y 3 más
+- … y 4 más
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
 - 11/12 **SLS** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -1.25 %)
@@ -18,7 +18,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-12 12:35 UTC. Sigues 
 - 11/12 **PSIX** · 3 avisos de compra/venta de directivos (Form 4) (1 día: 2.2 %)
 - 11/12 **CSTL** · 4 avisos de compra/venta de directivos (Form 4) (1 día: -1.25 %)
 - 10/12 **CSTL** · Aviso oficial de hecho relevante (8-K 8.01) (1 día: -1.39 %)
-- … y 9 más
+- … y 1 más
 
 ## 🎯 Dentro de su zona de entrada
 - **ZVRA** a 9.21 $ ≤ zona 9.8, objetivo 14 (+52 %), stop de tesis 7.7 · comprar_en_zona
@@ -33,7 +33,8 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-12 12:35 UTC. Sigues 
 - 18/12 **ANIP** · Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #9 **PGY** · nota 68.3 · Calidad barata
+- #9 **HIPO** · nota 67.5 · Crecimiento fuerte
+- #10 **FCBM** · nota 66.2 · Mixta
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:35:17+00:00",
+ "actualizado": "2026-12-14T01:03:50+00:00",
  "alertas": [
   {
    "ticker": "ZVRA",
@@ -52,8 +52,22 @@
   {
    "ticker": "ANIP",
    "tipo": "CATALIZADOR CERCA",
-   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 6 días)",
+   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 4 días)",
    "precio": 70.69999694824219
+  },
+  {
+   "ticker": "KURA",
+   "tipo": "NOTICIA IMPORTANTE",
+   "precio": 7.26,
+   "seguimiento": true,
+   "mensaje": "KURA (2026-12-11): ensayo clínico: «Kura Oncology and Kyowa Kirin Announce Initial Clinical Results from KOMET-008 Trial» Ver pestaña Seguimiento del panel."
+  },
+  {
+   "ticker": "KURA",
+   "tipo": "NOTICIA IMPORTANTE",
+   "precio": 7.26,
+   "seguimiento": true,
+   "mensaje": "KURA (2026-12-11): ensayo clínico: «Kura Oncology and Kyowa Kirin Announce Presentation of First Results From Phase 1 Trial of Ziftomenib Plus Intensive Chemotherapy in R/R Ped» Ver pestaña Seguimiento del panel."
   }
  ],
  "precios": [

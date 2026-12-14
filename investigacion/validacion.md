@@ -2,15 +2,15 @@
 
 _Comprobación automática del buscador de oportunidades. Se actualiza cada día._
 
-- **Plazo más largo medido: 1 semana** (desde la foto del 2026-12-05).
-- Las 20 mejores de entonces: **-2.9 %** frente a -4.0 % de la empresa mediana (ventaja +1.1 puntos).
-- 13 de las 20 lo hicieron mejor que la mediana.
-- Empresas de la foto que ya no tienen precio (no cuentan en la media, pueden haber caído mucho): **94**.
-- Correlación nota-rentabilidad: 0.135 (0 = la nota no predice nada; 0,05-0,10 ya es útil en bolsa).
+- **Plazo más largo medido: 1 semana** (desde la foto del 2026-12-06).
+- Las 20 mejores de entonces: **-2.2 %** frente a -4.0 % de la empresa mediana (ventaja +1.8 puntos).
+- 11 de las 20 lo hicieron mejor que la mediana.
+- Empresas de la foto que ya no tienen precio (no cuentan en la media, pueden haber caído mucho): **109**.
+- Correlación nota-rentabilidad: 0.113 (0 = la nota no predice nada; 0,05-0,10 ya es útil en bolsa).
 - **Ojo:** con menos de 3-6 meses de historia esto es casi todo azar. No cambies pesos por una semana mala.
 
 | Plazo | Desde | Empresas | Top 20 | Top 50 | Mediana | Ventaja top 20 | Aciertos top 20 | Correlación |
 |---|---|---|---|---|---|---|---|---|
-| 1 semana | 2026-12-05 | 1020 | -2.9 % | -2.6 % | -4.0 % | +1.1 | 13/20 | 0.135 |
+| 1 semana | 2026-12-06 | 743 | -2.2 % | -3.0 % | -4.0 % | +1.8 | 11/20 | 0.113 |
 
 Las empresas que ya no cotizan o salen del rango no se cuentan (puede inflar un poco el resultado).
