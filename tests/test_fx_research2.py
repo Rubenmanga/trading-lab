@@ -40,14 +40,22 @@ def test_no_future_data_affects_past_signal():
     pd.testing.assert_frame_equal(original,modified)
 
 
-def test_cost_sensitivity_always_no_better():
-    f=prepare(synthetic(1000))
-    sig=signals(f)
-    normal=simulate(f,sig,cost_multiplier=1)
-    doubled=simulate(f,sig,cost_multiplier=2)
-    assert set(normal)==set(NAMES)
-    for name in NAMES:
-        assert len(normal[name])>=0
+def test_doubled_spread_is_applied_to_execution_costs():
+    # Barra estable y señal forzada: prueba del motor, no de rentabilidad.
+    d=synthetic(300)
+    d["open"]=1.1
+    d["high"]=1.10001
+    d["low"]=1.09999
+    d["close"]=1.1
+    d["spread_pips"]=0.5
+    f=prepare(d)
+    sig=pd.DataFrame(0,index=f.index,columns=NAMES,dtype="int8")
+    sig.loc[210,"dema_band"]=1
+    normal=simulate(f,sig,cost_multiplier=1)["dema_band"]
+    doubled=simulate(f,sig,cost_multiplier=2)["dema_band"]
+    assert len(normal)==len(doubled)==1
+    assert doubled.iloc[0].pips < normal.iloc[0].pips
+    assert doubled.iloc[0].R < normal.iloc[0].R
     with pytest.raises(ValueError):
         simulate(f,sig,cost_multiplier=0)
 
