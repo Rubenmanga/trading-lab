@@ -123,7 +123,9 @@ def simulate(f: pd.DataFrame, signals_df: pd.DataFrame, *, cost_multiplier: floa
     """
     if not (1 <= cost_multiplier <= 3):
         raise ValueError("Coste multiplicador fuera de 1..3")
-    spread=f.spread_pips.to_numpy(float)
+    # El escenario de estrés multiplica el spread BID/ASK completo, no solo
+    # slippage/comisión. Las señales permanecen congeladas entre escenarios.
+    spread=f.spread_pips.to_numpy(float) * cost_multiplier
     ts=f.timestamp.to_numpy()
     open_=f.open.to_numpy(float)
     hi=f.high.to_numpy(float)
