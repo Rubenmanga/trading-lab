@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "stop_pct": 10.0,
  "bot": {
   "n": 0,
@@ -7,11 +7,11 @@
   "R_total": 0.0,
   "aciertos_pct": null,
   "margen95": null,
-  "abiertas": 0,
+  "abiertas": 1,
   "stops_supuestos": 0,
   "ret_pct_medio": null,
-  "dias": 0,
-  "primer_dia": null
+  "dias": 1,
+  "primer_dia": "2026-12-15"
  },
  "backtest": {
   "n": 2176,
@@ -35,10 +35,20 @@
   "estado": "pronto",
   "texto": "Aún no hay operaciones cerradas. Se decide el 15-02-2027.",
   "fecha": "2027-02-15",
-  "dias": 63,
+  "dias": 62,
   "ops_min": 40,
   "R_min": 0.1
  },
- "operaciones": [],
+ "operaciones": [
+  {
+   "dia": "2026-12-15",
+   "simbolo": "SPWH",
+   "hueco": 1.0288,
+   "entrada": 2.84,
+   "estado": "abierta",
+   "resultado_pct": null,
+   "R": null
+  }
+ ],
  "alpaca": {}
 }
