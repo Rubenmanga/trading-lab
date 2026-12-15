@@ -118,14 +118,13 @@ def signals(f: pd.DataFrame) -> pd.DataFrame:
 def simulate(f: pd.DataFrame, signals_df: pd.DataFrame, *, cost_multiplier: float = 1.0) -> dict:
     """Stops conservadores; next-open y BID/ASK aproximado por OHLC.
 
-    Cada estrategia opera de forma independiente sin posiciones simultáneas
-    dentro de ella. Reportar cada una por separado, no sumar como cartera real.
+    La elegibilidad se determina con spread base para mantener idéntico el
+    conjunto de oportunidades al comparar costes normales y estresados.
     """
     if not (1 <= cost_multiplier <= 3):
         raise ValueError("Coste multiplicador fuera de 1..3")
-    # El escenario de estrés multiplica el spread BID/ASK completo, no solo
-    # slippage/comisión. Las señales permanecen congeladas entre escenarios.
-    spread=f.spread_pips.to_numpy(float) * cost_multiplier
+    base_spread=f.spread_pips.to_numpy(float)
+    spread=base_spread * cost_multiplier
     ts=f.timestamp.to_numpy()
     open_=f.open.to_numpy(float)
     hi=f.high.to_numpy(float)
@@ -139,11 +138,11 @@ def simulate(f: pd.DataFrame, signals_df: pd.DataFrame, *, cost_multiplier: floa
         i=201
         while i < len(f)-25:
             side=int(raw[i])
-            if not side or delta[i]!=5 or spread[i+1]>1.2:
+            if not side or delta[i]!=5 or base_spread[i+1]>1.2:
                 i+=1
                 continue
             stop_pips=float(np.clip(1.25*atr[i]/PIP,4.,30.))
-            if not np.isfinite(stop_pips) or stop_pips<4*spread[i+1]:
+            if not np.isfinite(stop_pips) or stop_pips<4*base_spread[i+1]:
                 i+=1
                 continue
             start=i+1
