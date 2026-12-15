@@ -4,7 +4,7 @@
 
 - Estrategias aprobadas: **0/2**.
 - No se ejecutó ningún backtest nuevo: el histórico documentado para el agente es M5 OHLC BID/ASK con spread agregado; no basta para reconstruir secuencias de cotizaciones, profundidad ni agresor de operaciones.
-- La rama de auditoría de costes del 14-12 contiene la corrección del multiplicador de spread y un test sintético. No hay ejecuciones de Actions asociadas a esa rama (consulta de runs filtrada: 0). Por tanto, la corrección está en código, pero no está acreditada por CI en esta revisión.
+- Auditoría adicional: la primera corrección del 14-12 aún permitía que el estrés de costes cambiase el universo de operaciones, porque el spread multiplicado se reutilizaba en los filtros de elegibilidad (spread máximo y relación stop/spread). En esta rama se separa el spread base del spread de ejecución: la elegibilidad queda fija y solo cambian los precios/costes. El test usa spread base de 0,8 pips para detectar que el escenario doble no descarte la operación. El test todavía no se ha ejecutado. No hay ejecuciones de Actions asociadas a la rama anterior (runs filtrados: 0).
 - Esta revisión crea una rama documental independiente. No modifica PR #71, su rama, ni main; no envía órdenes.
 
 ## Hipótesis nueva: continuación después de recuperación de cotizaciones
@@ -61,6 +61,13 @@ Easley, López de Prado y O'Hara (2012) definen VPIN a partir de desequilibrio d
 
 ## Auditoría del repositorio y decisión
 
-El informe `investigacion/fx/INFORME-2026-11-17-6-ANOS.md` permanece como referencia de las 12 hipótesis y 96 pruebas ya descartadas. No se repiten aquí. La rama `research/fx-cost-audit-liquidity-state-20261214` está tres commits por delante de la rama del PR #71 y contiene solo el documento de auditoría, la corrección de `research2.py` y su test; la consulta de Actions para esa rama devolvió cero runs.
+El informe `investigacion/fx/INFORME-2026-11-17-6-ANOS.md` permanece como referencia de las 12 hipótesis y 96 pruebas ya descartadas. No se repiten aquí. La rama `research/fx-cost-audit-liquidity-state-20261214` está tres commits por delante de la rama del PR #71. Esta rama actual añade el protocolo nuevo y corrige un segundo problema de comparabilidad: al duplicar costes, los filtros basados en spread no deben reducir la muestra. El test sintético ahora usa 0,8 pips y exige igual número de operaciones a coste normal y doble, además de PnL inferior en el escenario estresado. El código y el test están registrados, pero no se ha ejecutado pytest ni CI.
 
 **Resultado: 0/2 aprobadas.** La nueva hipótesis queda en estado de diseño, no de backtest. No hay evidencia para avisar de éxito, habilitar demo/live ni promocionar estrategia alguna.
+
+
+## Cambio adicional en esta rama (15-12)
+
+- `simulate()` conserva `base_spread` para reglas de elegibilidad y usa `spread = base_spread * cost_multiplier` solo para la ejecución. También usa el spread base en el filtro de viabilidad stop/spread, de modo que el universo de señales y trades candidatos no cambia al comparar multiplicadores.
+- `test_doubled_spread_is_applied_to_execution_costs` eleva el spread sintético base a 0,8 pips y comprueba que ambas simulaciones conservan la misma operación; el escenario doble debe producir menor PnL y menor R.
+- Esto es una corrección de comparabilidad del test de costes, no una estrategia ni evidencia de edge. El test no se ha ejecutado en esta sesión.
