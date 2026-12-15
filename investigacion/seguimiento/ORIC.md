@@ -1,25 +1,25 @@
 # Seguimiento diario de ORIC · 2026-12-15
 
 ## Resumen (5 líneas)
-1. **Estado: ATENTO.** Se acerca el momento: está en soporte o empieza a frenar. Aún falta la señal; mirar cada día.
-2. Cierre 8.72 $ (+1.8 % en el día). RSI 47.9 · EMA 9 8.64 $ · media 50 9.72 $.
-3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -6.2 %).
-4. Pistas de hoy: cierra por encima de la EMA 9 (primer síntoma de freno).
-5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 34.2 %) · objetivo 13 $ (potencial 49.1 %).
+1. **Estado: ESPERAR.** La caída no ha frenado. Esperar a una de las dos señales del plan.
+2. Cierre 8.6 $ (+0.4 % en el día). RSI 46.4 · EMA 9 8.61 $ · media 50 9.72 $.
+3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -7.5 %).
+4. Pistas de hoy: sigue por debajo de la EMA 9 (la caída no ha frenado).
+5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 32.3 %) · objetivo 13 $ (potencial 51.2 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
-| Cierre ($) | 8.72 |
-| EMA 9 | 8.64 |
+| Cierre ($) | 8.6 |
+| EMA 9 | 8.61 |
 | Media 50 | 9.72 |
 | Media 200 | 10.69 |
-| RSI 14 | 47.9 |
-| Volumen frente a su media de 20 días | 0.09 |
+| RSI 14 | 46.4 |
+| Volumen frente a su media de 20 días | 0.13 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
-| ¿Vela de giro? | sí |
+| ¿Vela de giro? | no |
 | ¿Divergencia alcista del RSI? | no |
 
 ## Noticias y analistas (últimos días)
@@ -35,7 +35,7 @@
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
-| 2026-12-15 | 8.72 | 47.9 | 8.64 | 0.09 | ATENTO |
+| 2026-12-15 | 8.6 | 46.4 | 8.61 | 0.13 | ESPERAR |
 | 2026-12-11 | 8.46 | 44.6 | 8.63 | 1.21 | ESPERAR |
 | 2026-12-10 | 8.39 | 43.8 | 8.67 | 0.54 | ESPERAR |
 | 2026-12-09 | 8.7 | 46.7 | 8.74 | 0.68 | ESPERAR |
