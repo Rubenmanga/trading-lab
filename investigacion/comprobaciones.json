@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-14T01:22Z",
- "graves": 0,
- "avisos": 13,
+ "fecha": "2026-12-15T16:45Z",
+ "graves": 1,
+ "avisos": 12,
  "problemas": [
   {
    "gravedad": "aviso",
@@ -64,9 +64,9 @@
    "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
   },
   {
-   "gravedad": "aviso",
-   "donde": "Ideas 2026-12-11",
-   "problema": "REPX: entrada 39.75 distinta de la selección (41.0); el panel avisa"
+   "gravedad": "grave",
+   "donde": "Fases III VNDA",
+   "problema": "«datos hoy» calculado para un ensayo que terminó el 2026-09-15"
   }
  ]
 }

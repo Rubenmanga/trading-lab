@@ -1,180 +1,158 @@
 {
- "actualizado": "2026-12-14T01:03:50+00:00",
+ "actualizado": "2026-12-15T16:29:06+00:00",
  "alertas": [
   {
    "ticker": "ZVRA",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ZVRA a 9.21 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo",
-   "precio": 9.210000038146973
+   "mensaje": "ZVRA a 9.22 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo",
+   "precio": 9.220000267028809
   },
   {
    "ticker": "COHU",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "COHU a 39.16 $ está en su zona de entrada (≤ 40.0), potencial 48% hasta objetivo",
-   "precio": 39.15999984741211
+   "mensaje": "COHU a 39.01 $ está en su zona de entrada (≤ 40.0), potencial 49% hasta objetivo",
+   "precio": 39.0099983215332
   },
   {
    "ticker": "AXTI",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "AXTI a 33.66 $ está en su zona de entrada (≤ 38.0), potencial 78% hasta objetivo",
-   "precio": 33.65999984741211
+   "mensaje": "AXTI a 32.25 $ está en su zona de entrada (≤ 38.0), potencial 86% hasta objetivo",
+   "precio": 32.25
   },
   {
    "ticker": "PSIX",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "PSIX a 32.49 $ está en su zona de entrada (≤ 35.0), potencial 48% hasta objetivo",
-   "precio": 32.4900016784668
+   "mensaje": "PSIX a 33.15 $ está en su zona de entrada (≤ 35.0), potencial 45% hasta objetivo",
+   "precio": 33.14680099487305
   },
   {
    "ticker": "PLAB",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "PLAB a 19.63 $ ha caído bajo el stop de tesis (21.0). Revisar.",
-   "precio": 19.6299991607666
+   "mensaje": "PLAB a 19.42 $ ha caído bajo el stop de tesis (21.0). Revisar.",
+   "precio": 19.420000076293945
   },
   {
    "ticker": "BLBD",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "BLBD a 39.41 $ ha caído bajo el stop de tesis (50.0). Revisar.",
-   "precio": 39.40999984741211
+   "mensaje": "BLBD a 38.85 $ ha caído bajo el stop de tesis (50.0). Revisar.",
+   "precio": 38.85499954223633
   },
   {
    "ticker": "REPX",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "REPX a 35.25 $ ha caído bajo el stop de tesis (35.5). Revisar.",
-   "precio": 35.25
+   "mensaje": "REPX a 34.92 $ ha caído bajo el stop de tesis (35.5). Revisar.",
+   "precio": 34.91999816894531
+  },
+  {
+   "ticker": "GSL",
+   "tipo": "ZONA DE ENTRADA",
+   "mensaje": "GSL a 39.40 $ está en su zona de entrada (≤ 40.5), potencial 27% hasta objetivo",
+   "precio": 39.400001525878906
   },
   {
    "ticker": "ANIP",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ANIP a 70.70 $ está en su zona de entrada (≤ 72.0), potencial 34% hasta objetivo",
-   "precio": 70.69999694824219
+   "mensaje": "ANIP a 70.57 $ está en su zona de entrada (≤ 72.0), potencial 35% hasta objetivo",
+   "precio": 70.56999969482422
   },
   {
    "ticker": "ANIP",
    "tipo": "CATALIZADOR CERCA",
-   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 4 días)",
-   "precio": 70.69999694824219
+   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 3 días)",
+   "precio": 70.56999969482422
   },
   {
-   "ticker": "SLS",
+   "ticker": "LAES",
    "tipo": "MOVIMIENTO GRANDE",
-   "precio": 12.12,
+   "precio": 4.44,
    "seguimiento": true,
-   "mensaje": "SLS (2026-12-15): -14.4 % hoy (0.4x lo normal), volumen 0.3x. Causa probable: «SELLAS Life Sciences Group (SLS) Phase 2 AML Data Gives SLS009 Early Momentum» (ensayo clínico, 2026-12-15). Ver pestaña Seguimiento del panel."
-  },
-  {
-   "ticker": "SLS",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 12.12,
-   "seguimiento": true,
-   "mensaje": "SLS (2026-12-15): ensayo clínico: «SELLAS Life Sciences Group (SLS) Phase 2 AML Data Gives SLS009 Early Momentum» Ver pestaña Seguimiento del panel."
-  },
-  {
-   "ticker": "SLS",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 12.12,
-   "seguimiento": true,
-   "mensaje": "SLS (2026-12-15): ensayo clínico: «SELLAS Life (SLS) Faces a Tough Road. Did Its Trial Results Disappoint?» Ver pestaña Seguimiento del panel."
-  },
-  {
-   "ticker": "KURA",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 6.26,
-   "seguimiento": true,
-   "mensaje": "KURA (2026-12-15): ensayo clínico: «Kura Oncology and Kyowa Kirin Present ASH 2026 Clinical Data for Ziftomenib» Ver pestaña Seguimiento del panel."
-  },
-  {
-   "ticker": "KURA",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 6.26,
-   "seguimiento": true,
-   "mensaje": "KURA (2026-12-15): ensayo clínico: «KURA, IMMX And BCRX Stocks Slide Ahead Of New Trial Catalysts — Retail Turns ‘Extremely Bullish’ On Two Of Monday’s Biggest Losers» Ver pestaña Seguimiento del panel."
+   "mensaje": "LAES (2026-12-15): +11.8 % hoy (0.8x lo normal), volumen 0.8x. Causa probable: «Cantor Fitzgerald Adjusts SEALSQ Corp Price Target to $3.75» (analistas, 2026-12-15). Ver pestaña Seguimiento del panel."
   }
  ],
  "precios": [
   {
    "ticker": "ZVRA",
-   "precio": 9.210000038146973,
-   "distancia_zona_pct": -6.0,
-   "potencial_pct": 52.0,
-   "distancia_stop_pct": 19.6
+   "precio": 9.220000267028809,
+   "distancia_zona_pct": -5.9,
+   "potencial_pct": 51.8,
+   "distancia_stop_pct": 19.7
   },
   {
    "ticker": "COHU",
-   "precio": 39.15999984741211,
-   "distancia_zona_pct": -2.1,
-   "potencial_pct": 48.1,
-   "distancia_stop_pct": 26.3
+   "precio": 39.0099983215332,
+   "distancia_zona_pct": -2.5,
+   "potencial_pct": 48.7,
+   "distancia_stop_pct": 25.8
   },
   {
    "ticker": "AXTI",
-   "precio": 33.65999984741211,
-   "distancia_zona_pct": -11.4,
-   "potencial_pct": 78.3,
-   "distancia_stop_pct": 20.2
+   "precio": 32.25,
+   "distancia_zona_pct": -15.1,
+   "potencial_pct": 86.0,
+   "distancia_stop_pct": 15.2
   },
   {
    "ticker": "PSIX",
-   "precio": 32.4900016784668,
-   "distancia_zona_pct": -7.2,
-   "potencial_pct": 47.7,
-   "distancia_stop_pct": 12.0
+   "precio": 33.14680099487305,
+   "distancia_zona_pct": -5.3,
+   "potencial_pct": 44.8,
+   "distancia_stop_pct": 14.3
   },
   {
    "ticker": "PLAB",
-   "precio": 19.6299991607666,
-   "distancia_zona_pct": -21.5,
-   "potencial_pct": 78.3,
-   "distancia_stop_pct": -6.5
+   "precio": 19.420000076293945,
+   "distancia_zona_pct": -22.3,
+   "potencial_pct": 80.2,
+   "distancia_stop_pct": -7.5
   },
   {
    "ticker": "CSTL",
-   "precio": 35.65999984741211,
-   "distancia_zona_pct": 8.1,
-   "potencial_pct": 26.2,
-   "distancia_stop_pct": 27.4
+   "precio": 36.349998474121094,
+   "distancia_zona_pct": 10.2,
+   "potencial_pct": 23.8,
+   "distancia_stop_pct": 29.8
   },
   {
    "ticker": "BLBD",
-   "precio": 39.40999984741211,
-   "distancia_zona_pct": -32.1,
-   "potencial_pct": 90.3,
-   "distancia_stop_pct": -21.2
+   "precio": 38.85499954223633,
+   "distancia_zona_pct": -33.0,
+   "potencial_pct": 93.0,
+   "distancia_stop_pct": -22.3
   },
   {
    "ticker": "PRDO",
-   "precio": 26.889999389648438,
-   "distancia_zona_pct": 7.6,
-   "potencial_pct": 26.4,
-   "distancia_stop_pct": 23.6
+   "precio": 27.110000610351562,
+   "distancia_zona_pct": 8.4,
+   "potencial_pct": 25.4,
+   "distancia_stop_pct": 24.6
   },
   {
    "ticker": "REPX",
-   "precio": 35.25,
-   "distancia_zona_pct": -14.0,
-   "potencial_pct": 47.5,
-   "distancia_stop_pct": -0.7
+   "precio": 34.91999816894531,
+   "distancia_zona_pct": -14.8,
+   "potencial_pct": 48.9,
+   "distancia_stop_pct": -1.6
   },
   {
    "ticker": "GSL",
-   "precio": 40.970001220703125,
-   "distancia_zona_pct": 1.2,
-   "potencial_pct": 22.0,
-   "distancia_stop_pct": 12.2
+   "precio": 39.400001525878906,
+   "distancia_zona_pct": -2.7,
+   "potencial_pct": 26.9,
+   "distancia_stop_pct": 7.9
   },
   {
    "ticker": "ANIP",
-   "precio": 70.69999694824219,
-   "distancia_zona_pct": -1.8,
-   "potencial_pct": 34.4,
-   "distancia_stop_pct": 14.0
+   "precio": 70.56999969482422,
+   "distancia_zona_pct": -2.0,
+   "potencial_pct": 34.6,
+   "distancia_stop_pct": 13.8
   },
   {
    "ticker": "HRTG",
-   "precio": 30.09000015258789,
-   "distancia_zona_pct": 9.4,
-   "potencial_pct": 26.3,
-   "distancia_stop_pct": 25.7
+   "precio": 30.100000381469727,
+   "distancia_zona_pct": 9.5,
+   "potencial_pct": 26.2,
+   "distancia_stop_pct": 25.8
   }
  ]
 }
