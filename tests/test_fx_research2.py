@@ -47,13 +47,13 @@ def test_doubled_spread_is_applied_to_execution_costs():
     d["high"]=1.10001
     d["low"]=1.09999
     d["close"]=1.1
-    d["spread_pips"]=0.5
+    d["spread_pips"]=0.8
     f=prepare(d)
     sig=pd.DataFrame(0,index=f.index,columns=NAMES,dtype="int8")
     sig.loc[210,"dema_band"]=1
     normal=simulate(f,sig,cost_multiplier=1)["dema_band"]
     doubled=simulate(f,sig,cost_multiplier=2)["dema_band"]
-    assert len(normal)==len(doubled)==1
+    assert len(normal)==len(doubled)==1  # mismo universo, incluso con spread base > 0.6 pips
     assert doubled.iloc[0].pips < normal.iloc[0].pips
     assert doubled.iloc[0].R < normal.iloc[0].R
     with pytest.raises(ValueError):
