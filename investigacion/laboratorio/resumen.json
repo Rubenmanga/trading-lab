@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-15",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,26 +1921,26 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 34,
-    "R_medio": -0.014,
+    "n": 38,
+    "R_medio": -0.063,
     "ic95": [
-     -0.33,
-     0.302
+     -0.357,
+     0.23
     ],
-    "R_alt_medio": -0.014,
-    "aciertos_pct": 44.1,
-    "pf": 0.97,
-    "R_total": -0.5,
-    "peor_caida_R": -4.5,
+    "R_alt_medio": -0.063,
+    "aciertos_pct": 44.7,
+    "pf": 0.85,
+    "R_total": -2.4,
+    "peor_caida_R": -6.2,
     "peor_racha": 7,
     "largos": 0,
-    "cortos": 34,
-    "dias": 10,
-    "ops_dia": 3.4,
+    "cortos": 38,
+    "dias": 11,
+    "ops_dia": 3.45,
     "por_anio": {
      "2026": {
-      "n": 34,
-      "R": -0.014
+      "n": 38,
+      "R": -0.063
      }
     },
     "anios_positivos": 0,
@@ -2513,6 +2513,10 @@
     {
      "f": "2026-12-04",
      "R": -0.47
+    },
+    {
+     "f": "2026-12-15",
+     "R": -2.4
     }
    ],
    "sombra_filtrada": {
@@ -3835,7 +3839,7 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 10,
+ "dias_sombra": 11,
  "ultimas_sombra": [
   {
    "fecha": "2026-11-16",
@@ -4312,6 +4316,62 @@
    "R": -1.017,
    "ret_pct": -15.253,
    "hueco": 0.5516
+  },
+  {
+   "fecha": "2026-12-15",
+   "estrategia": "corto_hueco",
+   "simbolo": "CNEY",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 3.2384,
+   "salida": 3.2116,
+   "motivo": "fin del día",
+   "hora_salida": "11:00:00",
+   "R": 0.041,
+   "ret_pct": 0.61,
+   "hueco": 0.2637
+  },
+  {
+   "fecha": "2026-12-15",
+   "estrategia": "corto_hueco",
+   "simbolo": "PPCB",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 2.4788,
+   "salida": 2.8534,
+   "motivo": "stop",
+   "hora_salida": "10:24:00",
+   "R": -1.026,
+   "ret_pct": -15.39,
+   "hueco": 0.3615
+  },
+  {
+   "fecha": "2026-12-15",
+   "estrategia": "corto_hueco",
+   "simbolo": "SPWH",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 2.8386,
+   "salida": 2.7264,
+   "motivo": "fin del día",
+   "hora_salida": "11:00:00",
+   "R": 0.247,
+   "ret_pct": 3.705,
+   "hueco": 1.0288
+  },
+  {
+   "fecha": "2026-12-15",
+   "estrategia": "corto_hueco",
+   "simbolo": "NWGL",
+   "lado": "venta",
+   "hora_entrada": "09:40",
+   "entrada": 2.6287,
+   "salida": 3.0915,
+   "motivo": "stop",
+   "hora_salida": "10:58:00",
+   "R": -1.191,
+   "ret_pct": -17.865,
+   "hueco": 0.3505
   }
  ]
 }
