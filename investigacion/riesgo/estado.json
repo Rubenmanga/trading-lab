@@ -13,19 +13,19 @@
    "puede_abrir": true,
    "motivos": [],
    "riesgo_pct": 1.0,
-   "resultado_dia_pct": 0.0,
-   "resultado_semana_pct": 0.0,
-   "resultado_total_pct": 0.0,
+   "resultado_dia_pct": 0.49,
+   "resultado_semana_pct": 0.49,
+   "resultado_total_pct": 0.49,
    "caida_desde_maximo_pct": 0.0,
    "racha_perdidas": 0,
-   "abiertas": 1,
-   "en_juego_pct": 1.0,
-   "operaciones_cerradas": 0,
-   "R_medio": null,
+   "abiertas": 0,
+   "en_juego_pct": 0.0,
+   "operaciones_cerradas": 1,
+   "R_medio": 0.495,
    "nombre": "eToro demo · corto del hueco",
    "capital_usd": 100000.0,
-   "en_juego_usd": 1000.0,
-   "resultado_total_usd": 0.0
+   "en_juego_usd": 0.0,
+   "resultado_total_usd": 490.0
   }
  ],
  "liston_real": [
@@ -41,12 +41,12 @@
     {
      "que": "Al menos 40 operaciones en demo",
      "ok": false,
-     "dato": "lleva 0"
+     "dato": "lleva 1"
     },
     {
      "que": "Media en demo de al menos +0.1 R",
-     "ok": false,
-     "dato": "sin datos"
+     "ok": true,
+     "dato": "+0.495 R"
     },
     {
      "que": "Sin parada total activa",
