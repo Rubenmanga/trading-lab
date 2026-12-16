@@ -2,7 +2,7 @@
 
 ## Resumen (5 líneas)
 1. Mercado (S&P 500, SPY): -1.1 % hoy.
-2. Movimientos grandes: ALT -8.6 %, SLS -14.5 %, KURA -11.6 %, LAES +17.8 %, BTQ -28.6 %, OONEF +10.7 %, ASC -7.8 %.
+2. Movimientos grandes: ALT -8.6 %, SLS -14.5 %, KURA -11.6 %, LAES +17.8 %, BTQ -28.6 %, OONEF +10.7 %.
 3. Noticias importantes nuevas: BTQ.
 4. Resultados en los próximos 14 días: ninguno.
 5. Datos: todas las empresas se leyeron bien.
@@ -176,26 +176,16 @@ Cierre 30.43 (2026-12-14) · 5 días -4.0 % · lo normal en un día: ±1.55 %.
 
 # Mejores ideas del buscador
 
-## DCTH · Delcath Systems, Inc. — ▼ -1.4 % · volumen 0.6x lo normal
-Cierre 20.4 (2026-12-14) · 5 días +1.7 % · lo normal en un día: ±3.0 %.
+## OMDA · Omada Health, Inc. — ▼ -3.8 % · volumen 1.1x lo normal
+Cierre 10.79 (2026-12-14) · 5 días -15.0 % · lo normal en un día: ±3.23 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
-- Analistas que dicen comprar: 92 % de 12.
-
-## ASC · Ardmore Shipping Corporation — ▼ -7.8 % · volumen 1.3x lo normal
-Cierre 16.59 (2026-12-14) · 5 días -11.6 % · lo normal en un día: ±2.65 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** 1 titular nuevo.
-- Analistas que dicen comprar: 86 % de 7.
-  - 2026-12-15 · [13 Graham Value Dividend All-Stars (GVAS) Light Up December](https://finnhub.io/api/news?id=2c27297a449afd07b2cee5c1d750b0bc2c0c7b631c1c66c4f12194aa45f4ecc6)
-
-## IBEX · IBEX Limited — ▼ -3.0 % · volumen 1.5x lo normal
-Cierre 60.23 (2026-12-14) · 5 días -1.6 % · lo normal en un día: ±2.18 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
+- **Qué cambió:** 4 titulares nuevos.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-03.
+- Analistas que dicen comprar: 83 % de 18.
+  - 2026-12-15 · [Omada Health, Inc. (OMDA) Loses 25.5% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner](https://finnhub.io/api/news?id=c22f7a89644566cd54e0c4b69294692091f92411b3c431884ed1daabd2075722)
+  - 2026-12-12 · [Morgan Stanley Maintains Bullish Rating on Omada Health, Adjusts Price Target](https://www.moomoo.com/ja/news/post/1007394350/morgan-stanley-maintains-omada-health-omdaus-with-buy-rating-cuts) [analistas]
+  - 2026-12-11 · [Digital Therapeutics Market Forecast to Grow from $8.3 Billion (2025) to $31.4 Billion by 2034, Profiling Teladoc Health, Omada Health, Noom, WellDoc, Click Therapeutics & 6 Other Key Players](https://finnhub.io/api/news?id=09afcaf6293ef27e822bc390a1be26099ffe6093e49cf90f52a3a4bb3bfd4112)
+  - 2026-12-11 · [Digital Therapeutics Device Market Forecast to Grow from $12.46 Billion (2026) to $38.19 Billion by 2031, Profiling Philips, Omada Health, Sword Health, Noom, Virta Health & 17 Other Key Players](https://finnhub.io/api/news?id=207b2bbb5a21c02cf0ed5433e568dd9b54583a59dddfc791e4b79cea73c1f5a4)
 
 ## DFIN · Donnelley Financial Solutions,  — ▼ -3.2 % · volumen 1.4x lo normal
 Cierre 59.69 (2026-12-14) · 5 días -7.0 % · lo normal en un día: ±1.72 %.
@@ -204,12 +194,12 @@ Cierre 59.69 (2026-12-14) · 5 días -7.0 % · lo normal en un día: ±1.72 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
 
-## JAKK · JAKKS Pacific, Inc. — ▼ -3.1 % · volumen 0.6x lo normal
-Cierre 32.6 (2026-12-14) · 5 días +0.5 % · lo normal en un día: ±2.67 %.
+## IBEX · IBEX Limited — ▼ -3.0 % · volumen 1.5x lo normal
+Cierre 60.23 (2026-12-14) · 5 días -1.6 % · lo normal en un día: ±2.18 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
-- Analistas que dicen comprar: 88 % de 8.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
 
 ## PGY · Pagaya Technologies Ltd. — ▼ -2.4 % · volumen 0.7x lo normal
 Cierre 14.46 (2026-12-14) · 5 días -2.4 % · lo normal en un día: ±3.8 %.
@@ -221,23 +211,35 @@ Cierre 14.46 (2026-12-14) · 5 días -2.4 % · lo normal en un día: ±3.8 %.
   - 2026-12-15 · [Astera Labs And 2 Other Founder Led Stocks To Watch](https://finnhub.io/api/news?id=cf51180d33f0c0c26d4c9c5b44421f776d74ccef941f80f1b2ed3ac8434f29b5)
   - 2026-12-15 · [Wall Street Is Unanimously Bullish on These 3 Tech Stocks Heading Into 2027](https://finnhub.io/api/news?id=bc3f47b0636edfddb39ff15e90f8a3b56fd26b319a6dc54906389cd5d0f38ea9)
 
-## AII · American Integrity Insurance Gr — ▼ -1.2 % · volumen 0.8x lo normal
-Cierre 28.46 (2026-12-14) · 5 días -5.2 % · lo normal en un día: ±1.91 %.
+## DCTH · Delcath Systems, Inc. — ▼ -1.4 % · volumen 0.6x lo normal
+Cierre 20.4 (2026-12-14) · 5 días +1.7 % · lo normal en un día: ±3.0 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
+- Analistas que dicen comprar: 92 % de 12.
 
-## SBC · SBC Medical Group Holdings Inco — ▲ +2.2 % · volumen 1.0x lo normal
-Cierre 6.56 (2026-12-14) · 5 días +0.0 % · lo normal en un día: ±10.62 %.
+## HCSG · Healthcare Services Group, Inc. — ▼ -1.6 % · volumen 1.2x lo normal
+Cierre 25.2 (2026-12-14) · 5 días -1.8 % · lo normal en un día: ±1.47 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
-- Analistas que dicen comprar: 86 % de 7.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-09 (antes de abrir).
+- Analistas que dicen comprar: 69 % de 13.
+  - 2026-12-11 · [Is APi Group (APG) Outperforming Other Business Services Stocks This Year?](https://finnhub.io/api/news?id=45536da22934e3a0b6bc6771da08f7216eb4318838384beb91a22a5120057bd5)
+
+## NRDS · NerdWallet, Inc. — ▲ +0.3 % · volumen 0.4x lo normal
+Cierre 7.72 (2026-12-14) · 5 días -1.0 % · lo normal en un día: ±2.81 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 3 titulares nuevos.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23 (tras el cierre).
+- Analistas que dicen comprar: 58 % de 12.
+  - 2026-12-15 · [Fewer Americans Expect to Have to Rely on Credit in December, NerdWallet's Consumer Financial Resilience Index Finds, but a New Fed Rate Hike Will Make Balances Costlier](https://finnhub.io/api/news?id=43a0f2b988f8e1cb56cbb0a9f67e201c2a9f4e18855e23ff78501b78a4877479)
+  - 2026-12-14 · [NerdWallet's Share of AI-Driven Traffic in Credit Card Category](https://www.globenewswire.com/news-release/2026/12/14/3420625/0/en/brand-sites-share-of-chatgpt-links-fell-to-40-in-november-answerburst-ai-visibility-report-finds.html)
+  - 2026-12-13 · [Netflix CEO reveals what subscribers did after its $2 price hike](https://finnhub.io/api/news?id=f67be1d48ccfb34359a1a914f357e4d919afa9e3e9d938c5b9b434f4bbcc00fa) [directivos]
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.2 %
-Cierre 1.07 (2026-12-16) · 5 días -1.3 % · lo normal en un día: ±0.37 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.3 %
+Cierre 1.07 (2026-12-16) · 5 días -1.4 % · lo normal en un día: ±0.37 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
