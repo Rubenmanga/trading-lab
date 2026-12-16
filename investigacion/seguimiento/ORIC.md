@@ -1,21 +1,21 @@
-# Seguimiento diario de ORIC · 2026-12-15
+# Seguimiento diario de ORIC · 2026-12-14
 
 ## Resumen (5 líneas)
 1. **Estado: ESPERAR.** La caída no ha frenado. Esperar a una de las dos señales del plan.
-2. Cierre 8.6 $ (+0.4 % en el día). RSI 46.4 · EMA 9 8.61 $ · media 50 9.72 $.
-3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -7.5 %).
+2. Cierre 8.57 $ (+1.3 % en el día). RSI 46.0 · EMA 9 8.61 $ · media 50 9.8 $.
+3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -7.8 %).
 4. Pistas de hoy: sigue por debajo de la EMA 9 (la caída no ha frenado).
-5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 32.3 %) · objetivo 13 $ (potencial 51.2 %).
+5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 31.8 %) · objetivo 13 $ (potencial 51.7 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
-| Cierre ($) | 8.6 |
+| Cierre ($) | 8.57 |
 | EMA 9 | 8.61 |
-| Media 50 | 9.72 |
-| Media 200 | 10.69 |
-| RSI 14 | 46.4 |
-| Volumen frente a su media de 20 días | 0.13 |
+| Media 50 | 9.8 |
+| Media 200 | 10.72 |
+| RSI 14 | 46.0 |
+| Volumen frente a su media de 20 días | 0.79 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
@@ -36,6 +36,7 @@
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
 | 2026-12-15 | 8.6 | 46.4 | 8.61 | 0.13 | ESPERAR |
+| 2026-12-14 | 8.57 | 46.0 | 8.61 | 0.79 | ESPERAR |
 | 2026-12-11 | 8.46 | 44.6 | 8.63 | 1.21 | ESPERAR |
 | 2026-12-10 | 8.39 | 43.8 | 8.67 | 0.54 | ESPERAR |
 | 2026-12-09 | 8.7 | 46.7 | 8.74 | 0.68 | ESPERAR |
@@ -49,7 +50,6 @@
 | 2026-11-25 | 8.25 | 42.0 | 8.06 | 1.24 | ATENTO |
 | 2026-11-24 | 8.4 | 43.1 | 8.02 | 1.4 | ATENTO |
 | 2026-11-23 | 7.54 | 33.8 | 7.92 | 1.05 | ATENTO |
-| 2026-11-20 | 7.36 | 31.6 | 8.02 | 0.74 | ATENTO |
 
 Plan completo: [investigacion/analisis/ORIC-2026-11-14.md](../../investigacion/analisis/ORIC-2026-11-14.md)
 
