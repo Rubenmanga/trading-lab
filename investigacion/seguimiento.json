@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:16:00+00:00",
+ "actualizado": "2026-12-16T09:36:36+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -215,7 +215,7 @@
  },
  "lista": {
   "fecha": "2026-12-14",
-  "hora": "2026-12-16T07:13Z",
+  "hora": "2026-12-16T09:34Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-14",
@@ -256,12 +256,7 @@
       "texto": "-8.6 % hoy (1.6x lo normal), volumen 1.1x. Causa probable: «CEO Chat with HH Kim, Chief Executive Officer and President of MetaVia – OTC Markets Life Sciences Virtual Investor Forum» (directivos, 2026-12-14)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-8.6 % hoy (1.6x lo normal), volumen 1.1x. Causa probable: «CEO Chat with HH Kim, Chief Executive Officer and President of MetaVia – OTC Markets Life Sciences Virtual Investor Forum» (directivos, 2026-12-14)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-8.6 % hoy (1.6x lo normal), volumen 1.1x. Causa p"
     ],
@@ -411,12 +406,7 @@
       "texto": "-14.5 % hoy (0.4x lo normal), volumen 0.9x. Causa probable: «SELLAS Life Sciences Group (SLS) Phase 2 AML Data Gives SLS009 Early Momentum» (ensayo clínico, 2026-12-15)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-14.5 % hoy (0.4x lo normal), volumen 0.9x. Causa probable: «SELLAS Life Sciences Group (SLS) Phase 2 AML Data Gives SLS009 Early Momentum» (ensayo clínico, 2026-12-15)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-14.5 % hoy (0.4x lo normal), volumen 0.9x. Causa "
     ],
@@ -783,12 +773,7 @@
       "texto": "-11.6 % hoy (2.3x lo normal), volumen 3.4x. Causa probable: «Kura Oncology and Kyowa Kirin Present ASH 2026 Clinical Data for Ziftomenib» (ensayo clínico, 2026-12-15)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-11.6 % hoy (2.3x lo normal), volumen 3.4x. Causa probable: «Kura Oncology and Kyowa Kirin Present ASH 2026 Clinical Data for Ziftomenib» (ensayo clínico, 2026-12-15)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-11.6 % hoy (2.3x lo normal), volumen 3.4x. Causa "
     ],
@@ -1142,10 +1127,10 @@
     "veces_normal": 1.2,
     "volumen_rel": 1.5,
     "grande": true,
-    "porque": "Causa probable: «Cantor Fitzgerald Adjusts SEALSQ Corp Price Target to $3.75» (analistas, 2026-12-15).",
-    "resumen": "Causa probable: «Cantor Fitzgerald Adjusts SEALSQ Corp Price Target to $3.75» (analistas, 2026-12-15).",
+    "porque": "Causa probable: «SEALSQ Corp Announces $150 Million Securities Purchase Agreement» (contrato o pedido, 2026-12-16).",
+    "resumen": "Causa probable: «SEALSQ Corp Announces $150 Million Securities Purchase Agreement» (contrato o pedido, 2026-12-16).",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-29"
@@ -1153,15 +1138,10 @@
     "avisos": [
      {
       "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+17.8 % hoy (1.2x lo normal), volumen 1.5x. Causa probable: «Cantor Fitzgerald Adjusts SEALSQ Corp Price Target to $3.75» (analistas, 2026-12-15)."
+      "texto": "+17.8 % hoy (1.2x lo normal), volumen 1.5x. Causa probable: «SEALSQ Corp Announces $150 Million Securities Purchase Agreement» (contrato o pedido, 2026-12-16)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+17.8 % hoy (1.2x lo normal), volumen 1.5x. Causa probable: «Cantor Fitzgerald Adjusts SEALSQ Corp Price Target to $3.75» (analistas, 2026-12-15)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|+17.8 % hoy (1.2x lo normal), volumen 1.5x. Causa "
     ],
@@ -1183,6 +1163,17 @@
      "volumen_rel": 0.7
     },
     "titulares": [
+     {
+      "fecha": "2026-12-16",
+      "titulo": "SEALSQ Corp Announces $150 Million Securities Purchase Agreement",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422310/0/en/sealsq-announces-150-0-million-registered-direct-offering.html",
+      "causas": [
+       "contrato o pedido"
+      ],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-15",
       "titulo": "SEALSQ Outlines Strategy for Securing AI Agent Ecosystems",
@@ -1235,15 +1226,6 @@
       "titulo": "Perimeter Group, Oruka Therapeutics, Lattice Semiconductor And Other Big Stocks Moving Higher On Monday",
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=f939c0413196d5146448384ec74509513aa5caa76b1cb46b8b891c42470b00d1",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "SEALSQ Updates FY2026 Revenue Guidance and Provides FY2027 Outlook",
-      "fuente": "fiscal.ai",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419693/0/en/sealsq-expects-fy2026-revenue-of-at-least-28-5-million-increasing-by-56-as-compared-to-fy2025-announced-initial-fy2027-guidance-with-revenue-expected-to-be-between-45-million-and-5.html",
       "causas": [],
       "nueva": false,
       "importante": false
@@ -1335,6 +1317,7 @@
      "sealsq and partners outline from silicon to settlement postquantum str",
      "sealsq announces distribution of quantum shield qs7001 evaluation kits",
      "sealsq celebrates listing and commencement of trading on euronext grow",
+     "sealsq corp announces 150 million securities purchase agreement",
      "sealsq corp faces short report allegations",
      "sealsq corp laes discusses texas instruments agreement and postquantum",
      "sealsq enters longterm agreements with texas instruments",
@@ -1515,16 +1498,7 @@
       "texto": "ampliación de capital, ampliación de capital: «BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-28.6 % hoy (2.0x lo normal), volumen 3.6x. Causa probable: «BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering» (ampliación de capital, 2026-12-15)."
-     },
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "ampliación de capital, ampliación de capital: «BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-28.6 % hoy (2.0x lo normal), volumen 3.6x. Causa ",
      "NOTICIA IMPORTANTE|ampliación de capital, ampliación de capital: «BTQ"
@@ -1748,12 +1722,7 @@
       "texto": "+10.7 % hoy (1.0x lo normal), volumen 0.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+10.7 % hoy (1.0x lo normal), volumen 0.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|+10.7 % hoy (1.0x lo normal), volumen 0.4x. No hay"
     ],
@@ -3695,10 +3664,10 @@
     "fecha": "2026-12-16",
     "fecha_anterior": "2026-12-15",
     "cierre": 1.07,
-    "cambio_pct": 0.02,
-    "cambio_5d_pct": -1.1,
+    "cambio_pct": -0.2,
+    "cambio_5d_pct": -1.3,
     "sigma_pct": 0.37,
-    "veces_normal": 0.1,
+    "veces_normal": 0.5,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

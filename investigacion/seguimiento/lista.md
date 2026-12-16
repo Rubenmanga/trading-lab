@@ -57,10 +57,11 @@ Cierre 7.83 (2026-12-14) · 5 días -17.6 % · lo normal en un día: ±4.05 %.
 
 ## LAES · SEALSQ — ▲ +17.8 % · volumen 1.5x lo normal ⚠️
 Cierre 3.97 (2026-12-14) · 5 días +6.7 % · lo normal en un día: ±15.0 %.
-- **Por qué:** Causa probable: «Cantor Fitzgerald Adjusts SEALSQ Corp Price Target to $3.75» (analistas, 2026-12-15).
-- **Qué cambió:** 1 titular nuevo.
+- **Por qué:** Causa probable: «SEALSQ Corp Announces $150 Million Securities Purchase Agreement» (contrato o pedido, 2026-12-16).
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-29.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-16 · [SEALSQ Corp Announces $150 Million Securities Purchase Agreement](https://www.globenewswire.com/news-release/2026/12/16/3422310/0/en/sealsq-announces-150-0-million-registered-direct-offering.html) [contrato o pedido]
   - 2026-12-15 · [SEALSQ Targets the Next Generation of AI Agents with Hardware-Embedded Post-Quantum Cryptography and Trusted Digital Identities](https://finnhub.io/api/news?id=51665bfbfe6cb519e709964b4266873de14d751881f34268a1df995245eb5b88)
 
 ## BTQ · BTQ Technologies — ▼ -28.6 % · volumen 3.6x lo normal ⚠️
@@ -235,8 +236,8 @@ Cierre 6.56 (2026-12-14) · 5 días +0.0 % · lo normal en un día: ±10.62 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.0 %
-Cierre 1.07 (2026-12-16) · 5 días -1.1 % · lo normal en un día: ±0.37 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.2 %
+Cierre 1.07 (2026-12-16) · 5 días -1.3 % · lo normal en un día: ±0.37 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
