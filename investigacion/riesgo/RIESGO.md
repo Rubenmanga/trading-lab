@@ -3,7 +3,7 @@
 - **¿Puede abrir hoy?** Sí
 - Hoy +0.00 % · semana +0.49 % · total +0.49 %
 - Caída desde el máximo 0.00 % (tope 10.0 %)
-- En juego ahora: 0.0 % del capital (0 abiertas)
+- En juego ahora: 1.0 % del capital (1 abiertas)
 - Paso a real: Apagado: todo en demo.
 
 
