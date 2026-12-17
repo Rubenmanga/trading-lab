@@ -1,43 +1,43 @@
-# Carpeta del día · 16/12/2026
+# Carpeta del día · 17/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-16 10:35 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-17 03:00 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
-- **ZONA DE ENTRADA** · ZVRA a 9.30 $ está en su zona de entrada (≤ 9.8), potencial 51% hasta objetivo
-- **ZONA DE ENTRADA** · COHU a 38.24 $ está en su zona de entrada (≤ 40.0), potencial 52% hasta objetivo
-- **ZONA DE ENTRADA** · AXTI a 31.68 $ está en su zona de entrada (≤ 38.0), potencial 89% hasta objetivo
-- **ZONA DE ENTRADA** · PSIX a 32.20 $ está en su zona de entrada (≤ 35.0), potencial 49% hasta objetivo
-- **TESIS EN PELIGRO** · PLAB a 19.13 $ ha caído bajo el stop de tesis (21.0). Revisar.
-- **TESIS EN PELIGRO** · BLBD a 38.13 $ ha caído bajo el stop de tesis (50.0). Revisar.
-- … y 4 más
+- **ZONA DE ENTRADA** · ZVRA a 9.22 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo
+- **ZONA DE ENTRADA** · AXTI a 35.26 $ está en su zona de entrada (≤ 38.0), potencial 70% hasta objetivo
+- **ZONA DE ENTRADA** · PSIX a 33.61 $ está en su zona de entrada (≤ 35.0), potencial 43% hasta objetivo
+- **TESIS EN PELIGRO** · PLAB a 19.29 $ ha caído bajo el stop de tesis (21.0). Revisar.
+- **TESIS EN PELIGRO** · BLBD a 36.85 $ ha caído bajo el stop de tesis (50.0). Revisar.
+- **TESIS EN PELIGRO** · REPX a 34.07 $ ha caído bajo el stop de tesis (35.5). Revisar.
+- … y 5 más
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
-- 15/12 **SVRA** · 8 avisos de compra/venta de directivos (Form 4)
-- 15/12 **AXTI** · 3 avisos de compra/venta de directivos (Form 4)
-- 15/12 **CSTL** · 1 aviso de compra/venta de directivos (Form 4)
+- 16/12 **COHU** · Cambio de directivos o consejeros (8-K 5.02)
+- 16/12 **CSTL** · 3 avisos de compra/venta de directivos (Form 4)
+- 15/12 **SVRA** · 8 avisos de compra/venta de directivos (Form 4) (1 día: 4.81 %)
+- 15/12 **AXTI** · 3 avisos de compra/venta de directivos (Form 4) (1 día: -2.25 %)
+- 15/12 **CSTL** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -0.65 %)
 - 15/12 **BLBD** · 2 avisos de compra/venta de directivos (Form 4) (1 día: 1.97 %)
-- 14/12 **LAES** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 17.8 %)
-- 14/12 **SVRA** · 5 avisos de compra/venta de directivos (Form 4) (1 día: 5.58 %)
-- … y 4 más
+- … y 6 más
 
 ## 🎯 Dentro de su zona de entrada
-- **ZVRA** a 9.30 $ ≤ zona 9.8, objetivo 14 (+51 %), stop de tesis 7.7 · comprar_en_zona
-- **COHU** a 38.24 $ ≤ zona 40, objetivo 58 (+52 %), stop de tesis 31 · comprar_en_zona
-- **AXTI** a 31.68 $ ≤ zona 38, objetivo 60 (+89 %), stop de tesis 28 · comprar_en_zona
-- **PSIX** a 32.20 $ ≤ zona 35, objetivo 48 (+49 %), stop de tesis 29 · comprar_en_zona
-- **PLAB** a 19.13 $ ≤ zona 25, objetivo 35 (+83 %), stop de tesis 21 · vigilar
-- **BLBD** a 38.13 $ ≤ zona 58, objetivo 75 (+97 %), stop de tesis 50 · comprar_en_zona
-- … y 3 más
+- **ZVRA** a 9.22 $ ≤ zona 9.8, objetivo 14 (+52 %), stop de tesis 7.7 · comprar_en_zona
+- **AXTI** a 35.26 $ ≤ zona 38, objetivo 60 (+70 %), stop de tesis 28 · comprar_en_zona
+- **PSIX** a 33.61 $ ≤ zona 35, objetivo 48 (+43 %), stop de tesis 29 · comprar_en_zona
+- **PLAB** a 19.29 $ ≤ zona 25, objetivo 35 (+81 %), stop de tesis 21 · vigilar
+- **BLBD** a 36.85 $ ≤ zona 58, objetivo 75 (+104 %), stop de tesis 50 · comprar_en_zona
+- **REPX** a 34.07 $ ≤ entrada calculada 39.75, objetivo 52 (+53 %), stop de tesis 35.5 · comprar_en_zona
+- … y 2 más
 
 ## 📅 Catalizadores en los próximos 14 días
 - 18/12 **ANIP** · Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #4 **OMDA** · nota 68.4 · GARP (crecimiento a buen precio)
-- #5 **WWW** · nota 66.6 · Líder en tendencia
-- #7 **SIBN** · nota 66.5 · GARP (crecimiento a buen precio)
-- #9 **HCSG** · nota 65.9 · Calidad barata
-- #10 **HRTG** · nota 65.8 · Calidad barata
+- #3 **ASC** · nota 70.5 · Calidad barata
+- #4 **CSTL** · nota 70.3 · GARP (crecimiento a buen precio)
+- #6 **JAKK** · nota 68.8 · GARP (crecimiento a buen precio)
+- #8 **AII** · nota 68.1 · Calidad barata
+- #10 **HIPO** · nota 67.3 · Crecimiento fuerte
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

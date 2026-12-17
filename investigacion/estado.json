@@ -1,179 +1,159 @@
 {
- "actualizado": "2026-12-16T10:35:04+00:00",
+ "actualizado": "2026-12-17T03:00:31+00:00",
  "alertas": [
   {
    "ticker": "ZVRA",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ZVRA a 9.30 $ está en su zona de entrada (≤ 9.8), potencial 51% hasta objetivo",
-   "precio": 9.3
-  },
-  {
-   "ticker": "COHU",
-   "tipo": "ZONA DE ENTRADA",
-   "mensaje": "COHU a 38.24 $ está en su zona de entrada (≤ 40.0), potencial 52% hasta objetivo",
-   "precio": 38.24
+   "mensaje": "ZVRA a 9.22 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo",
+   "precio": 9.220000267028809
   },
   {
    "ticker": "AXTI",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "AXTI a 31.68 $ está en su zona de entrada (≤ 38.0), potencial 89% hasta objetivo",
-   "precio": 31.68
+   "mensaje": "AXTI a 35.26 $ está en su zona de entrada (≤ 38.0), potencial 70% hasta objetivo",
+   "precio": 35.2599983215332
   },
   {
    "ticker": "PSIX",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "PSIX a 32.20 $ está en su zona de entrada (≤ 35.0), potencial 49% hasta objetivo",
-   "precio": 32.2
+   "mensaje": "PSIX a 33.61 $ está en su zona de entrada (≤ 35.0), potencial 43% hasta objetivo",
+   "precio": 33.61000061035156
   },
   {
    "ticker": "PLAB",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "PLAB a 19.13 $ ha caído bajo el stop de tesis (21.0). Revisar.",
-   "precio": 19.13
+   "mensaje": "PLAB a 19.29 $ ha caído bajo el stop de tesis (21.0). Revisar.",
+   "precio": 19.290000915527344
   },
   {
    "ticker": "BLBD",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "BLBD a 38.13 $ ha caído bajo el stop de tesis (50.0). Revisar.",
-   "precio": 38.13
+   "mensaje": "BLBD a 36.85 $ ha caído bajo el stop de tesis (50.0). Revisar.",
+   "precio": 36.849998474121094
   },
   {
    "ticker": "REPX",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "REPX a 34.41 $ ha caído bajo el stop de tesis (35.5). Revisar.",
-   "precio": 34.41
+   "mensaje": "REPX a 34.07 $ ha caído bajo el stop de tesis (35.5). Revisar.",
+   "precio": 34.06999969482422
   },
   {
    "ticker": "GSL",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "GSL a 38.59 $ está en su zona de entrada (≤ 40.5), potencial 30% hasta objetivo",
-   "precio": 38.59
+   "mensaje": "GSL a 39.33 $ está en su zona de entrada (≤ 40.5), potencial 27% hasta objetivo",
+   "precio": 39.33000183105469
   },
   {
    "ticker": "ANIP",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ANIP a 70.33 $ está en su zona de entrada (≤ 72.0), potencial 35% hasta objetivo",
-   "precio": 70.325
+   "mensaje": "ANIP a 71.79 $ está en su zona de entrada (≤ 72.0), potencial 32% hasta objetivo",
+   "precio": 71.79000091552734
   },
   {
    "ticker": "ANIP",
    "tipo": "CATALIZADOR CERCA",
-   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 2 días)",
-   "precio": 70.325
+   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 1 días)",
+   "precio": 71.79000091552734
   },
   {
-   "ticker": "SLS",
+   "ticker": "LAES",
    "tipo": "MOVIMIENTO GRANDE",
-   "precio": 11.38,
+   "precio": 3.0,
    "seguimiento": true,
-   "mensaje": "SLS (2026-12-15): -19.6 % hoy (0.6x lo normal), volumen 1.2x. Causa probable: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results» (ensayo clínico, 2026-12-16). Ver pestaña Seguimiento del panel."
+   "mensaje": "LAES (2026-12-16): -25.1 % hoy (1.7x lo normal), volumen 1.5x. Causa probable: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears» (ampliación de capital, 2026-12-16). Ver pestaña Seguimiento del panel."
   },
   {
-   "ticker": "SLS",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 11.38,
+   "ticker": "AXTI",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 35.26,
    "seguimiento": true,
-   "mensaje": "SLS (2026-12-15): ensayo clínico: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results» Ver pestaña Seguimiento del panel."
-  },
-  {
-   "ticker": "LAES",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 4.01,
-   "seguimiento": true,
-   "mensaje": "LAES (2026-12-15): ampliación de capital, ampliación de capital: «SEALSQ stock drops 25% after $150M share offering at $3.00» Ver pestaña Seguimiento del panel."
-  },
-  {
-   "ticker": "LAES",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 4.01,
-   "seguimiento": true,
-   "mensaje": "LAES (2026-12-15): ampliación de capital, ampliación de capital: «SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally» Ver pestaña Seguimiento del panel."
+   "mensaje": "AXTI (2026-12-16): +11.3 % hoy (1.2x lo normal), volumen 0.9x. Causa probable: «AXT, Inc. CEO Morris S. Young Reports Sale of Shares» (directivos, 2026-12-16). Ver pestaña Seguimiento del panel."
   }
  ],
  "precios": [
   {
    "ticker": "ZVRA",
-   "precio": 9.3,
-   "distancia_zona_pct": -5.1,
-   "potencial_pct": 50.5,
-   "distancia_stop_pct": 20.8
+   "precio": 9.220000267028809,
+   "distancia_zona_pct": -5.9,
+   "potencial_pct": 51.8,
+   "distancia_stop_pct": 19.7
   },
   {
    "ticker": "COHU",
-   "precio": 38.24,
-   "distancia_zona_pct": -4.4,
-   "potencial_pct": 51.7,
-   "distancia_stop_pct": 23.4
+   "precio": 41.2400016784668,
+   "distancia_zona_pct": 3.1,
+   "potencial_pct": 40.6,
+   "distancia_stop_pct": 33.0
   },
   {
    "ticker": "AXTI",
-   "precio": 31.68,
-   "distancia_zona_pct": -16.6,
-   "potencial_pct": 89.4,
-   "distancia_stop_pct": 13.1
+   "precio": 35.2599983215332,
+   "distancia_zona_pct": -7.2,
+   "potencial_pct": 70.2,
+   "distancia_stop_pct": 25.9
   },
   {
    "ticker": "PSIX",
-   "precio": 32.2,
-   "distancia_zona_pct": -8.0,
-   "potencial_pct": 49.1,
-   "distancia_stop_pct": 11.0
+   "precio": 33.61000061035156,
+   "distancia_zona_pct": -4.0,
+   "potencial_pct": 42.8,
+   "distancia_stop_pct": 15.9
   },
   {
    "ticker": "PLAB",
-   "precio": 19.13,
-   "distancia_zona_pct": -23.5,
-   "potencial_pct": 83.0,
-   "distancia_stop_pct": -8.9
+   "precio": 19.290000915527344,
+   "distancia_zona_pct": -22.8,
+   "potencial_pct": 81.4,
+   "distancia_stop_pct": -8.1
   },
   {
    "ticker": "CSTL",
-   "precio": 35.4,
-   "distancia_zona_pct": 7.3,
-   "potencial_pct": 27.1,
-   "distancia_stop_pct": 26.4
+   "precio": 36.7599983215332,
+   "distancia_zona_pct": 11.4,
+   "potencial_pct": 22.4,
+   "distancia_stop_pct": 31.3
   },
   {
    "ticker": "BLBD",
-   "precio": 38.13,
-   "distancia_zona_pct": -34.3,
-   "potencial_pct": 96.7,
-   "distancia_stop_pct": -23.7
+   "precio": 36.849998474121094,
+   "distancia_zona_pct": -36.5,
+   "potencial_pct": 103.5,
+   "distancia_stop_pct": -26.3
   },
   {
    "ticker": "PRDO",
-   "precio": 26.76,
-   "distancia_zona_pct": 7.0,
-   "potencial_pct": 27.1,
-   "distancia_stop_pct": 23.0
+   "precio": 26.81999969482422,
+   "distancia_zona_pct": 7.3,
+   "potencial_pct": 26.8,
+   "distancia_stop_pct": 23.3
   },
   {
    "ticker": "REPX",
-   "precio": 34.41,
-   "distancia_zona_pct": -16.1,
-   "potencial_pct": 51.1,
-   "distancia_stop_pct": -3.1
+   "precio": 34.06999969482422,
+   "distancia_zona_pct": -16.9,
+   "potencial_pct": 52.6,
+   "distancia_stop_pct": -4.0
   },
   {
    "ticker": "GSL",
-   "precio": 38.59,
-   "distancia_zona_pct": -4.7,
-   "potencial_pct": 29.6,
-   "distancia_stop_pct": 5.7
+   "precio": 39.33000183105469,
+   "distancia_zona_pct": -2.9,
+   "potencial_pct": 27.1,
+   "distancia_stop_pct": 7.8
   },
   {
    "ticker": "ANIP",
-   "precio": 70.325,
-   "distancia_zona_pct": -2.3,
-   "potencial_pct": 35.1,
-   "distancia_stop_pct": 13.4
+   "precio": 71.79000091552734,
+   "distancia_zona_pct": -0.3,
+   "potencial_pct": 32.3,
+   "distancia_stop_pct": 15.8
   },
   {
    "ticker": "HRTG",
-   "precio": 29.89,
-   "distancia_zona_pct": 8.7,
-   "potencial_pct": 27.1,
-   "distancia_stop_pct": 24.9
+   "precio": 29.510000228881836,
+   "distancia_zona_pct": 7.3,
+   "potencial_pct": 28.8,
+   "distancia_stop_pct": 23.3
   }
  ]
 }

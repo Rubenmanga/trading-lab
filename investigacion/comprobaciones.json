@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-16T10:50Z",
- "graves": 0,
+ "fecha": "2026-12-17T03:14Z",
+ "graves": 1,
  "avisos": 12,
  "problemas": [
   {
@@ -62,6 +62,11 @@
    "gravedad": "aviso",
    "donde": "Selección HRTG",
    "problema": "precio de referencia del 2026-11-27 (más de 4 sesiones)"
+  },
+  {
+   "gravedad": "grave",
+   "donde": "Fases III PCVX",
+   "problema": "«datos hoy» calculado para un ensayo que terminó el 2026-09-17"
   }
  ]
 }
