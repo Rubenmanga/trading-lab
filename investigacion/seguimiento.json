@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:28:32+00:00",
+ "actualizado": "2026-12-17T01:52:59+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -223,32 +223,32 @@
   }
  },
  "lista": {
-  "fecha": "2026-12-16",
-  "hora": "2026-12-16T22:26Z",
+  "fecha": "2026-12-15",
+  "hora": "2026-12-17T01:50Z",
   "mercado": {
    "ticker": "SPY",
-   "fecha": "2026-12-16",
-   "fecha_anterior": "2026-12-15",
-   "cierre": 696.15,
-   "cambio_pct": 1.1,
-   "cambio_5d_pct": -3.9,
-   "sigma_pct": 1.69,
+   "fecha": "2026-12-15",
+   "fecha_anterior": "2026-12-14",
+   "cierre": 688.57,
+   "cambio_pct": -1.27,
+   "cambio_5d_pct": -4.9,
+   "sigma_pct": 1.71,
    "veces_normal": 0.7,
-   "volumen_rel": 1.0
+   "volumen_rel": 1.2
   },
   "empresas": {
    "ALT": {
     "nombre": "Altimmune",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 1.23,
-    "cambio_pct": -1.6,
-    "cambio_5d_pct": -14.6,
-    "sigma_pct": 5.66,
-    "veces_normal": 0.3,
-    "volumen_rel": 0.9,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 1.25,
+    "cambio_pct": -2.34,
+    "cambio_5d_pct": -11.7,
+    "sigma_pct": 5.73,
+    "veces_normal": 0.4,
+    "volumen_rel": 0.8,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -276,14 +276,14 @@
     },
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [
      {
@@ -294,15 +294,6 @@
       "causas": [
        "directivos"
       ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Viking Therapeutics Stock Rose 16% As Biotech Fell",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=16d7fce9d5627ad34c7f9b875d5d171b2b7f0e59ecfca667dc15a2feef7b1c9d",
-      "causas": [],
       "nueva": false,
       "importante": false
      }
@@ -338,7 +329,7 @@
      "2026-11-10Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "alt q3 earnings miss stock sinks on higher costs  funding concerns",
       "altimmune alt q3 2026 earnings call transcript",
@@ -384,17 +375,17 @@
     "nombre": "SELLAS Life Sciences",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 10.72,
-    "cambio_pct": -5.8,
-    "cambio_5d_pct": -39.2,
-    "sigma_pct": 35.54,
-    "veces_normal": 0.2,
-    "volumen_rel": 0.6,
-    "grande": false,
-    "porque": "Causa probable: «SELLAS Life Sciences Group (SLS) Phase 2 AML Data Gives SLS009 Early Momentum» (ensayo clínico, 2026-12-15).",
-    "resumen": "Causa probable: «SELLAS Life Sciences Group (SLS) Phase 2 AML Data Gives SLS009 Early Momentum» (ensayo clínico, 2026-12-15).",
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 11.38,
+    "cambio_pct": -19.63,
+    "cambio_5d_pct": -31.9,
+    "sigma_pct": 35.16,
+    "veces_normal": 0.6,
+    "volumen_rel": 1.2,
+    "grande": true,
+    "porque": "Causa probable: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results» (ensayo clínico, 2026-12-16).",
+    "resumen": "Causa probable: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results» (ensayo clínico, 2026-12-16).",
     "cambios": [
      "1 titular nuevo"
     ],
@@ -404,9 +395,30 @@
      "Resultados (fecha estimada por Finnhub) el 2027-03-17 (tras el cierre)",
      "Fin estimado del ensayo F1/F2 «Study of SLS009 (Formerly GFH009) a Potent Highly Selective » el 2026-12-30 (ClinicalTrials.gov; no es fecha de datos)"
     ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
+    "avisos": [
+     {
+      "tipo": "MOVIMIENTO GRANDE",
+      "texto": "-19.6 % hoy (0.6x lo normal), volumen 1.2x. Causa probable: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results» (ensayo clínico, 2026-12-16)."
+     },
+     {
+      "tipo": "NOTICIA IMPORTANTE",
+      "texto": "ensayo clínico: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results»"
+     }
+    ],
+    "avisos_nuevos": [
+     {
+      "tipo": "MOVIMIENTO GRANDE",
+      "texto": "-19.6 % hoy (0.6x lo normal), volumen 1.2x. Causa probable: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results» (ensayo clínico, 2026-12-16)."
+     },
+     {
+      "tipo": "NOTICIA IMPORTANTE",
+      "texto": "ensayo clínico: «SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results»"
+     }
+    ],
+    "avisados": [
+     "MOVIMIENTO GRANDE|-19.6 % hoy (0.6x lo normal), volumen 1.2x. Causa ",
+     "NOTICIA IMPORTANTE|ensayo clínico: «SELLAS Life Sciences Group (SLS) "
+    ],
     "problemas": [],
     "nombre_fuente": "Sellas Life Sciences Group Inc",
     "recs_pct_compra": 83.3,
@@ -415,23 +427,34 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [
+     {
+      "fecha": "2026-12-16",
+      "titulo": "SELLAS Life Sciences Group (SLS) Stock May Trade At A Premium After Phase 2 AML Results",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4c1943224b0fb3cb14726f944597b3e64ca5a0d7acd6cebc3bf782b53cb02d22",
+      "causas": [
+       "ensayo clínico"
+      ],
+      "nueva": true,
+      "importante": true
+     },
      {
       "fecha": "2026-12-15",
       "titulo": "SELLAS Life Sciences Stock Falls for 4th Straight Day: What's Going On?",
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=8b3fc2f47a29a789f2e137c89fd2fa52d79452a5bf6e6e2c20bcb3cd1cc99991",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -576,6 +599,7 @@
      "sellas life sciences group sls cleared a phase 3 hurdle is it still be",
      "sellas life sciences group sls phase 2 aml data gives sls009 early mom",
      "sellas life sciences group sls stock looks pricey after a very large r",
+     "sellas life sciences group sls stock may trade at a premium after phas",
      "sellas life sciences reports 89 overall response rate for leukemia com",
      "sellas life sciences reports positive preliminary phase 2 data for sls",
      "sellas life sciences sls climbs 14 ahead of a big moment",
@@ -606,7 +630,7 @@
      "2026-11-19Colocación de acciones (424B5)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "hc wainwright  co reiterates buy rating on solaris resources",
       "sellas life sciences announces positive preliminary phase 2 data showi",
@@ -620,6 +644,7 @@
       "sellas life sciences sls climbs 14 ahead of a big moment",
       "sellas life sciences sls009 meets phase 2 endpoint achieves 89 respons",
       "sellas life sciences stock falls after preliminary phase 2 data",
+      "sellas life sciences stock falls for 4th straight day whats going on",
       "sellas life sciences stock falls on aml data drop  why volatility is i",
       "sellas life sciences to present at the 45th annual jp morgan healthcar",
       "sellas life sls faces a tough road did its trial results disappoint",
@@ -652,14 +677,14 @@
     "nombre": "Savara",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 4.06,
-    "cambio_pct": -6.88,
-    "cambio_5d_pct": 3.0,
-    "sigma_pct": 5.87,
-    "veces_normal": 1.2,
-    "volumen_rel": 0.4,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 4.36,
+    "cambio_pct": 4.81,
+    "cambio_5d_pct": 8.2,
+    "sigma_pct": 5.82,
+    "veces_normal": 0.8,
+    "volumen_rel": 0.5,
     "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
@@ -680,14 +705,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [],
     "vistos": [
@@ -719,7 +744,7 @@
      "2026-11-16Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "biotech etfs brace for fda showdown two drug decisions could test inve",
       "fda decision watch capricors dmd therapy faces makeorbreak decision sa",
@@ -757,14 +782,14 @@
     "nombre": "Kura Oncology",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
     "cierre": 6.62,
-    "cambio_pct": 0.0,
-    "cambio_5d_pct": -11.4,
-    "sigma_pct": 5.29,
-    "veces_normal": 0.0,
-    "volumen_rel": 1.0,
+    "cambio_pct": 3.12,
+    "cambio_5d_pct": -9.7,
+    "sigma_pct": 5.54,
+    "veces_normal": 0.6,
+    "volumen_rel": 1.3,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -783,14 +808,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [
      {
@@ -925,7 +950,7 @@
      "2026-12-09Registro para vender acciones (S-3)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "kura immx and bcrx stocks slide ahead of new trial catalysts  retail t",
       "kura oncology and kyowa kirin advance ziftomenib as a potential corner",
@@ -954,20 +979,18 @@
     "nombre": "MAIA Biotechnology",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 1.01,
-    "cambio_pct": -2.88,
-    "cambio_5d_pct": -12.2,
-    "sigma_pct": 7.26,
-    "veces_normal": 0.4,
-    "volumen_rel": 0.8,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 1.04,
+    "cambio_pct": -3.7,
+    "cambio_5d_pct": -8.0,
+    "sigma_pct": 7.2,
+    "veces_normal": 0.5,
+    "volumen_rel": 0.5,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Movimiento normal para esta acción.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-22 (tras el cierre)",
      "Fin estimado del ensayo F3 «A Phase III Study With THIO + Cemiplimab vs Chemotherapy as » el 2027-07-31 (ClinicalTrials.gov; no es fecha de datos)",
@@ -984,14 +1007,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [
      {
@@ -999,15 +1022,6 @@
       "titulo": "Image Analysis Group, Picture Health and MAIA Biotechnology Bring Advanced Imaging Analytics into Clinical Trials",
       "fuente": "fiscal.ai",
       "url": "https://www.einpresswire.com/article/962953708/image-analysis-group-picture-health-and-maia-biotechnology-bring-advanced-imaging-analytics-into-clinical-trials",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "MAIA Biotechnology Files Prospectus To Offer Common Stock Up To $50M",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=347e43702875e303098344f6526c358745a514dc1aba47be5369887478198bd9",
       "causas": [],
       "nueva": false,
       "importante": false
@@ -1023,8 +1037,9 @@
      "2026-12-11Colocación de acciones (424B5)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
+      "image analysis group picture health and maia biotechnology bring advan",
       "maia biotechnology files prospectus to offer common stock up to 50m"
      ],
      "sec_vistos": [
@@ -1041,17 +1056,17 @@
     "nombre": "Olema Pharmaceuticals",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 7.44,
-    "cambio_pct": -4.86,
-    "cambio_5d_pct": -16.1,
-    "sigma_pct": 4.07,
-    "veces_normal": 1.2,
-    "volumen_rel": 0.9,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 7.82,
+    "cambio_pct": -0.13,
+    "cambio_5d_pct": -11.9,
+    "sigma_pct": 4.13,
+    "veces_normal": 0.0,
+    "volumen_rel": 0.7,
     "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
     "cambios": [],
     "catalizadores": [
      "Resultados de la fase 3 OPERA-01 (todo o nada): «1.er trimestre de 2027», sin día  (nota de resultados 3T, 10-nov-2026)",
@@ -1068,37 +1083,16 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
-    "titulares": [
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Stifel Maintains Buy Rating on Olema Oncology",
-      "fuente": "fiscal.ai",
-      "url": "https://www.moomoo.com/ja/news/post/1007271729/stifel-maintains-olema-oncology-olmaus-with-buy-rating-maintains-target",
-      "causas": [
-       "analistas"
-      ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Olema Oncology: The 2026 Oral SERD Wave Left The Biggest Door Open",
-      "fuente": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=a46b516b3cd95f9eece0298b3c320c4717978e4a30659b13af0c3a25d62765b3",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
+    "titulares": [],
     "vistos": [
      "olema oncology announces clinical data for palazestrant and op3136 at",
      "olema oncology announces data highlighting advancement of palazestrant",
@@ -1110,7 +1104,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "olema oncology announces clinical data for palazestrant and op3136 at",
       "olema oncology announces data highlighting advancement of palazestrant",
@@ -1130,17 +1124,17 @@
     "nombre": "SEALSQ",
     "sector": "tecnologia",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 3.0,
-    "cambio_pct": -25.09,
-    "cambio_5d_pct": -2.0,
-    "sigma_pct": 14.64,
-    "veces_normal": 1.7,
-    "volumen_rel": 1.5,
-    "grande": true,
-    "porque": "Causa probable: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears» (ampliación de capital, 2026-12-16).",
-    "resumen": "Causa probable: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears» (ampliación de capital, 2026-12-16).",
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 4.01,
+    "cambio_pct": 0.88,
+    "cambio_5d_pct": 36.7,
+    "sigma_pct": 14.98,
+    "veces_normal": 0.1,
+    "volumen_rel": 1.6,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Movimiento normal para esta acción.",
     "cambios": [
      "5 titulares nuevos"
     ],
@@ -1149,26 +1143,25 @@
     ],
     "avisos": [
      {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-25.1 % hoy (1.7x lo normal), volumen 1.5x. Causa probable: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears» (ampliación de capital, 2026-12-16)."
+      "tipo": "NOTICIA IMPORTANTE",
+      "texto": "ampliación de capital, ampliación de capital: «SEALSQ stock drops 25% after $150M share offering at $3.00»"
      },
      {
       "tipo": "NOTICIA IMPORTANTE",
-      "texto": "ampliación de capital, ampliación de capital: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears»"
+      "texto": "ampliación de capital, ampliación de capital: «SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally»"
      }
     ],
     "avisos_nuevos": [
      {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-25.1 % hoy (1.7x lo normal), volumen 1.5x. Causa probable: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears» (ampliación de capital, 2026-12-16)."
+      "tipo": "NOTICIA IMPORTANTE",
+      "texto": "ampliación de capital, ampliación de capital: «SEALSQ stock drops 25% after $150M share offering at $3.00»"
      },
      {
       "tipo": "NOTICIA IMPORTANTE",
-      "texto": "ampliación de capital, ampliación de capital: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears»"
+      "texto": "ampliación de capital, ampliación de capital: «SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally»"
      }
     ],
     "avisados": [
-     "MOVIMIENTO GRANDE|-25.1 % hoy (1.7x lo normal), volumen 1.5x. Causa ",
      "NOTICIA IMPORTANTE|ampliación de capital, ampliación de capital: «SEA"
     ],
     "problemas": [],
@@ -1179,14 +1172,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 638.94,
-     "cambio_pct": 1.98,
-     "cambio_5d_pct": -2.3,
-     "sigma_pct": 2.53,
-     "veces_normal": 0.8,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 626.53,
+     "cambio_pct": -0.83,
+     "cambio_5d_pct": -3.6,
+     "sigma_pct": 2.58,
+     "veces_normal": 0.3,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -1202,11 +1195,51 @@
      },
      {
       "fecha": "2026-12-16",
+      "titulo": "Most Active US Stocks: OLB, AMOD and BZAI Lead Today's Session",
+      "fuente": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=c0669ea61f10a8336ad046b1ecef918e67772ff69b267144872a80a7abaedd4f",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-16",
+      "titulo": "SEALSQ stock drops 25% after $150M share offering at $3.00",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0285bc2f6473b5253d292bd4482801fb5a8c4f90387cecd7b77299dd80a916cf",
+      "causas": [
+       "ampliación de capital"
+      ],
+      "nueva": true,
+      "importante": true
+     },
+     {
+      "fecha": "2026-12-16",
+      "titulo": "BC-Most Active Stocks",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7f6d96d352566a5b58b9274f81b978c0b80e0674065cc2ac855c0d234e84c540",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-16",
+      "titulo": "SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=eb1a0c82db94be8228737b378bfbfa86b3447f75ec77d128bbd1dd59b3ea16da",
+      "causas": [
+       "ampliación de capital"
+      ],
+      "nueva": true,
+      "importante": true
+     },
+     {
+      "fecha": "2026-12-16",
       "titulo": "Premarket Movers Dec. 16: Double-Digit Gainers and Losers",
       "fuente": "ChartMill",
       "url": "https://finnhub.io/api/news?id=fad591e5a048e7c5ec9c302717f44d9ea7c195fe276b5e241aafde70f5883029",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -1214,6 +1247,15 @@
       "titulo": "First Majestic Silver, Annexon, Praxis Precision Medicines And Other Big Stocks Moving Lower In Wednesday’s Pre-Market Session",
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=77aa7ab490f4ae85d7be33d7ed7dddaf556d4230a75ef8ea4c68192217490b64",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-16",
+      "titulo": "Why Is LAES Stock Plunging 21% Overnight Today?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=590623fb3ebacd3efb2559c9e901fb7ba576af069e95d0ef557de08b782f0402",
       "causas": [],
       "nueva": true,
       "importante": false
@@ -1224,7 +1266,7 @@
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=88cee2a2a99223d7f96b6a0c1f0fd38add3bbe0407709e5cd2dd2e67af7365f0",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -1235,7 +1277,7 @@
       "causas": [
        "ampliación de capital"
       ],
-      "nueva": true,
+      "nueva": false,
       "importante": true
      },
      {
@@ -1244,8 +1286,19 @@
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=15ff08bf206612d6ee3637782dc4b5a6524f056c3e6a8e6991c722290792e86b",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
+     },
+     {
+      "fecha": "2026-12-16",
+      "titulo": "SEALSQ Announces $150.0 Million Registered Direct Offering",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c1ce73df3b8caae4976e13afeb2da14f46e7ef6429b39c6091156babe8d4b603",
+      "causas": [
+       "ampliación de capital"
+      ],
+      "nueva": true,
+      "importante": true
      },
      {
       "fecha": "2026-12-15",
@@ -1269,65 +1322,9 @@
      },
      {
       "fecha": "2026-12-15",
-      "titulo": "BC-Most Active Stocks",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=73546b8f7edb208e102693011d1101b86cacc0be1f1f01143f7cc2510e17b22c",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-15",
       "titulo": "SEALSQ Targets the Next Generation of AI Agents with Hardware-Embedded Post-Quantum Cryptography and Trusted Digital Identities",
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=51665bfbfe6cb519e709964b4266873de14d751881f34268a1df995245eb5b88",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-14",
-      "titulo": "3 Quantum Security Stocks With Cash Runway Over 3 Years",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=623c5cb201f29e97b4fc12304f8581a94b754769ae88384705a278a57025964c",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-14",
-      "titulo": "Perimeter Group, Oruka Therapeutics, Lattice Semiconductor And Other Big Stocks Moving Higher On Monday",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=f939c0413196d5146448384ec74509513aa5caa76b1cb46b8b891c42470b00d1",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Astera Labs Is Just One Of 3 AI Infrastructure Stocks To Watch",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=301a042e755f5cc2bad9ce3dc554cbb37ac2b000eabf484b57fc181b62cc2570",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "SEALSQ Corp (LAES) Discusses Texas Instruments Agreement and Post-Quantum Security Strategy Transcript",
-      "fuente": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=5d3d1e7b26b10adecfdc7a327298981272882e4eb8268ea92ac24357abbd0d9b",
-      "causas": [
-       "contrato o pedido"
-      ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "SEALSQ Shares Fall 3.3% as Fourth-Quarter Revenue Expectations Narrow to $12 Million",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=546fd7f95f15f26f7c6f43e30f4b50064f85e228dc21be61889c59fc2f7f2ea3",
       "causas": [],
       "nueva": false,
       "importante": false
@@ -1359,6 +1356,7 @@
      "laes stock heads for best week since december 2024 sealsq sees up to 9",
      "most active stocks december 3 2026",
      "most active stocks heavy volume and sharp swings on december 7 2026",
+     "most active us stocks olb amod and bzai lead todays session",
      "most active us stocks on december 2 2026 high volume in decliners and",
      "most active us stocks today penny stocks show wide swings as large cap",
      "november 30 2026 gap stocks notable gapups and gapdowns",
@@ -1373,6 +1371,7 @@
      "saic sealsq zscaler and other big stocks moving higher on thursday",
      "sealsq and partners advance autonomous energy transaction capabilities",
      "sealsq and partners outline from silicon to settlement postquantum str",
+     "sealsq announces 1500 million registered direct offering",
      "sealsq announces distribution of quantum shield qs7001 evaluation kits",
      "sealsq celebrates listing and commencement of trading on euronext grow",
      "sealsq corp announces 150 million securities purchase agreement",
@@ -1391,8 +1390,10 @@
      "sealsq provides update regarding its loi to acquire quintessencelabs",
      "sealsq shares fall 33 as fourthquarter revenue expectations narrow to",
      "sealsq signs longterm purchase license and development agreements with",
+     "sealsq sinks 23 on 150 million registered direct offering after 18 ral",
      "sealsq soars 19 on longterm texas instruments deal as ti plans to offe",
      "sealsq stock draws fugazi scrutiny over stock sales uninvestable at an",
+     "sealsq stock drops 25 after 150m share offering at 300",
      "sealsq stock tanks as 150 million stock offering reignites dilution fe",
      "sealsq targets the next generation of ai agents with hardwareembedded",
      "sealsq to participate in maxim groups emerging quantum technology conf",
@@ -1415,6 +1416,7 @@
      "watching sealsq fugazi research issues report on co titled laes a quan",
      "why frequency electronics shares are trading higher by over 26 here ar",
      "why is arqit quantum stock skyrocketing thursday",
+     "why is laes stock plunging 21 overnight today",
      "why is laes stock surging 14 overnight",
      "why is sealsq stock soaring thursday",
      "why is texas instruments txn adding post quantum security to its chips",
@@ -1431,13 +1433,14 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "12 information technology stocks moving in mondays intraday session",
       "12 information technology stocks moving in mondays premarket session",
       "12 information technology stocks moving in thursdays intraday session",
       "12 information technology stocks moving in thursdays premarket session",
       "12 information technology stocks moving in tuesdays intraday session",
+      "12 information technology stocks moving in wednesdays premarket sessio",
       "3 chip stocks facing new ai export rules investors should watch",
       "3 quantum security stocks with cash runway over 3 years",
       "anthropics ai research is raising fears about the internets security w",
@@ -1450,6 +1453,7 @@
       "cybersecurity stock craze goes global some names to watch",
       "dwave quantum stock is surging thursday whats going on",
       "eco wave power sealcoin sealsq and wiseqey advance toward endtoend aut",
+      "first majestic silver annexon praxis precision medicines and other big",
       "gapup and gapdown stocks in todays session",
       "gold down over 1 ciena shares tumble after q4 results",
       "ionq stock is soaring thursday whats going on",
@@ -1461,6 +1465,7 @@
       "november 30 2026 gap stocks notable gapups and gapdowns",
       "perimeter group oruka therapeutics lattice semiconductor and other big",
       "poet stock surges with nasdaq on ai stock rally",
+      "premarket movers dec 16 doubledigit gainers and losers",
       "premarket movers for dec 3 2026 gainers and losers",
       "premarket movers for nov 30 2026 gainers and losers",
       "quantum computing stocks bounce but narrow speculative rally points to",
@@ -1489,6 +1494,7 @@
       "sealsq signs longterm purchase license and development agreements with",
       "sealsq soars 19 on longterm texas instruments deal as ti plans to offe",
       "sealsq stock draws fugazi scrutiny over stock sales uninvestable at an",
+      "sealsq stock tanks as 150 million stock offering reignites dilution fe",
       "sealsq targets the next generation of ai agents with hardwareembedded",
       "sealsq to participate in maxim groups emerging quantum technology conf",
       "sealsq to present quantum highway strategy at maxim groups emerging qu",
@@ -1516,6 +1522,7 @@
       "why netskope shares are trading higher by over 18 here are 20 stocks m",
       "why sealsq shares are surging on monday",
       "why sk hynix shares are trading higher by over 5 here are 20 stocks mo",
+      "why worthington enterprises shares are trading higher by over 12 here",
       "wiseqey and sealcoin outline from silicon to settlement approach deliv",
       "wiseqey announces sealsqs longterm purchase license and development ag",
       "wiseqey reveals sealsqs longterm purchase license and development agre",
@@ -1533,20 +1540,18 @@
     "nombre": "BTQ Technologies",
     "sector": "tecnologia",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 1.3,
-    "cambio_pct": -5.45,
-    "cambio_5d_pct": -40.1,
-    "sigma_pct": 15.66,
-    "veces_normal": 0.3,
-    "volumen_rel": 1.1,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 1.38,
+    "cambio_pct": 1.1,
+    "cambio_5d_pct": -35.1,
+    "sigma_pct": 15.81,
+    "veces_normal": 0.1,
+    "volumen_rel": 1.4,
     "grande": false,
-    "porque": "Causa probable: «BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering» (ampliación de capital, 2026-12-15).",
-    "resumen": "Causa probable: «BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering» (ampliación de capital, 2026-12-15).",
-    "cambios": [
-     "2 titulares nuevos"
-    ],
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-29"
     ],
@@ -1561,14 +1566,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 638.94,
-     "cambio_pct": 1.98,
-     "cambio_5d_pct": -2.3,
-     "sigma_pct": 2.53,
-     "veces_normal": 0.8,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 626.53,
+     "cambio_pct": -0.83,
+     "cambio_5d_pct": -3.6,
+     "sigma_pct": 2.58,
+     "veces_normal": 0.3,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -1577,7 +1582,7 @@
       "fuente": "fiscal.ai",
       "url": "https://www.newswire.ca/news-releases/btq-technologies-signs-binding-term-sheet-with-daou-data-for-exclusive-distribution-of-mimiq-tm-and-proposed-seoul-joint-venture-836729710.html",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -1586,7 +1591,7 @@
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=d37ecdd4c10a6b49fa835743440fe9aa28a0049532af7947095f8b1d388106f1",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -1671,7 +1676,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "12 information technology stocks moving in fridays premarket session",
       "12 information technology stocks moving in mondays intraday session",
@@ -1687,6 +1692,8 @@
       "btq technologies heads 3 quantum stocks to watch",
       "btq technologies prices 30 million registered direct offering shares f",
       "btq technologies releases q3 2026 corporate update and strategic respo",
+      "btq technologies signs binding term sheet with daou data",
+      "btq technologies signs binding term sheet with daou data to help korea",
       "dwave quantum stock is surging thursday whats going on",
       "ionq stock is soaring thursday whats going on",
       "premarket movers for dec 3 2026 gainers and losers",
@@ -1706,14 +1713,14 @@
     "nombre": "Zura Bio",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 0.87,
-    "cambio_pct": -0.43,
-    "cambio_5d_pct": -6.2,
-    "sigma_pct": 4.38,
-    "veces_normal": 0.1,
-    "volumen_rel": 1.4,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 0.88,
+    "cambio_pct": -0.23,
+    "cambio_5d_pct": -5.6,
+    "sigma_pct": 5.09,
+    "veces_normal": 0.0,
+    "volumen_rel": 0.4,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -1733,14 +1740,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [],
     "vistos": [
@@ -1753,7 +1760,7 @@
      "2026-10-27Registro para vender acciones (S-3)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "canaccord genuity initiates coverage of zura bio with hold rating",
       "canaccord genuity initiates coverage on zura bio with hold rating anno",
@@ -1783,7 +1790,9 @@
     "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "cambios": [],
+    "cambios": [
+     "2 titulares nuevos"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-01-20"
     ],
@@ -1798,18 +1807,39 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 638.94,
-     "cambio_pct": 1.98,
-     "cambio_5d_pct": -2.3,
-     "sigma_pct": 2.53,
-     "veces_normal": 0.8,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 626.53,
+     "cambio_pct": -0.83,
+     "cambio_5d_pct": -3.6,
+     "sigma_pct": 2.58,
+     "veces_normal": 0.3,
+     "volumen_rel": 0.8
     },
-    "titulares": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-16",
+      "titulo": "01 Quantum, qLABS Launch Mythos Challenge to Stress-Test Post-Quantum Security",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9064041a8b813128545523250c77635f0f0df95c30a468877e77544404a594ea",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-16",
+      "titulo": "01 Quantum and qLABS Put Post-Quantum Security to the Test Today with US$100,000 Mythos Challenge",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=65c5352cb9492c19de6ae3fa5ac847e576f4efc71347191cfc73d00e809ec546",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
     "vistos": [
      "01 quantum ahead of the curve as ai reshapes the global cybersecurity",
+     "01 quantum and qlabs put postquantum security to the test today with u",
+     "01 quantum qlabs launch mythos challenge to stresstest postquantum sec",
      "01 quantum says its quantumsafe products are ready as nsa urges faster"
     ],
     "sec_vistos": [],
@@ -1829,14 +1859,14 @@
     "nombre": "Zevra Therapeutics",
     "sector": "Salud",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 9.22,
-    "cambio_pct": -0.86,
-    "cambio_5d_pct": -2.9,
-    "sigma_pct": 2.36,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 9.3,
+    "cambio_pct": 0.98,
+    "cambio_5d_pct": -0.4,
+    "sigma_pct": 2.39,
     "veces_normal": 0.4,
-    "volumen_rel": 0.6,
+    "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -1877,7 +1907,7 @@
      "2026-07-31Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "fmr llc and abigail p johnson disclose 108 stake in zevra therapeutics",
       "kestra medical technologies gamehaus holdings and other big stocks mov",
@@ -1898,17 +1928,17 @@
     "nombre": "Cohu",
     "sector": "Tecnología",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 41.24,
-    "cambio_pct": 7.85,
-    "cambio_5d_pct": -0.7,
-    "sigma_pct": 5.29,
-    "veces_normal": 1.5,
-    "volumen_rel": 0.9,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 38.24,
+    "cambio_pct": -0.65,
+    "cambio_5d_pct": -8.6,
+    "sigma_pct": 5.56,
+    "veces_normal": 0.1,
+    "volumen_rel": 0.4,
     "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-10 (tras el cierre)"
@@ -1929,15 +1959,6 @@
       "titulo": "Cohu: Shares Have Fallen Nearly 50%, But Earnings Recovery Potential Is Not Fully Reflected",
       "fuente": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=ac99411d51b0899321ea2a74cb3d7a7fbb89213cbe5e310208d477ecec4b7020",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Cohu (COHU) Stock Sees Fair Value Cut As Analyst Views Split On Execution",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d0250c898541798ba97608337d9aa2fe5fe5a962deca2af811df65f8a6562c9e",
       "causas": [],
       "nueva": false,
       "importante": false
@@ -1966,7 +1987,7 @@
      "2026-08-12Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "aehr test systems just fell 7 and is down 20 in a month but still up 1",
       "ainos shares are trading lower the company announced interim results f",
@@ -1998,38 +2019,24 @@
     "nombre": "AXT Inc",
     "sector": "Tecnología",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 35.26,
-    "cambio_pct": 11.3,
-    "cambio_5d_pct": 1.8,
-    "sigma_pct": 9.06,
-    "veces_normal": 1.2,
-    "volumen_rel": 0.9,
-    "grande": true,
-    "porque": "Causa probable: «AXT, Inc. CEO Morris S. Young Reports Sale of Shares» (directivos, 2026-12-16).",
-    "resumen": "Causa probable: «AXT, Inc. CEO Morris S. Young Reports Sale of Shares» (directivos, 2026-12-16).",
-    "cambios": [
-     "1 titular nuevo"
-    ],
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 31.68,
+    "cambio_pct": -2.25,
+    "cambio_5d_pct": -5.0,
+    "sigma_pct": 9.2,
+    "veces_normal": 0.2,
+    "volumen_rel": 0.5,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
     ],
-    "avisos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+11.3 % hoy (1.2x lo normal), volumen 0.9x. Causa probable: «AXT, Inc. CEO Morris S. Young Reports Sale of Shares» (directivos, 2026-12-16)."
-     }
-    ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "+11.3 % hoy (1.2x lo normal), volumen 0.9x. Causa probable: «AXT, Inc. CEO Morris S. Young Reports Sale of Shares» (directivos, 2026-12-16)."
-     }
-    ],
-    "avisados": [
-     "MOVIMIENTO GRANDE|+11.3 % hoy (1.2x lo normal), volumen 0.9x. Causa "
-    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
     "problemas": [],
     "nombre_fuente": "AXT, Inc.",
     "recs_pct_compra": 81.8,
@@ -2046,24 +2053,6 @@
       "causas": [
        "directivos"
       ],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Can AXT's Integrated Supply Chain Strengthen Its Competitive Edge?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f41a19b4af779cb2499a54ce72fe86988a9be4c0d438031a215932a2baed2155",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Top 3 Automation Stocks With Earnings Growth Over 49% To Watch",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=218956a53abbd492cc7756874536a2584f0f8231d941fbfe42fc72324ad2f6b9",
-      "causas": [],
       "nueva": false,
       "importante": false
      }
@@ -2101,7 +2090,7 @@
      "2026-12-02Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "3 great automation stocks to own in november 2026",
       "ai optics need this wafer can axt axti keep shipping it",
@@ -2111,6 +2100,7 @@
       "axt axti puts ai optical demand in focus as valuation questions return",
       "axt inc announces upcoming financial conference participation",
       "axt inc axti joins the markets biggest winners",
+      "axt inc ceo morris s young reports sale of shares",
       "axt inc director files form 144 for stock sale",
       "axt inc reports positive outlook on indium phosphide demand and export",
       "axt inc to present at upcoming investor conferences",
@@ -2142,17 +2132,17 @@
     "nombre": "Power Solutions International",
     "sector": "Industria y energía",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 33.61,
-    "cambio_pct": 4.38,
-    "cambio_5d_pct": -6.7,
-    "sigma_pct": 5.88,
-    "veces_normal": 0.7,
-    "volumen_rel": 0.4,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 32.2,
+    "cambio_pct": -1.86,
+    "cambio_5d_pct": -11.4,
+    "sigma_pct": 6.42,
+    "veces_normal": 0.3,
+    "volumen_rel": 0.5,
     "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-01"
@@ -2178,7 +2168,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "accelerated mobile power announces 17gw fleet expansion following sist",
       "director fuzhang yu resigns from power solutions international board",
@@ -2197,14 +2187,14 @@
     "nombre": "Photronics",
     "sector": "Tecnología",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 19.29,
-    "cambio_pct": 0.84,
-    "cambio_5d_pct": -1.1,
-    "sigma_pct": 6.77,
-    "veces_normal": 0.1,
-    "volumen_rel": 1.6,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 19.13,
+    "cambio_pct": 2.03,
+    "cambio_5d_pct": -24.4,
+    "sigma_pct": 6.76,
+    "veces_normal": 0.3,
+    "volumen_rel": 1.3,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2234,26 +2224,6 @@
       "titulo": "Learn Why The Bull Case For Photronics (PLAB) Could Change Following Full Year Earnings",
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=4ca1feaa37d6cf9a2ad41aa1388c3be83ddfa737c6db68ce0dcdc7013a7055a0",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Freedom Broker Maintains Buy on Photronics, Lowers Price Target to $29",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=8a28f36cb404f0099a39a8ed44684088d9a64debfaec1ab916b80fe3e0e911b1",
-      "causas": [
-       "analistas"
-      ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Photronics (PLAB) Stock May Be 47% Undervalued Despite Expansion Spending",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=cc70921c09c1e4b1966f7c1a9fa957c7a6fbf54e317292d5b03419e5ab9622cc",
       "causas": [],
       "nueva": false,
       "importante": false
@@ -2297,7 +2267,7 @@
      "2026-08-14Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "12 information technology stocks moving in wednesdays intraday session",
       "12 information technology stocks moving in wednesdays premarket sessio",
@@ -2350,19 +2320,19 @@
     "nombre": "Castle Biosciences",
     "sector": "Salud",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 36.76,
-    "cambio_pct": 3.84,
-    "cambio_5d_pct": 0.4,
-    "sigma_pct": 3.06,
-    "veces_normal": 1.3,
-    "volumen_rel": 0.4,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 35.4,
+    "cambio_pct": -0.65,
+    "cambio_5d_pct": -5.1,
+    "sigma_pct": 3.15,
+    "veces_normal": 0.2,
+    "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "1 titular nuevo"
+     "2 titulares nuevos"
     ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre)"
@@ -2380,9 +2350,27 @@
     "titulares": [
      {
       "fecha": "2026-12-16",
+      "titulo": "Castle Biosciences Withdraws ITC Complaint Against SkylineDx",
+      "fuente": "fiscal.ai",
+      "url": "https://www.prnewswire.com/news-releases/skylinedx-notches-a-victory-as-castle-biosciences-withdraws-itc-complaint-302969163.html",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-16",
       "titulo": "Castle Biosciences Announces Inducement Grants for New Employees",
       "fuente": "fiscal.ai",
       "url": "https://www.prnewswire.com/news-releases/castle-biosciences-reports-inducement-grants-under-nasdaq-listing-rule-5635c4-302968276.html",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-16",
+      "titulo": "Castle Biosciences Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a4711c98a86dee37c1b97c0a6814fd437b47f2f0afc69507a9739b2b2bf6c920",
       "causas": [],
       "nueva": true,
       "importante": false
@@ -2411,6 +2399,8 @@
      "castle biosciences cstl stock may be undervalued given its sales story",
      "castle biosciences featured on redchip small stocks big money show",
      "castle biosciences issues letter to stockholders ahead of 2026 annual",
+     "castle biosciences reports inducement grants under nasdaq listing rule",
+     "castle biosciences withdraws itc complaint against skylinedx",
      "does itc case withdrawal change the bull case for castle biosciences s",
      "qiagen shares are trading lower after the company reported mixed q4 fi",
      "scibase appoints new ceo reaffirms strategic partnership with castle b",
@@ -2420,8 +2410,9 @@
      "2026-12-08Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
+      "castle biosciences announces inducement grants for new employees",
       "castle biosciences cstl stock may be undervalued given its sales story",
       "castle biosciences featured on redchip small stocks big money show",
       "castle biosciences issues letter to stockholders ahead of 2026 annual",
@@ -2442,18 +2433,20 @@
     "nombre": "Blue Bird",
     "sector": "Industria y energía",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 36.85,
-    "cambio_pct": -3.36,
-    "cambio_5d_pct": -15.0,
-    "sigma_pct": 6.17,
-    "veces_normal": 0.5,
-    "volumen_rel": 0.7,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 38.13,
+    "cambio_pct": 1.01,
+    "cambio_5d_pct": -6.7,
+    "sigma_pct": 6.14,
+    "veces_normal": 0.2,
+    "volumen_rel": 1.3,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-02"
     ],
@@ -2475,6 +2468,15 @@
     "referencia": null,
     "titulares": [
      {
+      "fecha": "2026-12-16",
+      "titulo": "Blue Bird (BLBD) Stock Sinks As Market Gains: What You Should Know",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e04998807ea7ceb55c0e9e22319c1316edae95b78843de0621a04d5a0390bdc9",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-12",
       "titulo": "Blue Bird (BLBD) Stock Looks Discounted Against Its Earnings Power",
       "fuente": "Yahoo",
@@ -2482,17 +2484,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Earnings Beat Might Change The Case For Blue Bird Stock",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8760820fca2665335c3da4ecfc1fecb4d6a47bb86d39a82a3d6eca08687c7bd6",
-      "causas": [
-       "resultados"
-      ],
-      "nueva": false,
-      "importante": true
      }
     ],
     "vistos": [
@@ -2509,6 +2500,7 @@
      "blue bird blbd q4 2026 earnings call transcript",
      "blue bird blbd stock fair value moves lower after softer fy27 analyst",
      "blue bird blbd stock looks discounted against its earnings power",
+     "blue bird blbd stock sinks as market gains what you should know",
      "blue bird blbd stock still looks undervalued after its 207 run",
      "blue bird calls 2027 an investment year stock drops 16 rapid earnings",
      "blue bird corp blbd q4 2026 earnings call highlights record fiscal 202",
@@ -2543,7 +2535,7 @@
      "2026-10-20Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "10 industrials stocks moving in thursdays premarket session",
       "12 industrials stocks moving in thursdays intraday session",
@@ -2606,20 +2598,18 @@
     "nombre": "Perdoceo Education",
     "sector": "Consumo y finanzas",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 26.82,
-    "cambio_pct": 0.22,
-    "cambio_5d_pct": -3.7,
-    "sigma_pct": 1.63,
-    "veces_normal": 0.1,
-    "volumen_rel": 0.9,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 26.76,
+    "cambio_pct": -3.18,
+    "cambio_5d_pct": -5.4,
+    "sigma_pct": 1.5,
+    "veces_normal": 2.1,
+    "volumen_rel": 0.8,
     "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Movimiento normal para esta acción.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
+    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
     ],
@@ -2640,7 +2630,7 @@
       "fuente": "Benzinga",
       "url": "https://finnhub.io/api/news?id=f7a785be013a4ad8ee29eeb9e84e0f6f26773ef8abbeb66a0d6c212d054644ee",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -2669,15 +2659,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Is Perdoceo Education (PRDO) Stock Undervalued Right Now?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=458dd4bfd9a96cded2b3e4d4fc69d3fef9a342d32156f0c8cd28df7c72e2d0fb",
-      "causas": [],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
@@ -2692,7 +2673,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "how investors may respond to perdoceo education prdo strong value rati",
       "is perdoceo education prdo stock undervalued right now",
@@ -2700,7 +2681,8 @@
       "perdoceo education deep value at 38x evebitda ahead of a selffunded ac",
       "perdoceo education prdo stock may still trade at a discount on earning",
       "prdo or uti which is the better value stock right now",
-      "prdo vs uti which stock is the better value option"
+      "prdo vs uti which stock is the better value option",
+      "under the radar 5 growing businesses wall street is overlooking"
      ],
      "sec_vistos": [],
      "recs_pct_compra": 87.5,
@@ -2712,14 +2694,14 @@
     "nombre": "Riley Exploration Permian",
     "sector": "Industria y energía",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 34.07,
-    "cambio_pct": -0.99,
-    "cambio_5d_pct": -12.4,
-    "sigma_pct": 2.55,
-    "veces_normal": 0.4,
-    "volumen_rel": 1.3,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 34.41,
+    "cambio_pct": -1.69,
+    "cambio_5d_pct": -10.7,
+    "sigma_pct": 2.56,
+    "veces_normal": 0.7,
+    "volumen_rel": 0.9,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2759,7 +2741,7 @@
      "2026-11-19Inversor activista >5 % (13D)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "3 reasons growth investors will love riley exploration permian repx",
       "3 stocks with rising cash flows to fortify your portfolio",
@@ -2789,17 +2771,17 @@
     "nombre": "Global Ship Lease",
     "sector": "Industria y energía",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 39.33,
-    "cambio_pct": 1.92,
-    "cambio_5d_pct": -6.9,
-    "sigma_pct": 1.69,
-    "veces_normal": 1.1,
-    "volumen_rel": 1.0,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 38.59,
+    "cambio_pct": -3.21,
+    "cambio_5d_pct": -9.1,
+    "sigma_pct": 1.61,
+    "veces_normal": 2.0,
+    "volumen_rel": 1.1,
     "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir)"
@@ -2856,7 +2838,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "13 graham value dividend allstars gvas light up december",
       "capital link shipping sectors webinar series  december 2026",
@@ -2878,17 +2860,17 @@
     "nombre": "ANI Pharmaceuticals",
     "sector": "Salud",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 71.79,
-    "cambio_pct": 2.08,
-    "cambio_5d_pct": -0.5,
-    "sigma_pct": 2.15,
-    "veces_normal": 1.0,
-    "volumen_rel": 0.8,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 70.33,
+    "cambio_pct": -3.59,
+    "cambio_5d_pct": -1.0,
+    "sigma_pct": 2.0,
+    "veces_normal": 1.8,
+    "volumen_rel": 1.1,
     "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre)"
@@ -2914,7 +2896,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "ani pharmaceuticals anip stock may be undervalued on fresh acquisition",
       "ani pharmaceuticals announces satisfaction of regulatory conditions fo",
@@ -2933,14 +2915,14 @@
     "nombre": "Heritage Insurance",
     "sector": "Consumo y finanzas",
     "grupo": "vigilancia",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 29.51,
-    "cambio_pct": -1.27,
-    "cambio_5d_pct": -7.1,
-    "sigma_pct": 1.58,
-    "veces_normal": 0.8,
-    "volumen_rel": 1.1,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 29.89,
+    "cambio_pct": -1.77,
+    "cambio_5d_pct": -6.5,
+    "sigma_pct": 1.57,
+    "veces_normal": 1.1,
+    "volumen_rel": 0.9,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2987,7 +2969,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "can lower reinsurance costs strengthen hrtgs profitability",
       "has universal insurance already seen the best of this cycle",
@@ -3014,14 +2996,14 @@
     "nombre": "IBEX Limited",
     "sector": "Technology",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 60.85,
-    "cambio_pct": 1.64,
-    "cambio_5d_pct": -0.2,
-    "sigma_pct": 2.19,
-    "veces_normal": 0.7,
-    "volumen_rel": 1.8,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 59.87,
+    "cambio_pct": -0.6,
+    "cambio_5d_pct": -3.0,
+    "sigma_pct": 2.2,
+    "veces_normal": 0.3,
+    "volumen_rel": 1.2,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -3040,14 +3022,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 638.94,
-     "cambio_pct": 1.98,
-     "cambio_5d_pct": -2.3,
-     "sigma_pct": 2.53,
-     "veces_normal": 0.8,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 626.53,
+     "cambio_pct": -0.83,
+     "cambio_5d_pct": -3.6,
+     "sigma_pct": 2.58,
+     "veces_normal": 0.3,
+     "volumen_rel": 0.8
     },
     "titulares": [],
     "vistos": [
@@ -3058,7 +3040,7 @@
      "2026-11-16Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "ibex limited ceo robert thomas dechant sells shares",
       "ibex nasdaqibex a peter lynchstyle garp opportunity"
@@ -3075,17 +3057,17 @@
     "nombre": "Donnelley Financial Solutions, ",
     "sector": "Technology",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 58.39,
-    "cambio_pct": 2.22,
-    "cambio_5d_pct": -9.3,
-    "sigma_pct": 1.8,
-    "veces_normal": 1.2,
-    "volumen_rel": 1.4,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 57.12,
+    "cambio_pct": -4.31,
+    "cambio_5d_pct": -12.1,
+    "sigma_pct": 1.81,
+    "veces_normal": 2.4,
+    "volumen_rel": 1.2,
     "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir)"
@@ -3101,14 +3083,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 638.94,
-     "cambio_pct": 1.98,
-     "cambio_5d_pct": -2.3,
-     "sigma_pct": 2.53,
-     "veces_normal": 0.8,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 626.53,
+     "cambio_pct": -0.83,
+     "cambio_5d_pct": -3.6,
+     "sigma_pct": 2.58,
+     "veces_normal": 0.3,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -3116,24 +3098,6 @@
       "titulo": "Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run",
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=48d3c2a953e402735fe8bc05f7c55f91c4bad64a06e453591e8e767d51cec59b",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "The Zacks Analyst Blog Highlights Donnelley, Tactile and EVERTEC",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a042dca9306544cf3dec68cfdf11f8e7cad3f31c4ee433f0f112a340bef7f4db",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Donnelley Financial Solutions (DFIN) Dropped, So What Is Behind The Latest Attention?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a97d80a7e524397c1cd7edff9ef73530888a40840d6153f87573a1f3416f969a",
       "causas": [],
       "nueva": false,
       "importante": false
@@ -3166,7 +3130,7 @@
      "2026-10-30Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "3 smallcap value stocks for 2027 as financing risks shape the outlook",
       "3 stocks to watch as proxy voting demand puts broadridge stock in focu",
@@ -3202,18 +3166,20 @@
     "nombre": "Omada Health, Inc.",
     "sector": "salud",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 10.72,
-    "cambio_pct": 1.61,
-    "cambio_5d_pct": -13.2,
-    "sigma_pct": 3.22,
-    "veces_normal": 0.5,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 10.55,
+    "cambio_pct": -2.22,
+    "cambio_5d_pct": -14.6,
+    "sigma_pct": 3.27,
+    "veces_normal": 0.7,
     "volumen_rel": 0.9,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-03"
     ],
@@ -3228,16 +3194,25 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [
+     {
+      "fecha": "2026-12-16",
+      "titulo": "Omada Health to Participate in 45th Annual J.P. Morgan Healthcare Conference",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422629/0/en/omada-health-to-participate-in-j-p-morgan-healthcare-conference.html",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-15",
       "titulo": "Omada Health, Inc. (OMDA) Loses 25.5% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner",
@@ -3257,31 +3232,14 @@
       ],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Digital Therapeutics Market Forecast to Grow from $8.3 Billion (2025) to $31.4 Billion by 2034, Profiling Teladoc Health, Omada Health, Noom, WellDoc, Click Therapeutics & 6 Other Key Players",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=09afcaf6293ef27e822bc390a1be26099ffe6093e49cf90f52a3a4bb3bfd4112",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Digital Therapeutics Device Market Forecast to Grow from $12.46 Billion (2026) to $38.19 Billion by 2031, Profiling Philips, Omada Health, Sword Health, Noom, Virta Health & 17 Other Key Players",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=207b2bbb5a21c02cf0ed5433e568dd9b54583a59dddfc791e4b79cea73c1f5a4",
-      "causas": [],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
      "digital therapeutics device market forecast to grow from 1246 billion",
      "digital therapeutics market forecast to grow from 83 billion 2025 to 3",
      "morgan stanley maintains bullish rating on omada health adjusts price",
-     "omada health inc omda loses 255 in 4 weeks heres why a trend reversal"
+     "omada health inc omda loses 255 in 4 weeks heres why a trend reversal",
+     "omada health to participate in 45th annual jp morgan healthcare confer"
     ],
     "sec_vistos": [
      "2026-06-23Fondo grande >5 % (13G)",
@@ -3290,7 +3248,7 @@
      "2026-11-13Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "digital therapeutics device market forecast to grow from 1246 billion",
       "digital therapeutics market forecast to grow from 83 billion 2025 to 3",
@@ -3312,17 +3270,17 @@
     "nombre": "Wolverine World Wide, Inc.",
     "sector": "Consumer Cyclical",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 22.42,
-    "cambio_pct": 5.01,
-    "cambio_5d_pct": -11.2,
-    "sigma_pct": 3.09,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 21.35,
+    "cambio_pct": -4.9,
+    "cambio_5d_pct": -13.7,
+    "sigma_pct": 2.98,
     "veces_normal": 1.6,
     "volumen_rel": 1.0,
     "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "porque": "Causa probable: «NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?» (resultados, 2026-12-14).",
+    "resumen": "Causa probable: «NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?» (resultados, 2026-12-14).",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-24 (antes de abrir)"
@@ -3338,14 +3296,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XLY",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 113.33,
-     "cambio_pct": -0.29,
-     "cambio_5d_pct": -2.9,
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 113.66,
+     "cambio_pct": -1.53,
+     "cambio_5d_pct": -3.0,
      "sigma_pct": 1.65,
-     "veces_normal": 0.2,
-     "volumen_rel": 0.9
+     "veces_normal": 0.9,
+     "volumen_rel": 0.7
     },
     "titulares": [
      {
@@ -3356,44 +3314,8 @@
       "causas": [
        "resultados"
       ],
-      "nueva": true,
+      "nueva": false,
       "importante": true
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Moody’s lifts Wolverine World Wide outlook to positive on lower leverage",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=621730ef3bde080cf7c16d2f6f421cb12be37872762a7061a0db736958ee0c6d",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Wolverine vs. Tapestry: Which Fashion Stock Looks More Attractive?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=924ecf76baa12c8363910cc21a8822d7d84b643a68e442d470c497bef6809f79",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "DECK vs. WWW: Which Footwear Stock Has the Stronger Growth Story?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=47fe42f3d73e6ab9cecc9d1ce024135649d9c176b6ed45ea8a5f8706671aeaff",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-11",
-      "titulo": "NIKE's Premium Valuation Raises Concerns: Buy Now or Stay Away?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e7a3b55fcf12ffc1d096759b075282b752747510e4e6a1f6311d154be41e1cac",
-      "causas": [],
-      "nueva": true,
-      "importante": false
      }
     ],
     "vistos": [
@@ -3405,11 +3327,17 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": null,
-     "vistos": null,
-     "sec_vistos": null,
-     "recs_pct_compra": null,
-     "proximos_resultados": null,
+     "fecha": "2026-12-16",
+     "vistos": [
+      "deck vs www which footwear stock has the stronger growth story",
+      "moodys lifts wolverine world wide outlook to positive on lower leverag",
+      "nike q2 earnings preview opportunity or risk for investors",
+      "nikes premium valuation raises concerns buy now or stay away",
+      "wolverine vs tapestry which fashion stock looks more attractive"
+     ],
+     "sec_vistos": [],
+     "recs_pct_compra": 66.7,
+     "proximos_resultados": "2027-02-24",
      "resultados_recientes": null
     }
    },
@@ -3417,14 +3345,14 @@
     "nombre": "Pagaya Technologies Ltd.",
     "sector": "Technology",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 14.45,
-    "cambio_pct": 1.33,
-    "cambio_5d_pct": -6.7,
-    "sigma_pct": 3.69,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 14.26,
+    "cambio_pct": -1.38,
+    "cambio_5d_pct": -4.3,
+    "sigma_pct": 3.82,
     "veces_normal": 0.4,
-    "volumen_rel": 1.1,
+    "volumen_rel": 0.8,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -3443,14 +3371,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 638.94,
-     "cambio_pct": 1.98,
-     "cambio_5d_pct": -2.3,
-     "sigma_pct": 2.53,
-     "veces_normal": 0.8,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 626.53,
+     "cambio_pct": -0.83,
+     "cambio_5d_pct": -3.6,
+     "sigma_pct": 2.58,
+     "veces_normal": 0.3,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -3513,7 +3441,7 @@
      "2026-11-16Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "astera labs and 2 other founder led stocks to watch",
       "caris life sciences and 2 other ai stocks to watch",
@@ -3534,18 +3462,20 @@
     "nombre": "SI-BONE, Inc.",
     "sector": "salud",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 24.81,
-    "cambio_pct": 2.69,
-    "cambio_5d_pct": 0.9,
-    "sigma_pct": 1.92,
-    "veces_normal": 1.4,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 24.16,
+    "cambio_pct": -0.9,
+    "cambio_5d_pct": -2.7,
+    "sigma_pct": 1.91,
+    "veces_normal": 0.5,
     "volumen_rel": 0.9,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [],
     "avisos": [],
     "avisos_nuevos": [],
@@ -3558,25 +3488,39 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
-    "titulares": [],
-    "vistos": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-16",
+      "titulo": "How Investors May Respond To SI-BONE (SIBN) Adding Ray Baker To Its Board",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2c6c2c998ebafe73759c4b796e64fc41261715f49ea241f2734635128e07f87c",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "how investors may respond to sibone sibn adding ray baker to its board"
+    ],
     "sec_vistos": [
      "2026-08-14Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": null,
-     "vistos": null,
-     "sec_vistos": null,
-     "recs_pct_compra": null,
+     "fecha": "2026-12-16",
+     "vistos": [],
+     "sec_vistos": [
+      "2026-08-14Fondo grande >5 % (13G)"
+     ],
+     "recs_pct_compra": 93.3,
      "proximos_resultados": null,
      "resultados_recientes": null
     }
@@ -3585,14 +3529,14 @@
     "nombre": "Delcath Systems, Inc.",
     "sector": "salud",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 20.98,
-    "cambio_pct": 0.1,
-    "cambio_5d_pct": 2.8,
-    "sigma_pct": 2.85,
-    "veces_normal": 0.0,
-    "volumen_rel": 1.0,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 20.96,
+    "cambio_pct": 2.75,
+    "cambio_5d_pct": 5.3,
+    "sigma_pct": 2.89,
+    "veces_normal": 0.9,
+    "volumen_rel": 1.3,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -3612,14 +3556,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
     "titulares": [
      {
@@ -3665,7 +3609,7 @@
      "2026-10-27Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "5 stocks with recent price strength defying severe market volatility",
       "btig reiterates buy on delcath systems maintains 25 price target",
@@ -3707,17 +3651,17 @@
     "nombre": "Healthcare Services Group, Inc.",
     "sector": "salud",
     "grupo": "ideas",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
-    "cierre": 24.68,
-    "cambio_pct": 0.69,
-    "cambio_5d_pct": -4.5,
-    "sigma_pct": 1.63,
-    "veces_normal": 0.4,
-    "volumen_rel": 0.9,
+    "fecha": "2026-12-15",
+    "fecha_anterior": "2026-12-14",
+    "cierre": 24.51,
+    "cambio_pct": -2.74,
+    "cambio_5d_pct": -6.6,
+    "sigma_pct": 1.51,
+    "veces_normal": 1.8,
+    "volumen_rel": 1.0,
     "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "porque": "Se movió en línea con el mercado (SPY -1.3 %).",
+    "resumen": "Se movió en línea con el mercado (SPY -1.3 %).",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-09 (antes de abrir)"
@@ -3733,32 +3677,22 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-16",
-     "fecha_anterior": "2026-12-15",
-     "cierre": 156.5,
-     "cambio_pct": 0.96,
-     "cambio_5d_pct": -2.5,
-     "sigma_pct": 2.26,
-     "veces_normal": 0.4,
-     "volumen_rel": 0.9
+     "fecha": "2026-12-15",
+     "fecha_anterior": "2026-12-14",
+     "cierre": 155.01,
+     "cambio_pct": -0.56,
+     "cambio_5d_pct": -1.6,
+     "sigma_pct": 2.37,
+     "veces_normal": 0.2,
+     "volumen_rel": 1.2
     },
-    "titulares": [
-     {
-      "fecha": "2026-12-11",
-      "titulo": "Is APi Group (APG) Outperforming Other Business Services Stocks This Year?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=45536da22934e3a0b6bc6771da08f7216eb4318838384beb91a22a5120057bd5",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
+    "titulares": [],
     "vistos": [
      "is api group apg outperforming other business services stocks this yea"
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-16",
      "vistos": [
       "is api group apg outperforming other business services stocks this yea"
      ],
@@ -3773,13 +3707,13 @@
    "EURUSD": {
     "nombre": "Euro/dólar (para pasar tus acciones de dólares a euros)",
     "sector": "materia prima",
-    "fecha": "2026-12-16",
-    "fecha_anterior": "2026-12-15",
+    "fecha": "2026-12-17",
+    "fecha_anterior": "2026-12-16",
     "cierre": 1.07,
-    "cambio_pct": -0.64,
-    "cambio_5d_pct": -1.8,
+    "cambio_pct": -0.75,
+    "cambio_5d_pct": -2.0,
     "sigma_pct": 0.37,
-    "veces_normal": 1.7,
+    "veces_normal": 2.0,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
