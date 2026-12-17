@@ -1,6 +1,6 @@
 # Carpeta del día · 17/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-17 03:00 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-17 03:31 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.22 $ está en su zona de entrada (≤ 9.8), potencial 52% hasta objetivo
@@ -9,7 +9,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-17 03:00 UTC. Sigues 
 - **TESIS EN PELIGRO** · PLAB a 19.29 $ ha caído bajo el stop de tesis (21.0). Revisar.
 - **TESIS EN PELIGRO** · BLBD a 36.85 $ ha caído bajo el stop de tesis (50.0). Revisar.
 - **TESIS EN PELIGRO** · REPX a 34.07 $ ha caído bajo el stop de tesis (35.5). Revisar.
-- … y 5 más
+- … y 3 más
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
 - 16/12 **COHU** · Cambio de directivos o consejeros (8-K 5.02)
@@ -33,11 +33,11 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-17 03:00 UTC. Sigues 
 - 18/12 **ANIP** · Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #3 **ASC** · nota 70.5 · Calidad barata
-- #4 **CSTL** · nota 70.3 · GARP (crecimiento a buen precio)
-- #6 **JAKK** · nota 68.8 · GARP (crecimiento a buen precio)
-- #8 **AII** · nota 68.1 · Calidad barata
-- #10 **HIPO** · nota 67.3 · Crecimiento fuerte
+- #3 **ASC** · nota 71.1 · Calidad barata
+- #4 **CSTL** · nota 70.4 · GARP (crecimiento a buen precio)
+- #8 **JAKK** · nota 68.8 · GARP (crecimiento a buen precio)
+- #9 **SBC** · nota 68.7 · GARP (crecimiento a buen precio)
+- #10 **AII** · nota 68.3 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

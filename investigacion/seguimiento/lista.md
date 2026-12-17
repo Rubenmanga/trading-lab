@@ -168,37 +168,19 @@ Cierre 29.51 (2026-12-16) · 5 días -7.1 % · lo normal en un día: ±1.58 %.
 
 # Mejores ideas del buscador
 
-## IBEX · IBEX Limited — ▲ +1.6 % · volumen 1.8x lo normal
-Cierre 60.85 (2026-12-16) · 5 días -0.2 % · lo normal en un día: ±2.19 %.
+## DCTH · Delcath Systems, Inc. — ▲ +0.1 % · volumen 1.0x lo normal
+Cierre 20.98 (2026-12-16) · 5 días +2.8 % · lo normal en un día: ±2.85 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
+- Analistas que dicen comprar: 92 % de 12.
 
-## DFIN · Donnelley Financial Solutions,  — ▲ +2.2 % · volumen 1.4x lo normal
-Cierre 58.39 (2026-12-16) · 5 días -9.3 % · lo normal en un día: ±1.8 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
-- Analistas que dicen comprar: 89 % de 9.
-
-## OMDA · Omada Health, Inc. — ▲ +1.6 % · volumen 0.9x lo normal
-Cierre 10.72 (2026-12-16) · 5 días -13.2 % · lo normal en un día: ±3.22 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 2 titulares nuevos.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-03.
-- Analistas que dicen comprar: 83 % de 18.
-  - 2026-12-16 · [Omada Health, Inc. (OMDA) Loses 25% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner](https://finnhub.io/api/news?id=103bc4c727044d37e7339bd4d87a5e329d5d10a30636dda2638f3f115ae66d28)
-  - 2026-12-16 · [Omada Health to Participate in J.P. Morgan Healthcare Conference](https://finnhub.io/api/news?id=81f27374cd3e29a3d321e1a318cbb423cb1c0616983692988c1163c5d01af2c5)
-
-## WWW · Wolverine World Wide, Inc. — ▲ +5.0 % · volumen 1.0x lo normal
-Cierre 22.42 (2026-12-16) · 5 días -11.2 % · lo normal en un día: ±3.09 %.
+## ASC · Ardmore Shipping Corporation — ▲ +4.0 % · volumen 1.0x lo normal
+Cierre 17.26 (2026-12-16) · 5 días -11.6 % · lo normal en un día: ±2.98 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** 2 titulares nuevos.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24 (antes de abrir).
-- Analistas que dicen comprar: 67 % de 15.
-  - 2026-12-16 · [WWW or NKE: Which Is the Better Value Stock Right Now?](https://finnhub.io/api/news?id=ac0ea272e7f90fc7f5e2062d747f1ed3bd271d35e5558350ecdc7058d846f346)
-  - 2026-12-16 · [Wolverine World Wide (WWW) Stock Could Be 33% Undervalued On Cash Flow](https://finnhub.io/api/news?id=311ffaefa21a4e1554d2aff079d01da7e12e1afdc14d6e2fdb533d52b216acd6)
+- **Qué cambió:** 1 titular nuevo.
+- Analistas que dicen comprar: 86 % de 7.
+  - 2026-12-15 · [13 Graham Value Dividend All-Stars (GVAS) Light Up December](https://finnhub.io/api/news?id=2c27297a449afd07b2cee5c1d750b0bc2c0c7b631c1c66c4f12194aa45f4ecc6)
 
 ## PGY · Pagaya Technologies Ltd. — ▲ +1.3 % · volumen 1.1x lo normal
 Cierre 14.45 (2026-12-16) · 5 días -6.7 % · lo normal en un día: ±3.69 %.
@@ -207,25 +189,41 @@ Cierre 14.45 (2026-12-16) · 5 días -6.7 % · lo normal en un día: ±3.69 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
 - Analistas que dicen comprar: 94 % de 16.
 
-## SIBN · SI-BONE, Inc. — ▲ +2.7 % · volumen 0.9x lo normal
-Cierre 24.81 (2026-12-16) · 5 días +0.9 % · lo normal en un día: ±1.92 %.
+## JAKK · JAKKS Pacific, Inc. — ▲ +0.1 % · volumen 1.5x lo normal
+Cierre 32.27 (2026-12-16) · 5 días -4.2 % · lo normal en un día: ±2.74 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 93 % de 15.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
+- Analistas que dicen comprar: 88 % de 8.
 
-## DCTH · Delcath Systems, Inc. — ▲ +0.1 % · volumen 1.0x lo normal
-Cierre 20.98 (2026-12-16) · 5 días +2.8 % · lo normal en un día: ±2.85 %.
+## DFIN · Donnelley Financial Solutions,  — ▲ +2.2 % · volumen 1.4x lo normal
+Cierre 58.39 (2026-12-16) · 5 días -9.3 % · lo normal en un día: ±1.8 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
-- Analistas que dicen comprar: 92 % de 12.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
+- Analistas que dicen comprar: 89 % de 9.
 
-## HCSG · Healthcare Services Group, Inc. — ▲ +0.7 % · volumen 0.9x lo normal
-Cierre 24.68 (2026-12-16) · 5 días -4.5 % · lo normal en un día: ±1.63 %.
+## AII · American Integrity Insurance Gr — = +0.0 % · volumen 0.9x lo normal
+Cierre 27.63 (2026-12-16) · 5 días -8.7 % · lo normal en un día: ±1.97 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- Analistas que dicen comprar: 80 % de 10.
+  - 2026-12-15 · [AIMIA'S ROPE AND NETTING BUSINESS MAKES STRATEGIC ACQUISITION IN AUSTRALIA TO BETTER SERVE GROWING ASIA-PACIFIC MARKET](https://finnhub.io/api/news?id=b3565c5c0cd0891db9667004652fe5bd17ac41c4407eb67247b47d1ab771193f)
+  - 2026-12-14 · [Keefe, Bruyette & Woods Maintains Outperform on American Integrity, Raises Price Target to $36](https://finnhub.io/api/news?id=ecec957556233e6c5f0751097a1e34c048d984bf8e3ae0998c59277c52202e1d) [analistas]
+
+## IBEX · IBEX Limited — ▲ +1.6 % · volumen 1.8x lo normal
+Cierre 60.85 (2026-12-16) · 5 días -0.2 % · lo normal en un día: ±2.19 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-09 (antes de abrir).
-- Analistas que dicen comprar: 69 % de 13.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
+
+## HIPO · Hippo Holdings Inc. — ▲ +0.6 % · volumen 0.8x lo normal
+Cierre 33.16 (2026-12-16) · 5 días -10.3 % · lo normal en un día: ±2.13 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23 (antes de abrir).
+- Analistas que dicen comprar: 75 % de 12.
 
 # Materias primas
 
