@@ -1,10 +1,10 @@
-# Autopsias de resultados · 2026-12-17
+# Autopsias de resultados · 2026-12-18
 
 1. **2 autopsias** (2 con reacción medida). Con tan pocas, los patrones son pistas, no reglas.
 2. Previsión recortada, retirada o retrasada: reacción media **-20,4 %** (2 casos); mantenida o subida: **—** (0).
 3. «Supera y cae»: 0 de 0 que superaron (el radar ya vio un 42 %).
 4. Stops de tesis rotos tras resultados: 1.
-5. Pendientes de autopsia: 19.
+5. Pendientes de autopsia: 18.
 
 Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué salió, qué dijo la empresa del futuro y cómo reaccionó el precio. Sirve para entender **por qué unas acciones caen con buenos resultados y otras suben**.
 
@@ -17,7 +17,6 @@ Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué 
 
 ## Pendientes (resultados del expediente sin autopsia)
 
-- AEHR · 2026-11-02 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1040470/000165495426009385/aehr_8k.htm)
 - ALT · 2026-11-12 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1326190/000132619026000067/alt-20261112x8k.htm)
 - AMPX · 2026-11-10 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1899287/000189928726000069/ampx-20261110.htm)
 - AMSC · 2026-11-04 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/880807/000143774926034935/amsc20260818_8k.htm)
