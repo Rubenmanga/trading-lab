@@ -48,10 +48,10 @@ def test_cost_multiplier_doubles_spread_without_changing_trade_selection():
     d["low"]=1.09999
     d["close"]=1.1
     f=prepare(d)
-    sig=pd.DataFrame({"probe":np.zeros(len(f),dtype=np.int8)})
-    sig.loc[201,"probe"]=1
-    normal=simulate(f,sig,cost_multiplier=1)["probe"]
-    doubled=simulate(f,sig,cost_multiplier=2)["probe"]
+    sig=pd.DataFrame({"dema_band":np.zeros(len(f),dtype=np.int8)})
+    sig.loc[201,"dema_band"]=1
+    normal=simulate(f,sig,cost_multiplier=1)["dema_band"]
+    doubled=simulate(f,sig,cost_multiplier=2)["dema_band"]
     assert len(normal)==len(doubled)==1
     assert normal[["start","end","side"]].reset_index(drop=True).equals(
         doubled[["start","end","side"]].reset_index(drop=True))
