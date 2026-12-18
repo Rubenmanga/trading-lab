@@ -1,6 +1,6 @@
 # Alertas de medio plazo
 
-_Actualizado: 2026-12-18T02:02:36+00:00_
+_Actualizado: 2026-12-18T02:42:34+00:00_
 
 - **ZONA DE ENTRADA** · ZVRA a 9.72 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo
 - **TESIS EN PELIGRO** · PLAB a 19.91 $ ha caído bajo el stop de tesis (21.0). Revisar.

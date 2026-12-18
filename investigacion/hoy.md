@@ -1,6 +1,6 @@
 # Carpeta del día · 18/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-18 02:02 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-18 02:42 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.72 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo
@@ -32,11 +32,10 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-18 02:02 UTC. Sigues 
 - 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #4 **HRTG** · nota 66.8 · Calidad barata
-- #6 **HCSG** · nota 66.3 · Calidad barata
-- #7 **NRDS** · nota 66.3 · GARP (crecimiento a buen precio)
-- #9 **GSL** · nota 66.1 · Calidad barata
-- #10 **EVTC** · nota 65.9 · GARP (crecimiento a buen precio)
+- #5 **SIBN** · nota 66.4 · GARP (crecimiento a buen precio)
+- #6 **HCSG** · nota 66.2 · Calidad barata
+- #7 **HRTG** · nota 66.2 · Calidad barata
+- #9 **GSL** · nota 65.7 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

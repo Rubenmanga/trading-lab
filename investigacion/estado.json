@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T02:02:36+00:00",
+ "actualizado": "2026-12-18T02:42:34+00:00",
  "alertas": [
   {
    "ticker": "ZVRA",
@@ -11,7 +11,7 @@
    "ticker": "PLAB",
    "tipo": "TESIS EN PELIGRO",
    "mensaje": "PLAB a 19.91 $ ha caído bajo el stop de tesis (21.0). Revisar.",
-   "precio": 19.91
+   "precio": 19.90999984741211
   },
   {
    "ticker": "BLBD",
@@ -23,33 +23,33 @@
    "ticker": "REPX",
    "tipo": "TESIS EN PELIGRO",
    "mensaje": "REPX a 35.01 $ ha caído bajo el stop de tesis (35.5). Revisar.",
-   "precio": 35.01
+   "precio": 35.0099983215332
   },
   {
    "ticker": "GSL",
    "tipo": "ZONA DE ENTRADA",
    "mensaje": "GSL a 40.29 $ está en su zona de entrada (≤ 40.5), potencial 24% hasta objetivo",
-   "precio": 40.29
+   "precio": 40.290000915527344
   },
   {
    "ticker": "ANIP",
    "tipo": "CATALIZADOR CERCA",
    "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 0 días)",
-   "precio": 72.41
+   "precio": 72.41000366210938
   },
   {
    "ticker": "LAES",
-   "tipo": "MOVIMIENTO GRANDE",
+   "tipo": "NOTICIA IMPORTANTE",
    "precio": 3.0,
    "seguimiento": true,
-   "mensaje": "LAES (2026-12-16): -25.1 % hoy (1.7x lo normal), volumen 1.5x. Causa probable: «SEALSQ Stock Tanks As $150 Million Stock Offering Reignites Dilution Fears» (ampliación de capital, 2026-12-16). Ver pestaña Seguimiento del panel."
+   "mensaje": "LAES (2026-12-16): ampliación de capital, ampliación de capital: «SEALSQ’s $150 Million Stock Offering Exposes the Risks Behind Its Quantum Rally» Ver pestaña Seguimiento del panel."
   },
   {
    "ticker": "AXTI",
    "tipo": "MOVIMIENTO GRANDE",
-   "precio": 35.26,
+   "precio": 38.56,
    "seguimiento": true,
-   "mensaje": "AXTI (2026-12-16): +11.3 % hoy (1.2x lo normal), volumen 0.9x. Causa probable: «Microchip Technology Enters Strategic Collaboration With Automotive Camera Module Supplier Sunny Smartlead To Expand The Automotive SerDes A» (contrato o pedido, 2026-12-16). Ver pestaña Seguimiento del panel."
+   "mensaje": "AXTI (2026-12-17): +9.4 % hoy (1.0x lo normal), volumen 1.0x. Causa probable: «Microchip Technology Enters Strategic Collaboration With Automotive Camera Module Supplier Sunny Smartlead To Expand The Automotive SerDes A» (contrato o pedido, 2026-12-16). Ver pestaña Seguimiento del panel."
   }
  ],
  "precios": [
@@ -62,14 +62,14 @@
   },
   {
    "ticker": "COHU",
-   "precio": 43.71,
+   "precio": 43.709999084472656,
    "distancia_zona_pct": 9.3,
    "potencial_pct": 32.7,
    "distancia_stop_pct": 41.0
   },
   {
    "ticker": "AXTI",
-   "precio": 38.56,
+   "precio": 38.560001373291016,
    "distancia_zona_pct": 1.5,
    "potencial_pct": 55.6,
    "distancia_stop_pct": 37.7
@@ -83,7 +83,7 @@
   },
   {
    "ticker": "PLAB",
-   "precio": 19.91,
+   "precio": 19.90999984741211,
    "distancia_zona_pct": -20.4,
    "potencial_pct": 75.8,
    "distancia_stop_pct": -5.2
@@ -104,28 +104,28 @@
   },
   {
    "ticker": "PRDO",
-   "precio": 27.2,
+   "precio": 27.200000762939453,
    "distancia_zona_pct": 8.8,
    "potencial_pct": 25.0,
    "distancia_stop_pct": 25.1
   },
   {
    "ticker": "REPX",
-   "precio": 35.01,
+   "precio": 35.0099983215332,
    "distancia_zona_pct": -14.6,
    "potencial_pct": 48.5,
    "distancia_stop_pct": -1.4
   },
   {
    "ticker": "GSL",
-   "precio": 40.29,
+   "precio": 40.290000915527344,
    "distancia_zona_pct": -0.5,
    "potencial_pct": 24.1,
    "distancia_stop_pct": 10.4
   },
   {
    "ticker": "ANIP",
-   "precio": 72.41,
+   "precio": 72.41000366210938,
    "distancia_zona_pct": 0.6,
    "potencial_pct": 31.2,
    "distancia_stop_pct": 16.8
