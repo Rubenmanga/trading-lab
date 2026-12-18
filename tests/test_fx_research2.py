@@ -40,14 +40,23 @@ def test_no_future_data_affects_past_signal():
     pd.testing.assert_frame_equal(original,modified)
 
 
-def test_cost_sensitivity_always_no_better():
-    f=prepare(synthetic(1000))
-    sig=signals(f)
-    normal=simulate(f,sig,cost_multiplier=1)
-    doubled=simulate(f,sig,cost_multiplier=2)
-    assert set(normal)==set(NAMES)
-    for name in NAMES:
-        assert len(normal[name])>=0
+def test_cost_multiplier_doubles_spread_without_changing_trade_selection():
+    # Mercado plano sintético: una señal forzada permite aislar costes.
+    d=synthetic(300)
+    d["open"]=1.1
+    d["high"]=1.10001
+    d["low"]=1.09999
+    d["close"]=1.1
+    f=prepare(d)
+    sig=pd.DataFrame({"probe":np.zeros(len(f),dtype=np.int8)})
+    sig.loc[201,"probe"]=1
+    normal=simulate(f,sig,cost_multiplier=1)["probe"]
+    doubled=simulate(f,sig,cost_multiplier=2)["probe"]
+    assert len(normal)==len(doubled)==1
+    assert normal[["start","end","side"]].reset_index(drop=True).equals(
+        doubled[["start","end","side"]].reset_index(drop=True))
+    # Solo se duplica el spread; slippage y comisión mantienen sus propios multiplicadores.
+    assert normal.iloc[0].pips-doubled.iloc[0].pips == pytest.approx(0.5,abs=1e-8)
     with pytest.raises(ValueError):
         simulate(f,sig,cost_multiplier=0)
 
