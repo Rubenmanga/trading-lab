@@ -123,7 +123,8 @@ def simulate(f: pd.DataFrame, signals_df: pd.DataFrame, *, cost_multiplier: floa
     """
     if not (1 <= cost_multiplier <= 3):
         raise ValueError("Coste multiplicador fuera de 1..3")
-    spread=f.spread_pips.to_numpy(float)
+    spread=f.spread_pips.to_numpy(float)  # spread base: filtros/elegibilidad
+    execution_spread=spread*cost_multiplier  # spread efectivo: solo precios de fill
     ts=f.timestamp.to_numpy()
     open_=f.open.to_numpy(float)
     hi=f.high.to_numpy(float)
@@ -145,20 +146,20 @@ def simulate(f: pd.DataFrame, signals_df: pd.DataFrame, *, cost_multiplier: floa
                 i+=1
                 continue
             start=i+1
-            entry=open_[start]+side*(spread[start]/2 + 0.15*cost_multiplier)*PIP
+            entry=open_[start]+side*(execution_spread[start]/2 + 0.15*cost_multiplier)*PIP
             stop=entry-side*stop_pips*PIP
             target=entry+side*RR[name]*stop_pips*PIP
             exit_price=None;why=""
             for k in range(start,min(len(f),start+25)):
                 if k>start and delta[k-1]!=5:
-                    exit_price=open_[k]-side*(spread[k]/2+0.15*cost_multiplier)*PIP
+                    exit_price=open_[k]-side*(execution_spread[k]/2+0.15*cost_multiplier)*PIP
                     why="gap"
                     break
                 if k==start+24:
-                    exit_price=open_[k]-side*(spread[k]/2+0.15*cost_multiplier)*PIP
+                    exit_price=open_[k]-side*(execution_spread[k]/2+0.15*cost_multiplier)*PIP
                     why="120min"
                     break
-                half=spread[k]*PIP/2
+                half=execution_spread[k]*PIP/2
                 adverse=lo[k]-half if side==1 else hi[k]+half
                 favorable=hi[k]-half if side==1 else lo[k]+half
                 hit_stop=adverse<=stop if side==1 else adverse>=stop
