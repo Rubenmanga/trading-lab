@@ -1,127 +1,143 @@
 {
- "actualizado": "2026-12-18T02:42:34+00:00",
+ "actualizado": "2026-12-19T01:51:44+00:00",
  "alertas": [
   {
    "ticker": "ZVRA",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ZVRA a 9.72 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo",
-   "precio": 9.72
+   "mensaje": "ZVRA a 9.80 $ está en su zona de entrada (≤ 9.8), potencial 43% hasta objetivo",
+   "precio": 9.8
   },
   {
    "ticker": "PLAB",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "PLAB a 19.91 $ ha caído bajo el stop de tesis (21.0). Revisar.",
-   "precio": 19.90999984741211
+   "mensaje": "PLAB a 20.01 $ ha caído bajo el stop de tesis (21.0). Revisar.",
+   "precio": 20.01
   },
   {
    "ticker": "BLBD",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "BLBD a 36.79 $ ha caído bajo el stop de tesis (50.0). Revisar.",
-   "precio": 36.79
+   "mensaje": "BLBD a 37.99 $ ha caído bajo el stop de tesis (50.0). Revisar.",
+   "precio": 37.99
   },
   {
    "ticker": "REPX",
-   "tipo": "TESIS EN PELIGRO",
-   "mensaje": "REPX a 35.01 $ ha caído bajo el stop de tesis (35.5). Revisar.",
-   "precio": 35.0099983215332
-  },
-  {
-   "ticker": "GSL",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "GSL a 40.29 $ está en su zona de entrada (≤ 40.5), potencial 24% hasta objetivo",
-   "precio": 40.290000915527344
+   "mensaje": "REPX a 35.60 $ está en su zona de entrada (≤ 41.0), potencial 46% hasta objetivo",
+   "precio": 35.6
   },
   {
-   "ticker": "ANIP",
-   "tipo": "CATALIZADOR CERCA",
-   "mensaje": "ANIP: 'Cierre de la compra de Egetis (aceptación hasta ~2026-12-18)' el 2026-12-18 (en 0 días)",
-   "precio": 72.41000366210938
+   "ticker": "ALT",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 1.36,
+   "seguimiento": true,
+   "mensaje": "ALT (2026-12-17): +10.6 % hoy (1.9x lo normal), volumen 1.1x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa. Ver pestaña Seguimiento del panel."
+  },
+  {
+   "ticker": "KURA",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 7.15,
+   "seguimiento": true,
+   "mensaje": "KURA (2026-12-17): +8.0 % hoy (1.6x lo normal), volumen 0.9x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa. Ver pestaña Seguimiento del panel."
+  },
+  {
+   "ticker": "ZURA",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 0.99,
+   "seguimiento": true,
+   "mensaje": "ZURA (2026-12-17): +13.3 % hoy (3.1x lo normal), volumen 2.4x. No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa. Ver pestaña Seguimiento del panel."
+  },
+  {
+   "ticker": "AXTI",
+   "tipo": "MOVIMIENTO GRANDE",
+   "precio": 38.56,
+   "seguimiento": true,
+   "mensaje": "AXTI (2026-12-17): +9.4 % hoy (1.0x lo normal), volumen 1.0x. Causa probable: «Microchip Technology Enters Strategic Collaboration With Automotive Camera Module Supplier Sunny Smartlead To Expand The Automotive SerDes A» (contrato o pedido, 2026-12-16). Ver pestaña Seguimiento del panel."
   }
  ],
  "precios": [
   {
    "ticker": "ZVRA",
-   "precio": 9.72,
-   "distancia_zona_pct": -0.8,
-   "potencial_pct": 44.0,
-   "distancia_stop_pct": 26.2
+   "precio": 9.8,
+   "distancia_zona_pct": 0.0,
+   "potencial_pct": 42.9,
+   "distancia_stop_pct": 27.3
   },
   {
    "ticker": "COHU",
-   "precio": 43.709999084472656,
-   "distancia_zona_pct": 9.3,
-   "potencial_pct": 32.7,
-   "distancia_stop_pct": 41.0
+   "precio": 42.86,
+   "distancia_zona_pct": 7.1,
+   "potencial_pct": 35.3,
+   "distancia_stop_pct": 38.3
   },
   {
    "ticker": "AXTI",
-   "precio": 38.560001373291016,
-   "distancia_zona_pct": 1.5,
-   "potencial_pct": 55.6,
-   "distancia_stop_pct": 37.7
+   "precio": 41.22,
+   "distancia_zona_pct": 8.5,
+   "potencial_pct": 45.6,
+   "distancia_stop_pct": 47.2
   },
   {
    "ticker": "PSIX",
-   "precio": 35.62,
-   "distancia_zona_pct": 1.8,
-   "potencial_pct": 34.8,
-   "distancia_stop_pct": 22.8
+   "precio": 36.68,
+   "distancia_zona_pct": 4.8,
+   "potencial_pct": 30.9,
+   "distancia_stop_pct": 26.5
   },
   {
    "ticker": "PLAB",
-   "precio": 19.90999984741211,
-   "distancia_zona_pct": -20.4,
-   "potencial_pct": 75.8,
-   "distancia_stop_pct": -5.2
+   "precio": 20.01,
+   "distancia_zona_pct": -20.0,
+   "potencial_pct": 74.9,
+   "distancia_stop_pct": -4.7
   },
   {
    "ticker": "CSTL",
-   "precio": 36.67,
-   "distancia_zona_pct": 11.1,
-   "potencial_pct": 22.7,
-   "distancia_stop_pct": 31.0
+   "precio": 36.25,
+   "distancia_zona_pct": 9.8,
+   "potencial_pct": 24.1,
+   "distancia_stop_pct": 29.5
   },
   {
    "ticker": "BLBD",
-   "precio": 36.79,
-   "distancia_zona_pct": -36.6,
-   "potencial_pct": 103.9,
-   "distancia_stop_pct": -26.4
+   "precio": 37.99,
+   "distancia_zona_pct": -34.5,
+   "potencial_pct": 97.4,
+   "distancia_stop_pct": -24.0
   },
   {
    "ticker": "PRDO",
-   "precio": 27.200000762939453,
-   "distancia_zona_pct": 8.8,
-   "potencial_pct": 25.0,
-   "distancia_stop_pct": 25.1
+   "precio": 28.13,
+   "distancia_zona_pct": 12.5,
+   "potencial_pct": 20.9,
+   "distancia_stop_pct": 29.3
   },
   {
    "ticker": "REPX",
-   "precio": 35.0099983215332,
-   "distancia_zona_pct": -14.6,
-   "potencial_pct": 48.5,
-   "distancia_stop_pct": -1.4
+   "precio": 35.6,
+   "distancia_zona_pct": -13.2,
+   "potencial_pct": 46.1,
+   "distancia_stop_pct": 0.3
   },
   {
    "ticker": "GSL",
-   "precio": 40.290000915527344,
-   "distancia_zona_pct": -0.5,
-   "potencial_pct": 24.1,
-   "distancia_stop_pct": 10.4
+   "precio": 40.58,
+   "distancia_zona_pct": 0.2,
+   "potencial_pct": 23.2,
+   "distancia_stop_pct": 11.2
   },
   {
    "ticker": "ANIP",
-   "precio": 72.41000366210938,
-   "distancia_zona_pct": 0.6,
-   "potencial_pct": 31.2,
-   "distancia_stop_pct": 16.8
+   "precio": 75.08,
+   "distancia_zona_pct": 4.3,
+   "potencial_pct": 26.5,
+   "distancia_stop_pct": 21.1
   },
   {
    "ticker": "HRTG",
-   "precio": 30.15,
-   "distancia_zona_pct": 9.6,
-   "potencial_pct": 26.0,
-   "distancia_stop_pct": 26.0
+   "precio": 30.49,
+   "distancia_zona_pct": 10.9,
+   "potencial_pct": 24.6,
+   "distancia_stop_pct": 27.4
   }
  ]
 }

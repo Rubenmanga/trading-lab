@@ -1,25 +1,25 @@
-# Seguimiento diario de ORIC · 2026-12-16
+# Seguimiento diario de ORIC · 2026-12-17
 
 ## Resumen (5 líneas)
-1. **Estado: ESPERAR.** La caída no ha frenado. Esperar a una de las dos señales del plan.
-2. Cierre 8.3 $ (-3.5 % en el día). RSI 43.1 · EMA 9 8.55 $ · media 50 9.64 $.
-3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -10.8 %).
-4. Pistas de hoy: sigue por debajo de la EMA 9 (la caída no ha frenado).
-5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 27.7 %) · objetivo 13 $ (potencial 56.6 %).
+1. **Estado: ATENTO.** Se acerca el momento: está en soporte o empieza a frenar. Aún falta la señal; mirar cada día.
+2. Cierre 9.15 $ (+10.2 % en el día). RSI 53.3 · EMA 9 8.67 $ · media 50 9.59 $.
+3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -1.6 %).
+4. Pistas de hoy: cierra por encima de la EMA 9 (primer síntoma de freno).
+5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 40.8 %) · objetivo 13 $ (potencial 42.1 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
-| Cierre ($) | 8.3 |
-| EMA 9 | 8.55 |
-| Media 50 | 9.64 |
-| Media 200 | 10.66 |
-| RSI 14 | 43.1 |
-| Volumen frente a su media de 20 días | 1.53 |
+| Cierre ($) | 9.15 |
+| EMA 9 | 8.67 |
+| Media 50 | 9.59 |
+| Media 200 | 10.64 |
+| RSI 14 | 53.3 |
+| Volumen frente a su media de 20 días | 1.76 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
-| ¿Vela de giro? | no |
+| ¿Vela de giro? | sí |
 | ¿Divergencia alcista del RSI? | no |
 
 ## Noticias y analistas (últimos días)
@@ -29,11 +29,11 @@
 - 2026-11-24 · [ORIC Pharmaceuticals (ORIC) Stock Is Up 12.5% Today Without Company News](https://finnhub.io/api/news?id=e836d621efbd4c21934571b435be1ccde994ee17ac71f5e11366b59633339340)
 - 2026-11-23 · [ORIC® Pharmaceuticals to Participate in Upcoming Investor Conferences](https://finnhub.io/api/news?id=e9147010e0dedfaf1fb8bd2cb4c2667df657a28735865fb2ead35ac69519889f)
 - 2026-11-19 · [HC Wainwright & Co. Maintains Buy on ORIC Pharmaceuticals, Lowers Price Target to $20](https://finnhub.io/api/news?id=f4760bbbbdb8e6da05da1f113b12bc6852d611b17ae849ace4be7d312e4b35eb)
-- 2026-11-18 · [Wells Fargo Maintains Overweight on ORIC Pharmaceuticals, Lowers Price Target to $23](https://finnhub.io/api/news?id=53c6b1dde765dfa5453cb483297ac324f13bd50f1d7e7197663987dc317b1a65)
 
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
+| 2026-12-17 | 9.15 | 53.3 | 8.67 | 1.76 | ATENTO |
 | 2026-12-16 | 8.3 | 43.1 | 8.55 | 1.53 | ESPERAR |
 | 2026-12-15 | 8.6 | 46.4 | 8.61 | 0.13 | ESPERAR |
 | 2026-12-14 | 8.57 | 46.0 | 8.61 | 0.79 | ESPERAR |
@@ -48,7 +48,6 @@
 | 2026-11-30 | 9.04 | 49.8 | 8.3 | 0.88 | ATENTO |
 | 2026-11-27 | 8.34 | 43.0 | 8.12 | 0.64 | ATENTO |
 | 2026-11-25 | 8.25 | 42.0 | 8.06 | 1.24 | ATENTO |
-| 2026-11-24 | 8.4 | 43.1 | 8.02 | 1.4 | ATENTO |
 
 Plan completo: [investigacion/analisis/ORIC-2026-11-14.md](../../investigacion/analisis/ORIC-2026-11-14.md)
 
