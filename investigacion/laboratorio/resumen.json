@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,26 +1921,26 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 46,
-    "R_medio": -0.125,
+    "n": 48,
+    "R_medio": -0.162,
     "ic95": [
-     -0.383,
-     0.134
+     -0.415,
+     0.091
     ],
-    "R_alt_medio": -0.125,
-    "aciertos_pct": 43.5,
-    "pf": 0.73,
-    "R_total": -5.7,
-    "peor_caida_R": -9.5,
+    "R_alt_medio": -0.162,
+    "aciertos_pct": 41.7,
+    "pf": 0.66,
+    "R_total": -7.8,
+    "peor_caida_R": -11.6,
     "peor_racha": 7,
     "largos": 0,
-    "cortos": 46,
-    "dias": 13,
-    "ops_dia": 3.54,
+    "cortos": 48,
+    "dias": 14,
+    "ops_dia": 3.43,
     "por_anio": {
      "2026": {
-      "n": 46,
-      "R": -0.125
+      "n": 48,
+      "R": -0.162
      }
     },
     "anios_positivos": 0,
@@ -2525,32 +2525,36 @@
     {
      "f": "2026-12-17",
      "R": -5.73
+    },
+    {
+     "f": "2026-12-18",
+     "R": -7.78
     }
    ],
    "sombra_filtrada": {
-    "n": 3,
-    "R_medio": 0.145,
+    "n": 4,
+    "R_medio": -0.147,
     "ic95": [
-     -0.994,
-     1.284
+     -1.135,
+     0.841
     ],
-    "R_alt_medio": 0.145,
-    "aciertos_pct": 66.7,
-    "pf": 1.43,
-    "R_total": 0.4,
-    "peor_caida_R": -1.0,
-    "peor_racha": 1,
+    "R_alt_medio": -0.147,
+    "aciertos_pct": 50.0,
+    "pf": 0.71,
+    "R_total": -0.6,
+    "peor_caida_R": -2.0,
+    "peor_racha": 2,
     "largos": 0,
-    "cortos": 3,
-    "dias": 3,
+    "cortos": 4,
+    "dias": 4,
     "ops_dia": 1.0,
     "por_anio": {
      "2026": {
-      "n": 3,
-      "R": 0.145
+      "n": 4,
+      "R": -0.147
      }
     },
-    "anios_positivos": 1,
+    "anios_positivos": 0,
     "anios": 1,
     "semaforo": "amarillo"
    },
@@ -3847,7 +3851,7 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 13,
+ "dias_sombra": 14,
  "ultimas_sombra": [
   {
    "fecha": "2026-11-16",
@@ -4492,6 +4496,34 @@
    "R": -1.017,
    "ret_pct": -15.26,
    "hueco": 0.5179
+  },
+  {
+   "fecha": "2026-12-18",
+   "estrategia": "corto_hueco",
+   "simbolo": "CGTL",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.8691,
+   "salida": 2.1516,
+   "motivo": "stop",
+   "hora_salida": "10:00:00",
+   "R": -1.032,
+   "ret_pct": -15.482,
+   "hueco": 0.3151
+  },
+  {
+   "fecha": "2026-12-18",
+   "estrategia": "corto_hueco",
+   "simbolo": "JUNS",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 2.9712,
+   "salida": 3.4203,
+   "motivo": "stop",
+   "hora_salida": "10:03:00",
+   "R": -1.023,
+   "ret_pct": -15.343,
+   "hueco": 2.2867
   }
  ]
 }
