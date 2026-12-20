@@ -24,11 +24,10 @@
 
 ## Noticias y analistas (últimos días)
 - Analistas que dicen comprar: 90.9 % (cambio en 3 meses: 0.9 puntos)
-- Sentimiento de directivos (MSPR 3 meses): -34.6
+- Sentimiento de directivos (MSPR 3 meses): -29.3
 - 2026-11-29 · [ORIC Pharmaceuticals: Running The Nubeqa Playbook In The PRC2 Race](https://finnhub.io/api/news?id=973aa4b3f37645b714f264da465c3e6049fe79f512b24d98bb6c58f2d6974217)
 - 2026-11-24 · [ORIC Pharmaceuticals (ORIC) Stock Is Up 12.5% Today Without Company News](https://finnhub.io/api/news?id=e836d621efbd4c21934571b435be1ccde994ee17ac71f5e11366b59633339340)
 - 2026-11-23 · [ORIC® Pharmaceuticals to Participate in Upcoming Investor Conferences](https://finnhub.io/api/news?id=e9147010e0dedfaf1fb8bd2cb4c2667df657a28735865fb2ead35ac69519889f)
-- 2026-11-19 · [HC Wainwright & Co. Maintains Buy on ORIC Pharmaceuticals, Lowers Price Target to $20](https://finnhub.io/api/news?id=f4760bbbbdb8e6da05da1f113b12bc6852d611b17ae849ace4be7d312e4b35eb)
 
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |

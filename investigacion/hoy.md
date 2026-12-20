@@ -1,12 +1,11 @@
-# Carpeta del día · 19/12/2026
+# Carpeta del día · 20/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-19 02:39 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-20 15:33 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **TESIS EN PELIGRO** · PLAB a 20.01 $ ha caído bajo el stop de tesis (21.0). Revisar.
 - **TESIS EN PELIGRO** · BLBD a 37.99 $ ha caído bajo el stop de tesis (50.0). Revisar.
 - **ZONA DE ENTRADA** · REPX a 35.60 $ está en su zona de entrada (≤ 41.0), potencial 46% hasta objetivo
-- **MOVIMIENTO GRANDE** · LAES (2026-12-18): +12.4 % hoy (0.8x lo normal), volumen 2.1x. Hay noticia («SEALSQ’s $150 Million Stock Offering Exposes the Risks Behind Its Quantum Rally», ampliación de capital) pero su tono no cuadra con la dirección del precio: la causa puede ser otra. Ver pestaña Seguimiento del panel.
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
 - 18/12 **BLBD** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 3.26 %)
@@ -15,7 +14,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-19 02:39 UTC. Sigues 
 - 17/12 **MAIA** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 3.96 %)
 - 17/12 **COHU** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 5.99 %)
 - 17/12 **PLAB** · Cuentas anuales (10-K) (1 día: 3.21 %)
-- … y 7 más
+- … y 3 más
 
 ## 🎯 Dentro de su zona de entrada
 - **PLAB** a 20.01 $ ≤ zona 25, objetivo 35 (+75 %), stop de tesis 21 · vigilar
@@ -26,8 +25,13 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-19 02:39 UTC. Sigues 
 - 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #7 **NRDS** · nota 65.9 · GARP (crecimiento a buen precio)
-- #8 **EVTC** · nota 65.5 · GARP (crecimiento a buen precio)
+- #2 **DCTH** · nota 71.7 · Crecimiento fuerte
+- #3 **ASC** · nota 71.1 · Calidad barata
+- #5 **AII** · nota 69.6 · GARP (crecimiento a buen precio)
+- #7 **PGY** · nota 69.3 · Calidad barata
+- #8 **JAKK** · nota 68.9 · GARP (crecimiento a buen precio)
+- #9 **CSTL** · nota 68.2 · GARP (crecimiento a buen precio)
+- … y 1 más
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)
