@@ -1,7 +1,7 @@
-# Control de riesgo · 2026-12-19
+# Control de riesgo · 2026-12-21
 
 - **¿Puede abrir hoy?** Sí
-- Hoy +0.00 % · semana -0.51 % · total -0.51 %
+- Hoy +0.00 % · semana +0.00 % · total -0.51 %
 - Caída desde el máximo 1.00 % (tope 10.0 %)
 - En juego ahora: 0.0 % del capital (0 abiertas)
 - Paso a real: Apagado: todo en demo.
