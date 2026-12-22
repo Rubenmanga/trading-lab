@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T02:46:19+00:00",
+ "actualizado": "2026-12-22T03:48:30+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -14,14 +14,14 @@
     "tamano_max": "2 %",
     "informe": "investigacion/analisis/ORIC-2026-11-14.md"
    },
-   "fecha": "2026-12-18",
-   "cierre": 8.73,
-   "cambio_dia_pct": -4.6,
-   "ema9": 8.68,
-   "ma50": 9.52,
-   "ma200": 10.62,
-   "rsi": 48.6,
-   "volumen_rel": 2.02,
+   "fecha": "2026-12-21",
+   "cierre": 8.82,
+   "cambio_dia_pct": 1.0,
+   "ema9": 8.71,
+   "ma50": 9.46,
+   "ma200": 10.59,
+   "rsi": 49.7,
+   "volumen_rel": 1.01,
    "minimo_52s": 7.23,
    "maximo_52s": 14.68,
    "divergencia": false,
@@ -33,10 +33,10 @@
    "pistas": [
     "cierra por encima de la EMA 9 (primer síntoma de freno)"
    ],
-   "distancia_entrada_pct": 2.7,
-   "distancia_stop_pct": 34.3,
-   "distancia_confirmacion_pct": -6.1,
-   "potencial_pct": 48.9,
+   "distancia_entrada_pct": 3.8,
+   "distancia_stop_pct": 35.7,
+   "distancia_confirmacion_pct": -5.2,
+   "potencial_pct": 47.4,
    "proximos_resultados": null,
    "historial": [
     {
@@ -239,11 +239,20 @@
     },
     {
      "fecha": "2026-12-18",
-     "cierre": 8.73,
-     "rsi": 48.6,
-     "ema9": 8.68,
-     "ma50": 9.52,
-     "volumen_rel": 2.02,
+     "cierre": "8.73",
+     "rsi": "48.6",
+     "ema9": "8.68",
+     "ma50": "9.52",
+     "volumen_rel": "2.02",
+     "estado": "ATENTO"
+    },
+    {
+     "fecha": "2026-12-21",
+     "cierre": 8.82,
+     "rsi": 49.7,
+     "ema9": 8.71,
+     "ma50": 9.46,
+     "volumen_rel": 1.01,
      "estado": "ATENTO"
     }
    ]
@@ -251,7 +260,7 @@
  },
  "lista": {
   "fecha": "2026-12-21",
-  "hora": "2026-12-22T02:43Z",
+  "hora": "2026-12-22T03:48Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-21",
@@ -2709,12 +2718,7 @@
       "texto": "compra o fusión: «ANI Pharmaceuticals Declares Tender Offer for Egetis Therapeutics Unconditional»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "compra o fusión: «ANI Pharmaceuticals Declares Tender Offer for Egetis Therapeutics Unconditional»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|compra o fusión: «ANI Pharmaceuticals Declares Ten"
     ],
@@ -3432,10 +3436,10 @@
     "fecha": "2026-12-22",
     "fecha_anterior": "2026-12-21",
     "cierre": 1.07,
-    "cambio_pct": 0.12,
+    "cambio_pct": 0.08,
     "cambio_5d_pct": -0.5,
     "sigma_pct": 0.44,
-    "veces_normal": 0.3,
+    "veces_normal": 0.2,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

@@ -1,21 +1,21 @@
-# Seguimiento diario de ORIC · 2026-12-18
+# Seguimiento diario de ORIC · 2026-12-21
 
 ## Resumen (5 líneas)
 1. **Estado: ATENTO.** Se acerca el momento: está en soporte o empieza a frenar. Aún falta la señal; mirar cada día.
-2. Cierre 8.73 $ (-4.6 % en el día). RSI 48.6 · EMA 9 8.68 $ · media 50 9.52 $.
-3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -6.1 %).
+2. Cierre 8.82 $ (+1.0 % en el día). RSI 49.7 · EMA 9 8.71 $ · media 50 9.46 $.
+3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -5.2 %).
 4. Pistas de hoy: cierra por encima de la EMA 9 (primer síntoma de freno).
-5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 34.3 %) · objetivo 13 $ (potencial 48.9 %).
+5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 35.7 %) · objetivo 13 $ (potencial 47.4 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
-| Cierre ($) | 8.73 |
-| EMA 9 | 8.68 |
-| Media 50 | 9.52 |
-| Media 200 | 10.62 |
-| RSI 14 | 48.6 |
-| Volumen frente a su media de 20 días | 2.02 |
+| Cierre ($) | 8.82 |
+| EMA 9 | 8.71 |
+| Media 50 | 9.46 |
+| Media 200 | 10.59 |
+| RSI 14 | 49.7 |
+| Volumen frente a su media de 20 días | 1.01 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
@@ -32,6 +32,7 @@
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
+| 2026-12-21 | 8.82 | 49.7 | 8.71 | 1.01 | ATENTO |
 | 2026-12-18 | 8.73 | 48.6 | 8.68 | 2.02 | ATENTO |
 | 2026-12-17 | 9.15 | 53.3 | 8.67 | 1.76 | ATENTO |
 | 2026-12-16 | 8.3 | 43.1 | 8.55 | 1.53 | ESPERAR |
@@ -46,7 +47,6 @@
 | 2026-12-03 | 9.44 | 53.6 | 8.8 | 0.89 | SEÑAL DE ENTRADA |
 | 2026-12-02 | 9.24 | 51.8 | 8.61 | 0.25 | ATENTO |
 | 2026-11-30 | 9.04 | 49.8 | 8.3 | 0.88 | ATENTO |
-| 2026-11-27 | 8.34 | 43.0 | 8.12 | 0.64 | ATENTO |
 
 Plan completo: [investigacion/analisis/ORIC-2026-11-14.md](../../investigacion/analisis/ORIC-2026-11-14.md)
 

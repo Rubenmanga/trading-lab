@@ -1,37 +1,30 @@
-# Carpeta del día · 20/12/2026
+# Carpeta del día · 22/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-20 15:33 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-22 03:48 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
-- **TESIS EN PELIGRO** · PLAB a 20.01 $ ha caído bajo el stop de tesis (21.0). Revisar.
-- **TESIS EN PELIGRO** · BLBD a 37.99 $ ha caído bajo el stop de tesis (50.0). Revisar.
-- **ZONA DE ENTRADA** · REPX a 35.60 $ está en su zona de entrada (≤ 41.0), potencial 46% hasta objetivo
+- **ZONA DE ENTRADA** · ZVRA a 9.71 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo
+- **TESIS EN PELIGRO** · PLAB a 19.79 $ ha caído bajo el stop de tesis (21.0). Revisar.
+- **TESIS EN PELIGRO** · BLBD a 36.70 $ ha caído bajo el stop de tesis (50.0). Revisar.
+- **ZONA DE ENTRADA** · REPX a 36.55 $ está en su zona de entrada (≤ 41.0), potencial 42% hasta objetivo
+- **CATALIZADOR CERCA** · HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 10 días)
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
+- 21/12 **ZVRA** · 3 avisos de compra/venta de directivos (Form 4) (1 día: -0.92 %)
+- 21/12 **ANIP** · Compra o venta de un negocio (8-K 2.01) (1 día: 2.02 %)
 - 18/12 **BLBD** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 3.26 %)
-- 17/12 **LAES** · Colocación de acciones (424B5) (1 día: -3.33 %)
-- 17/12 **ZURA** · Sube 13.3 % en un día (3.1 veces lo normal, volumen x2.4 su media) (1 día: 13.3 %)
-- 17/12 **MAIA** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 3.96 %)
-- 17/12 **COHU** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 5.99 %)
-- 17/12 **PLAB** · Cuentas anuales (10-K) (1 día: 3.21 %)
-- … y 3 más
 
 ## 🎯 Dentro de su zona de entrada
-- **PLAB** a 20.01 $ ≤ zona 25, objetivo 35 (+75 %), stop de tesis 21 · vigilar
-- **BLBD** a 37.99 $ ≤ zona 58, objetivo 75 (+97 %), stop de tesis 50 · comprar_en_zona
-- **REPX** a 35.60 $ ≤ entrada calculada 39.75, objetivo 52 (+46 %), stop de tesis 35.5 · comprar_en_zona
+- **ZVRA** a 9.71 $ ≤ zona 9.8, objetivo 14 (+44 %), stop de tesis 7.7 · comprar_en_zona
+- **PLAB** a 19.79 $ ≤ zona 25, objetivo 35 (+77 %), stop de tesis 21 · vigilar
+- **BLBD** a 36.70 $ ≤ zona 58, objetivo 75 (+104 %), stop de tesis 50 · comprar_en_zona
+- **REPX** a 36.55 $ ≤ entrada calculada 39.75, objetivo 52 (+42 %), stop de tesis 35.5 · comprar_en_zona
 
 ## 📅 Catalizadores en los próximos 14 días
 - 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #2 **DCTH** · nota 71.7 · Crecimiento fuerte
-- #3 **ASC** · nota 71.1 · Calidad barata
-- #5 **AII** · nota 69.6 · GARP (crecimiento a buen precio)
-- #7 **PGY** · nota 69.3 · Calidad barata
-- #8 **JAKK** · nota 68.9 · GARP (crecimiento a buen precio)
-- #9 **CSTL** · nota 68.2 · GARP (crecimiento a buen precio)
-- … y 1 más
+- #7 **SBC** · nota 69.5 · GARP (crecimiento a buen precio)
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

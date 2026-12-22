@@ -1,116 +1,121 @@
 {
- "actualizado": "2026-12-20T15:33:13+00:00",
+ "actualizado": "2026-12-22T03:48:30+00:00",
  "alertas": [
+  {
+   "ticker": "ZVRA",
+   "tipo": "ZONA DE ENTRADA",
+   "mensaje": "ZVRA a 9.71 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo",
+   "precio": 9.710000038146973
+  },
   {
    "ticker": "PLAB",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "PLAB a 20.01 $ ha caído bajo el stop de tesis (21.0). Revisar.",
-   "precio": 20.010000228881836
+   "mensaje": "PLAB a 19.79 $ ha caído bajo el stop de tesis (21.0). Revisar.",
+   "precio": 19.790000915527344
   },
   {
    "ticker": "BLBD",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "BLBD a 37.99 $ ha caído bajo el stop de tesis (50.0). Revisar.",
-   "precio": 37.9900016784668
+   "mensaje": "BLBD a 36.70 $ ha caído bajo el stop de tesis (50.0). Revisar.",
+   "precio": 36.70000076293945
   },
   {
    "ticker": "REPX",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "REPX a 35.60 $ está en su zona de entrada (≤ 41.0), potencial 46% hasta objetivo",
-   "precio": 35.599998474121094
+   "mensaje": "REPX a 36.55 $ está en su zona de entrada (≤ 41.0), potencial 42% hasta objetivo",
+   "precio": 36.54999923706055
   },
   {
-   "ticker": "ANIP",
-   "tipo": "NOTICIA IMPORTANTE",
-   "precio": 76.6,
-   "seguimiento": true,
-   "mensaje": "ANIP (2026-12-21): compra o fusión: «ANI Pharmaceuticals Declares Tender Offer for Egetis Therapeutics Unconditional» Ver pestaña Seguimiento del panel."
+   "ticker": "HRTG",
+   "tipo": "CATALIZADOR CERCA",
+   "mensaje": "HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 10 días)",
+   "precio": 30.0
   }
  ],
  "precios": [
   {
    "ticker": "ZVRA",
-   "precio": 9.800000190734863,
-   "distancia_zona_pct": 0.0,
-   "potencial_pct": 42.9,
-   "distancia_stop_pct": 27.3
+   "precio": 9.710000038146973,
+   "distancia_zona_pct": -0.9,
+   "potencial_pct": 44.2,
+   "distancia_stop_pct": 26.1
   },
   {
    "ticker": "COHU",
-   "precio": 42.86000061035156,
-   "distancia_zona_pct": 7.2,
-   "potencial_pct": 35.3,
-   "distancia_stop_pct": 38.3
+   "precio": 42.279998779296875,
+   "distancia_zona_pct": 5.7,
+   "potencial_pct": 37.2,
+   "distancia_stop_pct": 36.4
   },
   {
    "ticker": "AXTI",
-   "precio": 41.220001220703125,
-   "distancia_zona_pct": 8.5,
-   "potencial_pct": 45.6,
-   "distancia_stop_pct": 47.2
+   "precio": 40.70000076293945,
+   "distancia_zona_pct": 7.1,
+   "potencial_pct": 47.4,
+   "distancia_stop_pct": 45.4
   },
   {
    "ticker": "PSIX",
-   "precio": 36.68000030517578,
-   "distancia_zona_pct": 4.8,
-   "potencial_pct": 30.9,
-   "distancia_stop_pct": 26.5
+   "precio": 35.529998779296875,
+   "distancia_zona_pct": 1.5,
+   "potencial_pct": 35.1,
+   "distancia_stop_pct": 22.5
   },
   {
    "ticker": "PLAB",
-   "precio": 20.010000228881836,
-   "distancia_zona_pct": -20.0,
-   "potencial_pct": 74.9,
-   "distancia_stop_pct": -4.7
+   "precio": 19.790000915527344,
+   "distancia_zona_pct": -20.8,
+   "potencial_pct": 76.9,
+   "distancia_stop_pct": -5.8
   },
   {
    "ticker": "CSTL",
-   "precio": 36.25,
-   "distancia_zona_pct": 9.8,
-   "potencial_pct": 24.1,
-   "distancia_stop_pct": 29.5
+   "precio": 36.31999969482422,
+   "distancia_zona_pct": 10.1,
+   "potencial_pct": 23.9,
+   "distancia_stop_pct": 29.7
   },
   {
    "ticker": "BLBD",
-   "precio": 37.9900016784668,
-   "distancia_zona_pct": -34.5,
-   "potencial_pct": 97.4,
-   "distancia_stop_pct": -24.0
+   "precio": 36.70000076293945,
+   "distancia_zona_pct": -36.7,
+   "potencial_pct": 104.4,
+   "distancia_stop_pct": -26.6
   },
   {
    "ticker": "PRDO",
-   "precio": 28.1299991607666,
-   "distancia_zona_pct": 12.5,
-   "potencial_pct": 20.9,
-   "distancia_stop_pct": 29.3
+   "precio": 27.65999984741211,
+   "distancia_zona_pct": 10.6,
+   "potencial_pct": 22.9,
+   "distancia_stop_pct": 27.2
   },
   {
    "ticker": "REPX",
-   "precio": 35.599998474121094,
-   "distancia_zona_pct": -13.2,
-   "potencial_pct": 46.1,
-   "distancia_stop_pct": 0.3
+   "precio": 36.54999923706055,
+   "distancia_zona_pct": -10.9,
+   "potencial_pct": 42.3,
+   "distancia_stop_pct": 3.0
   },
   {
    "ticker": "GSL",
-   "precio": 40.58000183105469,
-   "distancia_zona_pct": 0.2,
-   "potencial_pct": 23.2,
-   "distancia_stop_pct": 11.2
+   "precio": 41.130001068115234,
+   "distancia_zona_pct": 1.6,
+   "potencial_pct": 21.6,
+   "distancia_stop_pct": 12.7
   },
   {
    "ticker": "ANIP",
-   "precio": 75.08000183105469,
-   "distancia_zona_pct": 4.3,
-   "potencial_pct": 26.5,
-   "distancia_stop_pct": 21.1
+   "precio": 76.5999984741211,
+   "distancia_zona_pct": 6.4,
+   "potencial_pct": 24.0,
+   "distancia_stop_pct": 23.5
   },
   {
    "ticker": "HRTG",
-   "precio": 30.489999771118164,
-   "distancia_zona_pct": 10.9,
-   "potencial_pct": 24.6,
-   "distancia_stop_pct": 27.4
+   "precio": 30.0,
+   "distancia_zona_pct": 9.1,
+   "potencial_pct": 26.7,
+   "distancia_stop_pct": 25.4
   }
  ]
 }
