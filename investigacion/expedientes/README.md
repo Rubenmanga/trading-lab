@@ -1,6 +1,6 @@
-# Expedientes por acción (2026-12-19)
+# Expedientes por acción (2026-12-22)
 
-1. 22 empresas seguidas, 976 hechos guardados en total.
+1. 22 empresas seguidas, 978 hechos guardados en total.
 2. Hoy se han añadido 2 hechos nuevos.
 3. Cada hecho trae su fuente (SEC o Yahoo), su fecha y cómo reaccionó el precio a 1, 5 y 20 sesiones.
 4. Sin datos hoy: ninguna.
@@ -9,7 +9,7 @@
 | Empresa | Grupo | Hechos | Último hecho |
 |---|---|---|---|
 | [ALT](ALT/eventos.csv) | cartera | 64 | 2026-12-07 · 1 aviso de compra/venta de directivos (Form 4) |
-| [ANIP](ANIP/eventos.csv) | vigilancia | 60 | 2026-12-17 · 1 aviso de compra/venta de directivos (Form 4) |
+| [ANIP](ANIP/eventos.csv) | vigilancia | 61 | 2026-12-21 · Compra o venta de un negocio (8-K 2.01) |
 | [AXTI](AXTI/eventos.csv) | vigilancia | 65 | 2026-12-15 · 3 avisos de compra/venta de directivos (Form 4) |
 | [BLBD](BLBD/eventos.csv) | vigilancia | 45 | 2026-12-18 · 1 aviso de compra/venta de directivos (Form 4) |
 | [BTQ](BTQ/eventos.csv) | cartera | 19 | 2026-12-02 · Sube 32.4 % en un día (2.6 veces lo normal, volumen x3.8 su media) |
@@ -29,4 +29,4 @@
 | [SLS](SLS/eventos.csv) | cartera | 45 | 2026-12-11 · 1 aviso de compra/venta de directivos (Form 4) |
 | [SVRA](SVRA/eventos.csv) | cartera | 29 | 2026-12-15 · 8 avisos de compra/venta de directivos (Form 4) |
 | [ZURA](ZURA/eventos.csv) | cartera | 48 | 2026-12-17 · Sube 13.3 % en un día (3.1 veces lo normal, volumen x2.4 su media) |
-| [ZVRA](ZVRA/eventos.csv) | vigilancia | 37 | 2026-11-30 · 1 aviso de compra/venta de directivos (Form 4) |
+| [ZVRA](ZVRA/eventos.csv) | vigilancia | 38 | 2026-12-21 · 3 avisos de compra/venta de directivos (Form 4) |
