@@ -3,7 +3,7 @@
 ## Resumen (5 líneas)
 1. Mercado (S&P 500, SPY): +0.6 % hoy.
 2. Movimientos grandes: LAES -9.5 %, OONEF -9.5 %.
-3. Noticias importantes nuevas: ALT.
+3. Noticias importantes nuevas: ALT, ANIP.
 4. Resultados en los próximos 14 días: ninguno.
 5. Datos: todas las empresas se leyeron bien.
 
@@ -14,19 +14,21 @@
 ## ALT · Altimmune — ▲ +7.9 % · volumen 4.0x lo normal ⚠️
 Cierre 1.51 (2026-12-21) · 5 días +18.0 % · lo normal en un día: ±5.88 %.
 - **Por qué:** Causa probable: «Altimmune Receives FDA Breakthrough Therapy Designation for Pemvidutide in Alcohol Use Disorder» (FDA / regulador, 2026-12-21).
-- **Qué cambió:** 2 titulares nuevos.
+- **Qué cambió:** 3 titulares nuevos.
 - **Próximos catalizadores:** Reunión con la FDA (fin de fase 2) sobre alcoholismo: diciembre de 2026  (nota de resultados 3T, 12-nov-2026); Datos de la fase 2 RESTORE en daño hepático por alcohol: 2.º semestre de 2027  (nota de resultados 3T, 12-nov-2026); Resultados (fecha estimada por Finnhub) el 2027-03-03 (tras el cierre); Fin estimado del ensayo F2 «RESTORE TRIAL: Study of the Efficacy and Safety of Pemviduti» el 2027-09-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 85 % de 13.
   - 2026-12-21 · [Altimmune Receives FDA Breakthrough Therapy Designation for Pemvidutide in Alcohol Use Disorder](https://www.streetinsider.com/Globe+Newswire//27499334.html) [FDA / regulador]
+  - 2026-12-21 · [ALT Stock Heads For Best Day In Almost A Year: Altimmune Secures Key Regulatory Designation In AUD Drug Development](https://finnhub.io/api/news?id=8b8a81b5491966f171b96a2e206fe83499cb6a22d651dc09cb70dde554194939)
   - 2026-12-21 · [Altimmune Receives FDA Breakthrough Therapy Designation Status For Pemvidutide To Treat Alcohol Use Disorder](https://finnhub.io/api/news?id=3575497f8375ede5346912bb6f5588bbeecf566ee461a1b03864687f5dcae932) [FDA / regulador]
 
 ## SLS · SELLAS Life Sciences — ▼ -0.4 % · volumen 0.6x lo normal
 Cierre 10.77 (2026-12-21) · 5 días -23.9 % · lo normal en un día: ±7.71 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic: 2026-12-12 (nota de resultados 3T, 12-nov-2026); Petición de aprobación de GPS a la FDA: prevista en 2027, sin fecha exacta  (nota de SELLAS; sin fecha en la SEC); Resultados (fecha estimada por Finnhub) el 2027-03-17 (tras el cierre); Fin estimado del ensayo F1/F2 «Study of SLS009 (Formerly GFH009) a Potent Highly Selective » el 2026-12-30 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 83 % de 6.
   - 2026-12-21 · [Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, ANT, SPCX in Focus (UPDATED)](https://finnhub.io/api/news?id=28c8ada6f7f1f97c97d91aefc28210635846492298c2986f64203e8ebde07e8f)
+  - 2026-12-21 · [SLS Stock Jumps Overnight — China Partner Reportedly Advances Cancer Vaccine Toward Potential Regulatory Filing](https://finnhub.io/api/news?id=9b9bf51bbc4a52b54e22c6e9c68bab3f22f62e2b24a8e22979aab37996df3ee4)
 
 ## SVRA · Savara — ▲ +1.2 % · volumen 0.3x lo normal
 Cierre 4.05 (2026-12-21) · 5 días -2.6 % · lo normal en un día: ±5.57 %.
@@ -72,7 +74,7 @@ Cierre 1.46 (2026-12-21) · 5 días +7.4 % · lo normal en un día: ±15.57 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-29.
 - Analistas que dicen comprar: 83 % de 6.
 
-## ZURA · Zura Bio — ▼ -3.5 % · volumen 0.7x lo normal
+## ZURA · Zura Bio — ▼ -3.6 % · volumen 0.7x lo normal
 Cierre 0.91 (2026-12-21) · 5 días +4.0 % · lo normal en un día: ±5.15 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
@@ -90,9 +92,10 @@ Cierre 0.3 (2026-12-21) · 5 días -3.6 % · lo normal en un día: ±11.07 %.
 ## ZVRA · Zevra Therapeutics — ▼ -0.9 % · volumen 0.7x lo normal
 Cierre 9.71 (2026-12-21) · 5 días +5.4 % · lo normal en un día: ±2.55 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-08 (tras el cierre).
 - Analistas que dicen comprar: 93 % de 15.
+  - 2026-12-21 · [Zevra: 3 Key Takeaways for Long-Term Investors](https://finnhub.io/api/news?id=dfd0c61fbdfe894570418e766621d54f0c82987a965464d99e42c471c975d973)
 
 ## COHU · Cohu — ▼ -1.4 % · volumen 0.7x lo normal
 Cierre 42.28 (2026-12-21) · 5 días +9.8 % · lo normal en un día: ±5.6 %.
@@ -159,12 +162,14 @@ Cierre 41.13 (2026-12-21) · 5 días +3.2 % · lo normal en un día: ±1.8 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir).
 - Analistas que dicen comprar: 88 % de 8.
 
-## ANIP · ANI Pharmaceuticals — ▲ +2.0 % · volumen 1.5x lo normal
+## ANIP · ANI Pharmaceuticals — ▲ +2.0 % · volumen 1.5x lo normal ⚠️
 Cierre 76.6 (2026-12-21) · 5 días +5.0 % · lo normal en un día: ±2.13 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre).
 - Analistas que dicen comprar: 79 % de 14.
+  - 2026-12-21 · [ANI Pharmaceuticals Declares Tender Offer for Egetis Therapeutics Unconditional](https://www.globenewswire.com/news-release/2026/12/21/3425513/0/en/ani-pharmaceuticals-offer-for-egetis-therapeutics-accepted-and-all-conditions-of-offer-satisfied.html) [compra o fusión]
+  - 2026-12-21 · [ANI Pharmaceuticals Offer for Egetis Therapeutics Accepted and All Conditions of Offer Satisfied](https://finnhub.io/api/news?id=ef1d97a4353c9f4afc1cd132ba120ccf1f4097e7d7bd0d854d9e90d71a41aa4e)
 
 ## HRTG · Heritage Insurance — ▼ -1.6 % · volumen 1.4x lo normal
 Cierre 30.0 (2026-12-21) · 5 días -1.4 % · lo normal en un día: ±1.68 %.
@@ -234,8 +239,8 @@ Cierre 35.92 (2026-12-21) · 5 días -7.9 % · lo normal en un día: ±2.61 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.2 %
-Cierre 1.07 (2026-12-21) · 5 días -0.7 % · lo normal en un día: ±0.43 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.1 %
+Cierre 1.07 (2026-12-22) · 5 días -0.5 % · lo normal en un día: ±0.44 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
