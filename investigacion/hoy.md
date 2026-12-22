@@ -1,6 +1,6 @@
 # Carpeta del día · 22/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-22 03:48 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-22 04:09 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.71 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo
@@ -24,7 +24,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-22 03:48 UTC. Sigues 
 - 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #7 **SBC** · nota 69.5 · GARP (crecimiento a buen precio)
+- #7 **SBC** · nota 69.6 · GARP (crecimiento a buen precio)
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **MLYS** FDA 22/12: FDA decide sobre lorundrostat (hipertensión) (binaria)

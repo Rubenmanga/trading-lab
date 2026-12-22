@@ -202,6 +202,13 @@ Cierre 59.65 (2026-12-21) · 5 días -0.1 % · lo normal en un día: ±1.87 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
 
+## IBEX · IBEX Limited — ▼ -0.4 % · volumen 0.9x lo normal
+Cierre 62.27 (2026-12-21) · 5 días +3.4 % · lo normal en un día: ±2.09 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
+
 ## AII · American Integrity Insurance Gr — ▼ -2.8 % · volumen 0.7x lo normal
 Cierre 28.82 (2026-12-21) · 5 días +1.3 % · lo normal en un día: ±2.14 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -209,12 +216,14 @@ Cierre 28.82 (2026-12-21) · 5 días +1.3 % · lo normal en un día: ±2.14 %.
 - Analistas que dicen comprar: 80 % de 10.
   - 2026-12-17 · [American Integrity Insurance Group Director Executes Insider Stock Sale](https://www.marketscreener.com/news/american-integrity-insurance-group-insider-sold-shares-worth-624-768-according-to-a-recent-sec-fil-ce7850dcdc88f425)
 
-## IBEX · IBEX Limited — ▼ -0.4 % · volumen 0.9x lo normal
-Cierre 62.27 (2026-12-21) · 5 días +3.4 % · lo normal en un día: ±2.09 %.
+## SBC · SBC Medical Group Holdings Inco — ▼ -0.5 % · volumen 0.9x lo normal
+Cierre 6.43 (2026-12-21) · 5 días -2.0 % · lo normal en un día: ±5.29 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
+- **Qué cambió:** 2 titulares nuevos.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
+- Analistas que dicen comprar: 86 % de 7.
+  - 2026-12-21 · [SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans](https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46)
+  - 2026-12-20 · [3 Things to Know About SBC Medical's Q3](https://finnhub.io/api/news?id=0c588bde10269b0f5959ebdd812dfc0768b170a8034eebd1f47749279e2f0678)
 
 ## PGY · Pagaya Technologies Ltd. — ▼ -5.4 % · volumen 0.7x lo normal
 Cierre 14.94 (2026-12-21) · 5 días +3.3 % · lo normal en un día: ±3.64 %.
@@ -230,12 +239,6 @@ Cierre 30.75 (2026-12-21) · 5 días -5.7 % · lo normal en un día: ±2.72 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
   - 2026-12-17 · [Can Hasbro's Cost Structure Support Consumer Products Margins in 2027?](https://finnhub.io/api/news?id=a4b004a8e9204cb9e5d99ed918997dfd04b4d6a0b22a28f1fc9bc2b77dc5271e)
-
-## CCSI · Consensus Cloud Solutions, Inc. — ▲ +0.1 % · volumen 0.7x lo normal
-Cierre 35.92 (2026-12-21) · 5 días -7.9 % · lo normal en un día: ±2.61 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 90 % de 10.
 
 # Materias primas
 
