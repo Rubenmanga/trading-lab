@@ -52,6 +52,31 @@ def test_cost_sensitivity_always_no_better():
         simulate(f,sig,cost_multiplier=0)
 
 
+def test_cost_multiplier_doubles_spread_and_preserves_trade_identity():
+    d = synthetic(300)
+    # Mantener el precio prácticamente plano después de la señal para forzar
+    # una salida temporal sin tocar stop ni objetivo.
+    base = float(d.loc[201, "open"])
+    for i in range(202, 300):
+        d.loc[i, ["open", "high", "low", "close"]] = [
+            base, base + 0.000005, base - 0.000005, base
+        ]
+    f = prepare(d)
+    sig = pd.DataFrame(0, index=f.index, columns=NAMES, dtype="int8")
+    sig.loc[201, "dema_band"] = 1
+
+    normal = simulate(f, sig, cost_multiplier=1)["dema_band"]
+    doubled = simulate(f, sig, cost_multiplier=2)["dema_band"]
+
+    assert len(normal) == len(doubled) == 1
+    assert normal[["start", "end", "reason", "side"]].to_dict("records") == \\
+           doubled[["start", "end", "reason", "side"]].to_dict("records")
+    # Diferencia exacta: 0,5 pip de spread adicional + 0,30 de slippage
+    # adicional + 0,25 de comisión adicional = 1,05 pips.
+    assert doubled.iloc[0].pips == pytest.approx(normal.iloc[0].pips - 1.05)
+    assert doubled.iloc[0].R < normal.iloc[0].R
+
+
 def test_invalid_spread_rejected():
     d=synthetic()
     d.loc[1,"spread_pips"]=0
