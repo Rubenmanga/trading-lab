@@ -1,6 +1,6 @@
 # Carpeta del día · 23/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-23 03:06 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-23 03:38 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.67 $ está en su zona de entrada (≤ 9.8), potencial 45% hasta objetivo
@@ -29,11 +29,11 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-23 03:06 UTC. Sigues 
 - 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #4 **HRTG** · nota 66.7 · Calidad barata
-- #7 **NRDS** · nota 66.2 · GARP (crecimiento a buen precio)
-- #8 **GSL** · nota 66.1 · Calidad barata
-- #9 **HCSG** · nota 65.7 · Líder en tendencia
-- #10 **EVTC** · nota 64.7 · GARP (crecimiento a buen precio)
+- #4 **WWW** · nota 67.6 · Líder en tendencia
+- #5 **HRTG** · nota 66.0 · Calidad barata
+- #6 **SIBN** · nota 66.0 · GARP (crecimiento a buen precio)
+- #9 **NRDS** · nota 65.7 · GARP (crecimiento a buen precio)
+- #10 **GSL** · nota 65.6 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **DYN** FDA 21/01: FDA decide sobre z-rostudirsen (Duchenne exón 51); datos en DM1 en T1-2027 (binaria)

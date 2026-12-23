@@ -173,18 +173,12 @@ Cierre 30.0 (2026-12-21) · 5 días -1.4 % · lo normal en un día: ±1.68 %.
 
 # Mejores ideas del buscador
 
-## DCTH · Delcath Systems, Inc. — ▼ -2.2 % · volumen 1.0x lo normal
-Cierre 20.43 (2026-12-21) · 5 días +0.1 % · lo normal en un día: ±2.72 %.
+## DFIN · Donnelley Financial Solutions,  — ▲ +0.7 % · volumen 1.9x lo normal
+Cierre 59.65 (2026-12-21) · 5 días -0.1 % · lo normal en un día: ±1.87 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
-- Analistas que dicen comprar: 92 % de 12.
-
-## ASC · Ardmore Shipping Corporation — ▲ +0.8 % · volumen 0.9x lo normal
-Cierre 19.18 (2026-12-21) · 5 días +15.6 % · lo normal en un día: ±3.31 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 86 % de 7.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
+- Analistas que dicen comprar: 89 % de 9.
 
 ## IBEX · IBEX Limited — ▼ -0.4 % · volumen 0.9x lo normal
 Cierre 62.27 (2026-12-21) · 5 días +3.4 % · lo normal en un día: ±2.09 %.
@@ -193,26 +187,6 @@ Cierre 62.27 (2026-12-21) · 5 días +3.4 % · lo normal en un día: ±2.09 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
-## DFIN · Donnelley Financial Solutions,  — ▲ +0.7 % · volumen 1.9x lo normal
-Cierre 59.65 (2026-12-21) · 5 días -0.1 % · lo normal en un día: ±1.87 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
-- Analistas que dicen comprar: 89 % de 9.
-
-## AII · American Integrity Insurance Gr — ▼ -2.8 % · volumen 0.7x lo normal
-Cierre 28.82 (2026-12-21) · 5 días +1.3 % · lo normal en un día: ±2.14 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
-
-## SBC · SBC Medical Group Holdings Inco — ▼ -0.5 % · volumen 0.9x lo normal
-Cierre 6.43 (2026-12-21) · 5 días -2.0 % · lo normal en un día: ±5.29 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
-- Analistas que dicen comprar: 86 % de 7.
-
 ## PGY · Pagaya Technologies Ltd. — ▼ -5.4 % · volumen 0.7x lo normal
 Cierre 14.94 (2026-12-21) · 5 días +3.3 % · lo normal en un día: ±3.64 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
@@ -220,14 +194,39 @@ Cierre 14.94 (2026-12-21) · 5 días +3.3 % · lo normal en un día: ±3.64 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
 - Analistas que dicen comprar: 94 % de 16.
 
-## JAKK · JAKKS Pacific, Inc. — ▼ -6.3 % · volumen 0.8x lo normal
-Cierre 30.75 (2026-12-21) · 5 días -5.7 % · lo normal en un día: ±2.72 %.
-- **Por qué:** Causa probable: «Can Hasbro's $700M Licensing Engine Accelerate Growth in 2027?» (contrato o pedido, 2026-12-22).
+## DCTH · Delcath Systems, Inc. — ▼ -2.2 % · volumen 1.0x lo normal
+Cierre 20.43 (2026-12-21) · 5 días +0.1 % · lo normal en un día: ±2.72 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
+- Analistas que dicen comprar: 92 % de 12.
+
+## NRDS · NerdWallet, Inc. — ▲ +2.5 % · volumen 0.8x lo normal
+Cierre 8.09 (2026-12-21) · 5 días +4.8 % · lo normal en un día: ±2.69 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23 (tras el cierre).
+- Analistas que dicen comprar: 58 % de 12.
+  - 2026-12-18 · [NerdWallet, Inc. Acquires College Finance Company](https://www.wboc.com/online_features/press_releases/mesirow-advises-candidly-on-the-sale-of-its-subsidiary-college-finance-company/article_45a0e7ce-e9a0-5136-8e57-90526c68c516.html) [compra o fusión]
+
+## HCSG · Healthcare Services Group, Inc. — ▲ +0.0 % · volumen 0.7x lo normal
+Cierre 25.4 (2026-12-21) · 5 días +0.8 % · lo normal en un día: ±1.63 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 3 titulares nuevos.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-09 (antes de abrir).
+- Analistas que dicen comprar: 69 % de 13.
+  - 2026-12-22 · [Zacks Value Investor Highlights: HCSG, VSTS and ECG](https://finnhub.io/api/news?id=34754e6539a65c6bfbf93021ef52f93cbbc8bebb79e3d65335bbb0a1e0e62904)
+  - 2026-12-21 · [Screening for Top Value Stocks to Buy in 2027](https://finnhub.io/api/news?id=158ece9c0f1a4d9b079ad32171eadd91479b27612dd5265da5ed1602042da369)
+  - 2026-12-18 · [Bet on Winning DuPont Analysis & Pick 5 Top Stocks](https://finnhub.io/api/news?id=512d5f89fe2516217baa9795e0567a7475ce4914dc7f7a9ed2173ab493151fdd)
+
+## EVTC · Evertec, Inc. — ▲ +2.1 % · volumen 1.0x lo normal
+Cierre 30.08 (2026-12-21) · 5 días +3.0 % · lo normal en un día: ±2.63 %.
+- **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** 2 titulares nuevos.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
-- Analistas que dicen comprar: 88 % de 8.
-  - 2026-12-22 · [Hasbro Was the S&P 500’s Worst Stock Monday, Days Before Christmas](https://finnhub.io/api/news?id=0309ac37fe617e98005619fa980a39c44a10c200b36c9df62ce3235e50397b56)
-  - 2026-12-22 · [Can Hasbro's $700M Licensing Engine Accelerate Growth in 2027?](https://finnhub.io/api/news?id=cc6ea30e981dc37e2110aef6f292ea9ce51e0381ed82550ea70004f6bf785e3e) [contrato o pedido]
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24 (tras el cierre).
+- Analistas que dicen comprar: 69 % de 13.
+  - 2026-12-22 · [Evertec: 3 Key Takeaways for Long-Term Investors](https://finnhub.io/api/news?id=2a5d241b403c36509e970f188cd8b66e9e8a36a9c15520eeba2c81e1a39fddfb)
+  - 2026-12-20 · [EVERTEC (EVTC) On Expansion Hopes Looks Undervalued But Is The Premium Already Priced In](https://finnhub.io/api/news?id=687c4ef82dd45f22bd3378924cdad956951447d292cf2e405269e5731ebbda47)
 
 # Materias primas
 
