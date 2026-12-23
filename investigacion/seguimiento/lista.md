@@ -152,9 +152,10 @@ Cierre 36.55 (2026-12-21) · 5 días +4.4 % · lo normal en un día: ±2.62 %.
 ## GSL · Global Ship Lease — ▲ +1.4 % · volumen 0.9x lo normal
 Cierre 41.13 (2026-12-21) · 5 días +3.2 % · lo normal en un día: ±1.8 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir).
 - Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-22 · [Global Ship Lease: A 7% Yield Backed By Years Of Locked-In Revenue](https://finnhub.io/api/news?id=833403cd6aae1b54a1b564b6262e7d9baf52bd1dfea056d9c6afb467f4811bf2)
 
 ## ANIP · ANI Pharmaceuticals — ▲ +2.0 % · volumen 1.5x lo normal
 Cierre 76.6 (2026-12-21) · 5 días +5.0 % · lo normal en un día: ±2.13 %.

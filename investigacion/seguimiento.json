@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:25:02+00:00",
+ "actualizado": "2026-12-23T03:06:04+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -260,7 +260,7 @@
  },
  "lista": {
   "fecha": "2026-12-21",
-  "hora": "2026-12-23T01:22Z",
+  "hora": "2026-12-23T03:06Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-21",
@@ -303,12 +303,7 @@
       "texto": "FDA / regulador: «ALT's Pemvidutide Wins FDA Breakthrough Tag for AUD, Stock Up 8%»"
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "NOTICIA IMPORTANTE",
-      "texto": "FDA / regulador: «ALT's Pemvidutide Wins FDA Breakthrough Tag for AUD, Stock Up 8%»"
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "NOTICIA IMPORTANTE|FDA / regulador: «ALT's Pemvidutide Wins FDA Break"
     ],
@@ -1023,12 +1018,7 @@
       "texto": "-9.5 % hoy (0.6x lo normal), volumen 0.8x. Hay noticia («What Could SEALSQ (LAES) Change With Its Post Quantum Chip Partnership?», contrato o pedido) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-9.5 % hoy (0.6x lo normal), volumen 0.8x. Hay noticia («What Could SEALSQ (LAES) Change With Its Post Quantum Chip Partnership?», contrato o pedido) pero su tono no cuadra con la dirección del precio: la causa puede ser otra."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-9.5 % hoy (0.6x lo normal), volumen 0.8x. Hay not"
     ],
@@ -2691,8 +2681,10 @@
     "volumen_rel": 0.9,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-01 (antes de abrir)"
     ],
@@ -2714,6 +2706,15 @@
       "url": "https://www.globenewswire.com/news-release/2026/12/22/3425944/0/en/global-ship-lease-announces-retirement-of-director-ian-webber-and-appointment-of-anastasios-pantelias-to-the-board.html",
       "causas": [],
       "nueva": false,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-22",
+      "titulo": "Global Ship Lease: A 7% Yield Backed By Years Of Locked-In Revenue",
+      "fuente": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=833403cd6aae1b54a1b564b6262e7d9baf52bd1dfea056d9c6afb467f4811bf2",
+      "causas": [],
+      "nueva": true,
       "importante": false
      },
      {
@@ -2739,6 +2740,7 @@
      "13 graham value dividend allstars gvas light up december",
      "capital link shipping sectors webinar series  december 2026",
      "container shipping heads into 2027 with strong charter coverage",
+     "global ship lease a 7 yield backed by years of lockedin revenue",
      "global ship lease announces retirement of director ian webber and appo",
      "global ship lease declares quarterly dividend on its 875 series b cumu",
      "global ship lease gsl stock looks undervalued against its current earn",
@@ -3549,7 +3551,7 @@
     "fecha": "2026-12-23",
     "fecha_anterior": "2026-12-22",
     "cierre": 1.07,
-    "cambio_pct": -0.07,
+    "cambio_pct": -0.1,
     "cambio_5d_pct": -0.6,
     "sigma_pct": 0.43,
     "veces_normal": 0.2,
