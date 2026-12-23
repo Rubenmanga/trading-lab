@@ -1,7 +1,7 @@
-# Expedientes por acción (2026-12-22)
+# Expedientes por acción (2026-12-23)
 
-1. 22 empresas seguidas, 978 hechos guardados en total.
-2. Hoy se han añadido 2 hechos nuevos.
+1. 22 empresas seguidas, 979 hechos guardados en total.
+2. Hoy se han añadido 1 hechos nuevos.
 3. Cada hecho trae su fuente (SEC o Yahoo), su fecha y cómo reaccionó el precio a 1, 5 y 20 sesiones.
 4. Sin datos hoy: ninguna.
 5. Los expedientes solo crecen: nada se borra. Es información, no una recomendación.
@@ -9,7 +9,7 @@
 | Empresa | Grupo | Hechos | Último hecho |
 |---|---|---|---|
 | [ALT](ALT/eventos.csv) | cartera | 64 | 2026-12-07 · 1 aviso de compra/venta de directivos (Form 4) |
-| [ANIP](ANIP/eventos.csv) | vigilancia | 61 | 2026-12-21 · Compra o venta de un negocio (8-K 2.01) |
+| [ANIP](ANIP/eventos.csv) | vigilancia | 62 | 2026-12-22 · 1 aviso de compra/venta de directivos (Form 4) |
 | [AXTI](AXTI/eventos.csv) | vigilancia | 65 | 2026-12-15 · 3 avisos de compra/venta de directivos (Form 4) |
 | [BLBD](BLBD/eventos.csv) | vigilancia | 45 | 2026-12-18 · 1 aviso de compra/venta de directivos (Form 4) |
 | [BTQ](BTQ/eventos.csv) | cartera | 19 | 2026-12-02 · Sube 32.4 % en un día (2.6 veces lo normal, volumen x3.8 su media) |
