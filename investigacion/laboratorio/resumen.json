@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,26 +1921,26 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 57,
-    "R_medio": -0.135,
+    "n": 61,
+    "R_medio": -0.194,
     "ic95": [
-     -0.359,
-     0.088
+     -0.41,
+     0.022
     ],
-    "R_alt_medio": -0.135,
-    "aciertos_pct": 43.9,
-    "pf": 0.7,
-    "R_total": -7.7,
-    "peor_caida_R": -12.5,
+    "R_alt_medio": -0.194,
+    "aciertos_pct": 41.0,
+    "pf": 0.6,
+    "R_total": -11.8,
+    "peor_caida_R": -15.6,
     "peor_racha": 7,
     "largos": 0,
-    "cortos": 57,
-    "dias": 16,
-    "ops_dia": 3.56,
+    "cortos": 61,
+    "dias": 17,
+    "ops_dia": 3.59,
     "por_anio": {
      "2026": {
-      "n": 57,
-      "R": -0.135
+      "n": 61,
+      "R": -0.194
      }
     },
     "anios_positivos": 0,
@@ -2537,6 +2537,10 @@
     {
      "f": "2026-12-22",
      "R": -7.72
+    },
+    {
+     "f": "2026-12-23",
+     "R": -11.83
     }
    ],
    "sombra_filtrada": {
@@ -3859,22 +3863,8 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 16,
+ "dias_sombra": 17,
  "ultimas_sombra": [
-  {
-   "fecha": "2026-11-16",
-   "estrategia": "corto_hueco",
-   "simbolo": "AKAN",
-   "lado": "venta",
-   "hora_entrada": "09:35",
-   "entrada": 1.944,
-   "salida": 2.2379,
-   "motivo": "stop",
-   "hora_salida": "09:37:00",
-   "R": -1.031,
-   "ret_pct": -15.467,
-   "hueco": 0.4118
-  },
   {
    "fecha": "2026-11-16",
    "estrategia": "corto_hueco",
@@ -4658,6 +4648,62 @@
    "R": 0.507,
    "ret_pct": 7.602,
    "hueco": 0.3646
+  },
+  {
+   "fecha": "2026-12-23",
+   "estrategia": "corto_hueco",
+   "simbolo": "CRMX",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 2.089,
+   "salida": 2.4047,
+   "motivo": "stop",
+   "hora_salida": "11:02:00",
+   "R": -1.029,
+   "ret_pct": -15.442,
+   "hueco": 0.3059
+  },
+  {
+   "fecha": "2026-12-23",
+   "estrategia": "corto_hueco",
+   "simbolo": "HTCR",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 2.33,
+   "salida": 2.6822,
+   "motivo": "stop",
+   "hora_salida": "14:52:00",
+   "R": -1.027,
+   "ret_pct": -15.408,
+   "hueco": 1.2327
+  },
+  {
+   "fecha": "2026-12-23",
+   "estrategia": "corto_hueco",
+   "simbolo": "JDZG",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.3599,
+   "salida": 1.5655,
+   "motivo": "stop",
+   "hora_salida": "12:13:00",
+   "R": -1.041,
+   "ret_pct": -15.622,
+   "hueco": 0.3318
+  },
+  {
+   "fecha": "2026-12-23",
+   "estrategia": "corto_hueco",
+   "simbolo": "RETO",
+   "lado": "venta",
+   "hora_entrada": "09:42",
+   "entrada": 7.7961,
+   "salida": 8.9745,
+   "motivo": "stop",
+   "hora_salida": "09:48:00",
+   "R": -1.013,
+   "ret_pct": -15.197,
+   "hueco": 0.2954
   }
  ]
 }
