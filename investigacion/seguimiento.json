@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T01:30:35+00:00",
+ "actualizado": "2026-12-24T03:11:22+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -14,14 +14,14 @@
     "tamano_max": "2 %",
     "informe": "investigacion/analisis/ORIC-2026-11-14.md"
    },
-   "fecha": "2026-12-21",
-   "cierre": 8.82,
-   "cambio_dia_pct": 1.0,
-   "ema9": 8.71,
-   "ma50": 9.46,
-   "ma200": 10.59,
-   "rsi": 49.7,
-   "volumen_rel": 1.01,
+   "fecha": "2026-12-22",
+   "cierre": 8.81,
+   "cambio_dia_pct": -0.1,
+   "ema9": 8.73,
+   "ma50": 9.4,
+   "ma200": 10.58,
+   "rsi": 49.5,
+   "volumen_rel": 0.86,
    "minimo_52s": 7.23,
    "maximo_52s": 14.68,
    "divergencia": false,
@@ -33,11 +33,11 @@
    "pistas": [
     "cierra por encima de la EMA 9 (primer síntoma de freno)"
    ],
-   "distancia_entrada_pct": 3.8,
-   "distancia_stop_pct": 35.7,
-   "distancia_confirmacion_pct": -5.2,
-   "potencial_pct": 47.4,
-   "proximos_resultados": null,
+   "distancia_entrada_pct": 3.6,
+   "distancia_stop_pct": 35.5,
+   "distancia_confirmacion_pct": -5.3,
+   "potencial_pct": 47.6,
+   "proximos_resultados": "2027-02-22",
    "historial": [
     {
      "fecha": "2026-11-13",
@@ -248,29 +248,38 @@
     },
     {
      "fecha": "2026-12-21",
-     "cierre": 8.82,
-     "rsi": 49.7,
-     "ema9": 8.71,
-     "ma50": 9.46,
-     "volumen_rel": 1.01,
+     "cierre": "8.82",
+     "rsi": "49.7",
+     "ema9": "8.71",
+     "ma50": "9.46",
+     "volumen_rel": "1.01",
+     "estado": "ATENTO"
+    },
+    {
+     "fecha": "2026-12-22",
+     "cierre": 8.81,
+     "rsi": 49.5,
+     "ema9": 8.73,
+     "ma50": 9.4,
+     "volumen_rel": 0.86,
      "estado": "ATENTO"
     }
    ]
   }
  },
  "lista": {
-  "fecha": "2026-12-22",
-  "hora": "2026-12-24T01:28Z",
+  "fecha": "2026-12-23",
+  "hora": "2026-12-24T03:11Z",
   "mercado": {
    "ticker": "SPY",
-   "fecha": "2026-12-22",
-   "fecha_anterior": "2026-12-21",
-   "cierre": 728.7,
-   "cambio_pct": -0.38,
-   "cambio_5d_pct": 5.8,
-   "sigma_pct": 1.63,
-   "veces_normal": 0.2,
-   "volumen_rel": 0.7
+   "fecha": "2026-12-23",
+   "fecha_anterior": "2026-12-22",
+   "cierre": 734.44,
+   "cambio_pct": 0.79,
+   "cambio_5d_pct": 5.5,
+   "sigma_pct": 1.28,
+   "veces_normal": 0.6,
+   "volumen_rel": 0.6
   },
   "empresas": {
    "ALT": {
@@ -312,14 +321,14 @@
     },
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -463,20 +472,18 @@
     "nombre": "SELLAS Life Sciences",
     "sector": "salud",
     "grupo": "cartera",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 10.13,
-    "cambio_pct": -5.94,
-    "cambio_5d_pct": -11.0,
-    "sigma_pct": 7.55,
-    "veces_normal": 0.8,
-    "volumen_rel": 0.7,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 10.29,
+    "cambio_pct": 1.58,
+    "cambio_5d_pct": -4.0,
+    "sigma_pct": 7.62,
+    "veces_normal": 0.2,
+    "volumen_rel": 0.5,
     "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
     "catalizadores": [
      "Datos de SLS009 (tambiciclib) en el congreso ASH, 12-15 dic: 2026-12-12 (nota de resultados 3T, 12-nov-2026)",
      "Petición de aprobación de GPS a la FDA: prevista en 2027, sin fecha exacta  (nota de SELLAS; sin fecha en la SEC)",
@@ -494,14 +501,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -510,7 +517,7 @@
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=0777c12f21540c8d704b442c11ddafe759efd9c3b6c688f665f09c611d53b6f6",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -585,7 +592,7 @@
      "2026-11-19Colocación de acciones (424B5)"
     ],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "hc wainwright  co reiterates buy rating on solaris resources",
       "sellas life sciences announces positive preliminary phase 2 data showi",
@@ -605,6 +612,7 @@
       "sellas life sciences stock falls on aml data drop  why volatility is i",
       "sellas life sciences to present at the 45th annual jp morgan healthcar",
       "sellas life sls faces a tough road did its trial results disappoint",
+      "sellas life sls soars 170 ytd thanks to this experimental therapy",
       "sellas second leukemia bet and pfizers 2027 outlook lead this weeks bi",
       "sellas sls009 combination shows more than double response rate of stan",
       "sellas to outline 2027 milestones gps sls009 updates at jp morgan conf",
@@ -665,14 +673,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [],
     "vistos": [
@@ -768,14 +776,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -871,14 +879,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -951,14 +959,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [],
     "vistos": [
@@ -1013,12 +1021,7 @@
       "texto": "-11.2 % hoy (0.7x lo normal), volumen 0.6x. Causa probable: «Trading Halt: Halt status updated at 8:55:00 AM ET: Quotation Resumption: News and Resumption Times» (noticia, 2026-12-22)."
      }
     ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-11.2 % hoy (0.7x lo normal), volumen 0.6x. Causa probable: «Trading Halt: Halt status updated at 8:55:00 AM ET: Quotation Resumption: News and Resumption Times» (noticia, 2026-12-22)."
-     }
-    ],
+    "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-11.2 % hoy (0.7x lo normal), volumen 0.6x. Causa "
     ],
@@ -1030,14 +1033,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 669.19,
-     "cambio_pct": -1.3,
-     "cambio_5d_pct": 6.8,
-     "sigma_pct": 2.36,
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 677.26,
+     "cambio_pct": 1.21,
+     "cambio_5d_pct": 6.0,
+     "sigma_pct": 1.87,
      "veces_normal": 0.6,
-     "volumen_rel": 0.7
+     "volumen_rel": 0.6
     },
     "titulares": [
      {
@@ -1358,14 +1361,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 669.19,
-     "cambio_pct": -1.3,
-     "cambio_5d_pct": 6.8,
-     "sigma_pct": 2.36,
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 677.26,
+     "cambio_pct": 1.21,
+     "cambio_5d_pct": 6.0,
+     "sigma_pct": 1.87,
      "veces_normal": 0.6,
-     "volumen_rel": 0.7
+     "volumen_rel": 0.6
     },
     "titulares": [],
     "vistos": [
@@ -1460,14 +1463,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [],
     "vistos": [
@@ -1533,14 +1536,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 669.19,
-     "cambio_pct": -1.3,
-     "cambio_5d_pct": 6.8,
-     "sigma_pct": 2.36,
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 677.26,
+     "cambio_pct": 1.21,
+     "cambio_5d_pct": 6.0,
+     "sigma_pct": 1.87,
      "veces_normal": 0.6,
-     "volumen_rel": 0.7
+     "volumen_rel": 0.6
     },
     "titulares": [],
     "vistos": [
@@ -1641,20 +1644,18 @@
     "nombre": "Cohu",
     "sector": "Tecnología",
     "grupo": "vigilancia",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 39.53,
-    "cambio_pct": -6.5,
-    "cambio_5d_pct": 3.4,
-    "sigma_pct": 5.23,
-    "veces_normal": 1.2,
-    "volumen_rel": 0.7,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 40.08,
+    "cambio_pct": 1.39,
+    "cambio_5d_pct": -2.8,
+    "sigma_pct": 4.71,
+    "veces_normal": 0.3,
+    "volumen_rel": 0.5,
     "grande": false,
-    "porque": "Hay noticia («Nanometrics Q2 EPS $0.21, Inline, Sales $67.6M Beat $65.32M Estimate», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
-    "resumen": "Hay noticia («Nanometrics Q2 EPS $0.21, Inline, Sales $67.6M Beat $65.32M Estimate», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-10 (tras el cierre)"
     ],
@@ -1675,7 +1676,7 @@
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=0785f216e28fd47f1062f667786278a71e417fd2270a1e601e93eab11692b68e",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -1734,7 +1735,7 @@
      "2026-08-12Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "aehr test systems just fell 7 and is down 20 in a month but still up 1",
       "ainos shares are trading lower the company announced interim results f",
@@ -1754,6 +1755,7 @@
       "netlist announces participation in 15th annual nyc summit",
       "new strong buy stocks for december 22nd",
       "qualcomm stock leads the search for us chip winners in ai infrastructu",
+      "should you buy formfactor stock after a 47 decline in six months",
       "uipath posts downbeat q3 results joins guidewire software veeva system",
       "why is cohu cohu down 292 since last earnings report"
      ],
@@ -1770,36 +1772,24 @@
     "nombre": "AXT Inc",
     "sector": "Tecnología",
     "grupo": "vigilancia",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 34.58,
-    "cambio_pct": -15.04,
-    "cambio_5d_pct": 9.2,
-    "sigma_pct": 9.1,
-    "veces_normal": 1.7,
-    "volumen_rel": 1.3,
-    "grande": true,
-    "porque": "Causa probable: «COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall» (noticia, 2026-12-22).",
-    "resumen": "Causa probable: «COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall» (noticia, 2026-12-22).",
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 36.6,
+    "cambio_pct": 5.84,
+    "cambio_5d_pct": 3.8,
+    "sigma_pct": 8.23,
+    "veces_normal": 0.7,
+    "volumen_rel": 0.9,
+    "grande": false,
+    "porque": "Hay noticia («COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
+    "resumen": "Hay noticia («COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall», noticia) pero su tono no cuadra con la dirección del precio: la causa puede ser otra.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
     ],
-    "avisos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-15.0 % hoy (1.7x lo normal), volumen 1.3x. Causa probable: «COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall» (noticia, 2026-12-22)."
-     }
-    ],
-    "avisos_nuevos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-15.0 % hoy (1.7x lo normal), volumen 1.3x. Causa probable: «COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall» (noticia, 2026-12-22)."
-     }
-    ],
-    "avisados": [
-     "MOVIMIENTO GRANDE|-15.0 % hoy (1.7x lo normal), volumen 1.3x. Causa "
-    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
     "problemas": [],
     "nombre_fuente": "AXT, Inc.",
     "recs_pct_compra": 81.8,
@@ -1928,7 +1918,7 @@
      "2026-12-02Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "3 great automation stocks to own in november 2026",
       "3 us chip supply chain stocks that could benefit from new ai export ru",
@@ -2037,17 +2027,17 @@
     "nombre": "Photronics",
     "sector": "Tecnología",
     "grupo": "vigilancia",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 18.77,
-    "cambio_pct": -5.15,
-    "cambio_5d_pct": -1.9,
-    "sigma_pct": 6.55,
-    "veces_normal": 0.8,
-    "volumen_rel": 0.6,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 19.05,
+    "cambio_pct": 1.49,
+    "cambio_5d_pct": -1.2,
+    "sigma_pct": 6.12,
+    "veces_normal": 0.2,
+    "volumen_rel": 0.4,
     "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-23"
@@ -2107,7 +2097,7 @@
      "2026-08-14Fondo grande >5 % (13G)"
     ],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "12 information technology stocks moving in wednesdays intraday session",
       "12 information technology stocks moving in wednesdays premarket sessio",
@@ -2430,14 +2420,14 @@
     "nombre": "Perdoceo Education",
     "sector": "Consumo y finanzas",
     "grupo": "vigilancia",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 28.02,
-    "cambio_pct": 1.3,
-    "cambio_5d_pct": 4.7,
-    "sigma_pct": 1.61,
-    "veces_normal": 0.8,
-    "volumen_rel": 0.8,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 27.95,
+    "cambio_pct": -0.25,
+    "cambio_5d_pct": 4.2,
+    "sigma_pct": 1.62,
+    "veces_normal": 0.2,
+    "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2468,7 +2458,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "how investors may respond to perdoceo education prdo strong value rati",
       "is perdoceo education prdo stock undervalued right now",
@@ -2489,14 +2479,14 @@
     "nombre": "Riley Exploration Permian",
     "sector": "Industria y energía",
     "grupo": "vigilancia",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 36.42,
-    "cambio_pct": -0.36,
-    "cambio_5d_pct": 5.8,
-    "sigma_pct": 2.72,
-    "veces_normal": 0.1,
-    "volumen_rel": 0.8,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 36.26,
+    "cambio_pct": -0.44,
+    "cambio_5d_pct": 6.4,
+    "sigma_pct": 2.65,
+    "veces_normal": 0.2,
+    "volumen_rel": 0.4,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2538,7 +2528,7 @@
      "2026-11-19Inversor activista >5 % (13D)"
     ],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "3 reasons growth investors will love riley exploration permian repx",
       "3 stocks with rising cash flows to fortify your portfolio",
@@ -2570,14 +2560,14 @@
     "nombre": "Global Ship Lease",
     "sector": "Industria y energía",
     "grupo": "vigilancia",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 41.46,
-    "cambio_pct": 0.8,
-    "cambio_5d_pct": 7.4,
-    "sigma_pct": 1.63,
-    "veces_normal": 0.5,
-    "volumen_rel": 0.6,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 41.97,
+    "cambio_pct": 1.23,
+    "cambio_5d_pct": 6.7,
+    "sigma_pct": 1.49,
+    "veces_normal": 0.8,
+    "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2641,7 +2631,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "13 graham value dividend allstars gvas light up december",
       "capital link shipping sectors webinar series  december 2026",
@@ -2667,14 +2657,14 @@
     "nombre": "ANI Pharmaceuticals",
     "sector": "Salud",
     "grupo": "vigilancia",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 77.78,
-    "cambio_pct": 1.54,
-    "cambio_5d_pct": 10.6,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 79.25,
+    "cambio_pct": 1.89,
+    "cambio_5d_pct": 10.4,
     "sigma_pct": 2.13,
-    "veces_normal": 0.7,
-    "volumen_rel": 1.0,
+    "veces_normal": 0.9,
+    "volumen_rel": 0.8,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
@@ -2752,7 +2742,7 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "ani pharmaceuticals anip stock may be undervalued on fresh acquisition",
       "ani pharmaceuticals announces satisfaction of regulatory conditions fo",
@@ -2886,14 +2876,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 669.19,
-     "cambio_pct": -1.3,
-     "cambio_5d_pct": 6.8,
-     "sigma_pct": 2.36,
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 677.26,
+     "cambio_pct": 1.21,
+     "cambio_5d_pct": 6.0,
+     "sigma_pct": 1.87,
      "veces_normal": 0.6,
-     "volumen_rel": 0.7
+     "volumen_rel": 0.6
     },
     "titulares": [],
     "vistos": [
@@ -2985,14 +2975,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 669.19,
-     "cambio_pct": -1.3,
-     "cambio_5d_pct": 6.8,
-     "sigma_pct": 2.36,
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 677.26,
+     "cambio_pct": 1.21,
+     "cambio_5d_pct": 6.0,
+     "sigma_pct": 1.87,
      "veces_normal": 0.6,
-     "volumen_rel": 0.7
+     "volumen_rel": 0.6
     },
     "titulares": [],
     "vistos": [
@@ -3026,20 +3016,18 @@
     "nombre": "Wolverine World Wide, Inc.",
     "sector": "Consumer Cyclical",
     "grupo": "ideas",
-    "fecha": "2026-12-22",
-    "fecha_anterior": "2026-12-21",
-    "cierre": 22.72,
-    "cambio_pct": -2.32,
-    "cambio_5d_pct": 6.4,
-    "sigma_pct": 3.3,
-    "veces_normal": 0.7,
-    "volumen_rel": 0.7,
+    "fecha": "2026-12-23",
+    "fecha_anterior": "2026-12-22",
+    "cierre": 23.02,
+    "cambio_pct": 1.32,
+    "cambio_5d_pct": 2.7,
+    "sigma_pct": 3.16,
+    "veces_normal": 0.4,
+    "volumen_rel": 0.5,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Movimiento normal para esta acción.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-24 (antes de abrir)"
     ],
@@ -3054,14 +3042,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XLY",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 118.08,
-     "cambio_pct": 0.46,
-     "cambio_5d_pct": 3.9,
-     "sigma_pct": 1.43,
-     "veces_normal": 0.3,
-     "volumen_rel": 0.6
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 118.39,
+     "cambio_pct": 0.26,
+     "cambio_5d_pct": 4.5,
+     "sigma_pct": 1.14,
+     "veces_normal": 0.2,
+     "volumen_rel": 0.7
     },
     "titulares": [
      {
@@ -3070,7 +3058,7 @@
       "fuente": "Yahoo",
       "url": "https://finnhub.io/api/news?id=a433318366e63e651916b8f11e52dca9e766fb6773320b89baedc43df15f40ec",
       "causas": [],
-      "nueva": true,
+      "nueva": false,
       "importante": false
      },
      {
@@ -3153,9 +3141,10 @@
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-23",
+     "fecha": "2026-12-22",
      "vistos": [
       "3 top ranked stocks flashing momentum heading into 2027",
+      "4 apparel  footwear stocks to purchase for growth in 2027",
       "best growth stocks to buy for december 22nd",
       "nike vs wolverine which footwear stock is the smarter pick",
       "tapestrys dtc momentum builds on strong customer acquisition",
@@ -3197,14 +3186,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [
      {
@@ -3297,14 +3286,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XBI",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 155.5,
-     "cambio_pct": -1.66,
-     "cambio_5d_pct": 0.3,
-     "sigma_pct": 2.21,
-     "veces_normal": 0.8,
-     "volumen_rel": 1.1
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 157.14,
+     "cambio_pct": 1.05,
+     "cambio_5d_pct": 0.4,
+     "sigma_pct": 2.02,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.8
     },
     "titulares": [],
     "vistos": [
@@ -3358,14 +3347,14 @@
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
-     "fecha": "2026-12-22",
-     "fecha_anterior": "2026-12-21",
-     "cierre": 669.19,
-     "cambio_pct": -1.3,
-     "cambio_5d_pct": 6.8,
-     "sigma_pct": 2.36,
+     "fecha": "2026-12-23",
+     "fecha_anterior": "2026-12-22",
+     "cierre": 677.26,
+     "cambio_pct": 1.21,
+     "cambio_5d_pct": 6.0,
+     "sigma_pct": 1.87,
      "veces_normal": 0.6,
-     "volumen_rel": 0.7
+     "volumen_rel": 0.6
     },
     "titulares": [],
     "vistos": [],
@@ -3450,10 +3439,10 @@
     "fecha": "2026-12-24",
     "fecha_anterior": "2026-12-23",
     "cierre": 1.07,
-    "cambio_pct": -0.23,
-    "cambio_5d_pct": 0.1,
+    "cambio_pct": -0.14,
+    "cambio_5d_pct": 0.2,
     "sigma_pct": 0.41,
-    "veces_normal": 0.6,
+    "veces_normal": 0.3,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

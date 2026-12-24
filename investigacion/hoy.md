@@ -1,39 +1,34 @@
-# Carpeta del día · 23/12/2026
+# Carpeta del día · 24/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-23 03:38 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-24 03:11 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
-- **ZONA DE ENTRADA** · ZVRA a 9.67 $ está en su zona de entrada (≤ 9.8), potencial 45% hasta objetivo
-- **ZONA DE ENTRADA** · COHU a 39.53 $ está en su zona de entrada (≤ 40.0), potencial 47% hasta objetivo
-- **ZONA DE ENTRADA** · AXTI a 34.58 $ está en su zona de entrada (≤ 38.0), potencial 74% hasta objetivo
-- **ZONA DE ENTRADA** · PSIX a 34.52 $ está en su zona de entrada (≤ 35.0), potencial 39% hasta objetivo
-- **TESIS EN PELIGRO** · PLAB a 18.77 $ ha caído bajo el stop de tesis (21.0). Revisar.
-- **TESIS EN PELIGRO** · BLBD a 36.89 $ ha caído bajo el stop de tesis (50.0). Revisar.
-- … y 2 más
+- **ZONA DE ENTRADA** · ZVRA a 9.72 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo
+- **ZONA DE ENTRADA** · AXTI a 36.60 $ está en su zona de entrada (≤ 38.0), potencial 64% hasta objetivo
+- **TESIS EN PELIGRO** · PLAB a 19.05 $ ha caído bajo el stop de tesis (21.0). Revisar.
+- **TESIS EN PELIGRO** · BLBD a 38.01 $ ha caído bajo el stop de tesis (50.0). Revisar.
+- **ZONA DE ENTRADA** · REPX a 36.26 $ está en su zona de entrada (≤ 41.0), potencial 43% hasta objetivo
+- **CATALIZADOR CERCA** · HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 8 días)
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
-- 22/12 **ANIP** · 1 aviso de compra/venta de directivos (Form 4)
+- 23/12 **ZVRA** · 3 avisos de compra/venta de directivos (Form 4)
+- 23/12 **CSTL** · 1 aviso de compra/venta de directivos (Form 4)
+- 22/12 **ANIP** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 1.54 %)
 - 21/12 **ZVRA** · 3 avisos de compra/venta de directivos (Form 4) (1 día: -0.92 %)
 - 21/12 **ANIP** · Compra o venta de un negocio (8-K 2.01) (1 día: 2.02 %)
 
 ## 🎯 Dentro de su zona de entrada
-- **ZVRA** a 9.67 $ ≤ zona 9.8, objetivo 14 (+45 %), stop de tesis 7.7 · comprar_en_zona
-- **COHU** a 39.53 $ ≤ zona 40, objetivo 58 (+47 %), stop de tesis 31 · comprar_en_zona
-- **AXTI** a 34.58 $ ≤ zona 38, objetivo 60 (+74 %), stop de tesis 28 · comprar_en_zona
-- **PSIX** a 34.52 $ ≤ zona 35, objetivo 48 (+39 %), stop de tesis 29 · comprar_en_zona
-- **PLAB** a 18.77 $ ≤ zona 25, objetivo 35 (+86 %), stop de tesis 21 · vigilar
-- **BLBD** a 36.89 $ ≤ zona 58, objetivo 75 (+103 %), stop de tesis 50 · comprar_en_zona
-- … y 1 más
+- **ZVRA** a 9.72 $ ≤ zona 9.8, objetivo 14 (+44 %), stop de tesis 7.7 · comprar_en_zona
+- **AXTI** a 36.60 $ ≤ zona 38, objetivo 60 (+64 %), stop de tesis 28 · comprar_en_zona
+- **PLAB** a 19.05 $ ≤ zona 25, objetivo 35 (+84 %), stop de tesis 21 · vigilar
+- **BLBD** a 38.01 $ ≤ zona 58, objetivo 75 (+97 %), stop de tesis 50 · comprar_en_zona
+- **REPX** a 36.26 $ ≤ entrada calculada 39.75, objetivo 52 (+43 %), stop de tesis 35.5 · comprar_en_zona
 
 ## 📅 Catalizadores en los próximos 14 días
 - 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #4 **WWW** · nota 67.6 · Líder en tendencia
-- #5 **HRTG** · nota 66.0 · Calidad barata
-- #6 **SIBN** · nota 66.0 · GARP (crecimiento a buen precio)
-- #9 **NRDS** · nota 65.7 · GARP (crecimiento a buen precio)
-- #10 **GSL** · nota 65.6 · Calidad barata
+- #10 **HCSG** · nota 65.3 · Líder en tendencia
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **DYN** FDA 21/01: FDA decide sobre z-rostudirsen (Duchenne exón 51); datos en DM1 en T1-2027 (binaria)

@@ -1,153 +1,127 @@
 {
- "actualizado": "2026-12-23T03:38:43+00:00",
+ "actualizado": "2026-12-24T03:11:22+00:00",
  "alertas": [
   {
    "ticker": "ZVRA",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "ZVRA a 9.67 $ está en su zona de entrada (≤ 9.8), potencial 45% hasta objetivo",
-   "precio": 9.67
-  },
-  {
-   "ticker": "COHU",
-   "tipo": "ZONA DE ENTRADA",
-   "mensaje": "COHU a 39.53 $ está en su zona de entrada (≤ 40.0), potencial 47% hasta objetivo",
-   "precio": 39.53
+   "mensaje": "ZVRA a 9.72 $ está en su zona de entrada (≤ 9.8), potencial 44% hasta objetivo",
+   "precio": 9.72
   },
   {
    "ticker": "AXTI",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "AXTI a 34.58 $ está en su zona de entrada (≤ 38.0), potencial 74% hasta objetivo",
-   "precio": 34.58
-  },
-  {
-   "ticker": "PSIX",
-   "tipo": "ZONA DE ENTRADA",
-   "mensaje": "PSIX a 34.52 $ está en su zona de entrada (≤ 35.0), potencial 39% hasta objetivo",
-   "precio": 34.52
+   "mensaje": "AXTI a 36.60 $ está en su zona de entrada (≤ 38.0), potencial 64% hasta objetivo",
+   "precio": 36.599998474121094
   },
   {
    "ticker": "PLAB",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "PLAB a 18.77 $ ha caído bajo el stop de tesis (21.0). Revisar.",
-   "precio": 18.77
+   "mensaje": "PLAB a 19.05 $ ha caído bajo el stop de tesis (21.0). Revisar.",
+   "precio": 19.049999237060547
   },
   {
    "ticker": "BLBD",
    "tipo": "TESIS EN PELIGRO",
-   "mensaje": "BLBD a 36.89 $ ha caído bajo el stop de tesis (50.0). Revisar.",
-   "precio": 36.89
+   "mensaje": "BLBD a 38.01 $ ha caído bajo el stop de tesis (50.0). Revisar.",
+   "precio": 38.01
   },
   {
    "ticker": "REPX",
    "tipo": "ZONA DE ENTRADA",
-   "mensaje": "REPX a 36.42 $ está en su zona de entrada (≤ 41.0), potencial 43% hasta objetivo",
-   "precio": 36.42
+   "mensaje": "REPX a 36.26 $ está en su zona de entrada (≤ 41.0), potencial 43% hasta objetivo",
+   "precio": 36.2599983215332
   },
   {
    "ticker": "HRTG",
    "tipo": "CATALIZADOR CERCA",
-   "mensaje": "HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 9 días)",
-   "precio": 30.9
-  },
-  {
-   "ticker": "LAES",
-   "tipo": "MOVIMIENTO GRANDE",
-   "precio": 2.62,
-   "seguimiento": true,
-   "mensaje": "LAES (2026-12-22): -11.2 % hoy (0.7x lo normal), volumen 0.6x. Causa probable: «Trading Halt: Halt status updated at 8:55:00 AM ET: Quotation Resumption: News and Resumption Times» (noticia, 2026-12-22). Ver pestaña Seguimiento del panel."
-  },
-  {
-   "ticker": "AXTI",
-   "tipo": "MOVIMIENTO GRANDE",
-   "precio": 34.58,
-   "seguimiento": true,
-   "mensaje": "AXTI (2026-12-22): -15.0 % hoy (1.7x lo normal), volumen 1.3x. Causa probable: «COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall» (noticia, 2026-12-22). Ver pestaña Seguimiento del panel."
+   "mensaje": "HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 8 días)",
+   "precio": 30.71
   }
  ],
  "precios": [
   {
    "ticker": "ZVRA",
-   "precio": 9.67,
-   "distancia_zona_pct": -1.3,
-   "potencial_pct": 44.8,
-   "distancia_stop_pct": 25.6
+   "precio": 9.72,
+   "distancia_zona_pct": -0.8,
+   "potencial_pct": 44.0,
+   "distancia_stop_pct": 26.2
   },
   {
    "ticker": "COHU",
-   "precio": 39.53,
-   "distancia_zona_pct": -1.2,
-   "potencial_pct": 46.7,
-   "distancia_stop_pct": 27.5
+   "precio": 40.08000183105469,
+   "distancia_zona_pct": 0.2,
+   "potencial_pct": 44.7,
+   "distancia_stop_pct": 29.3
   },
   {
    "ticker": "AXTI",
-   "precio": 34.58,
-   "distancia_zona_pct": -9.0,
-   "potencial_pct": 73.5,
-   "distancia_stop_pct": 23.5
+   "precio": 36.599998474121094,
+   "distancia_zona_pct": -3.7,
+   "potencial_pct": 63.9,
+   "distancia_stop_pct": 30.7
   },
   {
    "ticker": "PSIX",
-   "precio": 34.52,
-   "distancia_zona_pct": -1.4,
-   "potencial_pct": 39.0,
-   "distancia_stop_pct": 19.0
+   "precio": 39.11,
+   "distancia_zona_pct": 11.7,
+   "potencial_pct": 22.7,
+   "distancia_stop_pct": 34.9
   },
   {
    "ticker": "PLAB",
-   "precio": 18.77,
-   "distancia_zona_pct": -24.9,
-   "potencial_pct": 86.5,
-   "distancia_stop_pct": -10.6
+   "precio": 19.049999237060547,
+   "distancia_zona_pct": -23.8,
+   "potencial_pct": 83.7,
+   "distancia_stop_pct": -9.3
   },
   {
    "ticker": "CSTL",
-   "precio": 35.61,
-   "distancia_zona_pct": 7.9,
-   "potencial_pct": 26.4,
-   "distancia_stop_pct": 27.2
+   "precio": 35.225,
+   "distancia_zona_pct": 6.7,
+   "potencial_pct": 27.8,
+   "distancia_stop_pct": 25.8
   },
   {
    "ticker": "BLBD",
-   "precio": 36.89,
-   "distancia_zona_pct": -36.4,
-   "potencial_pct": 103.3,
-   "distancia_stop_pct": -26.2
+   "precio": 38.01,
+   "distancia_zona_pct": -34.5,
+   "potencial_pct": 97.3,
+   "distancia_stop_pct": -24.0
   },
   {
    "ticker": "PRDO",
-   "precio": 28.02,
-   "distancia_zona_pct": 12.1,
-   "potencial_pct": 21.3,
-   "distancia_stop_pct": 28.8
+   "precio": 27.950000762939453,
+   "distancia_zona_pct": 11.8,
+   "potencial_pct": 21.6,
+   "distancia_stop_pct": 28.5
   },
   {
    "ticker": "REPX",
-   "precio": 36.42,
-   "distancia_zona_pct": -11.2,
-   "potencial_pct": 42.8,
-   "distancia_stop_pct": 2.6
+   "precio": 36.2599983215332,
+   "distancia_zona_pct": -11.6,
+   "potencial_pct": 43.4,
+   "distancia_stop_pct": 2.1
   },
   {
    "ticker": "GSL",
-   "precio": 41.46,
-   "distancia_zona_pct": 2.4,
-   "potencial_pct": 20.6,
-   "distancia_stop_pct": 13.6
+   "precio": 41.970001220703125,
+   "distancia_zona_pct": 3.6,
+   "potencial_pct": 19.1,
+   "distancia_stop_pct": 15.0
   },
   {
    "ticker": "ANIP",
-   "precio": 77.78,
-   "distancia_zona_pct": 8.0,
-   "potencial_pct": 22.1,
-   "distancia_stop_pct": 25.5
+   "precio": 79.25,
+   "distancia_zona_pct": 10.1,
+   "potencial_pct": 19.9,
+   "distancia_stop_pct": 27.8
   },
   {
    "ticker": "HRTG",
-   "precio": 30.9,
-   "distancia_zona_pct": 12.4,
-   "potencial_pct": 23.0,
-   "distancia_stop_pct": 29.1
+   "precio": 30.71,
+   "distancia_zona_pct": 11.7,
+   "potencial_pct": 23.7,
+   "distancia_stop_pct": 28.3
   }
  ]
 }
