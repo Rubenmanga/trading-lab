@@ -182,18 +182,25 @@ Cierre 61.9 (2026-12-22) · 5 días +3.4 % · lo normal en un día: ±2.1 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
-## WWW · Wolverine World Wide, Inc. — ▲ +1.3 % · volumen 0.5x lo normal
-Cierre 23.02 (2026-12-23) · 5 días +2.7 % · lo normal en un día: ±3.16 %.
+## PGY · Pagaya Technologies Ltd. — ▼ -1.4 % · volumen 0.7x lo normal
+Cierre 14.73 (2026-12-22) · 5 días +3.3 % · lo normal en un día: ±3.42 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24 (antes de abrir).
-- Analistas que dicen comprar: 67 % de 15.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
+- Analistas que dicen comprar: 94 % de 16.
 
 ## SIBN · SI-BONE, Inc. — ▲ +0.7 % · volumen 0.7x lo normal
 Cierre 24.62 (2026-12-22) · 5 días +1.9 % · lo normal en un día: ±1.98 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 93 % de 15.
+
+## NRDS · NerdWallet, Inc. — ▼ -0.4 % · volumen 0.7x lo normal
+Cierre 8.06 (2026-12-22) · 5 días +5.6 % · lo normal en un día: ±2.71 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23 (tras el cierre).
+- Analistas que dicen comprar: 58 % de 12.
 
 ## DCTH · Delcath Systems, Inc. — ▲ +0.4 % · volumen 0.8x lo normal
 Cierre 20.51 (2026-12-22) · 5 días -2.1 % · lo normal en un día: ±2.71 %.
@@ -202,19 +209,14 @@ Cierre 20.51 (2026-12-22) · 5 días -2.1 % · lo normal en un día: ±2.71 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 92 % de 12.
 
-## PGY · Pagaya Technologies Ltd. — ▼ -1.4 % · volumen 0.7x lo normal
-Cierre 14.73 (2026-12-22) · 5 días +3.3 % · lo normal en un día: ±3.42 %.
+## HCSG · Healthcare Services Group, Inc. — ▲ +0.1 % · volumen 0.8x lo normal
+Cierre 25.72 (2026-12-23) · 5 días +4.2 % · lo normal en un día: ±1.62 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
-- Analistas que dicen comprar: 94 % de 16.
-
-## NRDS · NerdWallet, Inc. — ▼ -0.4 % · volumen 0.7x lo normal
-Cierre 8.06 (2026-12-22) · 5 días +5.6 % · lo normal en un día: ±2.71 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-23 (tras el cierre).
-- Analistas que dicen comprar: 58 % de 12.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-09 (antes de abrir).
+- Analistas que dicen comprar: 69 % de 13.
+  - 2026-12-22 · [Zacks Value Investor Highlights: HCSG, VSTS and ECG](https://finnhub.io/api/news?id=34754e6539a65c6bfbf93021ef52f93cbbc8bebb79e3d65335bbb0a1e0e62904)
+  - 2026-12-21 · [Screening for Top Value Stocks to Buy in 2027](https://finnhub.io/api/news?id=158ece9c0f1a4d9b079ad32171eadd91479b27612dd5265da5ed1602042da369)
 
 # Materias primas
 
