@@ -2,14 +2,14 @@
  "actualizado": "2026-12-24",
  "stop_pct": 10.0,
  "bot": {
-  "n": 2,
-  "R_medio": -0.253,
+  "n": 3,
+  "R_medio": -0.171,
   "R_total": -0.51,
-  "aciertos_pct": 50.0,
-  "margen95": 1.465,
-  "abiertas": 1,
+  "aciertos_pct": 33.3,
+  "margen95": 0.861,
+  "abiertas": 0,
   "stops_supuestos": 1,
-  "ret_pct_medio": -2.52,
+  "ret_pct_medio": -1.71,
   "dias": 3,
   "primer_dia": "2026-12-15"
  },
@@ -33,7 +33,7 @@
  },
  "decision": {
   "estado": "pronto",
-  "texto": "Solo 2 operaciónes cerradas: es demasiado pronto, con tan pocas cualquier resultado puede ser suerte. Se decide el 15-02-2027.",
+  "texto": "Solo 3 operaciónes cerradas: es demasiado pronto, con tan pocas cualquier resultado puede ser suerte. Se decide el 15-02-2027.",
   "fecha": "2027-02-15",
   "dias": 53,
   "ops_min": 40,
@@ -63,9 +63,9 @@
    "simbolo": "XIFR",
    "hueco": 0.9701,
    "entrada": 10.82,
-   "estado": "abierta",
-   "resultado_pct": null,
-   "R": null
+   "estado": "cerrada",
+   "resultado_pct": -0.09,
+   "R": -0.009
   }
  ],
  "alpaca": {}
