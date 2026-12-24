@@ -1,7 +1,7 @@
-# Expedientes por acción (2026-12-23)
+# Expedientes por acción (2026-12-24)
 
-1. 22 empresas seguidas, 979 hechos guardados en total.
-2. Hoy se han añadido 1 hechos nuevos.
+1. 22 empresas seguidas, 981 hechos guardados en total.
+2. Hoy se han añadido 2 hechos nuevos.
 3. Cada hecho trae su fuente (SEC o Yahoo), su fecha y cómo reaccionó el precio a 1, 5 y 20 sesiones.
 4. Sin datos hoy: ninguna.
 5. Los expedientes solo crecen: nada se borra. Es información, no una recomendación.
@@ -14,7 +14,7 @@
 | [BLBD](BLBD/eventos.csv) | vigilancia | 45 | 2026-12-18 · 1 aviso de compra/venta de directivos (Form 4) |
 | [BTQ](BTQ/eventos.csv) | cartera | 19 | 2026-12-02 · Sube 32.4 % en un día (2.6 veces lo normal, volumen x3.8 su media) |
 | [COHU](COHU/eventos.csv) | vigilancia | 46 | 2026-12-17 · 1 aviso de compra/venta de directivos (Form 4) |
-| [CSTL](CSTL/eventos.csv) | vigilancia | 83 | 2026-12-16 · 3 avisos de compra/venta de directivos (Form 4) |
+| [CSTL](CSTL/eventos.csv) | vigilancia | 84 | 2026-12-23 · 1 aviso de compra/venta de directivos (Form 4) |
 | [GSL](GSL/eventos.csv) | vigilancia | 9 | 2026-10-15 · 1 aviso de compra/venta de directivos (Form 4) |
 | [HRTG](HRTG/eventos.csv) | vigilancia | 45 | 2026-12-03 · Cambio de directivos o consejeros (8-K 5.02) |
 | [KURA](KURA/eventos.csv) | cartera | 49 | 2026-12-09 · Registro para vender acciones nuevas (S-3) |
@@ -29,4 +29,4 @@
 | [SLS](SLS/eventos.csv) | cartera | 45 | 2026-12-11 · 1 aviso de compra/venta de directivos (Form 4) |
 | [SVRA](SVRA/eventos.csv) | cartera | 29 | 2026-12-15 · 8 avisos de compra/venta de directivos (Form 4) |
 | [ZURA](ZURA/eventos.csv) | cartera | 48 | 2026-12-17 · Sube 13.3 % en un día (3.1 veces lo normal, volumen x2.4 su media) |
-| [ZVRA](ZVRA/eventos.csv) | vigilancia | 38 | 2026-12-21 · 3 avisos de compra/venta de directivos (Form 4) |
+| [ZVRA](ZVRA/eventos.csv) | vigilancia | 39 | 2026-12-23 · 3 avisos de compra/venta de directivos (Form 4) |
