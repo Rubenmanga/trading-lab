@@ -1,7 +1,7 @@
-# Radar de fases III · 2026-12-24
+# Radar de fases III · 2026-12-25
 
 **Resumen en 5 líneas**
-1. 1354 ensayos de fase 3 de empresas terminan entre hace 4 meses y dentro de 12; 130 son de 92 empresas cotizadas de menos de 8.000 M$.
+1. 1351 ensayos de fase 3 de empresas terminan entre hace 4 meses y dentro de 12; 131 son de 93 empresas cotizadas de menos de 8.000 M$.
 2. 27 pueden dar datos en los próximos 90 días.
 3. Mejor nota: MLTX (81/100, Sonelokimab, Risankizumab).
 4. ⚠️ Alto riesgo: el día de los datos la acción puede subir +80 % o caer −70 %. El stop no protege.
@@ -11,31 +11,31 @@ _Fuentes: ClinicalTrials.gov (fechas del ensayo), SEC (caja), Yahoo (precio y ta
 
 | # | ticker | nota | prob. aprox. | lectura est. | fármaco | enfermedad | cap. M$ | caja (meses) | ensayo |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | MLTX | 81 | 62 % | 2027-04-05 | Sonelokimab, Risankizumab | Arthritis, Psoriatic | 1223 | 30 | [NCT06641089](https://clinicaltrials.gov/study/NCT06641089) |
-| 2 | XFOR | 81 | 70 % | 2028-03-15 | Mavorixafor | Neutropenia | 280 | 26 | [NCT06056297](https://clinicaltrials.gov/study/NCT06056297) |
-| 3 | LBRX | 77 | 55 % | 2027-09-14 | LB-102 (50 mg tablet), LB-102  | Schizophrenia | 1372 | 138 | [NCT07363577](https://clinicaltrials.gov/study/NCT07363577) |
-| 4 | TRVI | 77 | 60 % | 2027-11-14 | NAL ER | Idiopathic Pulmonary Fibrosis | 2190 | 85 | [NCT07868419](https://clinicaltrials.gov/study/NCT07868419) |
-| 5 | NAMS | 77 | 60 % | 2028-02-14 | obicetrapib 10 mg + ezetimibe  | Lipidemia, Coronary Artery Disease, Plaq | 2812 | 51 | [NCT06305559](https://clinicaltrials.gov/study/NCT06305559) |
-| 6 | NAMS | 77 | 60 % | 2028-03-15 | Obicetrapib | Atherosclerotic Cardiovascular Disease | 2812 | 51 | [NCT05202509](https://clinicaltrials.gov/study/NCT05202509) |
-| 7 | VTVT | 76 | 60 % | 2027-07-15 | Cadisegliatin 800 mg QD, Cadis | Diabetes Mellitus, Type 1 | 89 | 37 | [NCT06334133](https://clinicaltrials.gov/study/NCT06334133) |
-| 8 | TTRX | 75 | 62 % | 2027-04-21 | GX-03 | Eczema Atopic Dermatitis, Eczema, Atopic | 163 | 44 | [NCT07355075](https://clinicaltrials.gov/study/NCT07355075) |
+| 1 | MLTX | 81 | 62 % | 2027-04-05 | Sonelokimab, Risankizumab | Arthritis, Psoriatic | 1230 | 30 | [NCT06641089](https://clinicaltrials.gov/study/NCT06641089) |
+| 2 | XFOR | 81 | 70 % | 2028-03-15 | Mavorixafor | Neutropenia | 276 | 26 | [NCT06056297](https://clinicaltrials.gov/study/NCT06056297) |
+| 3 | LBRX | 77 | 55 % | 2027-09-14 | LB-102 (50 mg tablet), LB-102  | Schizophrenia | 1382 | 138 | [NCT07363577](https://clinicaltrials.gov/study/NCT07363577) |
+| 4 | TRVI | 77 | 60 % | 2027-11-14 | NAL ER | Idiopathic Pulmonary Fibrosis | 2141 | 85 | [NCT07868419](https://clinicaltrials.gov/study/NCT07868419) |
+| 5 | NAMS | 77 | 60 % | 2028-02-14 | obicetrapib 10 mg + ezetimibe  | Lipidemia, Coronary Artery Disease, Plaq | 2776 | 51 | [NCT06305559](https://clinicaltrials.gov/study/NCT06305559) |
+| 6 | NAMS | 77 | 60 % | 2028-03-15 | Obicetrapib | Atherosclerotic Cardiovascular Disease | 2776 | 51 | [NCT05202509](https://clinicaltrials.gov/study/NCT05202509) |
+| 7 | VTVT | 76 | 60 % | 2027-07-15 | Cadisegliatin 800 mg QD, Cadis | Diabetes Mellitus, Type 1 | 86 | 37 | [NCT06334133](https://clinicaltrials.gov/study/NCT06334133) |
+| 8 | TTRX | 75 | 62 % | 2027-04-21 | GX-03 | Eczema Atopic Dermatitis, Eczema, Atopic | 166 | 44 | [NCT07355075](https://clinicaltrials.gov/study/NCT07355075) |
 | 9 | AVIR | 74 | 70 % | 2027-03-16 | Bemnifosbuvir-Ruzasvir, Sofosb | HEPATITIS C VIRUS CHRONIC INFECTION, Hep | 312 | 17 | [NCT07037277](https://clinicaltrials.gov/study/NCT07037277) |
-| 10 | FDMT | 74 | 58 % | 2027-09-14 | 4D-150 IVT (3E10 vg/eye), EYLE | Macular Neovascularization Secondary to  | 529 | 34 | [NCT06864988](https://clinicaltrials.gov/study/NCT06864988) |
-| 11 | VKTX | 74 | 60 % | 2027-09-30 | VK2735 | Weight Loss | 3587 | 41 | [NCT07104500](https://clinicaltrials.gov/study/NCT07104500) |
-| 12 | FDMT | 74 | 58 % | 2028-02-14 | 4D-150 IVT (3E10 vg/eye), EYLE | Neovascular Age-Related Macular Degenera | 529 | 34 | [NCT07064759](https://clinicaltrials.gov/study/NCT07064759) |
-| 13 | CMPX | 73 | 48 % | 2027-11-30 | CTX-009, Paclitaxel | Biliary Tract Cancer, Cholangiocarcinoma | 151 | 40 | [NCT05506943](https://clinicaltrials.gov/study/NCT05506943) |
-| 14 | QUIT | 72 | 52 % | 2027-02-14 | Cytisinicline | Vaping Cessation | 561 | 14 | [NCT07392125](https://clinicaltrials.gov/study/NCT07392125) |
-| 15 | CRDL | 72 | 60 % | 2027-09-29 | CardiolRx | Recurrent Pericarditis | 100 | — | [NCT06708299](https://clinicaltrials.gov/study/NCT06708299) |
-| 16 | IRD | 72 | 58 % | 2027-11-14 | 0.75% Phentolamine Ophthalmic  | Vision Loss Night, Vision Disorders | 573 | 30 | [NCT07140783](https://clinicaltrials.gov/study/NCT07140783) |
-| 17 | AXSM | 72 | 58 % | 2028-03-15 | AXS-05 (dextromethorphan-bupro | Smoking Cessation | 7596 | 40 | [NCT07766655](https://clinicaltrials.gov/study/NCT07766655) |
-| 18 | IVA | 71 | 60 % | 2026-12-29 | IVA337 | NASH - Nonalcoholic Steatohepatitis | 160 | — | [NCT04849728](https://clinicaltrials.gov/study/NCT04849728) |
+| 10 | FDMT | 74 | 58 % | 2027-09-14 | 4D-150 IVT (3E10 vg/eye), EYLE | Macular Neovascularization Secondary to  | 534 | 34 | [NCT06864988](https://clinicaltrials.gov/study/NCT06864988) |
+| 11 | VKTX | 74 | 60 % | 2027-09-30 | VK2735 | Weight Loss | 3669 | 41 | [NCT07104500](https://clinicaltrials.gov/study/NCT07104500) |
+| 12 | FDMT | 74 | 58 % | 2028-02-14 | 4D-150 IVT (3E10 vg/eye), EYLE | Neovascular Age-Related Macular Degenera | 534 | 34 | [NCT07064759](https://clinicaltrials.gov/study/NCT07064759) |
+| 13 | CMPX | 73 | 48 % | 2027-11-30 | CTX-009, Paclitaxel | Biliary Tract Cancer, Cholangiocarcinoma | 145 | 40 | [NCT05506943](https://clinicaltrials.gov/study/NCT05506943) |
+| 14 | QUIT | 72 | 52 % | 2027-02-14 | Cytisinicline | Vaping Cessation | 544 | 14 | [NCT07392125](https://clinicaltrials.gov/study/NCT07392125) |
+| 15 | CRDL | 72 | 60 % | 2027-09-29 | CardiolRx | Recurrent Pericarditis | 102 | — | [NCT06708299](https://clinicaltrials.gov/study/NCT06708299) |
+| 16 | IRD | 72 | 58 % | 2027-11-14 | 0.75% Phentolamine Ophthalmic  | Vision Loss Night, Vision Disorders | 578 | 30 | [NCT07140783](https://clinicaltrials.gov/study/NCT07140783) |
+| 17 | AXSM | 72 | 58 % | 2028-03-15 | AXS-05 (dextromethorphan-bupro | Smoking Cessation | 7539 | 40 | [NCT07766655](https://clinicaltrials.gov/study/NCT07766655) |
+| 18 | IVA | 71 | 60 % | 2026-12-29 | IVA337 | NASH - Nonalcoholic Steatohepatitis | 149 | — | [NCT04849728](https://clinicaltrials.gov/study/NCT04849728) |
 | 19 | DBVT | 71 | 65 % | 2027-02-14 | DBV712 250 mcg | Allergy, Peanut Allergy | 552 | 16 | [NCT07003919](https://clinicaltrials.gov/study/NCT07003919) |
-| 20 | CYTK | 71 | 60 % | 2027-12-15 | Omecamtiv Mecarbil (OM) | Heart Failure, Heart Failure With Reduce | 7038 | 27 | [NCT06736574](https://clinicaltrials.gov/study/NCT06736574) |
-| 21 | NERV | 71 | 55 % | 2028-03-15 | Roluperidone, risperidone, ari | Negative Symptoms of Schizophrenia | 95 | 68 | [NCT07565428](https://clinicaltrials.gov/study/NCT07565428) |
+| 20 | CYTK | 71 | 60 % | 2027-12-15 | Omecamtiv Mecarbil (OM) | Heart Failure, Heart Failure With Reduce | 7029 | 27 | [NCT06736574](https://clinicaltrials.gov/study/NCT06736574) |
+| 21 | NERV | 71 | 55 % | 2028-03-15 | Roluperidone, risperidone, ari | Negative Symptoms of Schizophrenia | 96 | 68 | [NCT07565428](https://clinicaltrials.gov/study/NCT07565428) |
 | 22 | NTLA | 71 | 68 % | 2028-03-15 | NTLA-2001 | Transthyretin Amyloidosis (ATTR) With Ca | 1336 | 14 | [NCT06128629](https://clinicaltrials.gov/study/NCT06128629) |
-| 23 | OCUL | 70 | 58 % | 2027-04-09 | OTX-TKI, Aflibercept, Afliberc | Neovascular Age-related Macular Degenera | 1236 | 31 | [NCT06495918](https://clinicaltrials.gov/study/NCT06495918) |
-| 24 | OCUL | 70 | 58 % | 2027-06-14 | Intravitreal injection of axit | Non-Proliferative Diabetic Retinopathy | 1236 | 31 | [NCT07235085](https://clinicaltrials.gov/study/NCT07235085) |
-| 25 | NGEN | 70 | 58 % | 2027-10-14 | NVG-291 | Chronic Spinal Cord Injury | 231 | — | [NCT07799532](https://clinicaltrials.gov/study/NCT07799532) |
+| 23 | OCUL | 70 | 58 % | 2027-04-09 | OTX-TKI, Aflibercept, Afliberc | Neovascular Age-related Macular Degenera | 1230 | 31 | [NCT06495918](https://clinicaltrials.gov/study/NCT06495918) |
+| 24 | OCUL | 70 | 58 % | 2027-06-14 | Intravitreal injection of axit | Non-Proliferative Diabetic Retinopathy | 1230 | 31 | [NCT07235085](https://clinicaltrials.gov/study/NCT07235085) |
+| 25 | NGEN | 70 | 58 % | 2027-10-14 | NVG-291 | Chronic Spinal Cord Injury | 235 | — | [NCT07799532](https://clinicaltrials.gov/study/NCT07799532) |
 
 ## Decisiones de la FDA ya con fecha (selección de salud 30-nov)
 
