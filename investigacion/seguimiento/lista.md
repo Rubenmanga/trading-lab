@@ -169,6 +169,20 @@ Cierre 30.88 (2026-12-24) · 5 días +2.4 % · lo normal en un día: ±1.85 %.
 
 # Mejores ideas del buscador
 
+## ASC · Ardmore Shipping Corporation — ▲ +0.3 % · volumen 0.2x lo normal
+Cierre 19.99 (2026-12-24) · 5 días +11.2 % · lo normal en un día: ±3.29 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- Analistas que dicen comprar: 86 % de 7.
+  - 2026-12-23 · [Notice of the General Meetings of 29 January 2027](https://finnhub.io/api/news?id=888fb530670a6d1ba50865dfd99bf5ecc9679333bda68610eb1175b69fc0b0ef)
+
+## DCTH · Delcath Systems, Inc. — ▲ +0.4 % · volumen 0.5x lo normal
+Cierre 20.22 (2026-12-24) · 5 días -4.4 % · lo normal en un día: ±2.56 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
+- Analistas que dicen comprar: 92 % de 12.
+
 ## IBEX · IBEX Limited — ▼ -0.2 % · volumen 0.1x lo normal
 Cierre 61.18 (2026-12-24) · 5 días -2.6 % · lo normal en un día: ±1.82 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -183,32 +197,27 @@ Cierre 59.49 (2026-12-24) · 5 días -0.8 % · lo normal en un día: ±1.86 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
 
-## WWW · Wolverine World Wide, Inc. — ▲ +1.1 % · volumen 0.3x lo normal
-Cierre 23.27 (2026-12-24) · 5 días -1.6 % · lo normal en un día: ±3.19 %.
+## AII · American Integrity Insurance Gr — ▲ +0.6 % · volumen 0.2x lo normal
+Cierre 29.45 (2026-12-24) · 5 días +3.5 % · lo normal en un día: ±2.07 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24 (antes de abrir).
-- Analistas que dicen comprar: 67 % de 15.
+- Analistas que dicen comprar: 80 % de 10.
 
-## SBC · SBC Medical Group Holdings Inco — ▼ -1.1 % · volumen 0.3x lo normal
-Cierre 6.33 (2026-12-24) · 5 días -0.9 % · lo normal en un día: ±3.53 %.
+## JAKK · JAKKS Pacific, Inc. — ▲ +0.9 % · volumen 0.3x lo normal
+Cierre 31.13 (2026-12-24) · 5 días -5.4 % · lo normal en un día: ±2.81 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
-- Analistas que dicen comprar: 86 % de 7.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
+- Analistas que dicen comprar: 88 % de 8.
+  - 2026-12-22 · [Hasbro Was the S&P 500’s Worst Stock Monday, Days Before Christmas](https://finnhub.io/api/news?id=0309ac37fe617e98005619fa980a39c44a10c200b36c9df62ce3235e50397b56)
+  - 2026-12-22 · [Can Hasbro's $700M Licensing Engine Accelerate Growth in 2027?](https://finnhub.io/api/news?id=cc6ea30e981dc37e2110aef6f292ea9ce51e0381ed82550ea70004f6bf785e3e) [contrato o pedido]
 
-## SIBN · SI-BONE, Inc. — ▼ -0.5 % · volumen 0.3x lo normal
-Cierre 25.27 (2026-12-24) · 5 días +3.3 % · lo normal en un día: ±1.87 %.
+## CCSI · Consensus Cloud Solutions, Inc. — ▲ +0.8 % · volumen 0.2x lo normal
+Cierre 35.68 (2026-12-24) · 5 días +2.4 % · lo normal en un día: ±2.38 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 93 % de 15.
-
-## DCTH · Delcath Systems, Inc. — ▲ +0.4 % · volumen 0.5x lo normal
-Cierre 20.22 (2026-12-24) · 5 días -4.4 % · lo normal en un día: ±2.56 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
-- Analistas que dicen comprar: 92 % de 12.
+- **Qué cambió:** 1 titular nuevo.
+- Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-24 · [Missed Consensus Cloud Solutions (CCSI)'s Run? What Holders Had To Believe](https://finnhub.io/api/news?id=ea0d2a13b380fc6a88eaa00efd60bae0dae2194c2cbdd8499555bea1b4dea7c0)
 
 ## PGY · Pagaya Technologies Ltd. — ▲ +1.7 % · volumen 0.5x lo normal
 Cierre 14.89 (2026-12-24) · 5 días -2.2 % · lo normal en un día: ±2.81 %.
@@ -222,7 +231,7 @@ Cierre 14.89 (2026-12-24) · 5 días -2.2 % · lo normal en un día: ±2.81 %.
 # Materias primas
 
 ## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.3 %
-Cierre 1.07 (2026-12-25) · 5 días -0.3 % · lo normal en un día: ±0.41 %.
+Cierre 1.07 (2026-12-25) · 5 días -0.2 % · lo normal en un día: ±0.41 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T03:18:36+00:00",
+ "actualizado": "2026-12-25T03:35:35+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -279,7 +279,7 @@
  },
  "lista": {
   "fecha": "2026-12-24",
-  "hora": "2026-12-25T03:18Z",
+  "hora": "2026-12-25T03:35Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-24",
@@ -2827,6 +2827,145 @@
      "resultados_recientes": null
     }
    },
+   "ASC": {
+    "nombre": "Ardmore Shipping Corporation",
+    "sector": "Industrials",
+    "grupo": "ideas",
+    "fecha": "2026-12-24",
+    "fecha_anterior": "2026-12-23",
+    "cierre": 19.99,
+    "cambio_pct": 0.3,
+    "cambio_5d_pct": 11.2,
+    "sigma_pct": 3.29,
+    "veces_normal": 0.1,
+    "volumen_rel": 0.2,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
+    "catalizadores": [],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Ardmore Shipping Corp",
+    "recs_pct_compra": 85.7,
+    "recs_n": 7,
+    "proximos_resultados": null,
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLI",
+     "fecha": "2026-12-24",
+     "fecha_anterior": "2026-12-23",
+     "cierre": 169.66,
+     "cambio_pct": 0.65,
+     "cambio_5d_pct": 3.7,
+     "sigma_pct": 1.43,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.3
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-23",
+      "titulo": "Notice of the General Meetings of 29 January 2027",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=888fb530670a6d1ba50865dfd99bf5ecc9679333bda68610eb1175b69fc0b0ef",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "notice of the general meetings of 29 january 2027"
+    ],
+    "sec_vistos": [
+     "2026-07-27Fondo grande >5 % (13G)"
+    ],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
+   "DCTH": {
+    "nombre": "Delcath Systems, Inc.",
+    "sector": "salud",
+    "grupo": "ideas",
+    "fecha": "2026-12-24",
+    "fecha_anterior": "2026-12-23",
+    "cierre": 20.22,
+    "cambio_pct": 0.4,
+    "cambio_5d_pct": -4.4,
+    "sigma_pct": 2.56,
+    "veces_normal": 0.2,
+    "volumen_rel": 0.5,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre)",
+     "Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos)"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Delcath Systems, Inc",
+    "recs_pct_compra": 91.7,
+    "recs_n": 12,
+    "proximos_resultados": "2027-02-22",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XBI",
+     "fecha": "2026-12-24",
+     "fecha_anterior": "2026-12-23",
+     "cierre": 157.14,
+     "cambio_pct": 0.0,
+     "cambio_5d_pct": -2.1,
+     "sigma_pct": 1.44,
+     "veces_normal": 0.0,
+     "volumen_rel": 0.4
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-24",
+      "titulo": "Are You Looking for a Top Momentum Pick? Why Delcath Systems, Inc. (DCTH) is a Great Choice",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d69b1ee86af07c6174a1bbf2db04dadd4877bc1b40f3808de274f32ea9efab59",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "are you looking for a top momentum pick why delcath systems inc dcth i",
+     "recent price trend in delcath systems dcth is your friend heres why"
+    ],
+    "sec_vistos": [
+     "2026-07-28Fondo grande >5 % (13G)",
+     "2026-10-27Fondo grande >5 % (13G)"
+    ],
+    "anterior": {
+     "fecha": "2026-12-23",
+     "vistos": [
+      "are you looking for a top momentum pick why delcath systems inc dcth i",
+      "recent price trend in delcath systems dcth is your friend heres why"
+     ],
+     "sec_vistos": [
+      "2026-07-28Fondo grande >5 % (13G)",
+      "2026-10-27Fondo grande >5 % (13G)"
+     ],
+     "recs_pct_compra": 91.7,
+     "proximos_resultados": "2027-02-22",
+     "resultados_recientes": null
+    }
+   },
    "IBEX": {
     "nombre": "IBEX Limited",
     "sector": "Technology",
@@ -2993,16 +3132,67 @@
      "resultados_recientes": null
     }
    },
-   "WWW": {
-    "nombre": "Wolverine World Wide, Inc.",
+   "AII": {
+    "nombre": "American Integrity Insurance Gr",
+    "sector": "Financial Services",
+    "grupo": "ideas",
+    "fecha": "2026-12-24",
+    "fecha_anterior": "2026-12-23",
+    "cierre": 29.45,
+    "cambio_pct": 0.58,
+    "cambio_5d_pct": 3.5,
+    "sigma_pct": 2.07,
+    "veces_normal": 0.3,
+    "volumen_rel": 0.2,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "American Integrity Insurance Group Inc",
+    "recs_pct_compra": 80.0,
+    "recs_n": 10,
+    "proximos_resultados": null,
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLF",
+     "fecha": "2026-12-24",
+     "fecha_anterior": "2026-12-23",
+     "cierre": 56.1,
+     "cambio_pct": 1.04,
+     "cambio_5d_pct": 3.4,
+     "sigma_pct": 1.06,
+     "veces_normal": 1.0,
+     "volumen_rel": 0.3
+    },
+    "titulares": [],
+    "vistos": [],
+    "sec_vistos": [
+     "2026-10-02Registro para vender acciones (S-3)"
+    ],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
+   "JAKK": {
+    "nombre": "JAKKS Pacific, Inc.",
     "sector": "Consumer Cyclical",
     "grupo": "ideas",
     "fecha": "2026-12-24",
     "fecha_anterior": "2026-12-23",
-    "cierre": 23.27,
-    "cambio_pct": 1.09,
-    "cambio_5d_pct": -1.6,
-    "sigma_pct": 3.19,
+    "cierre": 31.13,
+    "cambio_pct": 0.87,
+    "cambio_5d_pct": -5.4,
+    "sigma_pct": 2.81,
     "veces_normal": 0.3,
     "volumen_rel": 0.3,
     "grande": false,
@@ -3010,16 +3200,16 @@
     "resumen": "Sin cambios: movimiento normal y nada nuevo.",
     "cambios": [],
     "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-24 (antes de abrir)"
+     "Resultados (fecha estimada por Finnhub) el 2027-02-17"
     ],
     "avisos": [],
     "avisos_nuevos": [],
     "avisados": [],
     "problemas": [],
-    "nombre_fuente": "Wolverine World Wide, Inc.",
-    "recs_pct_compra": 66.7,
-    "recs_n": 15,
-    "proximos_resultados": "2027-02-24",
+    "nombre_fuente": "JAKKS Pacific Inc",
+    "recs_pct_compra": 87.5,
+    "recs_n": 8,
+    "proximos_resultados": "2027-02-17",
     "resultados_recientes": null,
     "referencia": {
      "ticker": "XLY",
@@ -3034,377 +3224,103 @@
     },
     "titulares": [
      {
-      "fecha": "2026-12-24",
-      "titulo": "FIGS Stock Soars 70% in Three Months: Should You Stay Invested?",
+      "fecha": "2026-12-22",
+      "titulo": "Hasbro Was the S&P 500’s Worst Stock Monday, Days Before Christmas",
       "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5a27065bf9dacb9909570204c27c1122fdddd66004be641583f3d611a52b451e",
+      "url": "https://finnhub.io/api/news?id=0309ac37fe617e98005619fa980a39c44a10c200b36c9df62ce3235e50397b56",
       "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-24",
-      "titulo": "Best Growth Stocks to Buy for December 24th",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=01bab4698dbb86f0b488460e78149d80d731a0854e05dd14343d84003518e7c6",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-24",
-      "titulo": "The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d8e6800533b451eb90946e1613767290742b056eac9e09ccc382a8075663a427",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-23",
-      "titulo": "4 Apparel & Footwear Stocks to Purchase for Growth in 2027",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a433318366e63e651916b8f11e52dca9e766fb6773320b89baedc43df15f40ec",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-23",
-      "titulo": "Zacks Investment Ideas feature highlights: Crane, Grid Dynamics and Wolverine",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=85e6745b246cf632e09bdad300cc59721b6de017ed63916c83eb1f8a912e7800",
-      "causas": [],
-      "nueva": false,
+      "nueva": true,
       "importante": false
      },
      {
       "fecha": "2026-12-22",
-      "titulo": "Wolverine World Wide, Inc. Appoints Felicia Williams to Board of Directors",
-      "fuente": "fiscal.ai",
-      "url": "https://www.businesswire.com/newsroom/industry/retail/online-retail",
+      "titulo": "Can Hasbro's $700M Licensing Engine Accelerate Growth in 2027?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cc6ea30e981dc37e2110aef6f292ea9ce51e0381ed82550ea70004f6bf785e3e",
       "causas": [
-       "directivos"
+       "contrato o pedido"
       ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-22",
-      "titulo": "3 Top Ranked Stocks Flashing Momentum Heading Into 2027",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1a61dd270d3aec8ae79cc7635d8aa8659c4c96c2922d4a48e29c948b4b698176",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-22",
-      "titulo": "NIKE vs. Wolverine: Which Footwear Stock Is the Smarter Pick?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f241c8be0238ad1fb2c9a1c92362f96f348f62d7c0e3fff305c167b5164cd725",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-22",
-      "titulo": "Tapestry's DTC Momentum Builds on Strong Customer Acquisition",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e4760da726c0949fb3611b371e8cb95d7e6b5506475da9b8b183bfa4ee9455d2",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-22",
-      "titulo": "Best Growth Stocks to Buy for December 22nd",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e698e5e78f220f25e7908fd8347e9220a8cae64eb51808f4ba2c98878d9c82b7",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-21",
-      "titulo": "Wolverine Worldwide Appoints Felicia Williams to its Board of Directors",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c70e85f317d42628517a03da6c6937f57e5309fb07dfcfc9af9fb3fef56a3293",
-      "causas": [
-       "directivos"
-      ],
-      "nueva": false,
+      "nueva": true,
       "importante": false
      }
     ],
     "vistos": [
-     "3 top ranked stocks flashing momentum heading into 2027",
-     "4 apparel  footwear stocks to purchase for growth in 2027",
-     "best growth stocks to buy for december 22nd",
-     "best growth stocks to buy for december 24th",
-     "figs stock soars 70 in three months should you stay invested",
-     "nike vs wolverine which footwear stock is the smarter pick",
-     "tapestrys dtc momentum builds on strong customer acquisition",
-     "the zacks analyst blog highlights abercrombie  fitch ralph lauren wolv",
-     "wolverine world wide inc appoints felicia williams to board of directo",
-     "wolverine worldwide appoints felicia williams to its board of director",
-     "zacks investment ideas feature highlights crane grid dynamics and wolv"
+     "can hasbros 700m licensing engine accelerate growth in 2027",
+     "hasbro was the sp 500s worst stock monday days before christmas"
     ],
-    "sec_vistos": [],
+    "sec_vistos": [
+     "2026-07-14Fondo grande >5 % (13G)",
+     "2026-07-28Fondo grande >5 % (13G)"
+    ],
     "anterior": {
-     "fecha": "2026-12-23",
-     "vistos": [
-      "3 top ranked stocks flashing momentum heading into 2027",
-      "4 apparel  footwear stocks to purchase for growth in 2027",
-      "best growth stocks to buy for december 22nd",
-      "best growth stocks to buy for december 24th",
-      "figs stock soars 70 in three months should you stay invested",
-      "nike vs wolverine which footwear stock is the smarter pick",
-      "tapestrys dtc momentum builds on strong customer acquisition",
-      "the zacks analyst blog highlights abercrombie  fitch ralph lauren wolv",
-      "wolverine world wide inc appoints felicia williams to board of directo",
-      "wolverine worldwide appoints felicia williams to its board of director",
-      "zacks investment ideas feature highlights crane grid dynamics and wolv"
-     ],
-     "sec_vistos": [],
-     "recs_pct_compra": 66.7,
-     "proximos_resultados": "2027-02-24",
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
      "resultados_recientes": null
     }
    },
-   "SBC": {
-    "nombre": "SBC Medical Group Holdings Inco",
-    "sector": "Industrials",
+   "CCSI": {
+    "nombre": "Consensus Cloud Solutions, Inc.",
+    "sector": "Technology",
     "grupo": "ideas",
     "fecha": "2026-12-24",
     "fecha_anterior": "2026-12-23",
-    "cierre": 6.33,
-    "cambio_pct": -1.09,
-    "cambio_5d_pct": -0.9,
-    "sigma_pct": 3.53,
+    "cierre": 35.68,
+    "cambio_pct": 0.79,
+    "cambio_5d_pct": 2.4,
+    "sigma_pct": 2.38,
     "veces_normal": 0.3,
-    "volumen_rel": 0.3,
+    "volumen_rel": 0.2,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-03-25"
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
     ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "SBC Medical Group Holdings Inc",
-    "recs_pct_compra": 85.7,
-    "recs_n": 7,
-    "proximos_resultados": "2027-03-25",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "XLI",
-     "fecha": "2026-12-24",
-     "fecha_anterior": "2026-12-23",
-     "cierre": 169.66,
-     "cambio_pct": 0.65,
-     "cambio_5d_pct": 3.7,
-     "sigma_pct": 1.43,
-     "veces_normal": 0.5,
-     "volumen_rel": 0.3
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-21",
-      "titulo": "SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-20",
-      "titulo": "3 Things to Know About SBC Medical's Q3",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0c588bde10269b0f5959ebdd812dfc0768b170a8034eebd1f47749279e2f0678",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "3 things to know about sbc medicals q3",
-     "sbc medical group posts 35 revenue growth outlines longevity and ai pl"
-    ],
-    "sec_vistos": [],
-    "anterior": {
-     "fecha": "2026-12-23",
-     "vistos": [
-      "3 things to know about sbc medicals q3",
-      "sbc medical group posts 35 revenue growth outlines longevity and ai pl"
-     ],
-     "sec_vistos": [],
-     "recs_pct_compra": 85.7,
-     "proximos_resultados": "2027-03-25",
-     "resultados_recientes": null
-    }
-   },
-   "SIBN": {
-    "nombre": "SI-BONE, Inc.",
-    "sector": "salud",
-    "grupo": "ideas",
-    "fecha": "2026-12-24",
-    "fecha_anterior": "2026-12-23",
-    "cierre": 25.27,
-    "cambio_pct": -0.51,
-    "cambio_5d_pct": 3.3,
-    "sigma_pct": 1.87,
-    "veces_normal": 0.3,
-    "volumen_rel": 0.3,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
     "catalizadores": [],
     "avisos": [],
     "avisos_nuevos": [],
     "avisados": [],
     "problemas": [],
-    "nombre_fuente": "Si-bone, Inc",
-    "recs_pct_compra": 93.3,
-    "recs_n": 15,
+    "nombre_fuente": "Consensus Cloud Solutions Inc",
+    "recs_pct_compra": 90.0,
+    "recs_n": 10,
     "proximos_resultados": null,
     "resultados_recientes": null,
     "referencia": {
-     "ticker": "XBI",
+     "ticker": "QQQ",
      "fecha": "2026-12-24",
      "fecha_anterior": "2026-12-23",
-     "cierre": 157.14,
-     "cambio_pct": 0.0,
-     "cambio_5d_pct": -2.1,
-     "sigma_pct": 1.44,
-     "veces_normal": 0.0,
-     "volumen_rel": 0.4
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-23",
-      "titulo": "Piper Sandler Adjusts Price Target on SI-BONE to $30 From $25",
-      "fuente": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-si-bone-to-30-from-25-maintains-overweight-rating-ce7959dadc8afe26",
-      "causas": [
-       "analistas"
-      ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-23",
-      "titulo": "Piper Sandler Maintains Overweight on SI-BONE, Raises Price Target to $30",
-      "fuente": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=89e8f189f8ecc1b5196d99d39e29ef68f82292c874d7e4bce7627ab5021a6d1b",
-      "causas": [
-       "analistas"
-      ],
-      "nueva": false,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "piper sandler adjusts price target on sibone to 30 from 25",
-     "piper sandler maintains overweight on sibone raises price target to 30",
-     "truist securities maintains buy on sibone raises price target to 32",
-     "truist securities raises sibone price target to 3200"
-    ],
-    "sec_vistos": [
-     "2026-08-14Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-23",
-     "vistos": [
-      "piper sandler adjusts price target on sibone to 30 from 25",
-      "piper sandler maintains overweight on sibone raises price target to 30",
-      "truist securities maintains buy on sibone raises price target to 32",
-      "truist securities raises sibone price target to 3200"
-     ],
-     "sec_vistos": [
-      "2026-08-14Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 93.3,
-     "proximos_resultados": null,
-     "resultados_recientes": null
-    }
-   },
-   "DCTH": {
-    "nombre": "Delcath Systems, Inc.",
-    "sector": "salud",
-    "grupo": "ideas",
-    "fecha": "2026-12-24",
-    "fecha_anterior": "2026-12-23",
-    "cierre": 20.22,
-    "cambio_pct": 0.4,
-    "cambio_5d_pct": -4.4,
-    "sigma_pct": 2.56,
-    "veces_normal": 0.2,
-    "volumen_rel": 0.5,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre)",
-     "Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos)"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Delcath Systems, Inc",
-    "recs_pct_compra": 91.7,
-    "recs_n": 12,
-    "proximos_resultados": "2027-02-22",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "XBI",
-     "fecha": "2026-12-24",
-     "fecha_anterior": "2026-12-23",
-     "cierre": 157.14,
-     "cambio_pct": 0.0,
-     "cambio_5d_pct": -2.1,
-     "sigma_pct": 1.44,
-     "veces_normal": 0.0,
+     "cierre": 680.84,
+     "cambio_pct": 0.53,
+     "cambio_5d_pct": 2.0,
+     "sigma_pct": 1.81,
+     "veces_normal": 0.3,
      "volumen_rel": 0.4
     },
     "titulares": [
      {
       "fecha": "2026-12-24",
-      "titulo": "Are You Looking for a Top Momentum Pick? Why Delcath Systems, Inc. (DCTH) is a Great Choice",
+      "titulo": "Missed Consensus Cloud Solutions (CCSI)'s Run? What Holders Had To Believe",
       "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d69b1ee86af07c6174a1bbf2db04dadd4877bc1b40f3808de274f32ea9efab59",
+      "url": "https://finnhub.io/api/news?id=ea0d2a13b380fc6a88eaa00efd60bae0dae2194c2cbdd8499555bea1b4dea7c0",
       "causas": [],
-      "nueva": false,
+      "nueva": true,
       "importante": false
      }
     ],
     "vistos": [
-     "are you looking for a top momentum pick why delcath systems inc dcth i",
-     "recent price trend in delcath systems dcth is your friend heres why"
+     "missed consensus cloud solutions ccsis run what holders had to believe"
     ],
-    "sec_vistos": [
-     "2026-07-28Fondo grande >5 % (13G)",
-     "2026-10-27Fondo grande >5 % (13G)"
-    ],
+    "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-23",
-     "vistos": [
-      "are you looking for a top momentum pick why delcath systems inc dcth i",
-      "recent price trend in delcath systems dcth is your friend heres why"
-     ],
-     "sec_vistos": [
-      "2026-07-28Fondo grande >5 % (13G)",
-      "2026-10-27Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 91.7,
-     "proximos_resultados": "2027-02-22",
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
      "resultados_recientes": null
     }
    },
@@ -3509,10 +3425,10 @@
     "fecha": "2026-12-25",
     "fecha_anterior": "2026-12-24",
     "cierre": 1.07,
-    "cambio_pct": 0.26,
-    "cambio_5d_pct": -0.3,
+    "cambio_pct": 0.29,
+    "cambio_5d_pct": -0.2,
     "sigma_pct": 0.41,
-    "veces_normal": 0.6,
+    "veces_normal": 0.7,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
