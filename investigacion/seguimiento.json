@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T03:35:35+00:00",
+ "actualizado": "2026-12-25T20:20:18+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -279,7 +279,7 @@
  },
  "lista": {
   "fecha": "2026-12-24",
-  "hora": "2026-12-25T03:35Z",
+  "hora": "2026-12-25T20:17Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-24",
@@ -1958,8 +1958,10 @@
     "volumen_rel": 0.7,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-01"
     ],
@@ -1973,13 +1975,26 @@
     "proximos_resultados": "2027-03-01",
     "resultados_recientes": null,
     "referencia": null,
-    "titulares": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-25",
+      "titulo": "Power Solutions International: The Margin Recovery Changed My Mind (Upgrade)",
+      "fuente": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=86e61836b812da906eb2555ae627d6956283261d79e7cdca0ad146a926b6e3aa",
+      "causas": [
+       "analistas"
+      ],
+      "nueva": true,
+      "importante": false
+     }
+    ],
     "vistos": [
      "accelerated mobile power announces 17gw fleet expansion following sist",
      "director fuzhang yu resigns from power solutions international board",
      "jiwen james zhang resigns from power solutions international board",
      "polar power receives initial purchase order for 50 evmc30k mobile fast",
      "power solutions international inc appoints robert losier as interim cf",
+     "power solutions international the margin recovery changed my mind upgr",
      "why should mpwr stock holders watch one number"
     ],
     "sec_vistos": [],
@@ -2251,8 +2266,10 @@
     "volumen_rel": 0.1,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-02"
     ],
@@ -2272,7 +2289,17 @@
      "ventas_esperadas": 560325096
     },
     "referencia": null,
-    "titulares": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-25",
+      "titulo": "Blue Bird Corp (NASDAQ:BLBD): Affordable Growth With Strong Quality and Valuation Metrics",
+      "fuente": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=e5b7508df3f2ae3537a046a9d2198270433288257355fa3986b828afbc10123e",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
     "vistos": [
      "10 industrials stocks moving in thursdays premarket session",
      "12 industrials stocks moving in thursdays intraday session",
@@ -2292,6 +2319,7 @@
      "blue bird blbd stock still looks undervalued after its 207 run",
      "blue bird calls 2027 an investment year stock drops 16 rapid earnings",
      "blue bird corp blbd q4 2026 earnings call highlights record fiscal 202",
+     "blue bird corp nasdaqblbd affordable growth with strong quality and va",
      "blue bird corp nasdaqblbd slumps after revenue beat as fiscal 2027 inv",
      "blue bird corporation issues fiscal 2027 outlook and faces securities",
      "blue bird corporation issues fiscal 2027 outlook and receives analyst",
@@ -3132,6 +3160,79 @@
      "resultados_recientes": null
     }
    },
+   "SBC": {
+    "nombre": "SBC Medical Group Holdings Inco",
+    "sector": "Industrials",
+    "grupo": "ideas",
+    "fecha": "2026-12-24",
+    "fecha_anterior": "2026-12-23",
+    "cierre": 6.33,
+    "cambio_pct": -1.09,
+    "cambio_5d_pct": -0.9,
+    "sigma_pct": 3.53,
+    "veces_normal": 0.3,
+    "volumen_rel": 0.3,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-03-25"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "SBC Medical Group Holdings Inc",
+    "recs_pct_compra": 85.7,
+    "recs_n": 7,
+    "proximos_resultados": "2027-03-25",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLI",
+     "fecha": "2026-12-24",
+     "fecha_anterior": "2026-12-23",
+     "cierre": 169.66,
+     "cambio_pct": 0.65,
+     "cambio_5d_pct": 3.7,
+     "sigma_pct": 1.43,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.3
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-21",
+      "titulo": "SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-20",
+      "titulo": "3 Things to Know About SBC Medical's Q3",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0c588bde10269b0f5959ebdd812dfc0768b170a8034eebd1f47749279e2f0678",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "3 things to know about sbc medicals q3",
+     "sbc medical group posts 35 revenue growth outlines longevity and ai pl"
+    ],
+    "sec_vistos": [],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
    "AII": {
     "nombre": "American Integrity Insurance Gr",
     "sector": "Financial Services",
@@ -3323,99 +3424,6 @@
      "proximos_resultados": null,
      "resultados_recientes": null
     }
-   },
-   "PGY": {
-    "nombre": "Pagaya Technologies Ltd.",
-    "sector": "Technology",
-    "grupo": "ideas",
-    "fecha": "2026-12-24",
-    "fecha_anterior": "2026-12-23",
-    "cierre": 14.89,
-    "cambio_pct": 1.71,
-    "cambio_5d_pct": -2.2,
-    "sigma_pct": 2.81,
-    "veces_normal": 0.6,
-    "volumen_rel": 0.5,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Movimiento normal para esta acción.",
-    "cambios": [
-     "2 titulares nuevos"
-    ],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre)"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Pagaya Technologies Ltd.",
-    "recs_pct_compra": 93.8,
-    "recs_n": 16,
-    "proximos_resultados": "2027-02-03",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "QQQ",
-     "fecha": "2026-12-24",
-     "fecha_anterior": "2026-12-23",
-     "cierre": 680.84,
-     "cambio_pct": 0.53,
-     "cambio_5d_pct": 2.0,
-     "sigma_pct": 1.81,
-     "veces_normal": 0.3,
-     "volumen_rel": 0.4
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-24",
-      "titulo": "B. Riley Lowers Price Target on Pagaya Technologies to $36",
-      "fuente": "fiscal.ai",
-      "url": "https://www.marketscreener.com/news/b-riley-lowers-price-target-on-pagaya-technologies-to-36-from-38-keeps-buy-rating-ce7959dbd88cf42c",
-      "causas": [
-       "analistas"
-      ],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-24",
-      "titulo": "Pagaya Technologies Ltd. (PGY) Surpasses Market Returns: Some Facts Worth Knowing",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ac3805f432fb15197570054d3354c54b0c9c56c016d987ee343d10ac317398b0",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-24",
-      "titulo": "Pagaya Positioned for Recovery in Network Volume Growth in Second Half of 2027, B. Riley Says",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5e29a03e59346fb190990de434ff96e3967653f8dd5018df9c66b2e48e56d2fb",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "b riley lowers price target on pagaya technologies to 36",
-     "pagaya positioned for recovery in network volume growth in second half",
-     "pagaya technologies ltd pgy surpasses market returns some facts worth"
-    ],
-    "sec_vistos": [
-     "2026-11-16Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-23",
-     "vistos": [
-      "b riley lowers price target on pagaya technologies to 36"
-     ],
-     "sec_vistos": [
-      "2026-11-16Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 93.8,
-     "proximos_resultados": "2027-02-03",
-     "resultados_recientes": null
-    }
    }
   },
   "materias_primas": {
@@ -3425,10 +3433,10 @@
     "fecha": "2026-12-25",
     "fecha_anterior": "2026-12-24",
     "cierre": 1.07,
-    "cambio_pct": 0.29,
-    "cambio_5d_pct": -0.2,
+    "cambio_pct": 0.39,
+    "cambio_5d_pct": -0.1,
     "sigma_pct": 0.41,
-    "veces_normal": 0.7,
+    "veces_normal": 0.9,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

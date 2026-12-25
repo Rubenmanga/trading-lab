@@ -107,9 +107,10 @@ Cierre 35.21 (2026-12-24) · 5 días -8.7 % · lo normal en un día: ±7.36 %.
 ## PSIX · Power Solutions International — ▼ -0.6 % · volumen 0.7x lo normal
 Cierre 38.88 (2026-12-24) · 5 días +9.2 % · lo normal en un día: ±5.75 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-01.
 - Analistas que dicen comprar: 89 % de 9.
+  - 2026-12-25 · [Power Solutions International: The Margin Recovery Changed My Mind (Upgrade)](https://finnhub.io/api/news?id=86e61836b812da906eb2555ae627d6956283261d79e7cdca0ad146a926b6e3aa) [analistas]
 
 ## PLAB · Photronics — ▼ -0.2 % · volumen 0.2x lo normal
 Cierre 19.02 (2026-12-24) · 5 días -4.5 % · lo normal en un día: ±6.0 %.
@@ -128,9 +129,10 @@ Cierre 35.08 (2026-12-24) · 5 días -4.3 % · lo normal en un día: ±3.09 %.
 ## BLBD · Blue Bird — ▼ -0.2 % · volumen 0.1x lo normal
 Cierre 37.92 (2026-12-24) · 5 días +3.1 % · lo normal en un día: ±6.06 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-02.
 - Analistas que dicen comprar: 93 % de 15.
+  - 2026-12-25 · [Blue Bird Corp (NASDAQ:BLBD): Affordable Growth With Strong Quality and Valuation Metrics](https://finnhub.io/api/news?id=e5b7508df3f2ae3537a046a9d2198270433288257355fa3986b828afbc10123e)
 
 ## PRDO · Perdoceo Education — ▼ -0.6 % · volumen 0.3x lo normal
 Cierre 27.77 (2026-12-24) · 5 días +2.1 % · lo normal en un día: ±1.58 %.
@@ -197,6 +199,15 @@ Cierre 59.49 (2026-12-24) · 5 días -0.8 % · lo normal en un día: ±1.86 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
 
+## SBC · SBC Medical Group Holdings Inco — ▼ -1.1 % · volumen 0.3x lo normal
+Cierre 6.33 (2026-12-24) · 5 días -0.9 % · lo normal en un día: ±3.53 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
+- Analistas que dicen comprar: 86 % de 7.
+  - 2026-12-21 · [SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans](https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46)
+  - 2026-12-20 · [3 Things to Know About SBC Medical's Q3](https://finnhub.io/api/news?id=0c588bde10269b0f5959ebdd812dfc0768b170a8034eebd1f47749279e2f0678)
+
 ## AII · American Integrity Insurance Gr — ▲ +0.6 % · volumen 0.2x lo normal
 Cierre 29.45 (2026-12-24) · 5 días +3.5 % · lo normal en un día: ±2.07 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -219,19 +230,10 @@ Cierre 35.68 (2026-12-24) · 5 días +2.4 % · lo normal en un día: ±2.38 %.
 - Analistas que dicen comprar: 90 % de 10.
   - 2026-12-24 · [Missed Consensus Cloud Solutions (CCSI)'s Run? What Holders Had To Believe](https://finnhub.io/api/news?id=ea0d2a13b380fc6a88eaa00efd60bae0dae2194c2cbdd8499555bea1b4dea7c0)
 
-## PGY · Pagaya Technologies Ltd. — ▲ +1.7 % · volumen 0.5x lo normal
-Cierre 14.89 (2026-12-24) · 5 días -2.2 % · lo normal en un día: ±2.81 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 2 titulares nuevos.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
-- Analistas que dicen comprar: 94 % de 16.
-  - 2026-12-24 · [Pagaya Technologies Ltd. (PGY) Surpasses Market Returns: Some Facts Worth Knowing](https://finnhub.io/api/news?id=ac3805f432fb15197570054d3354c54b0c9c56c016d987ee343d10ac317398b0)
-  - 2026-12-24 · [Pagaya Positioned for Recovery in Network Volume Growth in Second Half of 2027, B. Riley Says](https://finnhub.io/api/news?id=5e29a03e59346fb190990de434ff96e3967653f8dd5018df9c66b2e48e56d2fb)
-
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.3 %
-Cierre 1.07 (2026-12-25) · 5 días -0.2 % · lo normal en un día: ±0.41 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.4 %
+Cierre 1.07 (2026-12-25) · 5 días -0.1 % · lo normal en un día: ±0.41 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
