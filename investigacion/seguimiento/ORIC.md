@@ -1,21 +1,21 @@
-# Seguimiento diario de ORIC · 2026-12-22
+# Seguimiento diario de ORIC · 2026-12-24
 
 ## Resumen (5 líneas)
 1. **Estado: ATENTO.** Se acerca el momento: está en soporte o empieza a frenar. Aún falta la señal; mirar cada día.
-2. Cierre 8.81 $ (-0.1 % en el día). RSI 49.5 · EMA 9 8.73 $ · media 50 9.4 $.
+2. Cierre 8.81 $ (-0.9 % en el día). RSI 49.5 · EMA 9 8.77 $ · media 50 9.29 $.
 3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -5.3 %).
-4. Pistas de hoy: cierra por encima de la EMA 9 (primer síntoma de freno).
+4. Pistas de hoy: cierra por encima de la EMA 9 (primer síntoma de freno); baja con poco volumen (la venta se está secando).
 5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 35.5 %) · objetivo 13 $ (potencial 47.6 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
 | Cierre ($) | 8.81 |
-| EMA 9 | 8.73 |
-| Media 50 | 9.4 |
-| Media 200 | 10.58 |
+| EMA 9 | 8.77 |
+| Media 50 | 9.29 |
+| Media 200 | 10.54 |
 | RSI 14 | 49.5 |
-| Volumen frente a su media de 20 días | 0.86 |
+| Volumen frente a su media de 20 días | 0.25 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
@@ -27,11 +27,11 @@
 - Analistas que dicen comprar: 90.9 % (cambio en 3 meses: 0.9 puntos)
 - Sentimiento de directivos (MSPR 3 meses): -29.3
 - 2026-11-29 · [ORIC Pharmaceuticals: Running The Nubeqa Playbook In The PRC2 Race](https://finnhub.io/api/news?id=973aa4b3f37645b714f264da465c3e6049fe79f512b24d98bb6c58f2d6974217)
-- 2026-11-24 · [ORIC Pharmaceuticals (ORIC) Stock Is Up 12.5% Today Without Company News](https://finnhub.io/api/news?id=e836d621efbd4c21934571b435be1ccde994ee17ac71f5e11366b59633339340)
 
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
+| 2026-12-24 | 8.81 | 49.5 | 8.77 | 0.25 | ATENTO |
 | 2026-12-22 | 8.81 | 49.5 | 8.73 | 0.86 | ATENTO |
 | 2026-12-21 | 8.82 | 49.7 | 8.71 | 1.01 | ATENTO |
 | 2026-12-18 | 8.73 | 48.6 | 8.68 | 2.02 | ATENTO |
@@ -46,7 +46,6 @@
 | 2026-12-07 | 8.8 | 46.9 | 8.84 | 0.54 | ESPERAR |
 | 2026-12-04 | 9.06 | 49.5 | 8.85 | 0.61 | ATENTO |
 | 2026-12-03 | 9.44 | 53.6 | 8.8 | 0.89 | SEÑAL DE ENTRADA |
-| 2026-12-02 | 9.24 | 51.8 | 8.61 | 0.25 | ATENTO |
 
 Plan completo: [investigacion/analisis/ORIC-2026-11-14.md](../../investigacion/analisis/ORIC-2026-11-14.md)
 
