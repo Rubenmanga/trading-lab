@@ -158,9 +158,10 @@ Cierre 42.05 (2026-12-24) · 5 días +4.4 % · lo normal en un día: ±1.5 %.
 ## ANIP · ANI Pharmaceuticals — ▼ -0.8 % · volumen 0.4x lo normal
 Cierre 78.58 (2026-12-24) · 5 días +8.5 % · lo normal en un día: ±2.15 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre).
 - Analistas que dicen comprar: 79 % de 14.
+  - 2026-12-25 · [ANI Pharmaceuticals (ANIP) Stock Trades Near Fair Value After Its 68% Run](https://finnhub.io/api/news?id=4ef56866b209d642525be877a0e2d5fb361b797714178058b072452f2e4d95b3)
 
 ## HRTG · Heritage Insurance — ▲ +0.6 % · volumen 0.2x lo normal
 Cierre 30.88 (2026-12-24) · 5 días +2.4 % · lo normal en un día: ±1.85 %.

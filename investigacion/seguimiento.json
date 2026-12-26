@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:12:52+00:00",
+ "actualizado": "2026-12-26T02:51:47+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -279,7 +279,7 @@
  },
  "lista": {
   "fecha": "2026-12-24",
-  "hora": "2026-12-26T01:10Z",
+  "hora": "2026-12-26T02:52Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-24",
@@ -2656,8 +2656,10 @@
     "volumen_rel": 0.4,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-25 (tras el cierre)"
     ],
@@ -2672,6 +2674,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2026-12-25",
+      "titulo": "ANI Pharmaceuticals (ANIP) Stock Trades Near Fair Value After Its 68% Run",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4ef56866b209d642525be877a0e2d5fb361b797714178058b072452f2e4d95b3",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-21",
       "titulo": "ANI Pharmaceuticals Declares Tender Offer for Egetis Therapeutics Unconditional",
@@ -2717,6 +2728,7 @@
     ],
     "vistos": [
      "ani pharmaceuticals anip stock may be undervalued on fresh acquisition",
+     "ani pharmaceuticals anip stock trades near fair value after its 68 run",
      "ani pharmaceuticals announces satisfaction of regulatory conditions fo",
      "ani pharmaceuticals declares tender offer for egetis therapeutics unco",
      "ani pharmaceuticals inc form 4 filing",
