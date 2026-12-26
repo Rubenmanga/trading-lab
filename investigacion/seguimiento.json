@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:51:47+00:00",
+ "actualizado": "2026-12-26T03:20:39+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -279,7 +279,7 @@
  },
  "lista": {
   "fecha": "2026-12-24",
-  "hora": "2026-12-26T02:52Z",
+  "hora": "2026-12-26T03:20Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-24",
@@ -2997,6 +2997,120 @@
      "resultados_recientes": null
     }
    },
+   "SBC": {
+    "nombre": "SBC Medical Group Holdings Inco",
+    "sector": "Industrials",
+    "grupo": "ideas",
+    "fecha": "2026-12-24",
+    "fecha_anterior": "2026-12-23",
+    "cierre": 6.33,
+    "cambio_pct": -1.09,
+    "cambio_5d_pct": -0.9,
+    "sigma_pct": 3.53,
+    "veces_normal": 0.3,
+    "volumen_rel": 0.3,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-03-25"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "SBC Medical Group Holdings Inc",
+    "recs_pct_compra": 85.7,
+    "recs_n": 7,
+    "proximos_resultados": "2027-03-25",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLI",
+     "fecha": "2026-12-24",
+     "fecha_anterior": "2026-12-23",
+     "cierre": 169.66,
+     "cambio_pct": 0.65,
+     "cambio_5d_pct": 3.7,
+     "sigma_pct": 1.43,
+     "veces_normal": 0.5,
+     "volumen_rel": 0.3
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-21",
+      "titulo": "SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "sbc medical group posts 35 revenue growth outlines longevity and ai pl"
+    ],
+    "sec_vistos": [],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
+   "AII": {
+    "nombre": "American Integrity Insurance Gr",
+    "sector": "Financial Services",
+    "grupo": "ideas",
+    "fecha": "2026-12-24",
+    "fecha_anterior": "2026-12-23",
+    "cierre": 29.45,
+    "cambio_pct": 0.58,
+    "cambio_5d_pct": 3.5,
+    "sigma_pct": 2.07,
+    "veces_normal": 0.3,
+    "volumen_rel": 0.2,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "American Integrity Insurance Group Inc",
+    "recs_pct_compra": 80.0,
+    "recs_n": 10,
+    "proximos_resultados": null,
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLF",
+     "fecha": "2026-12-24",
+     "fecha_anterior": "2026-12-23",
+     "cierre": 56.1,
+     "cambio_pct": 1.04,
+     "cambio_5d_pct": 3.4,
+     "sigma_pct": 1.06,
+     "veces_normal": 1.0,
+     "volumen_rel": 0.3
+    },
+    "titulares": [],
+    "vistos": [],
+    "sec_vistos": [
+     "2026-10-02Registro para vender acciones (S-3)"
+    ],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
    "IBEX": {
     "nombre": "IBEX Limited",
     "sector": "Technology",
@@ -3173,120 +3287,6 @@
      "resultados_recientes": null
     }
    },
-   "SBC": {
-    "nombre": "SBC Medical Group Holdings Inco",
-    "sector": "Industrials",
-    "grupo": "ideas",
-    "fecha": "2026-12-24",
-    "fecha_anterior": "2026-12-23",
-    "cierre": 6.33,
-    "cambio_pct": -1.09,
-    "cambio_5d_pct": -0.9,
-    "sigma_pct": 3.53,
-    "veces_normal": 0.3,
-    "volumen_rel": 0.3,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-03-25"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "SBC Medical Group Holdings Inc",
-    "recs_pct_compra": 85.7,
-    "recs_n": 7,
-    "proximos_resultados": "2027-03-25",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "XLI",
-     "fecha": "2026-12-24",
-     "fecha_anterior": "2026-12-23",
-     "cierre": 169.66,
-     "cambio_pct": 0.65,
-     "cambio_5d_pct": 3.7,
-     "sigma_pct": 1.43,
-     "veces_normal": 0.5,
-     "volumen_rel": 0.3
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-21",
-      "titulo": "SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "sbc medical group posts 35 revenue growth outlines longevity and ai pl"
-    ],
-    "sec_vistos": [],
-    "anterior": {
-     "fecha": null,
-     "vistos": null,
-     "sec_vistos": null,
-     "recs_pct_compra": null,
-     "proximos_resultados": null,
-     "resultados_recientes": null
-    }
-   },
-   "AII": {
-    "nombre": "American Integrity Insurance Gr",
-    "sector": "Financial Services",
-    "grupo": "ideas",
-    "fecha": "2026-12-24",
-    "fecha_anterior": "2026-12-23",
-    "cierre": 29.45,
-    "cambio_pct": 0.58,
-    "cambio_5d_pct": 3.5,
-    "sigma_pct": 2.07,
-    "veces_normal": 0.3,
-    "volumen_rel": 0.2,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "American Integrity Insurance Group Inc",
-    "recs_pct_compra": 80.0,
-    "recs_n": 10,
-    "proximos_resultados": null,
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "XLF",
-     "fecha": "2026-12-24",
-     "fecha_anterior": "2026-12-23",
-     "cierre": 56.1,
-     "cambio_pct": 1.04,
-     "cambio_5d_pct": 3.4,
-     "sigma_pct": 1.06,
-     "veces_normal": 1.0,
-     "volumen_rel": 0.3
-    },
-    "titulares": [],
-    "vistos": [],
-    "sec_vistos": [
-     "2026-10-02Registro para vender acciones (S-3)"
-    ],
-    "anterior": {
-     "fecha": null,
-     "vistos": null,
-     "sec_vistos": null,
-     "recs_pct_compra": null,
-     "proximos_resultados": null,
-     "resultados_recientes": null
-    }
-   },
    "JAKK": {
     "nombre": "JAKKS Pacific, Inc.",
     "sector": "Consumer Cyclical",
@@ -3365,33 +3365,35 @@
      "resultados_recientes": null
     }
    },
-   "CCSI": {
-    "nombre": "Consensus Cloud Solutions, Inc.",
+   "PGY": {
+    "nombre": "Pagaya Technologies Ltd.",
     "sector": "Technology",
     "grupo": "ideas",
     "fecha": "2026-12-24",
     "fecha_anterior": "2026-12-23",
-    "cierre": 35.68,
-    "cambio_pct": 0.79,
-    "cambio_5d_pct": 2.4,
-    "sigma_pct": 2.38,
-    "veces_normal": 0.3,
-    "volumen_rel": 0.2,
+    "cierre": 14.89,
+    "cambio_pct": 1.71,
+    "cambio_5d_pct": -2.2,
+    "sigma_pct": 2.81,
+    "veces_normal": 0.6,
+    "volumen_rel": 0.5,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
     "resumen": "Movimiento normal para esta acción.",
     "cambios": [
-     "1 titular nuevo"
+     "4 titulares nuevos"
     ],
-    "catalizadores": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre)"
+    ],
     "avisos": [],
     "avisos_nuevos": [],
     "avisados": [],
     "problemas": [],
-    "nombre_fuente": "Consensus Cloud Solutions Inc",
-    "recs_pct_compra": 90.0,
-    "recs_n": 10,
-    "proximos_resultados": null,
+    "nombre_fuente": "Pagaya Technologies Ltd.",
+    "recs_pct_compra": 93.8,
+    "recs_n": 16,
+    "proximos_resultados": "2027-02-03",
     "resultados_recientes": null,
     "referencia": {
      "ticker": "QQQ",
@@ -3407,18 +3409,54 @@
     "titulares": [
      {
       "fecha": "2026-12-24",
-      "titulo": "Missed Consensus Cloud Solutions (CCSI)'s Run? What Holders Had To Believe",
+      "titulo": "B. Riley Lowers Price Target on Pagaya Technologies to $36",
+      "fuente": "fiscal.ai",
+      "url": "https://www.marketscreener.com/news/b-riley-lowers-price-target-on-pagaya-technologies-to-36-from-38-keeps-buy-rating-ce7959dbd88cf42c",
+      "causas": [
+       "analistas"
+      ],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-24",
+      "titulo": "Pagaya Technologies Ltd. (PGY) Surpasses Market Returns: Some Facts Worth Knowing",
       "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ea0d2a13b380fc6a88eaa00efd60bae0dae2194c2cbdd8499555bea1b4dea7c0",
+      "url": "https://finnhub.io/api/news?id=ac3805f432fb15197570054d3354c54b0c9c56c016d987ee343d10ac317398b0",
       "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-24",
+      "titulo": "Pagaya Positioned for Recovery in Network Volume Growth in Second Half of 2027, B. Riley Says",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5e29a03e59346fb190990de434ff96e3967653f8dd5018df9c66b2e48e56d2fb",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-24",
+      "titulo": "B. Riley Securities Reiterates Buy on Pagaya Technologies, Lowers Price Target to $36",
+      "fuente": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=08c62db78e0421086d9e60b70464f48f8527f37bed610396ea1e816806a25cf6",
+      "causas": [
+       "analistas"
+      ],
       "nueva": true,
       "importante": false
      }
     ],
     "vistos": [
-     "missed consensus cloud solutions ccsis run what holders had to believe"
+     "b riley lowers price target on pagaya technologies to 36",
+     "b riley securities reiterates buy on pagaya technologies lowers price",
+     "pagaya positioned for recovery in network volume growth in second half",
+     "pagaya technologies ltd pgy surpasses market returns some facts worth"
     ],
-    "sec_vistos": [],
+    "sec_vistos": [
+     "2026-11-16Fondo grande >5 % (13G)"
+    ],
     "anterior": {
      "fecha": null,
      "vistos": null,
