@@ -1,7 +1,7 @@
-# Radar de fases III · 2026-12-25
+# Radar de fases III · 2026-12-26
 
 **Resumen en 5 líneas**
-1. 1351 ensayos de fase 3 de empresas terminan entre hace 4 meses y dentro de 12; 131 son de 93 empresas cotizadas de menos de 8.000 M$.
+1. 1352 ensayos de fase 3 de empresas terminan entre hace 4 meses y dentro de 12; 131 son de 93 empresas cotizadas de menos de 8.000 M$.
 2. 27 pueden dar datos en los próximos 90 días.
 3. Mejor nota: MLTX (81/100, Sonelokimab, Risankizumab).
 4. ⚠️ Alto riesgo: el día de los datos la acción puede subir +80 % o caer −70 %. El stop no protege.
@@ -27,15 +27,15 @@ _Fuentes: ClinicalTrials.gov (fechas del ensayo), SEC (caja), Yahoo (precio y ta
 | 14 | QUIT | 72 | 52 % | 2027-02-14 | Cytisinicline | Vaping Cessation | 544 | 14 | [NCT07392125](https://clinicaltrials.gov/study/NCT07392125) |
 | 15 | CRDL | 72 | 60 % | 2027-09-29 | CardiolRx | Recurrent Pericarditis | 102 | — | [NCT06708299](https://clinicaltrials.gov/study/NCT06708299) |
 | 16 | IRD | 72 | 58 % | 2027-11-14 | 0.75% Phentolamine Ophthalmic  | Vision Loss Night, Vision Disorders | 578 | 30 | [NCT07140783](https://clinicaltrials.gov/study/NCT07140783) |
-| 17 | AXSM | 72 | 58 % | 2028-03-15 | AXS-05 (dextromethorphan-bupro | Smoking Cessation | 7539 | 40 | [NCT07766655](https://clinicaltrials.gov/study/NCT07766655) |
-| 18 | IVA | 71 | 60 % | 2026-12-29 | IVA337 | NASH - Nonalcoholic Steatohepatitis | 149 | — | [NCT04849728](https://clinicaltrials.gov/study/NCT04849728) |
-| 19 | DBVT | 71 | 65 % | 2027-02-14 | DBV712 250 mcg | Allergy, Peanut Allergy | 552 | 16 | [NCT07003919](https://clinicaltrials.gov/study/NCT07003919) |
-| 20 | CYTK | 71 | 60 % | 2027-12-15 | Omecamtiv Mecarbil (OM) | Heart Failure, Heart Failure With Reduce | 7029 | 27 | [NCT06736574](https://clinicaltrials.gov/study/NCT06736574) |
-| 21 | NERV | 71 | 55 % | 2028-03-15 | Roluperidone, risperidone, ari | Negative Symptoms of Schizophrenia | 96 | 68 | [NCT07565428](https://clinicaltrials.gov/study/NCT07565428) |
-| 22 | NTLA | 71 | 68 % | 2028-03-15 | NTLA-2001 | Transthyretin Amyloidosis (ATTR) With Ca | 1336 | 14 | [NCT06128629](https://clinicaltrials.gov/study/NCT06128629) |
-| 23 | OCUL | 70 | 58 % | 2027-04-09 | OTX-TKI, Aflibercept, Afliberc | Neovascular Age-related Macular Degenera | 1230 | 31 | [NCT06495918](https://clinicaltrials.gov/study/NCT06495918) |
-| 24 | OCUL | 70 | 58 % | 2027-06-14 | Intravitreal injection of axit | Non-Proliferative Diabetic Retinopathy | 1230 | 31 | [NCT07235085](https://clinicaltrials.gov/study/NCT07235085) |
-| 25 | NGEN | 70 | 58 % | 2027-10-14 | NVG-291 | Chronic Spinal Cord Injury | 235 | — | [NCT07799532](https://clinicaltrials.gov/study/NCT07799532) |
+| 17 | IVA | 71 | 60 % | 2026-12-29 | IVA337 | NASH - Nonalcoholic Steatohepatitis | 149 | — | [NCT04849728](https://clinicaltrials.gov/study/NCT04849728) |
+| 18 | DBVT | 71 | 65 % | 2027-02-14 | DBV712 250 mcg | Allergy, Peanut Allergy | 552 | 16 | [NCT07003919](https://clinicaltrials.gov/study/NCT07003919) |
+| 19 | CYTK | 71 | 60 % | 2027-12-15 | Omecamtiv Mecarbil (OM) | Heart Failure, Heart Failure With Reduce | 7029 | 27 | [NCT06736574](https://clinicaltrials.gov/study/NCT06736574) |
+| 20 | NERV | 71 | 55 % | 2028-03-15 | Roluperidone, risperidone, ari | Negative Symptoms of Schizophrenia | 96 | 68 | [NCT07565428](https://clinicaltrials.gov/study/NCT07565428) |
+| 21 | NTLA | 71 | 68 % | 2028-03-15 | NTLA-2001 | Transthyretin Amyloidosis (ATTR) With Ca | 1336 | 14 | [NCT06128629](https://clinicaltrials.gov/study/NCT06128629) |
+| 22 | OCUL | 70 | 58 % | 2027-04-09 | OTX-TKI, Aflibercept, Afliberc | Neovascular Age-related Macular Degenera | 1230 | 31 | [NCT06495918](https://clinicaltrials.gov/study/NCT06495918) |
+| 23 | OCUL | 70 | 58 % | 2027-06-14 | Intravitreal injection of axit | Non-Proliferative Diabetic Retinopathy | 1230 | 31 | [NCT07235085](https://clinicaltrials.gov/study/NCT07235085) |
+| 24 | NGEN | 70 | 58 % | 2027-10-14 | NVG-291 | Chronic Spinal Cord Injury | 235 | — | [NCT07799532](https://clinicaltrials.gov/study/NCT07799532) |
+| 25 | SGMT | 70 | 65 % | 2027-11-14 | Denifanstat | Acne Vulgaris | 714 | 62 | [NCT07863193](https://clinicaltrials.gov/study/NCT07863193) |
 
 ## Decisiones de la FDA ya con fecha (selección de salud 30-nov)
 
