@@ -206,7 +206,6 @@ Cierre 6.33 (2026-12-24) · 5 días -0.9 % · lo normal en un día: ±3.53 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
 - Analistas que dicen comprar: 86 % de 7.
   - 2026-12-21 · [SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans](https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46)
-  - 2026-12-20 · [3 Things to Know About SBC Medical's Q3](https://finnhub.io/api/news?id=0c588bde10269b0f5959ebdd812dfc0768b170a8034eebd1f47749279e2f0678)
 
 ## AII · American Integrity Insurance Gr — ▲ +0.6 % · volumen 0.2x lo normal
 Cierre 29.45 (2026-12-24) · 5 días +3.5 % · lo normal en un día: ±2.07 %.
@@ -232,8 +231,8 @@ Cierre 35.68 (2026-12-24) · 5 días +2.4 % · lo normal en un día: ±2.38 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▲ +0.4 %
-Cierre 1.07 (2026-12-25) · 5 días -0.1 % · lo normal en un día: ±0.41 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.3 %
+Cierre 1.07 (2026-12-24) · 5 días +0.0 % · lo normal en un día: ±0.41 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 

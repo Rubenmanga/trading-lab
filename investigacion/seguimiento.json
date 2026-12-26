@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T20:20:18+00:00",
+ "actualizado": "2026-12-26T01:12:52+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -279,7 +279,7 @@
  },
  "lista": {
   "fecha": "2026-12-24",
-  "hora": "2026-12-25T20:17Z",
+  "hora": "2026-12-26T01:10Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-24",
@@ -1838,15 +1838,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-20",
-      "titulo": "China resumes gallium shipments to U.S. after more than three years",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7c2f89f75fef850608672f5769270462be572644fa112abc4e1cb4349c1897b1",
-      "causas": [],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
@@ -3100,7 +3091,17 @@
      "veces_normal": 0.3,
      "volumen_rel": 0.4
     },
-    "titulares": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-25",
+      "titulo": "DFIN or TYL: Which Is the Better Value Stock Right Now?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7df6b953ff5c56a87543f1e627cfe54921961ffa8f4d239653711bd4660ac972",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     }
+    ],
     "vistos": [
      "3 smallcap value stocks for 2027 as financing risks shape the outlook",
      "3 stocks to watch as proxy voting demand puts broadridge stock in focu",
@@ -3208,19 +3209,9 @@
       "causas": [],
       "nueva": true,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-20",
-      "titulo": "3 Things to Know About SBC Medical's Q3",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0c588bde10269b0f5959ebdd812dfc0768b170a8034eebd1f47749279e2f0678",
-      "causas": [],
-      "nueva": true,
-      "importante": false
      }
     ],
     "vistos": [
-     "3 things to know about sbc medicals q3",
      "sbc medical group posts 35 revenue growth outlines longevity and ai pl"
     ],
     "sec_vistos": [],
@@ -3430,13 +3421,13 @@
    "EURUSD": {
     "nombre": "Euro/dólar (para pasar tus acciones de dólares a euros)",
     "sector": "materia prima",
-    "fecha": "2026-12-25",
-    "fecha_anterior": "2026-12-24",
+    "fecha": "2026-12-24",
+    "fecha_anterior": "2026-12-23",
     "cierre": 1.07,
-    "cambio_pct": 0.39,
-    "cambio_5d_pct": -0.1,
+    "cambio_pct": -0.26,
+    "cambio_5d_pct": 0.0,
     "sigma_pct": 0.41,
-    "veces_normal": 0.9,
+    "veces_normal": 0.6,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",
