@@ -1,6 +1,6 @@
-# Carpeta del día · 26/12/2026
+# Carpeta del día · 27/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-26 03:20 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-27 16:18 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 9.30 $ está en su zona de entrada (≤ 9.8), potencial 51% hasta objetivo
@@ -15,7 +15,6 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-26 03:20 UTC. Sigues 
 - 23/12 **ZVRA** · 3 avisos de compra/venta de directivos (Form 4) (1 día: 0.52 %)
 - 23/12 **PSIX** · Sube 13.3 % en un día (2.6 veces lo normal, volumen x1.8 su media) (1 día: 13.3 %)
 - 23/12 **CSTL** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -1.08 %)
-- 22/12 **ANIP** · 1 aviso de compra/venta de directivos (Form 4) (1 día: 1.54 %)
 
 ## 🎯 Dentro de su zona de entrada
 - **ZVRA** a 9.30 $ ≤ zona 9.8, objetivo 14 (+51 %), stop de tesis 7.7 · comprar_en_zona

@@ -85,16 +85,18 @@ Cierre 0.27 (2026-12-24) · 5 días -12.9 % · lo normal en un día: ±11.23 %.
 ## ZVRA · Zevra Therapeutics — ▼ -4.3 % · volumen 0.5x lo normal
 Cierre 9.3 (2026-12-24) · 5 días -4.3 % · lo normal en un día: ±2.09 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-08 (tras el cierre).
 - Analistas que dicen comprar: 93 % de 15.
+  - 2026-12-26 · [President of Zevra Therapeutics, Inc. Sells Shares](https://www.moomoo.com/hans/news/post/1008583078/have-insiders-sold-zevra-therapeutics-shares-recently)
 
 ## COHU · Cohu — ▼ -3.2 % · volumen 0.3x lo normal
 Cierre 38.79 (2026-12-24) · 5 días -11.3 % · lo normal en un día: ±4.15 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-10 (tras el cierre).
 - Analistas que dicen comprar: 93 % de 14.
+  - 2026-12-27 · [3 Semiconductor Equipment Stocks With Lower China Exposure For AI Investors](https://finnhub.io/api/news?id=e7f6e50af7dc6ccdba570a8919fbf25fd1d87477335f52eab330652c11c81fb2)
   - 2026-12-24 · [Teradyne Expands Memory Test Portfolio: Can it Beat KLAC & COHU?](https://finnhub.io/api/news?id=6f770929035a6276d0b5162ccbf28f7e77ec0ffd012a831bbdc59f9e13fefe39)
 
 ## AXTI · AXT Inc — ▼ -3.8 % · volumen 0.5x lo normal
@@ -192,13 +194,6 @@ Cierre 6.33 (2026-12-24) · 5 días -0.9 % · lo normal en un día: ±3.53 %.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
 - Analistas que dicen comprar: 86 % de 7.
-  - 2026-12-21 · [SBC Medical Group Posts 35% Revenue Growth, Outlines Longevity and AI Plans](https://finnhub.io/api/news?id=c05e3acd2f1a2798e89649d362f55c60b1c8e8756721fa86f0801c570644cb46)
-
-## AII · American Integrity Insurance Gr — ▲ +0.6 % · volumen 0.2x lo normal
-Cierre 29.45 (2026-12-24) · 5 días +3.5 % · lo normal en un día: ±2.07 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 80 % de 10.
 
 ## IBEX · IBEX Limited — ▼ -0.2 % · volumen 0.1x lo normal
 Cierre 61.18 (2026-12-24) · 5 días -2.6 % · lo normal en un día: ±1.82 %.
@@ -206,6 +201,13 @@ Cierre 61.18 (2026-12-24) · 5 días -2.6 % · lo normal en un día: ±1.82 %.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
+
+## AII · American Integrity Insurance Gr — ▲ +0.6 % · volumen 0.2x lo normal
+Cierre 29.45 (2026-12-24) · 5 días +3.5 % · lo normal en un día: ±2.07 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- Analistas que dicen comprar: 80 % de 10.
+  - 2026-12-26 · [American Integrity Insurance (NYSE:AII) Meets Minervini Trend Template and High-Growth Momentum Screen](https://finnhub.io/api/news?id=2b6b22bc9984f7b0c7981bab5f688a60fba9ebae14249760064145201c01f574)
 
 ## DFIN · Donnelley Financial Solutions,  — ▲ +1.1 % · volumen 0.2x lo normal
 Cierre 59.49 (2026-12-24) · 5 días -0.8 % · lo normal en un día: ±1.86 %.
@@ -223,16 +225,12 @@ Cierre 31.13 (2026-12-24) · 5 días -5.4 % · lo normal en un día: ±2.81 %.
   - 2026-12-22 · [Hasbro Was the S&P 500’s Worst Stock Monday, Days Before Christmas](https://finnhub.io/api/news?id=0309ac37fe617e98005619fa980a39c44a10c200b36c9df62ce3235e50397b56)
   - 2026-12-22 · [Can Hasbro's $700M Licensing Engine Accelerate Growth in 2027?](https://finnhub.io/api/news?id=cc6ea30e981dc37e2110aef6f292ea9ce51e0381ed82550ea70004f6bf785e3e) [contrato o pedido]
 
-## PGY · Pagaya Technologies Ltd. — ▲ +1.7 % · volumen 0.5x lo normal
-Cierre 14.89 (2026-12-24) · 5 días -2.2 % · lo normal en un día: ±2.81 %.
+## CCSI · Consensus Cloud Solutions, Inc. — ▲ +0.8 % · volumen 0.2x lo normal
+Cierre 35.68 (2026-12-24) · 5 días +2.4 % · lo normal en un día: ±2.38 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 4 titulares nuevos.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03 (tras el cierre).
-- Analistas que dicen comprar: 94 % de 16.
-  - 2026-12-24 · [B. Riley Lowers Price Target on Pagaya Technologies to $36](https://www.marketscreener.com/news/b-riley-lowers-price-target-on-pagaya-technologies-to-36-from-38-keeps-buy-rating-ce7959dbd88cf42c) [analistas]
-  - 2026-12-24 · [Pagaya Technologies Ltd. (PGY) Surpasses Market Returns: Some Facts Worth Knowing](https://finnhub.io/api/news?id=ac3805f432fb15197570054d3354c54b0c9c56c016d987ee343d10ac317398b0)
-  - 2026-12-24 · [Pagaya Positioned for Recovery in Network Volume Growth in Second Half of 2027, B. Riley Says](https://finnhub.io/api/news?id=5e29a03e59346fb190990de434ff96e3967653f8dd5018df9c66b2e48e56d2fb)
-  - 2026-12-24 · [B. Riley Securities Reiterates Buy on Pagaya Technologies, Lowers Price Target to $36](https://finnhub.io/api/news?id=08c62db78e0421086d9e60b70464f48f8527f37bed610396ea1e816806a25cf6) [analistas]
+- **Qué cambió:** 1 titular nuevo.
+- Analistas que dicen comprar: 90 % de 10.
+  - 2026-12-24 · [Missed Consensus Cloud Solutions (CCSI)'s Run? What Holders Had To Believe](https://finnhub.io/api/news?id=ea0d2a13b380fc6a88eaa00efd60bae0dae2194c2cbdd8499555bea1b4dea7c0)
 
 # Materias primas
 
