@@ -2,7 +2,7 @@
 
 ## Resumen (5 líneas)
 1. Mercado (S&P 500, SPY): -0.2 % hoy.
-2. Movimientos grandes: OONEF -10.9 %.
+2. Movimientos grandes: ninguno.
 3. Noticias importantes nuevas: ninguna.
 4. Resultados en los próximos 14 días: ninguno.
 5. Datos: todas las empresas se leyeron bien.
@@ -77,8 +77,8 @@ Cierre 0.92 (2026-12-28) · 5 días -2.7 % · lo normal en un día: ±4.78 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-17 (antes de abrir); Fin estimado del ensayo F2 «Tibulizumab Systemic Sclerosis Understanding and Response Ev» el 2027-05 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 93 % de 14.
 
-## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -10.9 % ⚠️
-Cierre 0.24 (2026-12-28) · 5 días -27.1 % · lo normal en un día: ±10.85 %.
+## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▲ +7.4 %
+Cierre 0.29 (2026-12-28) · 5 días -12.1 % · lo normal en un día: ±10.85 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-01-20.

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T04:43:32+00:00",
+ "actualizado": "2026-12-29T05:15:06+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -288,7 +288,7 @@
  },
  "lista": {
   "fecha": "2026-12-28",
-  "hora": "2026-12-29T04:43Z",
+  "hora": "2026-12-29T05:15Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-28",
@@ -1397,25 +1397,20 @@
     "grupo": "cartera",
     "fecha": "2026-12-28",
     "fecha_anterior": "2026-12-24",
-    "cierre": 0.24,
-    "cambio_pct": -10.89,
-    "cambio_5d_pct": -27.1,
+    "cierre": 0.29,
+    "cambio_pct": 7.41,
+    "cambio_5d_pct": -12.1,
     "sigma_pct": 10.85,
-    "veces_normal": 1.0,
+    "veces_normal": 0.7,
     "volumen_rel": 0.0,
-    "grande": true,
+    "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-01-20"
     ],
-    "avisos": [
-     {
-      "tipo": "MOVIMIENTO GRANDE",
-      "texto": "-10.9 % hoy (1.0x lo normal). No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa."
-     }
-    ],
+    "avisos": [],
     "avisos_nuevos": [],
     "avisados": [
      "MOVIMIENTO GRANDE|-10.9 % hoy (1.0x lo normal). No hay ninguna notic"
@@ -3284,10 +3279,10 @@
     "fecha": "2026-12-29",
     "fecha_anterior": "2026-12-28",
     "cierre": 1.07,
-    "cambio_pct": -0.26,
+    "cambio_pct": -0.29,
     "cambio_5d_pct": -0.1,
     "sigma_pct": 0.42,
-    "veces_normal": 0.6,
+    "veces_normal": 0.7,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

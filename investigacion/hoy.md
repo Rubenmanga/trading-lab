@@ -1,6 +1,6 @@
 # Carpeta del día · 29/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-29 04:43 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-29 05:15 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 8.81 $ está en su zona de entrada (≤ 9.8), potencial 59% hasta objetivo
