@@ -155,7 +155,7 @@ def simulate(f: pd.DataFrame, signals_df: pd.DataFrame, *, cost_multiplier: floa
                     why="gap"
                     break
                 if k==start+24:
-                    exit_price=open_[k]-side*(spread[k]/2+0.15*cost_multiplier)*PIP
+                    exit_price=open_[k]-side*(spread[k]*cost_multiplier/2+0.15*cost_multiplier)*PIP
                     why="120min"
                     break
                 half=spread[k]*cost_multiplier*PIP/2
