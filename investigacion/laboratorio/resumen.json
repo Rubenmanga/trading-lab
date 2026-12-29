@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-29",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,26 +1921,26 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 67,
-    "R_medio": -0.177,
+    "n": 70,
+    "R_medio": -0.188,
     "ic95": [
-     -0.375,
-     0.022
+     -0.382,
+     0.007
     ],
-    "R_alt_medio": -0.177,
-    "aciertos_pct": 41.8,
-    "pf": 0.61,
-    "R_total": -11.8,
-    "peor_caida_R": -16.0,
+    "R_alt_medio": -0.188,
+    "aciertos_pct": 41.4,
+    "pf": 0.59,
+    "R_total": -13.1,
+    "peor_caida_R": -17.7,
     "peor_racha": 7,
     "largos": 0,
-    "cortos": 67,
-    "dias": 18,
-    "ops_dia": 3.72,
+    "cortos": 70,
+    "dias": 19,
+    "ops_dia": 3.68,
     "por_anio": {
      "2026": {
-      "n": 67,
-      "R": -0.177
+      "n": 70,
+      "R": -0.188
      }
     },
     "anios_positivos": 0,
@@ -2545,6 +2545,10 @@
     {
      "f": "2026-12-24",
      "R": -11.84
+    },
+    {
+     "f": "2026-12-28",
+     "R": -13.13
     }
    ],
    "sombra_filtrada": {
@@ -3867,50 +3871,8 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 18,
+ "dias_sombra": 19,
  "ultimas_sombra": [
-  {
-   "fecha": "2026-11-18",
-   "estrategia": "corto_hueco",
-   "simbolo": "HIHO",
-   "lado": "venta",
-   "hora_entrada": "09:35",
-   "entrada": 1.7203,
-   "salida": 1.5308,
-   "motivo": "cierre forzado",
-   "hora_salida": "15:45:00",
-   "R": 0.707,
-   "ret_pct": 10.607,
-   "hueco": 0.5407
-  },
-  {
-   "fecha": "2026-11-19",
-   "estrategia": "corto_hueco",
-   "simbolo": "INHD",
-   "lado": "venta",
-   "hora_entrada": "09:35",
-   "entrada": 2.9665,
-   "salida": 3.4149,
-   "motivo": "stop",
-   "hora_salida": "09:41:00",
-   "R": -1.023,
-   "ret_pct": -15.343,
-   "hueco": 0.3739
-  },
-  {
-   "fecha": "2026-11-19",
-   "estrategia": "corto_hueco",
-   "simbolo": "SEAT",
-   "lado": "venta",
-   "hora_entrada": "09:35",
-   "entrada": 2.3488,
-   "salida": 2.0709,
-   "motivo": "cierre forzado",
-   "hora_salida": "15:45:00",
-   "R": 0.768,
-   "ret_pct": 11.527,
-   "hueco": 0.9648
-  },
   {
    "fecha": "2026-11-20",
    "estrategia": "corto_hueco",
@@ -4708,6 +4670,48 @@
    "R": 0.011,
    "ret_pct": 0.159,
    "hueco": 0.9691
+  },
+  {
+   "fecha": "2026-12-28",
+   "estrategia": "corto_hueco",
+   "simbolo": "COOT",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.5992,
+   "salida": 1.8409,
+   "motivo": "stop",
+   "hora_salida": "09:49:00",
+   "R": -1.036,
+   "ret_pct": -15.545,
+   "hueco": 0.5192
+  },
+  {
+   "fecha": "2026-12-28",
+   "estrategia": "corto_hueco",
+   "simbolo": "CRMX",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 2.3687,
+   "salida": 2.7267,
+   "motivo": "stop",
+   "hora_salida": "10:37:00",
+   "R": -1.027,
+   "ret_pct": -15.403,
+   "hueco": 0.3
+  },
+  {
+   "fecha": "2026-12-28",
+   "estrategia": "corto_hueco",
+   "simbolo": "EHGO",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 4.7996,
+   "salida": 4.2321,
+   "motivo": "cierre forzado",
+   "hora_salida": "15:45:00",
+   "R": 0.778,
+   "ret_pct": 11.672,
+   "hueco": 0.2602
   }
  ]
 }
