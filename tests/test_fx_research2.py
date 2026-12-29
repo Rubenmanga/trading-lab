@@ -69,8 +69,8 @@ def test_cost_multiplier_doubles_spread_and_preserves_trade_identity():
     doubled = simulate(f, sig, cost_multiplier=2)["dema_band"]
 
     assert len(normal) == len(doubled) == 1
-    assert normal[["start", "end", "reason", "side"]].to_dict("records") == \\
-           doubled[["start", "end", "reason", "side"]].to_dict("records")
+    assert (normal[["start", "end", "reason", "side"]].to_dict("records") ==
+            doubled[["start", "end", "reason", "side"]].to_dict("records"))
     # Diferencia exacta: 0,5 pip de spread adicional + 0,30 de slippage
     # adicional + 0,25 de comisión adicional = 1,05 pips.
     assert doubled.iloc[0].pips == pytest.approx(normal.iloc[0].pips - 1.05)
