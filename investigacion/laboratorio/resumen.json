@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "listones": {
   "ops_minimas": 100,
   "ops_fiables": 200,
@@ -1921,31 +1921,31 @@
     "vs_azar": 0.222
    },
    "sombra": {
-    "n": 70,
-    "R_medio": -0.188,
+    "n": 72,
+    "R_medio": -0.211,
     "ic95": [
-     -0.382,
-     0.007
+     -0.403,
+     -0.019
     ],
-    "R_alt_medio": -0.188,
-    "aciertos_pct": 41.4,
-    "pf": 0.59,
-    "R_total": -13.1,
-    "peor_caida_R": -17.7,
+    "R_alt_medio": -0.211,
+    "aciertos_pct": 40.3,
+    "pf": 0.56,
+    "R_total": -15.2,
+    "peor_caida_R": -19.0,
     "peor_racha": 7,
     "largos": 0,
-    "cortos": 70,
-    "dias": 19,
-    "ops_dia": 3.68,
+    "cortos": 72,
+    "dias": 20,
+    "ops_dia": 3.6,
     "por_anio": {
      "2026": {
-      "n": 70,
-      "R": -0.188
+      "n": 72,
+      "R": -0.211
      }
     },
     "anios_positivos": 0,
     "anios": 1,
-    "semaforo": "amarillo"
+    "semaforo": "rojo"
    },
    "curva_pasado": [
     {
@@ -2549,6 +2549,10 @@
     {
      "f": "2026-12-28",
      "R": -13.13
+    },
+    {
+     "f": "2026-12-29",
+     "R": -15.18
     }
    ],
    "sombra_filtrada": {
@@ -3871,36 +3875,8 @@
   "2016-01-19",
   "2026-11-13"
  ],
- "dias_sombra": 19,
+ "dias_sombra": 20,
  "ultimas_sombra": [
-  {
-   "fecha": "2026-11-20",
-   "estrategia": "corto_hueco",
-   "simbolo": "AKAN",
-   "lado": "venta",
-   "hora_entrada": "09:35",
-   "entrada": 5.1374,
-   "salida": 4.052,
-   "motivo": "cierre forzado",
-   "hora_salida": "15:45:00",
-   "R": 1.399,
-   "ret_pct": 20.981,
-   "hueco": 0.4184
-  },
-  {
-   "fecha": "2026-11-24",
-   "estrategia": "corto_hueco",
-   "simbolo": "AKAN",
-   "lado": "venta",
-   "hora_entrada": "09:35",
-   "entrada": 4.4828,
-   "salida": 5.1603,
-   "motivo": "stop",
-   "hora_salida": "09:41:00",
-   "R": -1.018,
-   "ret_pct": -15.264,
-   "hueco": 0.2636
-  },
   {
    "fecha": "2026-11-24",
    "estrategia": "corto_hueco",
@@ -4712,6 +4688,34 @@
    "R": 0.778,
    "ret_pct": 11.672,
    "hueco": 0.2602
+  },
+  {
+   "fecha": "2026-12-29",
+   "estrategia": "corto_hueco",
+   "simbolo": "SGLY",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 6.3968,
+   "salida": 7.3637,
+   "motivo": "stop",
+   "hora_salida": "10:05:00",
+   "R": -1.014,
+   "ret_pct": -15.217,
+   "hueco": 0.3124
+  },
+  {
+   "fecha": "2026-12-29",
+   "estrategia": "corto_hueco",
+   "simbolo": "SNTI",
+   "lado": "venta",
+   "hora_entrada": "09:35",
+   "entrada": 1.7091,
+   "salida": 1.9675,
+   "motivo": "stop",
+   "hora_salida": "09:36:00",
+   "R": -1.034,
+   "ret_pct": -15.517,
+   "hueco": 0.4237
   }
  ]
 }
