@@ -1,6 +1,6 @@
 # Carpeta del día · 30/12/2026
 
-_Resumen automático, sin IA. Precios y avisos del 2026-12-30 03:15 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2026-12-30 03:44 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 8.87 $ está en su zona de entrada (≤ 9.8), potencial 58% hasta objetivo
@@ -9,7 +9,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-30 03:15 UTC. Sigues 
 - **TESIS EN PELIGRO** · PLAB a 19.72 $ ha caído bajo el stop de tesis (21.0). Revisar.
 - **TESIS EN PELIGRO** · BLBD a 36.53 $ ha caído bajo el stop de tesis (50.0). Revisar.
 - **ZONA DE ENTRADA** · REPX a 38.34 $ está en su zona de entrada (≤ 41.0), potencial 36% hasta objetivo
-- … y 2 más
+- … y 1 más
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
 - 29/12 **COHU** · 1 aviso de compra/venta de directivos (Form 4)
@@ -29,7 +29,7 @@ _Resumen automático, sin IA. Precios y avisos del 2026-12-30 03:15 UTC. Sigues 
 - 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #10 **OPRT** · nota 67.2 · Líder en tendencia
+- #10 **OPRT** · nota 66.9 · Líder en tendencia
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **DYN** FDA 21/01: FDA decide sobre z-rostudirsen (Duchenne exón 51); datos en DM1 en T1-2027 (binaria)

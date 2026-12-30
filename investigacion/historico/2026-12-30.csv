@@ -1,746 +1,931 @@
 puesto,ticker,nota,precio,carril
 1,REPX,74.7,38.34,GARP (crecimiento a buen precio)
-2,ASC,72.8,21.33,Calidad barata
-3,DCTH,70.3,19.12,Crecimiento fuerte
+2,ASC,73.3,21.33,Calidad barata
+3,DCTH,70.1,19.12,Crecimiento fuerte
 4,AII,69.4,29.57,Calidad barata
-5,JAKK,68.3,31.07,GARP (crecimiento a buen precio)
+5,JAKK,68.2,31.07,GARP (crecimiento a buen precio)
 6,IBEX,68.1,61.02,Líder en tendencia
-7,DFIN,67.9,58.68,Calidad barata
-8,CSTL,67.4,34.22,GARP (crecimiento a buen precio)
-9,CCSI,67.3,35.86,Calidad barata
-10,OPRT,67.2,10.81,Líder en tendencia
-11,HCSG,66.2,26.64,Líder en tendencia
-12,GSL,66.1,43.28,Calidad barata
-13,ACEL,65.9,13.32,Calidad barata
-14,HRTG,65.9,30.87,Calidad barata
-15,FRBT,65.3,18.78,Mixta
-16,EVTC,65.0,29.87,Calidad barata
-17,PGY,64.9,14.13,Calidad barata
-18,SCSC,64.4,46.29,Mixta
-19,PRG,64.3,46.87,GARP (crecimiento a buen precio)
-20,OSPN,64.2,27.05,Líder en tendencia
-21,HIPO,64.0,32.55,Crecimiento fuerte
-22,FLOC,63.9,23.23,GARP (crecimiento a buen precio)
-23,PANL,63.9,9.95,Líder en tendencia
-24,JCAP,63.7,18.74,Calidad barata
-25,DCOM,62.9,33.79,GARP (crecimiento a buen precio)
-26,AMN,62.5,31.63,Calidad barata
-27,DRD,62.4,22.05,GARP (crecimiento a buen precio)
-28,SB,62.2,8.97,Líder en tendencia
-29,CEPU,62.1,12.4,GARP (crecimiento a buen precio)
-30,PUBM,62.0,24.41,Líder en tendencia
-31,PDS,61.9,98.22,Líder en tendencia
-32,CTS,61.8,61.38,Mixta
-33,QNST,61.8,20.31,Líder en tendencia
-34,CNMD,61.6,41.41,Calidad barata
-35,MQ,61.0,16.15,Mixta
-36,CLMB,60.8,47.72,Líder en tendencia
-37,MITK,60.8,18.15,Mixta
-38,EVER,60.7,27.29,Mixta
-39,NRDS,60.7,7.74,GARP (crecimiento a buen precio)
-40,LXU,60.6,9.99,Mixta
-41,APOG,60.5,43.23,Calidad barata
-42,ANIP,60.5,78.24,GARP (crecimiento a buen precio)
-43,IRMD,59.9,87.63,Mixta
-44,EPAC,59.8,33.72,Mixta
-45,RCBC,59.8,55.75,Líder en tendencia
-46,NAT,59.7,8.18,Líder en tendencia
-47,DDI,59.6,16.13,Calidad barata
-48,PEBO,59.4,32.39,GARP (crecimiento a buen precio)
-49,GIC,59.2,45.96,Mixta
-50,PMTS,59.0,28.68,GARP (crecimiento a buen precio)
-51,AMTB,58.8,25.11,Mixta
-52,BY,58.5,33.59,Mixta
-53,CASH,58.5,63.53,Calidad barata
-54,IOSP,58.5,76.22,Mixta
-55,PSIX,58.5,36.08,Calidad barata
-56,INMD,58.4,11.95,Calidad barata
-57,EFOR,58.4,37.39,Mixta
-58,CTKB,58.3,6.77,Líder en tendencia
-59,ICFI,58.1,78.89,Calidad barata
-60,CPF,58.1,32.59,Mixta
-61,AMPH,58.0,29.94,Calidad barata
-62,GRC,58.0,69.16,Mixta
-63,PRLB,57.9,75.71,Mixta
-64,IRWD,57.9,6.25,Calidad barata
-65,HAFC,57.8,27.57,Mixta
-66,LUXE,57.8,11.87,Líder en tendencia
-67,AVBC,57.8,19.89,Mixta
-68,CNOB,57.8,26.54,Giro: previsiones mejorando tras caída
-69,KBDC,57.7,12.2,Mixta
-70,PWP,57.5,8.14,GARP (crecimiento a buen precio)
-71,SHIP,57.3,17.43,Calidad barata
-72,AUPH,57.3,14.58,Mixta
-73,CMP,57.2,19.9,GARP (crecimiento a buen precio)
-74,AMAL,57.0,41.88,Mixta
-75,APEI,57.0,48.21,Mixta
-76,NEXA,56.8,10.06,Calidad barata
-77,NVGS,56.7,20.47,Mixta
-78,HBNC,56.3,17.58,Mixta
-79,INVX,56.3,21.85,GARP (crecimiento a buen precio)
-80,PRDO,56.2,28.4,Calidad barata
-81,CRAI,56.1,234.22,Mixta
-82,ECVT,56.0,9.73,Mixta
-83,ALRS,55.9,29.17,Mixta
-84,IDT,55.9,78.77,Líder en tendencia
-85,ALNT,55.9,80.72,Mixta
-86,ATLC,55.9,72.12,GARP (crecimiento a buen precio)
-87,NUTX,55.8,157.32,Calidad barata
-88,PRGS,55.6,29.76,Calidad barata
-89,DMLP,55.5,26.0,Mixta
-90,ARHS,55.5,10.28,Mixta
-91,IBCP,55.5,31.79,Mixta
-92,HCKT,55.4,12.61,Calidad barata
-93,CMRE,55.4,14.3,Calidad barata
-94,BJRI,55.4,67.26,Líder en tendencia
-95,LKFN,55.3,51.87,Mixta
-96,FISI,55.3,35.09,Mixta
-97,MLR,55.2,43.23,GARP (crecimiento a buen precio)
-98,BBNX,55.2,25.98,Mixta
-99,CBNK,55.2,35.39,Mixta
-100,AFYA,55.1,12.09,Calidad barata
-101,CDRE,55.1,31.71,Mixta
-102,OOMA,55.0,25.77,Líder en tendencia
-103,EE,54.9,43.31,Líder en tendencia
-104,FET,54.9,85.54,Líder en tendencia
-105,MCRI,54.9,106.25,Mixta
-106,EMBC,54.7,7.35,Calidad barata
-107,IRS,54.6,11.65,Mixta
-108,MSDL,54.6,12.98,Mixta
-109,BCAL,54.3,19.95,Mixta
-110,IBTA,54.2,55.92,Líder en tendencia
-111,CGBD,54.0,11.12,Mixta
-112,AIN,54.0,61.44,Mixta
-113,LSPD,53.8,9.38,Mixta
-114,LIME,53.7,15.97,Mixta
-115,NCNO,53.7,17.26,Mixta
-116,FCF,53.7,17.84,Mixta
-117,OIG,53.6,10.4,Mixta
-118,MYN,53.6,8.51,Mixta
-119,OMCL,53.5,32.39,Mixta
-120,PRCT,53.4,30.08,Mixta
-121,GLRE,53.2,15.22,Mixta
-122,CRSR,53.2,11.33,Líder en tendencia
-123,IA,53.1,24.34,Mixta
-124,PLX,53.1,3.58,Calidad barata
-125,LYNX,53.1,16.52,Crecimiento fuerte
-126,OPFI,53.0,5.12,Calidad barata
-127,OFG,53.0,42.91,Mixta
-128,MBWM,52.9,51.84,Mixta
-129,BWB,52.9,18.91,Mixta
-130,EBF,52.9,18.82,Calidad barata
-131,CHCO,52.8,123.5,Mixta
-132,NRIM,52.8,21.04,Mixta
-133,CCNE,52.8,28.78,Mixta
-134,BMRC,52.7,23.71,Mixta
-135,OIS,52.7,7.16,Mixta
-136,ACIC,52.7,9.86,Mixta
-137,NWBI,52.6,12.79,Mixta
-138,DLX,52.6,22.19,Calidad barata
-139,CGNT,52.4,8.58,Mixta
-140,ARCO,52.4,6.5,Mixta
-141,CLDT,52.4,13.07,Mixta
-142,HBT,52.3,31.93,Mixta
-143,MLAB,52.3,152.13,Líder en tendencia
-144,MHD,52.3,9.9,Mixta
-145,INNV,52.3,9.66,Mixta
-146,CENTA,52.2,31.15,Mixta
-147,OSBC,52.2,21.31,Mixta
-148,CMRC,52.1,4.12,Líder en tendencia
-149,KALU,52.1,107.04,Calidad barata
-150,PLOW,52.1,35.83,Mixta
-151,AGM,52.0,169.66,Mixta
-152,KRT,51.8,35.62,Mixta
-153,IPI,51.8,31.78,Mixta
-154,CARS,51.6,17.08,Líder en tendencia
-155,LMRI,51.6,15.29,Mixta
-156,HVT,51.5,21.81,Mixta
-157,DGICA,51.5,17.36,Mixta
-158,OPRA,51.5,14.3,Mixta
-159,PNTG,51.5,34.57,Mixta
-160,OMDA,51.4,11.02,GARP (crecimiento a buen precio)
-161,EFSC,51.3,52.12,Mixta
-162,JJSF,51.3,89.88,Mixta
-163,NWPX,51.3,85.88,Mixta
-164,PDLB,51.3,19.74,Mixta
-165,KRNT,51.2,14.72,Mixta
-166,FCBC,51.2,36.87,Mixta
-167,CERT,51.2,10.86,Líder en tendencia
-168,MYI,51.0,9.41,Mixta
-169,NTGR,51.0,23.31,Mixta
-170,NCDL,51.0,11.35,Mixta
-171,MQY,50.9,9.79,Mixta
-172,NGVT,50.9,56.11,Mixta
-173,BNED,50.9,16.83,Mixta
-174,MCB,50.9,81.62,GARP (crecimiento a buen precio)
-175,CRNC,50.7,7.63,Calidad barata
-176,LMAT,50.7,73.63,Mixta
-177,PXED,50.7,20.62,Calidad barata
-178,MPB,50.6,29.66,Mixta
-179,BKT,50.6,9.65,Mixta
-180,FMBH,50.6,42.42,Mixta
-181,ASUR,50.5,10.98,Líder en tendencia
-182,BLKB,50.5,47.03,Calidad barata
-183,HMN,50.5,46.74,Mixta
-184,AMR,50.2,151.42,Mixta
-185,ARLO,50.2,14.67,Mixta
-186,GHRS,50.1,17.87,Giro: previsiones mejorando tras caída
-187,EQBK,50.1,41.44,Mixta
-188,OABI,50.1,4.7,Crecimiento fuerte
-189,GHM,50.0,75.95,Mixta
-190,CRTO,49.9,26.54,Mixta
-191,MOMO,49.9,3.94,Mixta
-192,CBLL,49.9,31.305,Mixta
-193,MTX,49.8,55.31,Mixta
-194,MYE,49.8,27.85,Mixta
-195,ADNT,49.7,14.59,Mixta
-196,BL,49.7,26.0,Mixta
-197,KRP,49.6,13.5,Mixta
-198,BVS,49.5,10.61,Calidad barata
-199,LADR,49.4,9.56,Mixta
-200,CIVB,49.3,24.52,Mixta
-201,NABL,49.2,5.21,Mixta
-202,MAKO,49.1,7.38,GARP (crecimiento a buen precio)
-203,BFST,49.1,28.17,Mixta
-204,NBN,48.9,115.41,Mixta
-205,BBDC,48.7,8.25,Mixta
-206,COLL,48.6,26.07,Calidad barata
-207,ATNI,48.6,29.76,Líder en tendencia
-208,GOOS,48.5,6.78,Calidad barata
-209,INVA,48.5,18.4,Calidad barata
-210,CBL,48.5,46.04,Calidad barata
-211,CTBI,48.4,61.23,Mixta
-212,DMC,48.4,26.39,Mixta
-213,FSSL,48.4,11.61,Mixta
-214,INN,48.4,7.04,Líder en tendencia
-215,INTR,48.4,3.96,Mixta
-216,PKE,48.3,24.63,Mixta
-217,HOPE,48.1,10.68,Mixta
-218,AGL,48.0,93.29,Mixta
-219,CFFN,48.0,6.93,Mixta
-220,AOD,48.0,9.45,Mixta
-221,DOLE,47.9,14.24,Mixta
-222,ASBH,47.8,18.29,Mixta
-223,KRO,47.8,6.62,Mixta
-224,NUV,47.7,8.01,Mixta
-225,FSBC,47.7,37.31,Mixta
-226,LOB,47.6,28.23,GARP (crecimiento a buen precio)
-228,CRI,47.5,34.79,Mixta
-229,BBSI,47.5,27.78,Mixta
-230,EVH,47.4,3.99,GARP (crecimiento a buen precio)
-231,ADEA,47.4,17.57,Mixta
-232,NPKI,47.3,8.74,Mixta
-233,NXP,47.3,12.76,Mixta
-234,AMCX,47.3,9.34,Mixta
-235,MRVI,47.2,8.36,Líder en tendencia
-236,CWCO,47.2,24.8,Mixta
-237,NGVC,47.2,28.08,Mixta
-238,KELYA,47.1,11.88,Mixta
-239,MG,47.0,20.3,Mixta
-240,LZB,46.9,22.12,Mixta
-241,PRSU,46.9,48.17,Mixta
-242,NSP,46.9,43.41,Mixta
-243,NMFC,46.8,6.28,Mixta
-244,FFC,46.8,14.34,Mixta
-245,LSAK,46.7,4.14,Mixta
-246,PML,46.7,6.42,Mixta
-247,GAB,46.7,5.19,Mixta
-248,IMMR,46.6,9.15,Mixta
-249,CCAP,46.6,10.17,Mixta
-250,PDFS,46.6,33.92,Mixta
-251,AVZO,46.5,6.6,Mixta
-252,FRST,46.5,13.01,Mixta
-253,MCS,46.5,24.84,Mixta
-254,PERI,46.4,11.07,Mixta
-255,NBBK,46.3,20.26,Mixta
-256,PAX,46.2,9.16,Mixta
-257,ETRA,46.2,8.96,Mixta
-258,MFIC,46.0,9.95,Mixta
-259,BTT,46.0,21.67,Mixta
-260,ALG,46.0,140.88,Mixta
-261,AOSL,45.9,24.13,Mixta
-262,GTE,45.8,10.02,Mixta
-263,BCSF,45.8,10.03,Mixta
-264,EOLS,45.8,7.51,Mixta
-265,ICHR,45.8,27.29,Crecimiento fuerte
-266,ADRX,45.7,14.13,Mixta
-267,BMBL,45.7,6.03,Calidad barata
-268,EVN,45.6,8.85,Mixta
-269,LAW,45.6,6.25,Mixta
-270,BLBD,45.5,36.53,GARP (crecimiento a buen precio)
-271,IIPR,45.5,44.95,Calidad barata
-272,FEIM,45.5,98.49,Crecimiento fuerte
-273,HLIO,45.5,45.36,Mixta
-274,PHR,45.5,11.08,Calidad barata
-275,IIM,45.4,10.14,Mixta
-276,BUSE,45.4,24.79,Mixta
-277,CARE,45.4,25.62,Mixta
-278,BGS,45.3,4.56,Mixta
-279,BBCP,45.2,9.29,Mixta
-280,AROW,45.2,33.51,Mixta
-281,DEC,45.1,12.78,Calidad barata
-282,AGIO,45.0,30.94,Crecimiento fuerte
-283,KOP,45.0,30.87,Calidad barata
-284,DAKT,45.0,14.18,Mixta
-285,BMEZ,45.0,17.0,Mixta
-286,DEA,44.9,21.08,Mixta
-287,KODK,44.9,10.88,Mixta
-288,CPRI,44.8,13.54,Mixta
-289,IIIV,44.7,20.12,Mixta
-290,EROC,44.6,8.39,Mixta
-291,HLIT,44.6,11.29,Mixta
-292,COHU,44.5,38.25,Crecimiento fuerte
-293,CBAN,44.5,17.18,Mixta
-294,PBYI,44.4,7.58,Calidad barata
-295,AHRT,44.4,6.09,Mixta
-296,CODI,44.1,13.82,Líder en tendencia
-297,MTUS,44.1,17.25,Mixta
-298,ANL,44.0,11.24,Mixta
-299,ANGO,44.0,11.19,Mixta
-300,GPRE,43.9,12.6,Mixta
-301,CVEO,43.8,34.9,Líder en tendencia
-302,ASGI,43.8,19.86,Mixta
-303,NBXG,43.8,13.69,Mixta
-304,QQQX,43.8,27.13,Mixta
-305,PICS,43.7,5.05,GARP (crecimiento a buen precio)
-306,CCU,43.7,9.27,Mixta
-307,GSBD,43.6,7.4,Mixta
-308,DBD,43.5,51.5,Mixta
-309,LYTS,43.5,13.86,GARP (crecimiento a buen precio)
-310,BCRX,43.5,6.84,Calidad barata
-311,ESQ,43.4,113.9,Mixta
-312,MEGI,43.4,13.94,Mixta
-313,ASAN,43.3,7.5,Mixta
-314,MNTN,43.2,5.96,Calidad barata
-316,JANX,43.1,9.74,Mixta
-317,KIDS,43.0,31.63,Líder en tendencia
-318,KRNY,42.9,7.62,Mixta
-319,MMI,42.9,21.81,Mixta
-320,NBB,42.9,13.87,Mixta
-321,SLRC,42.8,11.16,Mixta
-323,NAN,42.8,8.98,Mixta
-324,BSTZ,42.7,24.39,Mixta
-325,MDXG,42.7,3.4,Mixta
-326,ODC,42.6,67.59,Mixta
-327,BUR,42.5,3.43,Mixta
-328,LOCO,42.5,15.89,Mixta
-329,HFWA,42.4,23.86,Mixta
-330,NZF,42.3,9.98,Mixta
-331,BLMN,42.2,10.53,Líder en tendencia
-332,GUT,42.2,5.2,Mixta
-333,BCX,42.1,10.66,Mixta
-334,BFS,42.0,28.13,Mixta
-335,QUAD,42.0,6.92,Mixta
-336,HELE,41.9,35.45,Líder en tendencia
-337,CSR,41.8,59.37,Mixta
-338,NMAI,41.8,11.98,Mixta
-339,ANGX,41.8,5.42,Crecimiento fuerte
-340,BGB,41.8,10.94,Mixta
-341,KMPR,41.8,30.25,Mixta
-342,FRNM,41.7,10.25,Mixta
-343,IIIN,41.7,24.41,Mixta
-344,OCFC,41.7,15.88,Mixta
-345,BDN,41.5,3.07,Mixta
-346,MFA,41.4,6.65,Mixta
-347,CYRX,41.3,19.49,Líder en tendencia
-348,HQL,41.3,15.75,Mixta
-349,HLMN,41.3,7.07,Mixta
-350,EIM,41.2,8.7,Mixta
-351,NRC,41.2,25.35,Líder en tendencia
-352,LINC,41.2,27.95,Mixta
-353,BBN,41.1,14.06,Mixta
-354,BCC,41.1,55.54,Mixta
-355,BXMT,41.1,10.89,Mixta
-356,GEL,41.0,13.48,Mixta
-357,NML,41.0,10.11,Mixta
-358,BST,40.9,45.49,Mixta
-359,GTN,40.8,8.43,Líder en tendencia
-360,FMNB,40.8,12.65,Mixta
-361,AVO,40.8,11.14,Mixta
-362,AVLN,40.7,36.11,Mixta
-363,ABUS,40.7,3.15,Calidad barata
-364,GNK,40.6,25.73,Líder en tendencia
-365,MSIF,40.6,11.95,Mixta
-366,ASTE,40.6,36.55,Mixta
-367,CWBC,40.6,22.15,Mixta
-368,ADAM,40.5,4.65,Mixta
-370,FSCO,40.5,4.69,Mixta
-371,APMD,40.4,17.52,Mixta
-372,EOS,40.4,19.45,Mixta
-373,ACCO,40.2,4.91,Calidad barata
-374,LZ,40.1,4.05,Calidad barata
-375,FPF,40.1,15.24,Mixta
-376,HUBG,40.1,18.22,Mixta
-377,BTX,40.1,7.46,Mixta
-378,ASTH,40.1,29.79,Calidad barata
-379,BHF,40.0,28.33,Mixta
-380,IQI,40.0,8.51,Mixta
-381,NOAH,40.0,4.9,Mixta
-383,BCAT,39.9,12.14,Mixta
-384,GRNT,39.8,5.17,Líder en tendencia
-385,CXM,39.8,5.88,Mixta
-386,DIN,39.6,37.6,Mixta
-387,BWAY,39.6,9.73,Mixta
-388,FTHY,39.5,12.73,Mixta
-389,CRESY,39.5,8.38,Giro: previsiones mejorando tras caída
-390,NWAX,39.5,10.18,Mixta
-392,FWRD,39.5,22.08,Mixta
-393,IART,39.5,13.6,Calidad barata
-394,NPFD,39.4,16.0,Mixta
-395,FLNG,39.3,22.16,Mixta
-396,FNKO,39.2,7.1,Líder en tendencia
-397,FENC,39.2,18.03,Crecimiento fuerte
-398,MAX,39.2,13.35,Mixta
-399,NMRK,39.1,10.87,Calidad barata
-400,NKX,39.0,10.38,Mixta
-401,CHI,39.0,10.0,Mixta
-402,CNXC,39.0,30.43,Mixta
-403,ALLT,38.9,9.94,Mixta
-404,CHY,38.9,10.7,Mixta
-405,NBR,38.9,78.95,Mixta
-406,HTH,38.8,31.0,Mixta
-407,CAL,38.7,9.66,Mixta
-409,CLFD,38.7,27.84,Mixta
-410,MLKN,38.7,13.73,Calidad barata
-411,BLW,38.7,11.18,Mixta
-412,CGEM,38.7,7.23,Giro: previsiones mejorando tras caída
-413,SBGI,38.6,18.31,Líder en tendencia
-414,ESRT,38.6,5.26,Mixta
-415,CRMD,38.5,6.09,Calidad barata
-416,AMSF,38.5,17.66,Mixta
-417,CHCT,38.3,15.88,Mixta
-418,ASM,38.3,3.8,Mixta
-419,PFLT,38.2,6.43,Mixta
-420,CNNE,38.2,16.34,Mixta
-421,LEO,38.1,5.6,Mixta
-422,CARL,38.0,24.82,Mixta
-423,REF,38.0,14.5,Mixta
-424,OBE,37.9,8.37,Mixta
-425,CRF,37.8,5.22,Mixta
-426,KLRA,37.8,13.61,Mixta
-427,BIT,37.8,10.74,Mixta
-428,HQH,37.8,20.5,Mixta
-429,NFJ,37.8,13.52,Mixta
-430,BUI,37.7,23.26,Mixta
-431,FOXF,37.7,16.34,Mixta
-432,ASG,37.5,4.73,Mixta
-433,ASPN,37.5,4.36,Giro: previsiones mejorando tras caída
-434,ALKT,37.5,12.18,Mixta
-435,EPC,37.5,25.77,Mixta
-436,ONT,37.4,22.05,Mixta
-437,PDX,37.4,16.49,Mixta
-438,AHCO,37.4,7.8,Mixta
-439,DLY,37.4,12.65,Mixta
-441,BFLY,37.3,5.11,Mixta
-442,NPK,37.2,156.26,Mixta
-443,PTA,37.2,16.34,Mixta
-444,EVLV,37.2,5.725,Mixta
-445,BOC,37.1,13.14,Mixta
-446,EVC,37.1,10.13,Mixta
-447,MGTX,37.1,7.63,Calidad barata
-448,GCO,37.0,30.27,Mixta
-449,EAD,36.9,5.86,Mixta
-450,CLM,36.9,5.4,Mixta
-451,JBI,36.9,3.65,Calidad barata
-452,CCB,36.8,35.97,Mixta
-453,OXLC,36.7,5.16,Calidad barata
-454,PBT,36.6,28.95,Mixta
-455,BTZ,36.6,9.28,Mixta
-456,AWF,36.6,9.32,Mixta
-457,EYE,36.6,18.56,Mixta
-458,MRTN,36.5,11.63,Mixta
-459,ECAT,36.5,12.07,Mixta
-460,ANDE,36.4,42.19,Mixta
-461,NDMO,36.4,8.49,Mixta
-462,FTK,36.3,25.07,Mixta
-463,BXDC,36.3,15.36,Crecimiento fuerte
-464,DSL,36.3,9.3,Mixta
-465,ETJ,36.3,7.81,Mixta
-466,NPB,36.2,13.83,Mixta
-467,ERII,36.2,7.34,Mixta
-468,AVIR,36.1,3.76,Giro: previsiones mejorando tras caída
-469,AWP,35.9,10.43,Mixta
-470,ARVN,35.9,5.92,Mixta
-471,NUVB,35.8,5.16,Mixta
-472,PAXS,35.8,12.66,Mixta
-473,FBRT,35.7,6.57,Mixta
-474,GSHD,35.7,37.29,Mixta
-475,MESO,35.7,11.17,Mixta
-476,ORIC,35.7,8.58,Mixta
-477,GOF,35.6,8.08,Mixta
-478,PSTL,35.6,22.98,Mixta
-479,ETOR,35.6,17.83,Calidad barata
-480,ODD,35.6,11.84,Mixta
-481,AAT,35.5,19.78,Mixta
-482,ETD,35.5,13.34,Mixta
-483,ACP,35.5,16.31,Mixta
-484,BRSP,35.5,3.19,Mixta
-485,MTA,35.5,6.59,Mixta
-486,CBRL,35.4,63.19,Líder en tendencia
-487,ABX,35.3,6.21,GARP (crecimiento a buen precio)
-488,DQ,35.3,10.02,Mixta
-489,GUG,35.3,13.6,Mixta
-490,ADTN,35.3,6.9,Mixta
-491,REAL,35.2,13.49,Mixta
-492,ETV,35.1,13.87,Mixta
-493,BHRB,34.9,63.86,Mixta
-494,GMRS,34.9,12.9,Calidad barata
-496,IGR,34.8,11.06,Mixta
-497,LU,34.6,7.23,Mixta
-498,GDOT,34.6,10.41,Mixta
-499,CMCL,34.5,18.1,Calidad barata
-500,NPCE,34.5,9.08,Mixta
-501,MBUU,34.3,19.73,Mixta
-502,BDJ,34.3,8.05,Mixta
-504,ISD,34.2,11.14,Mixta
-505,DC,34.0,4.19,Mixta
-506,BRBS,34.0,3.37,Mixta
-507,AEHR,33.9,46.98,Crecimiento fuerte
-508,HIMX,33.8,7.61,Mixta
-509,AMSC,33.7,25.49,Mixta
-510,CRML,33.7,4.18,Mixta
-511,CASK,33.7,15.54,Mixta
-512,IPX,33.7,12.41,Mixta
-513,BPRE,33.5,11.71,Mixta
-514,GIII,33.5,26.09,Mixta
-515,CVLG,33.3,32.65,Mixta
-516,LEU,33.2,78.14,Mixta
-517,CEVA,33.1,24.39,Mixta
-518,DXYZ,33.1,24.76,Mixta
-519,ALHC,33.1,6.97,GARP (crecimiento a buen precio)
-520,KC,33.1,6.32,Mixta
-521,AMBQ,33.0,46.45,Crecimiento fuerte
-522,BXC,33.0,51.04,Mixta
-523,APPS,32.9,7.76,GARP (crecimiento a buen precio)
-524,IVR,32.8,5.75,Mixta
-525,MCBS,32.7,30.16,Mixta
-526,APC,32.6,17.48,Mixta
-527,AVBP,32.4,10.26,Mixta
-528,ELE,32.3,15.05,Mixta
-529,BLSM,32.2,13.16,Mixta
-530,HPS,32.2,11.14,Mixta
-531,CHPT,32.2,12.52,Líder en tendencia
-532,DMAC,32.2,8.3,Mixta
-533,CLB,31.5,8.52,Mixta
-534,KNOP,31.4,11.78,Mixta
-535,PINE,31.4,16.87,Mixta
-536,SFIX,31.2,3.7,Mixta
-537,IFN,31.2,11.25,Mixta
-538,CLYM,31.1,10.88,Mixta
-539,PSQL,30.8,5.2,Mixta
-540,OBIO,30.7,8.265,Líder en tendencia
-541,MAMA,30.5,9.84,Mixta
-542,MCFT,30.3,21.64,Mixta
-543,EFC,30.0,11.64,Mixta
-544,PCN,30.0,10.16,Mixta
-545,PUMP,29.8,7.01,Mixta
-546,DCH,29.8,4.2,Mixta
-547,ARR,29.8,11.8,Mixta
-549,ARQQ,29.4,19.28,Mixta
-550,BOT,29.4,22.74,Mixta
-551,NAVI,29.4,6.14,Mixta
-552,NGS,29.1,31.9,Mixta
-553,ALIT,29.1,11.52,Mixta
-554,ATEC,29.1,7.88,Mixta
-555,KREF,29.1,5.32,Mixta
-556,JBGS,28.9,12.49,Mixta
-557,FTW,28.7,10.79,Mixta
-558,ANAB,28.6,48.22,Mixta
-559,AIP,28.5,18.22,Mixta
-560,CSV,28.5,32.58,Mixta
-562,BRUN,28.5,4.81,Mixta
-563,GTY,28.5,28.39,Mixta
-564,NBHC,28.4,30.79,Mixta
-565,PHK,28.4,3.92,Mixta
-566,ALEC,28.2,3.29,Líder en tendencia
-568,NXRT,28.1,15.93,Mixta
-569,AVEX,28.0,19.1,Mixta
-570,JKS,27.8,7.28,Mixta
-571,BORR,27.8,4.82,Mixta
-572,AORT,27.8,20.51,Mixta
-573,BLZE,27.7,10.33,Mixta
-574,CII,27.7,19.93,Mixta
-575,ARDX,27.1,3.125,GARP (crecimiento a buen precio)
-576,GLAD,27.0,18.04,Mixta
-577,OLN,27.0,14.96,Mixta
-578,NNBR,27.0,3.95,Líder en tendencia
-579,ESTA,26.8,65.12,Mixta
-580,SGMT,26.8,9.81,Mixta
-581,QUIT,26.8,4.91,Mixta
-582,ANRO,26.5,33.39,Líder en tendencia
-583,ATTO,26.5,17.19,Mixta
-584,ASIX,26.5,14.24,Mixta
-585,EGY,26.5,4.75,Mixta
-586,NMAX,26.4,6.45,Giro: previsiones mejorando tras caída
-587,AGRO,26.2,8.6,Mixta
-588,ADIG,26.1,10.37,Mixta
-589,KURA,26.1,6.75,Mixta
-590,ORC,25.9,5.29,Mixta
-591,MSEX,25.7,55.37,Mixta
-592,CMPR,25.1,50.4,Calidad barata
-593,CMCO,24.7,18.89,Mixta
-594,HUN,24.6,8.21,Mixta
-595,CTO,24.5,19.21,Mixta
-596,CC,24.5,10.92,Mixta
-597,CEPF,24.4,10.4,Mixta
-598,COUR,24.3,3.88,Mixta
-599,EGG,24.0,13.42,Mixta
-600,AGBK,23.9,5.3,Mixta
-601,DRUG,23.9,35.25,Mixta
-602,MNKD,23.7,4.2,Mixta
-603,CHRN,23.6,6.89,Crecimiento fuerte
-604,PACH,23.5,10.48,Mixta
-605,BAND,23.4,42.13,Mixta
-606,BUUU,23.3,4.5,Mixta
-607,EROK,23.3,23.4,Mixta
-608,ATS,23.2,18.56,Mixta
-609,AADX,23.0,8.42,Mixta
-610,AMRC,23.0,23.34,Mixta
-611,GOLD,22.9,36.7,Mixta
-612,GNL,22.9,6.08,Mixta
-613,DRTS,22.7,12.68,Mixta
-614,DSGN,22.6,8.36,Mixta
-615,DRVN,22.4,11.96,Mixta
-616,QURE,22.4,18.63,Mixta
-617,OCS,22.4,8.0,Mixta
-618,LWAY,22.3,20.15,Mixta
-619,GLIBK,21.9,23.0,Mixta
-620,RMIX,21.8,6.33,Mixta
-621,GILT,21.7,4.95,Mixta
-622,OMER,21.6,15.66,Mixta
-623,ANDG,21.2,48.72,Mixta
-624,GO,21.2,10.87,Mixta
-625,PRKS,21.0,31.38,Mixta
-626,AURA,21.0,6.63,Mixta
-627,HROW,20.9,36.54,Mixta
-628,ASST,20.8,11.97,Mixta
-629,FPI,20.7,9.7,Mixta
-630,PPTA,20.7,15.98,Mixta
-631,OPI,20.6,14.48,Mixta
-632,CSWC,20.5,23.74,Líder en tendencia
-633,KARD,20.4,12.4,Mixta
-634,CTEV,20.3,23.63,GARP (crecimiento a buen precio)
-635,HE,20.1,7.67,Mixta
-636,LILA,20.1,10.48,Mixta
-637,HQ,19.9,8.97,Mixta
-638,BGY,19.6,5.09,Mixta
-639,AMBA,19.5,31.43,Mixta
-640,PPHC,19.3,11.21,Mixta
-641,PHAT,19.3,5.54,GARP (crecimiento a buen precio)
-642,AEBI,19.2,9.25,Mixta
-643,QMCO,18.8,22.1,Crecimiento fuerte
-644,MLCO,18.7,3.68,Mixta
-645,CTNM,18.6,9.31,Mixta
-646,NNE,18.5,7.8,Mixta
-647,CTRN,18.5,36.0,Mixta
-648,GENI,18.4,6.57,Mixta
-649,IE,18.4,5.6,Mixta
-650,NKTR,18.4,27.38,Mixta
-651,JMIA,18.0,4.33,Mixta
-652,MLYS,18.0,12.94,Mixta
-653,ISOU,17.9,6.27,Mixta
-654,QVCG,17.5,8.43,Mixta
-655,AZUL,17.0,3.85,Mixta
-656,ODTX,17.0,17.81,Mixta
-657,KPLT,16.9,9.17,GARP (crecimiento a buen precio)
-658,AQST,16.9,4.03,Mixta
-659,CRVS,16.9,10.1,Mixta
-660,OI,16.8,4.29,Mixta
-661,AKTS,16.5,16.47,Mixta
-662,LZM,16.4,3.88,Mixta
-663,BKSY,16.3,17.14,Crecimiento fuerte
-664,BRSL,16.3,8.94,Mixta
-665,ASTL,16.3,5.52,Mixta
-666,DEI,15.6,9.9,Mixta
-667,CSHR,15.3,3.27,Mixta
-668,OCUL,15.1,5.35,Mixta
-669,PRLD,15.1,4.28,Mixta
-670,NANO,15.1,5.2,Mixta
-671,BCSS,15.0,10.32,Mixta
-672,BTGO,14.8,3.53,Mixta
-673,NRGV,14.7,3.25,Mixta
-674,FOSL,14.6,7.3,Mixta
-675,KMTS,14.6,22.93,Mixta
-676,GRPN,14.5,14.04,Mixta
-677,FRPH,14.2,18.52,Mixta
-678,CIM,14.1,6.74,Mixta
-679,METC,13.4,7.05,Mixta
-680,NN,13.3,9.27,Mixta
-681,ARRY,13.2,4.11,Mixta
-682,CCCC,12.8,3.035,Mixta
-683,LPTH,12.8,6.8,Mixta
-684,CPS,12.4,18.21,Mixta
-685,BKV,12.4,10.7,Mixta
-686,LBRX,12.4,40.23,Mixta
-687,RLMD,12.3,3.33,Mixta
-688,DNA,11.8,7.19,Mixta
-689,ARKO,11.7,3.45,Mixta
-690,MPLT,11.5,6.98,Mixta
-691,RGNX,11.3,6.765,Mixta
-692,CNL,11.3,9.37,Mixta
-693,NGNE,11.3,18.73,Mixta
-694,KRSA,10.9,37.34,Mixta
-695,PZZA,10.8,16.82,Mixta
-696,AVR,10.8,5.75,Mixta
-697,OLMA,10.7,7.14,Mixta
-698,AI,10.6,4.84,Mixta
-699,HELP,10.5,7.85,Mixta
-700,ALMS,10.5,3.38,Mixta
-701,ACDC,10.3,3.74,Mixta
-702,PRME,10.2,4.24,Mixta
-703,MBC,9.9,5.01,Mixta
-704,ENTX,9.8,3.12,Mixta
-705,HSLV,9.7,3.93,Mixta
-706,ACRS,9.4,3.51,Giro: previsiones mejorando tras caída
-707,INBX,9.2,71.925,Mixta
-708,NVCT,9.2,17.7,Mixta
-709,PGEN,9.1,4.62,Crecimiento fuerte
-710,LUNR,9.1,9.32,Mixta
-711,FLO,9.0,5.14,Mixta
-712,QDEL,8.8,7.76,Mixta
-713,FDMT,8.6,9.36,Mixta
-714,REAX,8.5,9.22,Mixta
-715,NHP,8.3,17.46,Mixta
-716,CBIO,7.9,20.18,Mixta
-717,BCAX,7.3,8.83,Mixta
-718,FLNC,6.1,6.21,Mixta
-719,GENB,5.8,12.25,Mixta
-720,AEXA,5.8,10.76,Mixta
-721,FWRG,5.8,14.23,Mixta
-722,BDCI,5.5,10.27,Mixta
-723,BV,5.4,9.13,Mixta
-724,BTDR,5.2,3.44,Mixta
-725,AEVA,5.1,9.56,Mixta
-726,GFR,5.0,7.59,Mixta
-727,AVTX,4.6,7.18,Mixta
-728,ABSI,4.6,7.9,Mixta
-729,BGIN,4.2,6.33,Mixta
-730,ASMB,4.0,22.75,Mixta
-731,NEXT,3.5,6.91,Mixta
-732,CLSK,3.0,5.1,Mixta
-733,JBLU,2.9,3.33,Mixta
-734,CCS,2.2,42.86,Mixta
-735,ALVO,1.4,3.23,Mixta
-736,ALOY,1.3,5.34,Mixta
-737,MATW,0.7,19.27,Mixta
-738,AMPX,0.6,8.26,Mixta
-739,CWH,0.5,4.76,Mixta
-740,FCEL,0.3,6.09,Mixta
-741,ABTC,0.0,4.17,Mixta
-742,AESI,0.0,6.02,Mixta
-743,CTGO,0.0,10.06,Mixta
-744,RUM,0.0,3.95,Mixta
-745,DMII,0.0,10.3,Mixta
-746,HNRG,0.0,9.69,Mixta
-747,KYTX,0.0,5.22,Mixta
-748,LYEL,0.0,15.44,Mixta
-749,NTLA,0.0,9.66,Mixta
-750,NUAI,0.0,5.21,Mixta
-751,CMPS,0.0,11.2,Mixta
-752,BHVN,0.0,12.23,Mixta
-753,BW,0.0,4.39,Mixta
-754,DBVT,0.0,8.74,Mixta
-755,DFH,0.0,6.49,Mixta
-756,FBYD,0.0,6.31,Mixta
-757,HYMC,0.0,16.35,Mixta
-758,MARA,0.0,4.74,Mixta
+7,DFIN,67.7,58.68,Calidad barata
+8,CCSI,67.1,35.86,Calidad barata
+9,CSTL,67.1,34.22,GARP (crecimiento a buen precio)
+10,OPRT,66.9,10.81,Líder en tendencia
+11,HCSG,66.3,26.64,Líder en tendencia
+12,GSL,66.2,43.28,Calidad barata
+13,HRTG,65.7,30.87,Calidad barata
+14,TASK,65.6,10.06,Calidad barata
+15,ACEL,65.4,13.32,Líder en tendencia
+16,RSKD,65.4,10.82,Líder en tendencia
+17,SIBN,65.3,24.31,GARP (crecimiento a buen precio)
+18,FRBT,65.1,18.78,Mixta
+19,EVTC,64.7,29.87,Calidad barata
+20,PRG,64.7,46.87,GARP (crecimiento a buen precio)
+21,WWW,64.7,23.03,Líder en tendencia
+22,PGY,64.6,14.13,Calidad barata
+23,PANL,64.5,9.95,Calidad barata
+24,SCSC,64.4,46.29,Mixta
+25,UVE,64.4,44.72,Calidad barata
+26,OSPN,64.3,27.05,Líder en tendencia
+27,HIPO,63.9,32.55,Crecimiento fuerte
+28,YALA,63.9,5.94,Calidad barata
+29,FLOC,63.7,23.23,GARP (crecimiento a buen precio)
+30,TK,63.5,14.51,Mixta
+31,JCAP,63.4,18.74,Calidad barata
+32,DCOM,63.1,33.79,GARP (crecimiento a buen precio)
+33,SB,62.9,8.97,Líder en tendencia
+34,TCMD,62.9,29.16,Mixta
+35,QNST,62.7,20.31,Líder en tendencia
+36,AMN,62.6,31.63,Calidad barata
+37,PUBM,62.4,24.41,Líder en tendencia
+38,DRD,62.3,22.05,GARP (crecimiento a buen precio)
+39,CEPU,61.8,12.4,GARP (crecimiento a buen precio)
+40,CTS,61.7,61.38,Mixta
+41,CNMD,61.5,41.41,Calidad barata
+42,MQ,61.4,16.15,Mixta
+43,PDS,61.3,98.22,Líder en tendencia
+44,SXC,61.3,11.25,Líder en tendencia
+45,APOG,61.1,43.23,Calidad barata
+46,CLMB,60.8,47.72,Líder en tendencia
+47,EVER,60.7,27.29,Mixta
+48,LXU,60.7,9.99,Giro: previsiones mejorando tras caída
+49,NRDS,60.7,7.74,GARP (crecimiento a buen precio)
+50,EPAC,60.6,33.72,Mixta
+51,VET,60.6,10.52,GARP (crecimiento a buen precio)
+52,MITK,60.6,18.15,Mixta
+53,ANIP,60.5,78.24,GARP (crecimiento a buen precio)
+54,SMP,60.4,41.29,Mixta
+55,ZIP,60.0,7.81,Líder en tendencia
+56,GIC,59.9,45.96,Mixta
+57,RCBC,59.9,55.75,Líder en tendencia
+58,DDI,59.9,16.13,Calidad barata
+59,IRMD,59.8,87.63,Mixta
+60,NAT,59.6,8.18,Líder en tendencia
+61,WLDN,59.6,74.21,Mixta
+62,PEBO,59.5,32.39,GARP (crecimiento a buen precio)
+63,PSIX,59.1,36.08,Calidad barata
+64,USPH,59.1,97.86,Mixta
+65,ICFI,59.0,78.89,Calidad barata
+66,AMTB,59.0,25.11,Mixta
+67,THFF,59.0,65.53,Mixta
+68,BY,58.8,33.59,Mixta
+69,GRC,58.7,69.16,Mixta
+70,INMD,58.6,11.95,Calidad barata
+71,PRLB,58.6,75.71,Mixta
+72,PMTS,58.6,28.68,GARP (crecimiento a buen precio)
+73,SBSI,58.5,28.54,Mixta
+74,TEN,58.5,50.22,Líder en tendencia
+75,SD,58.4,11.37,Calidad barata
+76,EFOR,58.3,37.39,Mixta
+77,CASH,58.2,63.53,Calidad barata
+78,CTKB,58.2,6.77,Líder en tendencia
+79,IOSP,58.2,76.22,Mixta
+80,CPF,58.2,32.59,Mixta
+81,VTEX,58.1,3.07,Calidad barata
+82,SRCE,58.1,75.84,Mixta
+83,AMPH,58.0,29.94,Calidad barata
+84,IRWD,58.0,6.25,Calidad barata
+85,KBDC,57.9,12.2,Mixta
+86,AVBC,57.9,19.89,Mixta
+87,HAFC,57.8,27.57,Mixta
+88,SHIP,57.8,17.43,Calidad barata
+89,LUXE,57.8,11.87,Líder en tendencia
+90,VMD,57.8,9.22,Calidad barata
+91,CNOB,57.8,26.54,Mixta
+92,TIGR,57.4,3.92,Mixta
+93,AMAL,57.2,41.88,Mixta
+94,PWP,57.2,8.14,GARP (crecimiento a buen precio)
+95,APEI,57.1,48.21,Mixta
+96,TREE,57.1,36.03,Calidad barata
+97,AUPH,57.1,14.58,Mixta
+98,CMP,56.9,19.9,GARP (crecimiento a buen precio)
+99,CRAI,56.8,234.22,Mixta
+100,NEXA,56.8,10.06,Calidad barata
+101,TRNS,56.7,104.2,Líder en tendencia
+102,HBNC,56.6,17.58,Mixta
+103,PRDO,56.5,28.4,Calidad barata
+104,RLJ,56.5,12.01,Líder en tendencia
+105,TFIN,56.3,50.12,Giro: previsiones mejorando tras caída
+106,IDT,56.3,78.77,Líder en tendencia
+107,ALRS,56.2,29.17,Mixta
+108,NVGS,56.1,20.47,Mixta
+109,ALNT,56.0,80.72,Mixta
+110,CMRE,55.9,14.3,Calidad barata
+111,ECVT,55.9,9.73,Mixta
+112,SENEA,55.9,36.09,Líder en tendencia
+113,INVX,55.8,21.85,GARP (crecimiento a buen precio)
+114,CDRE,55.8,31.71,Mixta
+115,SWIM,55.6,8.4,Mixta
+116,NUTX,55.6,157.32,Calidad barata
+117,FISI,55.5,35.09,Mixta
+118,IBCP,55.5,31.79,Mixta
+119,DMLP,55.4,26.0,Mixta
+120,LKFN,55.4,51.87,Mixta
+121,ARHS,55.4,10.28,Mixta
+122,ATLC,55.4,72.12,GARP (crecimiento a buen precio)
+123,HCKT,55.3,12.61,Mixta
+124,AFYA,55.3,12.09,Calidad barata
+125,PRGS,55.2,29.76,Calidad barata
+126,BJRI,55.2,67.26,Líder en tendencia
+127,MLR,55.1,43.23,GARP (crecimiento a buen precio)
+128,BBNX,55.1,25.98,Mixta
+129,CBNK,55.1,35.39,Mixta
+130,OOMA,55.0,25.77,Líder en tendencia
+131,STBA,55.0,43.86,Mixta
+132,TATT,55.0,42.77,Mixta
+133,IRS,54.9,11.65,Calidad barata
+134,RMNI,54.9,4.87,GARP (crecimiento a buen precio)
+135,EMBC,54.8,7.35,Calidad barata
+136,EE,54.7,43.31,Líder en tendencia
+137,WCCB,54.6,56.94,Líder en tendencia
+138,IBTA,54.6,55.92,Líder en tendencia
+139,MCRI,54.6,106.25,Mixta
+140,MSDL,54.6,12.98,Mixta
+141,RERE,54.6,3.62,GARP (crecimiento a buen precio)
+142,FET,54.5,85.54,Líder en tendencia
+143,BCAL,54.3,19.95,Mixta
+144,LIME,54.2,15.97,Mixta
+145,RSI,54.2,13.0,Mixta
+146,CGBD,54.1,11.12,Mixta
+147,LSPD,54.1,9.38,Mixta
+148,TNC,54.0,73.41,Mixta
+149,NCNO,53.9,17.26,Mixta
+150,WASH,53.9,32.67,Mixta
+151,AIN,53.8,61.44,Mixta
+152,FCF,53.8,17.84,Mixta
+153,SHBI,53.8,19.54,Mixta
+154,OIG,53.7,10.4,Mixta
+155,IA,53.7,24.34,Mixta
+156,OMCL,53.7,32.39,Calidad barata
+157,LYNX,53.7,16.52,Crecimiento fuerte
+158,TILE,53.5,27.95,Mixta
+159,MYN,53.5,8.51,Mixta
+160,GLRE,53.4,15.22,Mixta
+161,EBF,53.4,18.82,Calidad barata
+162,OFG,53.3,42.91,Mixta
+163,PRCT,53.2,30.08,Mixta
+164,CRSR,53.1,11.33,Líder en tendencia
+165,BWB,53.1,18.91,Mixta
+166,MBWM,53.0,51.84,Mixta
+167,PLX,53.0,3.58,Calidad barata
+168,TDOC,53.0,8.19,Calidad barata
+169,CHCO,52.9,123.5,Mixta
+170,BMRC,52.9,23.71,Mixta
+171,CCNE,52.9,28.78,Mixta
+172,NWBI,52.8,12.79,Mixta
+173,OPFI,52.8,5.12,Calidad barata
+174,DLX,52.8,22.19,Calidad barata
+175,NRIM,52.8,21.04,Mixta
+176,SGHT,52.8,15.48,Líder en tendencia
+177,ACIC,52.8,9.86,Mixta
+178,SMWB,52.7,8.52,Líder en tendencia
+179,OSBC,52.6,21.31,Mixta
+180,CGNT,52.3,8.58,Mixta
+181,HBT,52.3,31.93,Mixta
+182,MLAB,52.3,152.13,Líder en tendencia
+183,SRTA,52.3,4.42,Mixta
+184,AGM,52.3,169.66,Mixta
+185,INNV,52.3,9.66,Mixta
+186,ARCO,52.2,6.5,Mixta
+187,KALU,52.2,107.04,Calidad barata
+188,MHD,52.2,9.9,Mixta
+189,CENTA,52.2,31.15,Mixta
+190,CMRC,52.1,4.12,Líder en tendencia
+191,VRSA,52.1,19.51,Mixta
+192,IPI,52.0,31.78,Mixta
+193,OIS,52.0,7.16,Mixta
+194,CLDT,52.0,13.07,Mixta
+195,OPRA,52.0,14.3,Mixta
+196,PLOW,52.0,35.83,Mixta
+197,CARS,51.9,17.08,Líder en tendencia
+198,TLS,51.9,12.55,Líder en tendencia
+199,KRNT,51.8,14.72,Mixta
+200,LMRI,51.6,15.29,Mixta
+201,HVT,51.6,21.81,Mixta
+202,TCBK,51.6,44.43,Mixta
+203,JJSF,51.5,89.88,Mixta
+204,PDLB,51.5,19.74,Mixta
+205,PNTG,51.4,34.57,Mixta
+206,EFSC,51.3,52.12,Mixta
+207,KRT,51.3,35.62,Mixta
+208,NTGR,51.2,23.31,Mixta
+209,FCBC,51.2,36.87,Mixta
+210,NWPX,51.2,85.88,Mixta
+211,OMDA,51.2,11.02,GARP (crecimiento a buen precio)
+212,CERT,51.1,10.86,Líder en tendencia
+213,DGICA,51.1,17.36,Mixta
+214,NCDL,51.0,11.35,Mixta
+215,PXED,51.0,20.62,Calidad barata
+216,MQY,50.9,9.79,Mixta
+217,MYI,50.9,9.41,Mixta
+218,LMAT,50.8,73.63,Mixta
+219,MCB,50.8,81.62,GARP (crecimiento a buen precio)
+220,BNED,50.7,16.83,Mixta
+221,MPB,50.7,29.66,Mixta
+222,ARLO,50.7,14.67,Mixta
+223,ASUR,50.6,10.98,Líder en tendencia
+224,CRNC,50.6,7.63,Calidad barata
+225,CRTO,50.6,26.54,Mixta
+226,BKT,50.6,9.65,Mixta
+227,FMBH,50.6,42.42,Mixta
+228,GHM,50.6,75.95,Mixta
+229,BLKB,50.5,47.03,Calidad barata
+230,NGVT,50.5,56.11,Mixta
+231,AMR,50.4,151.42,Mixta
+232,UVSP,50.4,35.0,Mixta
+233,MOMO,50.3,3.94,Calidad barata
+234,HMN,50.2,46.74,Mixta
+235,WABC,50.2,52.66,Mixta
+236,GHRS,50.1,17.87,Giro: previsiones mejorando tras caída
+237,SLVM,50.1,36.46,Mixta
+238,BL,50.0,26.0,Mixta
+239,EQBK,50.0,41.44,Mixta
+240,OABI,50.0,4.7,Crecimiento fuerte
+241,ROOT,49.8,37.38,Calidad barata
+242,TXO,49.8,12.02,Mixta
+243,MTX,49.7,55.31,Mixta
+244,SPFI,49.7,36.81,Mixta
+245,ADNT,49.6,14.59,Mixta
+246,CBLL,49.5,31.305,Mixta
+247,MYE,49.5,27.85,Mixta
+248,BVS,49.4,10.61,Calidad barata
+249,NABL,49.4,5.21,Mixta
+250,CIVB,49.4,24.52,Mixta
+251,UPWK,49.4,6.9,Calidad barata
+252,BFST,49.3,28.17,Mixta
+253,LADR,49.2,9.56,Mixta
+254,SPB,49.2,67.58,Mixta
+255,TSLX,49.2,16.45,Mixta
+256,MAKO,49.1,7.38,GARP (crecimiento a buen precio)
+257,KRP,49.1,13.5,Mixta
+258,SPH,49.0,18.45,Calidad barata
+259,BBDC,49.0,8.25,Mixta
+260,PKE,49.0,24.63,Mixta
+262,RIGL,48.9,37.76,GARP (crecimiento a buen precio)
+263,NBN,48.8,115.41,Mixta
+264,INVA,48.8,18.4,Calidad barata
+265,ATNI,48.8,29.76,Líder en tendencia
+266,COLL,48.7,26.07,Calidad barata
+267,CTBI,48.6,61.23,Mixta
+268,XZO,48.6,13.37,Mixta
+269,FSSL,48.3,11.61,Mixta
+270,CBL,48.3,46.04,Calidad barata
+271,AGL,48.2,93.29,Mixta
+272,NPKI,48.2,8.74,Mixta
+273,GOOS,48.2,6.78,Calidad barata
+274,BBSI,48.2,27.78,Mixta
+275,HOPE,48.1,10.68,Mixta
+276,INN,48.1,7.04,Líder en tendencia
+277,INTR,48.1,3.96,Mixta
+278,TRST,48.1,48.14,Mixta
+279,AOD,48.1,9.45,Mixta
+280,DMC,48.0,26.39,Mixta
+281,CFFN,48.0,6.93,Mixta
+282,ASBH,47.9,18.29,Mixta
+283,FSBC,47.9,37.31,Mixta
+284,KRO,47.8,6.62,Mixta
+285,MG,47.8,20.3,Mixta
+286,WAFD,47.7,23.7,Mixta
+287,CRI,47.6,34.79,Mixta
+288,DOLE,47.6,14.24,Mixta
+289,KELYA,47.6,11.88,Mixta
+290,USCB,47.6,16.9,Mixta
+291,LOB,47.5,28.23,GARP (crecimiento a buen precio)
+292,NUV,47.5,8.01,Mixta
+294,EVH,47.5,3.99,GARP (crecimiento a buen precio)
+295,MCS,47.5,24.84,Mixta
+296,PERI,47.5,11.07,Mixta
+297,NXP,47.4,12.76,Mixta
+298,AMCX,47.4,9.34,Mixta
+299,NSP,47.4,43.41,Mixta
+300,MRVI,47.2,8.36,Líder en tendencia
+301,ADEA,47.2,17.57,Mixta
+302,PRSU,47.1,48.17,Mixta
+303,PML,47.1,6.42,Mixta
+304,ALG,47.1,140.88,Mixta
+305,SVM,47.0,6.62,Calidad barata
+306,NGVC,47.0,28.08,Mixta
+307,LSAK,46.9,4.14,GARP (crecimiento a buen precio)
+308,PDFS,46.9,33.92,Mixta
+309,FFC,46.8,14.34,Mixta
+310,TRTX,46.8,6.78,Mixta
+311,RBCAA,46.8,75.14,Mixta
+312,UCTT,46.7,35.41,Crecimiento fuerte
+313,FRST,46.7,13.01,Mixta
+314,GAB,46.7,5.19,Mixta
+315,LZB,46.6,22.12,Mixta
+316,NMFC,46.6,6.28,Mixta
+317,AVZO,46.6,6.6,Mixta
+318,CCAP,46.6,10.17,Mixta
+319,IMMR,46.4,9.15,Mixta
+320,ETRA,46.4,8.96,Mixta
+321,NBBK,46.4,20.26,Mixta
+322,MFIC,46.2,9.95,Mixta
+323,AOSL,46.2,24.13,Mixta
+324,CWCO,46.2,24.8,Mixta
+325,HLIO,46.2,45.36,Mixta
+326,BCSF,45.9,10.03,Mixta
+327,BTT,45.9,21.67,Mixta
+328,LAW,45.9,6.25,Mixta
+329,SAFT,45.9,104.47,Mixta
+330,BBCP,45.9,9.29,Mixta
+331,RA,45.9,11.51,Mixta
+332,BLBD,45.8,36.53,GARP (crecimiento a buen precio)
+333,ADRX,45.7,14.13,Mixta
+334,PAX,45.7,9.16,Mixta
+335,EOLS,45.7,7.51,Mixta
+336,ICHR,45.7,27.29,Crecimiento fuerte
+337,BGS,45.6,4.56,Mixta
+338,IIPR,45.6,44.95,Calidad barata
+339,BMBL,45.6,6.03,Calidad barata
+340,FEIM,45.6,98.49,Crecimiento fuerte
+341,EVN,45.5,8.85,Mixta
+342,GTE,45.5,10.02,Mixta
+343,KODK,45.5,10.88,Mixta
+344,PHR,45.5,11.08,Calidad barata
+345,BUSE,45.4,24.79,Mixta
+346,CARE,45.4,25.62,Mixta
+347,IIM,45.3,10.14,Mixta
+348,ZD,45.2,47.98,Mixta
+349,DEA,45.1,21.08,Mixta
+350,AROW,45.1,33.51,Mixta
+351,EROC,45.0,8.39,GARP (crecimiento a buen precio)
+352,DEC,44.9,12.78,Calidad barata
+353,STNE,44.9,7.23,Calidad barata
+354,BMEZ,44.9,17.0,Mixta
+355,AGIO,44.8,30.94,Crecimiento fuerte
+356,CPRI,44.8,13.54,Mixta
+357,IIIV,44.8,20.12,Mixta
+358,DAKT,44.8,14.18,Mixta
+359,COHU,44.6,38.25,Crecimiento fuerte
+360,TBBK,44.6,45.27,Mixta
+361,KOP,44.6,30.87,Calidad barata
+362,PBYI,44.6,7.58,Calidad barata
+363,CODI,44.6,13.82,Líder en tendencia
+364,HLIT,44.6,11.29,Mixta
+365,ZVRA,44.5,8.87,Calidad barata
+366,CCU,44.5,9.27,Mixta
+367,AHRT,44.4,6.09,Mixta
+368,CBAN,44.3,17.18,Mixta
+369,LYTS,44.2,13.86,GARP (crecimiento a buen precio)
+370,MTUS,44.2,17.25,Mixta
+371,ANL,44.1,11.24,Mixta
+372,GPRE,44.1,12.6,Mixta
+373,THQ,44.0,18.81,Mixta
+374,ANGO,43.7,11.19,Mixta
+375,NBXG,43.7,13.69,Mixta
+376,QQQX,43.7,27.13,Mixta
+377,WU,43.7,5.91,Calidad barata
+378,CVEO,43.6,34.9,Mixta
+379,PICS,43.6,5.05,GARP (crecimiento a buen precio)
+380,BCRX,43.6,6.84,Calidad barata
+381,ASGI,43.5,19.86,Mixta
+382,GSBD,43.5,7.4,Mixta
+383,DBD,43.4,51.5,Mixta
+384,ASAN,43.4,7.5,Mixta
+385,ESQ,43.3,113.9,Mixta
+386,VKQ,43.3,8.16,Mixta
+388,VGM,43.3,8.41,Mixta
+389,MEGI,43.2,13.94,Mixta
+390,SLRC,43.0,11.16,Mixta
+391,ULCC,43.0,8.11,Crecimiento fuerte
+392,MNTN,43.0,5.96,Calidad barata
+393,NAN,43.0,8.98,Mixta
+394,WKC,43.0,35.74,Mixta
+395,TDAY,42.9,6.03,Mixta
+396,JANX,42.9,9.74,Mixta
+397,KIDS,42.8,31.63,Líder en tendencia
+398,ODC,42.8,67.59,Mixta
+399,STRA,42.8,51.29,Calidad barata
+400,KRNY,42.8,7.62,Mixta
+401,VMO,42.8,8.03,Mixta
+402,NBB,42.8,13.87,Mixta
+403,VTOL,42.8,40.02,Mixta
+404,STC,42.7,46.42,Mixta
+405,MDXG,42.7,3.4,Mixta
+406,MMI,42.6,21.81,Mixta
+408,BSTZ,42.5,24.39,Mixta
+409,IIIN,42.5,24.41,Mixta
+410,HFWA,42.4,23.86,Mixta
+411,ANGX,42.4,5.42,Crecimiento fuerte
+412,LOCO,42.4,15.89,Mixta
+413,QUAD,42.3,6.92,Mixta
+414,GUT,42.3,5.2,Mixta
+415,HELE,42.3,35.45,Líder en tendencia
+416,BUR,42.2,3.43,Mixta
+417,NZF,42.2,9.98,Mixta
+418,WRD,42.1,3.07,Mixta
+419,BFS,42.1,28.13,Mixta
+420,HLMN,42.1,7.07,Mixta
+421,BLMN,42.0,10.53,Líder en tendencia
+422,BCX,41.9,10.66,Mixta
+423,VMET,41.9,7.28,Mixta
+424,CYRX,41.8,19.49,Líder en tendencia
+425,OCFC,41.8,15.88,Mixta
+426,NMAI,41.6,11.98,Mixta
+427,VISN,41.6,4.76,Mixta
+428,WD,41.6,49.46,Mixta
+429,BGB,41.6,10.94,Mixta
+430,KMPR,41.6,30.25,Mixta
+431,CSR,41.5,59.37,Mixta
+432,FRNM,41.5,10.25,Mixta
+433,VCV,41.5,8.67,Mixta
+434,ASTE,41.4,36.55,Mixta
+435,LINC,41.4,27.95,Mixta
+437,BDN,41.3,3.07,Mixta
+438,EIM,41.2,8.7,Mixta
+439,NRC,41.2,25.35,Líder en tendencia
+440,XRPN,41.2,7.39,Mixta
+441,GNK,41.1,25.73,Líder en tendencia
+442,HQL,41.1,15.75,Mixta
+443,BXMT,41.1,10.89,Mixta
+444,BBN,41.0,14.06,Mixta
+445,BCC,41.0,55.54,Mixta
+446,MFA,41.0,6.65,Mixta
+447,TMCI,41.0,5.18,Líder en tendencia
+448,GTN,40.9,8.43,Líder en tendencia
+449,WB,40.9,5.02,Calidad barata
+450,VEL,40.9,15.04,Mixta
+451,AVLN,40.8,36.11,Mixta
+452,MSIF,40.8,11.95,Mixta
+453,ABUS,40.7,3.15,Calidad barata
+454,FMNB,40.7,12.65,Mixta
+455,HUBG,40.7,18.22,Mixta
+456,BST,40.7,45.49,Mixta
+457,NML,40.7,10.11,Mixta
+458,GEL,40.6,13.48,Mixta
+459,LZ,40.6,4.05,Calidad barata
+460,RPD,40.6,22.76,Líder en tendencia
+461,TITN,40.6,19.5,Mixta
+462,AVO,40.6,11.14,Mixta
+463,ACCO,40.5,4.91,Calidad barata
+464,CWBC,40.5,22.15,Mixta
+466,FSCO,40.4,4.69,Mixta
+467,ADAM,40.3,4.65,Mixta
+468,APMD,40.3,17.52,Mixta
+469,EOS,40.3,19.45,Mixta
+470,TIPT,40.3,17.67,Mixta
+471,CRESY,40.2,8.38,Giro: previsiones mejorando tras caída
+472,WLTH,40.2,9.82,Mixta
+474,FWRD,40.2,22.08,Mixta
+475,RCEL,40.2,19.9,Crecimiento fuerte
+476,BTX,40.1,7.46,Mixta
+477,ASTH,40.1,29.79,Calidad barata
+478,RNP,40.1,18.49,Mixta
+479,TRLV,40.1,8.17,Mixta
+480,DIN,40.0,37.6,Mixta
+481,RQI,40.0,11.83,Mixta
+482,IQI,39.9,8.51,Mixta
+483,FPF,39.9,15.24,Mixta
+484,BCAT,39.8,12.14,Mixta
+485,CXM,39.8,5.88,Mixta
+486,MAX,39.8,13.35,Mixta
+487,BHF,39.7,28.33,Mixta
+488,NOAH,39.7,4.9,Mixta
+489,TCBX,39.7,33.6,Mixta
+491,THW,39.6,13.19,Mixta
+492,IART,39.6,13.6,Calidad barata
+493,XHR,39.6,20.35,GARP (crecimiento a buen precio)
+494,BWAY,39.5,9.73,Mixta
+495,GRNT,39.4,5.17,Líder en tendencia
+496,FTHY,39.3,12.73,Mixta
+497,NPFD,39.3,16.0,Mixta
+498,CLFD,39.3,27.84,Mixta
+499,RVLV,39.3,19.78,Mixta
+500,NKX,39.2,10.38,Mixta
+501,NWAX,39.2,10.18,Mixta
+502,FENC,39.2,18.03,Crecimiento fuerte
+503,SBGI,39.1,18.31,Líder en tendencia
+504,FLNG,39.1,22.16,Mixta
+505,ALLT,39.0,9.94,Mixta
+506,FNKO,39.0,7.1,Líder en tendencia
+507,SMC,39.0,38.34,Líder en tendencia
+508,NMRK,39.0,10.87,Calidad barata
+509,UHT,38.8,38.07,Mixta
+510,CHI,38.8,10.0,Mixta
+511,CNXC,38.8,30.43,Mixta
+513,BLW,38.7,11.18,Mixta
+514,CHY,38.7,10.7,Mixta
+515,CAL,38.6,9.66,Mixta
+516,CRMD,38.6,6.09,Calidad barata
+517,ESRT,38.6,5.26,Mixta
+518,CGEM,38.6,7.23,Giro: previsiones mejorando tras caída
+519,HTH,38.5,31.0,Mixta
+520,AMSF,38.5,17.66,Mixta
+521,LEO,38.5,5.6,Mixta
+522,NBR,38.5,78.95,Mixta
+523,CHCT,38.4,15.88,Mixta
+524,MLKN,38.4,13.73,Calidad barata
+525,CNNE,38.3,16.34,Mixta
+526,USNA,38.2,18.56,Mixta
+527,ONT,38.2,22.05,Mixta
+528,WERN,38.2,26.25,Mixta
+529,PFLT,38.0,6.43,Mixta
+530,REF,38.0,14.5,Mixta
+531,ALKT,38.0,12.18,Mixta
+532,ASM,38.0,3.8,Mixta
+533,TNDM,38.0,16.47,Mixta
+534,BOC,37.9,13.14,Mixta
+535,NPK,37.9,156.26,Mixta
+536,EVC,37.9,10.13,Mixta
+537,KLRA,37.8,13.61,Mixta
+538,CARL,37.8,24.82,Mixta
+539,AHCO,37.8,7.8,Mixta
+540,CRF,37.7,5.22,Mixta
+541,NFJ,37.7,13.52,Mixta
+542,OBE,37.7,8.37,Mixta
+544,BIT,37.6,10.74,Mixta
+545,EVLV,37.6,5.725,Mixta
+546,ASPN,37.6,4.36,Giro: previsiones mejorando tras caída
+547,BUI,37.5,23.26,Mixta
+548,HQH,37.5,20.5,Mixta
+549,TTAM,37.4,9.66,Mixta
+550,ASG,37.4,4.73,Mixta
+551,EPC,37.4,25.77,Mixta
+552,JBI,37.4,3.65,Calidad barata
+553,FOXF,37.3,16.34,Mixta
+554,MRTN,37.3,11.63,Mixta
+556,BFLY,37.2,5.11,Mixta
+557,PDX,37.2,16.49,Mixta
+558,DLY,37.2,12.65,Mixta
+559,MGTX,37.2,7.63,Calidad barata
+560,PTA,37.1,16.34,Mixta
+561,EAD,37.0,5.86,Mixta
+562,GCO,37.0,30.27,Mixta
+563,ERII,36.9,7.34,Mixta
+564,CCB,36.8,35.97,Mixta
+565,CLM,36.8,5.4,Mixta
+566,BTZ,36.7,9.28,Mixta
+567,OXLC,36.6,5.16,Calidad barata
+568,AWF,36.6,9.32,Mixta
+569,PBT,36.5,28.95,Mixta
+570,EYE,36.5,18.56,Mixta
+571,BXDC,36.3,15.36,Crecimiento fuerte
+572,ECAT,36.3,12.07,Mixta
+573,NDMO,36.3,8.49,Mixta
+574,ANDE,36.2,42.19,Mixta
+575,FTK,36.2,25.07,Mixta
+576,DSL,36.2,9.3,Mixta
+577,ARVN,36.2,5.92,Mixta
+578,AVIR,36.1,3.76,Giro: previsiones mejorando tras caída
+579,ETJ,36.1,7.81,Mixta
+580,NPB,36.0,13.83,Mixta
+581,XNDU,36.0,3.23,Mixta
+582,ETOR,35.8,17.83,Calidad barata
+583,AWP,35.8,10.43,Mixta
+584,ODD,35.8,11.84,Mixta
+585,WGO,35.7,23.82,Mixta
+586,ORIC,35.7,8.58,Mixta
+587,PAXS,35.7,12.66,Mixta
+588,MESO,35.6,11.17,Mixta
+589,BRSP,35.6,3.19,Mixta
+590,NUVB,35.6,5.16,Mixta
+591,DQ,35.5,10.02,Mixta
+592,GOF,35.4,8.08,Mixta
+593,PSTL,35.4,22.98,Mixta
+594,ADTN,35.4,6.9,Mixta
+595,ACP,35.4,16.31,Mixta
+596,MTA,35.4,6.59,Mixta
+597,FBRT,35.3,6.57,Mixta
+598,GSHD,35.3,37.29,Mixta
+599,REAL,35.3,13.49,Mixta
+600,CBRL,35.2,63.19,Líder en tendencia
+601,ETD,35.2,13.34,Mixta
+602,GUG,35.2,13.6,Mixta
+603,AAT,35.1,19.78,Mixta
+604,GMRS,35.0,12.9,Calidad barata
+605,BHRB,34.9,63.86,Mixta
+606,ETV,34.9,13.87,Mixta
+607,MBUU,34.8,19.73,Mixta
+608,IGR,34.8,11.06,Mixta
+609,WEN,34.7,9.82,Mixta
+611,CMCL,34.6,18.1,Calidad barata
+612,SFL,34.6,12.04,Líder en tendencia
+613,ABX,34.5,6.21,GARP (crecimiento a buen precio)
+614,LU,34.5,7.23,Mixta
+615,GDOT,34.5,10.41,Mixta
+616,VIR,34.4,8.66,Mixta
+617,SIND,34.4,10.44,Mixta
+618,BDJ,34.4,8.05,Mixta
+619,AEHR,34.3,46.98,Crecimiento fuerte
+620,AMSC,34.3,25.49,Mixta
+622,TRS,34.2,38.31,Mixta
+623,NPCE,34.2,9.08,Mixta
+624,UMH,34.2,14.57,Mixta
+625,CVLG,34.1,32.65,Mixta
+626,ISD,34.1,11.14,Mixta
+627,CRML,34.0,4.18,Mixta
+628,HIMX,34.0,7.61,Mixta
+629,BRBS,33.8,3.37,Mixta
+630,CEVA,33.7,24.39,Mixta
+631,BXC,33.6,51.04,Mixta
+632,BPRE,33.4,11.71,Mixta
+633,CASK,33.4,15.54,Mixta
+634,GIII,33.4,26.09,Mixta
+635,SECZ,33.4,5.28,Mixta
+636,AMBQ,33.3,46.45,Crecimiento fuerte
+637,ALHC,33.2,6.97,GARP (crecimiento a buen precio)
+638,DC,33.1,4.19,Mixta
+639,LEU,33.1,78.14,Mixta
+640,IPX,33.0,12.41,Mixta
+641,MCBS,32.9,30.16,Mixta
+642,DXYZ,32.9,24.76,Mixta
+643,APPS,32.9,7.76,GARP (crecimiento a buen precio)
+644,RPAY,32.8,3.65,Mixta
+645,IVR,32.8,5.75,Mixta
+646,KC,32.7,6.32,Mixta
+647,APC,32.5,17.48,Mixta
+648,TBI,32.4,12.22,Líder en tendencia
+649,HPS,32.3,11.14,Mixta
+650,AVBP,32.3,10.26,Mixta
+651,BLSM,32.2,13.16,Mixta
+652,DMAC,32.2,8.3,Mixta
+653,ELE,32.1,15.05,Mixta
+654,CHPT,32.0,12.52,Líder en tendencia
+655,SCHL,32.0,33.94,Mixta
+656,CLB,31.8,8.52,Mixta
+657,VPG,31.5,52.18,Mixta
+658,KNOP,31.4,11.78,Mixta
+659,VZLA,31.3,3.06,Mixta
+660,SFIX,31.2,3.7,Mixta
+661,IFN,31.2,11.25,Mixta
+662,PINE,31.1,16.87,Mixta
+663,CLYM,31.1,10.88,Mixta
+664,VYX,31.1,8.49,Mixta
+665,MAMA,30.8,9.84,Mixta
+666,PSQL,30.7,5.2,Mixta
+667,OBIO,30.6,8.265,Líder en tendencia
+669,WBTN,30.1,8.76,Mixta
+670,MCFT,30.1,21.64,Mixta
+671,PCN,30.1,10.16,Mixta
+672,ARR,29.9,11.8,Mixta
+673,EFC,29.8,11.64,Mixta
+674,DCH,29.8,4.2,Mixta
+675,UTI,29.7,28.79,Mixta
+676,NAVI,29.7,6.14,Mixta
+677,PUMP,29.5,7.01,Mixta
+678,VCX,29.3,17.5,Mixta
+679,ARQQ,29.3,19.28,Mixta
+680,BOT,29.2,22.74,Mixta
+681,KREF,29.2,5.32,Mixta
+682,ATEC,29.1,7.88,Mixta
+683,SAFE,29.1,8.46,Mixta
+684,ALIT,28.9,11.52,Mixta
+685,JBGS,28.8,12.49,Mixta
+686,AVEX,28.7,19.1,Mixta
+687,AIP,28.7,18.22,Mixta
+688,ANAB,28.7,48.22,Mixta
+689,NGS,28.6,31.9,Mixta
+690,CSV,28.6,32.58,Mixta
+691,GTY,28.6,28.39,Mixta
+692,NBHC,28.5,30.79,Mixta
+693,FTW,28.4,10.79,Mixta
+694,PHK,28.4,3.92,Mixta
+695,BRUN,28.3,4.81,Mixta
+696,SOPH,28.3,6.57,Mixta
+699,BLZE,28.1,10.33,Mixta
+700,NXRT,28.0,15.93,Mixta
+701,SVV,27.9,10.04,Mixta
+702,ALEC,27.9,3.29,Líder en tendencia
+703,JKS,27.8,7.28,Mixta
+704,SNDX,27.8,7.72,Mixta
+705,AORT,27.8,20.51,Mixta
+706,CII,27.8,19.93,Mixta
+707,NNBR,27.5,3.95,Líder en tendencia
+708,SHLS,27.4,7.08,Mixta
+709,ARDX,27.2,3.125,GARP (crecimiento a buen precio)
+710,GLAD,27.2,18.04,Mixta
+711,BORR,27.1,4.82,Mixta
+712,NMAX,27.1,6.45,Giro: previsiones mejorando tras caída
+713,SGMT,27.0,9.81,Mixta
+714,OLN,27.0,14.96,Mixta
+715,QUIT,26.8,4.91,Mixta
+716,TSHA,26.8,4.19,Giro: previsiones mejorando tras caída
+717,XRN,26.7,38.61,Mixta
+718,ESTA,26.5,65.12,Mixta
+719,ANRO,26.5,33.39,Líder en tendencia
+720,ATTO,26.4,17.19,Mixta
+721,ASIX,26.4,14.24,Mixta
+722,AGRO,26.0,8.6,Mixta
+723,ADIG,26.0,10.37,Mixta
+724,EGY,26.0,4.75,Mixta
+725,KURA,25.9,6.75,Mixta
+726,CMPR,25.8,50.4,Calidad barata
+727,MSEX,25.8,55.37,Mixta
+728,XRAY,25.8,7.64,Calidad barata
+729,ORC,25.7,5.29,Mixta
+730,WGS,25.4,50.9,Mixta
+731,CMCO,25.3,18.89,Mixta
+732,SAH,25.2,58.87,Mixta
+733,STUB,25.2,4.22,Mixta
+734,TRIP,25.2,7.23,Mixta
+735,XIFR,25.1,10.76,Mixta
+736,HUN,24.7,8.21,Mixta
+737,TSAT,24.6,56.46,Mixta
+738,CTO,24.6,19.21,Mixta
+739,CC,24.4,10.92,Mixta
+740,COUR,24.3,3.88,Mixta
+741,STRZ,24.2,24.23,Mixta
+742,CEPF,24.2,10.4,Mixta
+743,EGG,24.1,13.42,Mixta
+744,DRUG,24.1,35.25,Mixta
+745,SSP,23.8,4.2,Mixta
+746,MNKD,23.7,4.2,Mixta
+747,ATS,23.7,18.56,Mixta
+748,BAND,23.7,42.13,Mixta
+749,CHRN,23.6,6.89,Crecimiento fuerte
+750,AMRC,23.6,23.34,Mixta
+751,RARE,23.6,18.95,Mixta
+752,AGBK,23.5,5.3,Mixta
+753,AADX,23.4,8.42,Mixta
+754,PACH,23.4,10.48,Mixta
+755,BUUU,23.4,4.5,Mixta
+756,EROK,23.4,23.4,Mixta
+757,GNL,23.0,6.08,Mixta
+758,SHOE,22.8,12.61,Mixta
+759,RVT,22.8,15.22,Mixta
+760,DRTS,22.7,12.68,Mixta
+761,LWAY,22.6,20.15,Mixta
+762,UUUU,22.6,6.69,Mixta
+763,DSGN,22.5,8.36,Mixta
+764,TRIN,22.4,16.53,Mixta
+765,GOLD,22.4,36.7,Mixta
+766,QURE,22.3,18.63,Mixta
+767,UA,22.2,4.17,Mixta
+768,DRVN,22.2,11.96,Mixta
+769,SLGL,22.2,258.46,Líder en tendencia
+770,OCS,22.2,8.0,Mixta
+771,GLIBK,22.0,23.0,Mixta
+772,VNDA,21.7,5.16,Mixta
+773,OMER,21.6,15.66,Mixta
+774,RMIX,21.6,6.33,Mixta
+775,GILT,21.6,4.95,Mixta
+776,TYG,21.5,36.96,Mixta
+777,RZLT,21.5,3.7,Mixta
+778,GO,21.3,10.87,Mixta
+779,HE,21.3,7.67,Mixta
+780,ANDG,20.9,48.72,Mixta
+781,PRKS,20.9,31.38,Mixta
+782,LILA,20.9,10.48,Mixta
+783,AURA,20.9,6.63,Mixta
+784,HROW,20.8,36.54,Mixta
+785,ASST,20.6,11.97,Mixta
+786,CSWC,20.5,23.74,Líder en tendencia
+787,PPTA,20.3,15.98,Mixta
+788,FPI,20.2,9.7,Mixta
+789,AEBI,20.1,9.25,Mixta
+790,HQ,20.1,8.97,Mixta
+791,KARD,20.1,12.4,Mixta
+792,AMBA,20.1,31.43,Mixta
+793,CTEV,20.1,23.63,GARP (crecimiento a buen precio)
+794,SSMR,20.0,12.13,Mixta
+795,OPI,20.0,14.48,Mixta
+796,PPHC,19.8,11.21,Mixta
+797,RMT,19.8,10.78,Mixta
+798,BGY,19.5,5.09,Mixta
+799,PHAT,19.3,5.54,GARP (crecimiento a buen precio)
+800,QMCO,19.3,22.1,Crecimiento fuerte
+801,SLN,19.1,19.9,Mixta
+802,NNE,18.7,7.8,Mixta
+803,CTNM,18.7,9.31,Mixta
+804,GENI,18.6,6.57,Mixta
+805,MLCO,18.5,3.68,Calidad barata
+806,IE,18.4,5.6,Mixta
+807,CTRN,18.4,36.0,Mixta
+808,NKTR,18.1,27.38,Mixta
+809,RYAM,18.0,5.07,Mixta
+810,JMIA,17.9,4.33,Mixta
+811,MLYS,17.8,12.94,Mixta
+812,AZUL,17.5,3.85,Mixta
+813,QVCG,17.3,8.43,Mixta
+814,ODTX,17.0,17.81,Mixta
+815,ISOU,17.0,6.27,Mixta
+816,OI,16.9,4.29,Mixta
+817,CRVS,16.7,10.1,Mixta
+818,KPLT,16.6,9.17,GARP (crecimiento a buen precio)
+819,AQST,16.6,4.03,Mixta
+820,AKTS,16.6,16.47,Mixta
+821,BKSY,16.5,17.14,Crecimiento fuerte
+822,SRPT,16.5,13.89,Mixta
+823,LZM,16.4,3.88,Mixta
+824,SGP,16.4,26.26,Mixta
+825,WEST,16.3,7.97,Mixta
+826,ASTL,16.2,5.52,Mixta
+827,RYZ,16.2,28.71,Mixta
+828,BRSL,16.1,8.94,Mixta
+829,DEI,16.0,9.9,Mixta
+830,SG,15.5,12.98,Líder en tendencia
+831,YORW,15.3,30.76,Mixta
+832,TRC,15.3,15.76,Mixta
+833,UAA,15.3,4.34,Mixta
+834,NANO,15.2,5.2,Mixta
+835,CSHR,15.1,3.27,Mixta
+836,NRGV,15.1,3.25,Mixta
+837,OCUL,14.9,5.35,Mixta
+838,PRLD,14.9,4.28,Mixta
+839,SBET,14.9,4.36,Crecimiento fuerte
+840,GRPN,14.8,14.04,Mixta
+841,BCSS,14.8,10.32,Mixta
+842,FOSL,14.7,7.3,Mixta
+843,BTGO,14.6,3.53,Mixta
+844,KMTS,14.4,22.93,Mixta
+845,SEDG,14.3,20.88,Mixta
+846,VOYG,14.2,22.02,Mixta
+847,CIM,14.2,6.74,Mixta
+848,FRPH,14.1,18.52,Mixta
+849,URGN,13.8,28.57,Mixta
+850,NN,13.6,9.27,Mixta
+851,METC,13.4,7.05,Mixta
+852,ARRY,13.3,4.11,Mixta
+853,LPTH,13.3,6.8,Mixta
+854,CCCC,12.5,3.035,Mixta
+855,LBRX,12.5,40.23,Mixta
+856,CPS,12.4,18.21,Mixta
+857,RLMD,12.2,3.33,Mixta
+858,UMAC,12.1,11.85,Mixta
+859,ARKO,12.0,3.45,Mixta
+860,BKV,12.0,10.7,Mixta
+861,DNA,11.6,7.19,Mixta
+862,MPLT,11.5,6.98,Mixta
+863,NGNE,11.2,18.73,Mixta
+864,RGNX,11.1,6.765,Mixta
+865,PZZA,11.0,16.82,Mixta
+866,KRSA,11.0,37.34,Mixta
+867,AVR,10.7,5.75,Mixta
+868,CNL,10.7,9.37,Mixta
+869,OLMA,10.6,7.14,Mixta
+870,AI,10.5,4.84,Mixta
+871,HELP,10.4,7.85,Mixta
+872,ALMS,10.3,3.38,Mixta
+873,PRME,10.1,4.24,Mixta
+874,SHEN,10.1,10.38,Mixta
+875,ACDC,9.8,3.74,Mixta
+876,ENTX,9.8,3.12,Mixta
+877,LUNR,9.7,9.32,Mixta
+878,MBC,9.6,5.01,Mixta
+879,HSLV,9.5,3.93,Mixta
+880,ACRS,9.1,3.51,Giro: previsiones mejorando tras caída
+881,NVCT,9.1,17.7,Mixta
+882,FLO,9.0,5.14,Mixta
+883,PGEN,9.0,4.62,Crecimiento fuerte
+884,INBX,8.9,71.925,Mixta
+885,QDEL,8.7,7.76,Mixta
+886,REAX,8.7,9.22,Mixta
+887,SVC,8.7,5.37,Mixta
+888,FDMT,8.3,9.36,Mixta
+889,NHP,8.1,17.46,Mixta
+890,SLDB,8.1,6.785,Mixta
+891,CBIO,7.8,20.18,Mixta
+892,TOP,7.7,7.06,Mixta
+893,BCAX,7.2,8.83,Mixta
+894,FLNC,6.1,6.21,Mixta
+895,BV,6.0,9.13,Mixta
+896,FWRG,5.9,14.23,Mixta
+897,GENB,5.7,12.25,Mixta
+898,RXRX,5.7,3.03,Mixta
+899,AEXA,5.6,10.76,Mixta
+900,BDCI,5.3,10.27,Mixta
+901,AEVA,5.1,9.56,Mixta
+902,BTDR,5.0,3.44,Mixta
+903,AVTX,4.7,7.18,Mixta
+904,RH,4.7,54.27,Mixta
+905,ABSI,4.5,7.9,Mixta
+906,GFR,4.3,7.59,Mixta
+907,BGIN,4.2,6.33,Mixta
+908,ASMB,4.2,22.75,Mixta
+909,NEXT,3.4,6.91,Mixta
+910,JBLU,3.1,3.33,Mixta
+911,CLSK,2.9,5.1,Mixta
+912,CCS,2.2,42.86,Mixta
+913,SPIR,1.9,8.32,Mixta
+914,ALOY,1.4,5.34,Mixta
+915,ALVO,1.4,3.23,Mixta
+916,MATW,1.2,19.27,Mixta
+917,AMPX,0.9,8.26,Mixta
+918,SRZN,0.8,33.13,Mixta
+919,FCEL,0.3,6.09,Mixta
+920,CWH,0.2,4.76,Mixta
+921,ABTC,0.0,4.17,Mixta
+922,AESI,0.0,6.02,Mixta
+923,CTGO,0.0,10.06,Mixta
+924,RUM,0.0,3.95,Mixta
+925,STTK,0.0,4.11,Mixta
+926,WBI,0.0,33.52,Mixta
+927,XMAX,0.0,5.88,Mixta
+928,DMII,0.0,10.3,Mixta
+929,HNRG,0.0,9.69,Mixta
+930,KYTX,0.0,5.22,Mixta
+931,LYEL,0.0,15.44,Mixta
+932,NTLA,0.0,9.66,Mixta
+933,NUAI,0.0,5.21,Mixta
+934,TH,0.0,13.56,Mixta
+935,ZBIO,0.0,22.95,Mixta
+936,CMPS,0.0,11.2,Mixta
+937,BHVN,0.0,12.23,Mixta
+938,BW,0.0,4.39,Mixta
+939,DBVT,0.0,8.74,Mixta
+940,DFH,0.0,6.49,Mixta
+941,FBYD,0.0,6.31,Mixta
+942,HYMC,0.0,16.35,Mixta
+943,MARA,0.0,4.74,Mixta
+944,UAMY,0.0,3.06,Mixta
+945,UNIT,0.0,4.13,Mixta
+946,WYFI,0.0,6.89,Mixta

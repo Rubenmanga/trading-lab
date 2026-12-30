@@ -187,13 +187,6 @@ Cierre 29.57 (2026-12-29) · 5 días +2.6 % · lo normal en un día: ±1.98 %.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 80 % de 10.
 
-## SBC · SBC Medical Group Holdings Inco — ▼ -1.3 % · volumen 0.4x lo normal
-Cierre 6.01 (2026-12-29) · 5 días -6.5 % · lo normal en un día: ±3.33 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
-- Analistas que dicen comprar: 86 % de 7.
-
 ## JAKK · JAKKS Pacific, Inc. — ▼ -0.2 % · volumen 0.7x lo normal
 Cierre 31.07 (2026-12-29) · 5 días +1.0 % · lo normal en un día: ±2.52 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -220,6 +213,14 @@ Cierre 35.86 (2026-12-29) · 5 días -0.2 % · lo normal en un día: ±2.34 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 90 % de 10.
+
+## OPRT · Oportun Financial Corporation — ▼ -1.5 % · volumen 0.8x lo normal
+Cierre 10.81 (2026-12-29) · 5 días +0.0 % · lo normal en un día: ±3.29 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
+  - 2026-12-28 · [Here's Why Investors Should Hold Houlihan Lokey Stock for Now](https://finnhub.io/api/news?id=1003baa9b4c4f9e4c7aec065510f2932aa126c7733cf320364d9673fbeadae9a)
 
 # Materias primas
 

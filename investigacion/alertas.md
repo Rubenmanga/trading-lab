@@ -1,6 +1,6 @@
 # Alertas de medio plazo
 
-_Actualizado: 2026-12-30T03:15:03+00:00_
+_Actualizado: 2026-12-30T03:44:06+00:00_
 
 - **ZONA DE ENTRADA** · ZVRA a 8.87 $ está en su zona de entrada (≤ 9.8), potencial 58% hasta objetivo
 - **ZONA DE ENTRADA** · COHU a 38.25 $ está en su zona de entrada (≤ 40.0), potencial 52% hasta objetivo
