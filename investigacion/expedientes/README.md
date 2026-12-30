@@ -1,7 +1,7 @@
-# Expedientes por acción (2026-12-29)
+# Expedientes por acción (2026-12-30)
 
-1. 22 empresas seguidas, 985 hechos guardados en total.
-2. Hoy se han añadido 3 hechos nuevos.
+1. 22 empresas seguidas, 986 hechos guardados en total.
+2. Hoy se han añadido 1 hechos nuevos.
 3. Cada hecho trae su fuente (SEC o Yahoo), su fecha y cómo reaccionó el precio a 1, 5 y 20 sesiones.
 4. Sin datos hoy: ninguna.
 5. Los expedientes solo crecen: nada se borra. Es información, no una recomendación.
@@ -13,7 +13,7 @@
 | [AXTI](AXTI/eventos.csv) | vigilancia | 65 | 2026-12-15 · 3 avisos de compra/venta de directivos (Form 4) |
 | [BLBD](BLBD/eventos.csv) | vigilancia | 45 | 2026-12-18 · 1 aviso de compra/venta de directivos (Form 4) |
 | [BTQ](BTQ/eventos.csv) | cartera | 19 | 2026-12-02 · Sube 32.4 % en un día (2.6 veces lo normal, volumen x3.8 su media) |
-| [COHU](COHU/eventos.csv) | vigilancia | 46 | 2026-12-17 · 1 aviso de compra/venta de directivos (Form 4) |
+| [COHU](COHU/eventos.csv) | vigilancia | 47 | 2026-12-29 · 1 aviso de compra/venta de directivos (Form 4) |
 | [CSTL](CSTL/eventos.csv) | vigilancia | 84 | 2026-12-23 · 1 aviso de compra/venta de directivos (Form 4) |
 | [GSL](GSL/eventos.csv) | vigilancia | 9 | 2026-10-15 · 1 aviso de compra/venta de directivos (Form 4) |
 | [HRTG](HRTG/eventos.csv) | vigilancia | 46 | 2026-12-28 · 5 avisos de compra/venta de directivos (Form 4) |
