@@ -1,6 +1,6 @@
 # Alertas de medio plazo
 
-_Actualizado: 2026-12-31T03:17:06+00:00_
+_Actualizado: 2026-12-31T03:52:29+00:00_
 
 - **ZONA DE ENTRADA** · ZVRA a 8.61 $ está en su zona de entrada (≤ 9.8), potencial 63% hasta objetivo
 - **REVISAR ANÁLISIS** · ZVRA: el análisis es del 2026-11-30; conviene repasarlo
