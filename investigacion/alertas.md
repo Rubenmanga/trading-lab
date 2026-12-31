@@ -1,11 +1,23 @@
 # Alertas de medio plazo
 
-_Actualizado: 2026-12-30T03:44:06+00:00_
+_Actualizado: 2026-12-31T03:17:06+00:00_
 
-- **ZONA DE ENTRADA** · ZVRA a 8.87 $ está en su zona de entrada (≤ 9.8), potencial 58% hasta objetivo
-- **ZONA DE ENTRADA** · COHU a 38.25 $ está en su zona de entrada (≤ 40.0), potencial 52% hasta objetivo
-- **ZONA DE ENTRADA** · AXTI a 32.82 $ está en su zona de entrada (≤ 38.0), potencial 83% hasta objetivo
-- **TESIS EN PELIGRO** · PLAB a 19.72 $ ha caído bajo el stop de tesis (21.0). Revisar.
-- **TESIS EN PELIGRO** · BLBD a 36.53 $ ha caído bajo el stop de tesis (50.0). Revisar.
-- **ZONA DE ENTRADA** · REPX a 38.34 $ está en su zona de entrada (≤ 41.0), potencial 36% hasta objetivo
-- **CATALIZADOR CERCA** · HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 2 días)
+- **ZONA DE ENTRADA** · ZVRA a 8.61 $ está en su zona de entrada (≤ 9.8), potencial 63% hasta objetivo
+- **REVISAR ANÁLISIS** · ZVRA: el análisis es del 2026-11-30; conviene repasarlo
+- **ZONA DE ENTRADA** · COHU a 37.70 $ está en su zona de entrada (≤ 40.0), potencial 54% hasta objetivo
+- **REVISAR ANÁLISIS** · COHU: el análisis es del 2026-11-30; conviene repasarlo
+- **ZONA DE ENTRADA** · AXTI a 32.31 $ está en su zona de entrada (≤ 38.0), potencial 86% hasta objetivo
+- **REVISAR ANÁLISIS** · AXTI: el análisis es del 2026-11-30; conviene repasarlo
+- **REVISAR ANÁLISIS** · PSIX: el análisis es del 2026-11-30; conviene repasarlo
+- **TESIS EN PELIGRO** · PLAB a 19.68 $ ha caído bajo el stop de tesis (21.0). Revisar.
+- **REVISAR ANÁLISIS** · PLAB: el análisis es del 2026-11-30; conviene repasarlo
+- **REVISAR ANÁLISIS** · CSTL: el análisis es del 2026-11-30; conviene repasarlo
+- **TESIS EN PELIGRO** · BLBD a 36.18 $ ha caído bajo el stop de tesis (50.0). Revisar.
+- **REVISAR ANÁLISIS** · BLBD: el análisis es del 2026-11-30; conviene repasarlo
+- **REVISAR ANÁLISIS** · PRDO: el análisis es del 2026-11-30; conviene repasarlo
+- **ZONA DE ENTRADA** · REPX a 37.89 $ está en su zona de entrada (≤ 41.0), potencial 37% hasta objetivo
+- **REVISAR ANÁLISIS** · REPX: el análisis es del 2026-11-30; conviene repasarlo
+- **REVISAR ANÁLISIS** · GSL: el análisis es del 2026-11-30; conviene repasarlo
+- **REVISAR ANÁLISIS** · ANIP: el análisis es del 2026-11-30; conviene repasarlo
+- **CATALIZADOR CERCA** · HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 1 días)
+- **REVISAR ANÁLISIS** · HRTG: el análisis es del 2026-11-30; conviene repasarlo
