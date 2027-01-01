@@ -1,10 +1,10 @@
-# Autopsias de resultados · 2026-12-31
+# Autopsias de resultados · 2027-01-01
 
 1. **2 autopsias** (2 con reacción medida). Con tan pocas, los patrones son pistas, no reglas.
 2. Previsión recortada, retirada o retrasada: reacción media **-20,4 %** (2 casos); mantenida o subida: **—** (0).
 3. «Supera y cae»: 0 de 0 que superaron (el radar ya vio un 42 %).
 4. Stops de tesis rotos tras resultados: 1.
-5. Pendientes de autopsia: 3.
+5. Pendientes de autopsia: 2.
 
 Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué salió, qué dijo la empresa del futuro y cómo reaccionó el precio. Sirve para entender **por qué unas acciones caen con buenos resultados y otras suben**.
 
@@ -18,7 +18,6 @@ Qué es: tras cada presentación de resultados se apunta qué se esperaba, qué 
 ## Pendientes (resultados del expediente sin autopsia)
 
 - BLBD · 2026-12-02 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/blbd-20261202.htm)
-- ORIC · 2026-11-16 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/1796280/000119312526463506/oric-20261116.htm)
 - PLAB · 2026-12-09 · [Resultados del trimestre (8-K 2.02)](https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/plab-20261209.htm)
 
 Fuentes: notas de resultados en la SEC (enlace en cada autopsia); consenso de webs intermediarias (dicho en cada caso); precios de Yahoo. Reacción = cierre N sesiones después ÷ último cierre antes de los resultados − 1.

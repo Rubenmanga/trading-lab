@@ -1,7 +1,7 @@
-# Expedientes por acción (2026-12-31)
+# Expedientes por acción (2027-01-01)
 
-1. 22 empresas seguidas, 988 hechos guardados en total.
-2. Hoy se han añadido 2 hechos nuevos.
+1. 22 empresas seguidas, 989 hechos guardados en total.
+2. Hoy se han añadido 1 hechos nuevos.
 3. Cada hecho trae su fuente (SEC o Yahoo), su fecha y cómo reaccionó el precio a 1, 5 y 20 sesiones.
 4. Sin datos hoy: ninguna.
 5. Los expedientes solo crecen: nada se borra. Es información, no una recomendación.
@@ -22,7 +22,7 @@
 | [MAIA](MAIA/eventos.csv) | cartera | 55 | 2026-12-17 · 1 aviso de compra/venta de directivos (Form 4) |
 | [OLMA](OLMA/eventos.csv) | cartera | 43 | 2026-11-12 · Aviso oficial de hecho relevante (8-K 5.03,7.01,8.01,9.01) |
 | [OONEF](OONEF/eventos.csv) | cartera | 10 | 2026-12-03 · Sube 32.2 % en un día (4.0 veces lo normal, volumen x4.5 su media) |
-| [PLAB](PLAB/eventos.csv) | vigilancia | 58 | 2026-12-28 · Aviso oficial de hecho relevante (8-K 8.01,9.01) |
+| [PLAB](PLAB/eventos.csv) | vigilancia | 59 | 2026-12-31 · 1 aviso de compra/venta de directivos (Form 4) |
 | [PRDO](PRDO/eventos.csv) | vigilancia | 29 | 2026-11-05 · Resultados del trimestre (8-K 2.02) |
 | [PSIX](PSIX/eventos.csv) | vigilancia | 39 | 2026-12-23 · Sube 13.3 % en un día (2.6 veces lo normal, volumen x1.8 su media) |
 | [REPX](REPX/eventos.csv) | vigilancia | 51 | 2026-12-14 · 1 aviso de compra/venta de directivos (Form 4) |
