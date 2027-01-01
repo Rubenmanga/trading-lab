@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T04:00:59+00:00",
+ "actualizado": "2027-01-01T21:33:07+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -315,7 +315,7 @@
  },
  "lista": {
   "fecha": "2026-12-31",
-  "hora": "2027-01-01T04:01Z",
+  "hora": "2027-01-01T21:30Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-31",
@@ -650,8 +650,10 @@
     "volumen_rel": 1.0,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "2 titulares nuevos"
+    ],
     "catalizadores": [
      "Decisión de la FDA sobre MOLBREEVI: pasó la fecha del 22-nov sin decisión y NO hay fecha nueva  (nota de Savara, 20-nov-2026)",
      "Resultados (fecha estimada por Finnhub) el 2027-03-11 (tras el cierre)",
@@ -678,6 +680,24 @@
      "volumen_rel": 0.8
     },
     "titulares": [
+     {
+      "fecha": "2027-01-01",
+      "titulo": "Wall Street Analysts Update Ratings and Price Targets for Savara Inc.",
+      "fuente": "fiscal.ai",
+      "url": "https://www.moomoo.com/ja/news/post/1008958756/a-quick-look-at-today-s-ratings-for-savara-svraus",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2027-01-01",
+      "titulo": "Why Savara Stock Flatlined on Thursday",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=89402d87e59efe0ef9b250f4a7dda1f18017ae263796c24bf30c6d0344a6a34d",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-31",
       "titulo": "Sector Update: Healthcare Stocks Down Premarket Thursday",
@@ -732,7 +752,9 @@
      "sector update healthcare stocks mixed prebell friday",
      "svra stock hits 52week low after fda delays decision on lung disease d",
      "three fda decisions loom after summits rejection  capricor savara alzh",
-     "what is behind the move in insmed stock"
+     "wall street analysts update ratings and price targets for savara inc",
+     "what is behind the move in insmed stock",
+     "why savara stock flatlined on thursday"
     ],
     "sec_vistos": [
      "2026-11-16Fondo grande >5 % (13G)"
@@ -1521,15 +1543,15 @@
     "grupo": "cartera",
     "fecha": "2026-12-31",
     "fecha_anterior": "2026-12-30",
-    "cierre": 0.24,
-    "cambio_pct": -7.69,
-    "cambio_5d_pct": -14.3,
+    "cierre": 0.25,
+    "cambio_pct": -3.85,
+    "cambio_5d_pct": -10.7,
     "sigma_pct": 10.49,
-    "veces_normal": 0.7,
-    "volumen_rel": 0.3,
+    "veces_normal": 0.4,
+    "volumen_rel": 1.3,
     "grande": false,
-    "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
     "cambios": [],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-01-20"
@@ -2722,8 +2744,10 @@
     "volumen_rel": 0.9,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-03-08"
     ],
@@ -2738,6 +2762,17 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2027-01-01",
+      "titulo": "Heritage Insurance Holdings, Inc. Price Target Announced by Freedom Broker",
+      "fuente": "fiscal.ai",
+      "url": "https://www.moomoo.com/hans/news/post/1008978693",
+      "causas": [
+       "analistas"
+      ],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-29",
       "titulo": "HRTG's Geographic Expansion Helps Offset Florida Pricing Pressure",
@@ -2764,6 +2799,7 @@
      "heritage 3 key takeaways for longterm investors",
      "heritage insurance a more limited upside opportunity this time with ep",
      "heritage insurance holdings inc announces departure of timothy moura",
+     "heritage insurance holdings inc price target announced by freedom brok",
      "heritage insurance holdings inc scheduled to present at sidoti decembe",
      "heritage insurance strong or lucky the numbers suggest both",
      "heritage to present at sidoti virtual year end conference",
@@ -2889,8 +2925,10 @@
     "volumen_rel": 1.0,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre)",
      "Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos)"
@@ -2917,6 +2955,15 @@
     },
     "titulares": [
      {
+      "fecha": "2027-01-01",
+      "titulo": "Delcath Systems (NASDAQ:DCTH): Minervini Trend Strength Meets High-Growth Momentum",
+      "fuente": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=a328ec1f3dadb0f2fd609e288c7caebc26a16a9bf81f2c86f6903806364b7864",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
       "fecha": "2026-12-28",
       "titulo": "5 Stocks With Recent Price Strength to Maximize Your Gains",
       "fuente": "Yahoo",
@@ -2929,6 +2976,7 @@
     "vistos": [
      "5 stocks with recent price strength to maximize your gains",
      "are you looking for a top momentum pick why delcath systems inc dcth i",
+     "delcath systems nasdaqdcth minervini trend strength meets highgrowth m",
      "recent price trend in delcath systems dcth is your friend heres why"
     ],
     "sec_vistos": [
@@ -2948,6 +2996,164 @@
      ],
      "recs_pct_compra": 91.7,
      "proximos_resultados": "2027-02-22",
+     "resultados_recientes": null
+    }
+   },
+   "UVE": {
+    "nombre": "UNIVERSAL INSURANCE HOLDINGS IN",
+    "sector": "Financial Services",
+    "grupo": "ideas",
+    "fecha": "2026-12-31",
+    "fecha_anterior": "2026-12-30",
+    "cierre": 44.45,
+    "cambio_pct": -0.09,
+    "cambio_5d_pct": 0.1,
+    "sigma_pct": 1.25,
+    "veces_normal": 0.1,
+    "volumen_rel": 1.0,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-22"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Universal Insurance Holdings, Inc",
+    "recs_pct_compra": 0.0,
+    "recs_n": 9,
+    "proximos_resultados": "2027-02-22",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLF",
+     "fecha": "2026-12-31",
+     "fecha_anterior": "2026-12-30",
+     "cierre": 54.9,
+     "cambio_pct": -0.96,
+     "cambio_5d_pct": -1.1,
+     "sigma_pct": 1.05,
+     "veces_normal": 0.9,
+     "volumen_rel": 0.7
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-29",
+      "titulo": "UVE Stock Outperforms Industry, Trades at a Premium: Time to Exit?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f1da420e7316d233a0247b393c0f1977b3b91cf47be927037f12ff2302b76148",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-29",
+      "titulo": "HRTG's Geographic Expansion Helps Offset Florida Pricing Pressure",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7ac9456d6bf43dfc6912b2f9e563620aa3bde15ef931427e0c2ea9752a41d63f",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "hrtgs geographic expansion helps offset florida pricing pressure",
+     "uve stock outperforms industry trades at a premium time to exit"
+    ],
+    "sec_vistos": [],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
+   "SBC": {
+    "nombre": "SBC Medical Group Holdings Inco",
+    "sector": "Industrials",
+    "grupo": "ideas",
+    "fecha": "2026-12-31",
+    "fecha_anterior": "2026-12-30",
+    "cierre": 5.86,
+    "cambio_pct": -2.5,
+    "cambio_5d_pct": -8.4,
+    "sigma_pct": 3.32,
+    "veces_normal": 0.8,
+    "volumen_rel": 0.6,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-03-25"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "SBC Medical Group Holdings Inc",
+    "recs_pct_compra": 85.7,
+    "recs_n": 7,
+    "proximos_resultados": "2027-03-25",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "XLI",
+     "fecha": "2026-12-31",
+     "fecha_anterior": "2026-12-30",
+     "cierre": 165.39,
+     "cambio_pct": -1.49,
+     "cambio_5d_pct": -1.9,
+     "sigma_pct": 1.33,
+     "veces_normal": 1.1,
+     "volumen_rel": 0.9
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-30",
+      "titulo": "SBC Medical: Cheap On Paper, But Related-Party Transactions Make Me Skeptical",
+      "fuente": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=a1864882166eae6d05797aef43189e21e470a2fd9d1629060e3b4585210e7094",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-29",
+      "titulo": "SBC Medical Group Holdings Inc. Completes Acquisition of Sakura Vision",
+      "fuente": "fiscal.ai",
+      "url": "https://www.businesswire.com/newsroom/industry/health",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-29",
+      "titulo": "SBC Medical Completes Acquisition of Sakura Vision, Management Support Provider to Sakura Eye Clinic",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=73fe7cc975c6914b91a5b3987af5aeff81669d97e1d75e59c73ae912489fd2b5",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "sbc medical cheap on paper but relatedparty transactions make me skept",
+     "sbc medical completes acquisition of sakura vision management support",
+     "sbc medical group holdings inc completes acquisition of sakura vision"
+    ],
+    "sec_vistos": [],
+    "anterior": {
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
+     "proximos_resultados": null,
      "resultados_recientes": null
     }
    },
@@ -3017,6 +3223,85 @@
      ],
      "recs_pct_compra": 80.0,
      "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
+   "IBEX": {
+    "nombre": "IBEX Limited",
+    "sector": "Technology",
+    "grupo": "ideas",
+    "fecha": "2026-12-31",
+    "fecha_anterior": "2026-12-30",
+    "cierre": 62.22,
+    "cambio_pct": 0.27,
+    "cambio_5d_pct": 1.5,
+    "sigma_pct": 1.65,
+    "veces_normal": 0.2,
+    "volumen_rel": 1.1,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-03"
+    ],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Ibex Ltd",
+    "recs_pct_compra": 0.0,
+    "recs_n": 7,
+    "proximos_resultados": "2027-02-03",
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "QQQ",
+     "fecha": "2026-12-31",
+     "fecha_anterior": "2026-12-30",
+     "cierre": 662.52,
+     "cambio_pct": -1.06,
+     "cambio_5d_pct": -2.2,
+     "sigma_pct": 1.69,
+     "veces_normal": 0.6,
+     "volumen_rel": 0.8
+    },
+    "titulares": [
+     {
+      "fecha": "2026-12-31",
+      "titulo": "IBEX: A PEG Ratio Of 0.5x And Positive Operating Leverage Support Further Upside",
+      "fuente": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=fc80249f2e60860100a077980ea8d174cf1f738da9af896907fbaa505f7e5ece",
+      "causas": [],
+      "nueva": false,
+      "importante": false
+     }
+    ],
+    "vistos": [
+     "ibex a peg ratio of 05x and positive operating leverage support furthe",
+     "ibex jamaica earns great place to work certification",
+     "ibex jamaica earns great place to work certification with 95 positive",
+     "ibex limited ceo robert thomas dechant sells shares",
+     "ibex ltd nasdaqibex fits the garp mold with durable growth reasonable",
+     "ibex nasdaqibex a peter lynchstyle garp opportunity"
+    ],
+    "sec_vistos": [
+     "2026-11-16Fondo grande >5 % (13G)"
+    ],
+    "anterior": {
+     "fecha": "2026-12-30",
+     "vistos": [
+      "ibex a peg ratio of 05x and positive operating leverage support furthe",
+      "ibex jamaica earns great place to work certification",
+      "ibex jamaica earns great place to work certification with 95 positive",
+      "ibex limited ceo robert thomas dechant sells shares",
+      "ibex ltd nasdaqibex fits the garp mold with durable growth reasonable",
+      "ibex nasdaqibex a peter lynchstyle garp opportunity"
+     ],
+     "sec_vistos": [
+      "2026-11-16Fondo grande >5 % (13G)"
+     ],
+     "recs_pct_compra": 0.0,
+     "proximos_resultados": "2027-02-03",
      "resultados_recientes": null
     }
    },
@@ -3117,85 +3402,6 @@
      "resultados_recientes": null
     }
    },
-   "IBEX": {
-    "nombre": "IBEX Limited",
-    "sector": "Technology",
-    "grupo": "ideas",
-    "fecha": "2026-12-31",
-    "fecha_anterior": "2026-12-30",
-    "cierre": 62.22,
-    "cambio_pct": 0.27,
-    "cambio_5d_pct": 1.5,
-    "sigma_pct": 1.65,
-    "veces_normal": 0.2,
-    "volumen_rel": 1.1,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-03"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Ibex Ltd",
-    "recs_pct_compra": 0.0,
-    "recs_n": 7,
-    "proximos_resultados": "2027-02-03",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "QQQ",
-     "fecha": "2026-12-31",
-     "fecha_anterior": "2026-12-30",
-     "cierre": 662.52,
-     "cambio_pct": -1.06,
-     "cambio_5d_pct": -2.2,
-     "sigma_pct": 1.69,
-     "veces_normal": 0.6,
-     "volumen_rel": 0.8
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-31",
-      "titulo": "IBEX: A PEG Ratio Of 0.5x And Positive Operating Leverage Support Further Upside",
-      "fuente": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=fc80249f2e60860100a077980ea8d174cf1f738da9af896907fbaa505f7e5ece",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "ibex a peg ratio of 05x and positive operating leverage support furthe",
-     "ibex jamaica earns great place to work certification",
-     "ibex jamaica earns great place to work certification with 95 positive",
-     "ibex limited ceo robert thomas dechant sells shares",
-     "ibex ltd nasdaqibex fits the garp mold with durable growth reasonable",
-     "ibex nasdaqibex a peter lynchstyle garp opportunity"
-    ],
-    "sec_vistos": [
-     "2026-11-16Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-30",
-     "vistos": [
-      "ibex a peg ratio of 05x and positive operating leverage support furthe",
-      "ibex jamaica earns great place to work certification",
-      "ibex jamaica earns great place to work certification with 95 positive",
-      "ibex limited ceo robert thomas dechant sells shares",
-      "ibex ltd nasdaqibex fits the garp mold with durable growth reasonable",
-      "ibex nasdaqibex a peter lynchstyle garp opportunity"
-     ],
-     "sec_vistos": [
-      "2026-11-16Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 0.0,
-     "proximos_resultados": "2027-02-03",
-     "resultados_recientes": null
-    }
-   },
    "CCSI": {
     "nombre": "Consensus Cloud Solutions, Inc.",
     "sector": "Technology",
@@ -3245,203 +3451,6 @@
      ],
      "sec_vistos": [],
      "recs_pct_compra": 90.0,
-     "proximos_resultados": null,
-     "resultados_recientes": null
-    }
-   },
-   "DFIN": {
-    "nombre": "Donnelley Financial Solutions, ",
-    "sector": "Technology",
-    "grupo": "ideas",
-    "fecha": "2026-12-31",
-    "fecha_anterior": "2026-12-30",
-    "cierre": 56.39,
-    "cambio_pct": -2.46,
-    "cambio_5d_pct": -4.1,
-    "sigma_pct": 1.91,
-    "veces_normal": 1.3,
-    "volumen_rel": 0.6,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir)"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Donnelley Financial Solutions, Inc.",
-    "recs_pct_compra": 88.9,
-    "recs_n": 9,
-    "proximos_resultados": "2027-02-15",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "QQQ",
-     "fecha": "2026-12-31",
-     "fecha_anterior": "2026-12-30",
-     "cierre": 662.52,
-     "cambio_pct": -1.06,
-     "cambio_5d_pct": -2.2,
-     "sigma_pct": 1.69,
-     "veces_normal": 0.6,
-     "volumen_rel": 0.8
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-29",
-      "titulo": "Should Value Investors Buy Donnelley Financial Solutions (DFIN) Stock?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dfaa20483ded27b3cce3e81d85402162a10007a7dab14f92fe50b69799670ca0",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-29",
-      "titulo": "Donnelley Financial (NYSE:DFIN): A GARP Stock With Strong Returns and Attractive Valuation",
-      "fuente": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=f3efa1d7fe667c7e9a00338ed2a4f681262b7caed200a8d08462c97b62f694f6",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "3 smallcap value stocks for 2027 as financing risks shape the outlook",
-     "3 stocks to watch as proxy voting demand puts broadridge stock in focu",
-     "are computer and technology stocks lagging  allegro microsystems algm",
-     "are investors undervaluing donnelley financial solutions dfin right no",
-     "buy red violet donnelley to tap software  services growth",
-     "dfin ceo files form 144 for proposed sale of common stock",
-     "dfin expands active intelligence across financial reporting and deal w",
-     "dfin named 1 technology company on best practice institutes most loved",
-     "dfin or tyl which is the better value stock right now",
-     "dfin vs tyl which stock is the better value option",
-     "donnelley financial ceo daniel leib sells 3m as stock cools near 52wee",
-     "donnelley financial nysedfin a garp stock with strong returns and attr",
-     "donnelley financial nysedfin screens well on growth at a reasonable pr",
-     "donnelley financial solution nysedfin a garp case built on profitable",
-     "donnelley financial solutions dfin dropped so what is behind the lates",
-     "donnelley financial solutions dfin stock looks fairly priced despite i",
-     "donnelley financial solutions inc announces officer status changes for",
-     "donnelley financial solutions named 1 technology company on bpis most",
-     "donnelley financial solutions named to 2026 americas top 100 most love",
-     "how investors may respond to donnelley financial solutions stock ai fi",
-     "should value investors buy donnelley financial solutions dfin stock",
-     "the zacks analyst blog highlights donnelley tactile and evertec",
-     "zacks industry outlook highlights red violet and donnelley financial"
-    ],
-    "sec_vistos": [
-     "2026-10-30Fondo grande >5 % (13G)"
-    ],
-    "anterior": {
-     "fecha": "2026-12-30",
-     "vistos": [
-      "3 smallcap value stocks for 2027 as financing risks shape the outlook",
-      "3 stocks to watch as proxy voting demand puts broadridge stock in focu",
-      "are computer and technology stocks lagging  allegro microsystems algm",
-      "are investors undervaluing donnelley financial solutions dfin right no",
-      "buy red violet donnelley to tap software  services growth",
-      "dfin ceo files form 144 for proposed sale of common stock",
-      "dfin expands active intelligence across financial reporting and deal w",
-      "dfin named 1 technology company on best practice institutes most loved",
-      "dfin or tyl which is the better value stock right now",
-      "dfin vs tyl which stock is the better value option",
-      "donnelley financial ceo daniel leib sells 3m as stock cools near 52wee",
-      "donnelley financial nysedfin a garp stock with strong returns and attr",
-      "donnelley financial nysedfin screens well on growth at a reasonable pr",
-      "donnelley financial solution nysedfin a garp case built on profitable",
-      "donnelley financial solutions dfin dropped so what is behind the lates",
-      "donnelley financial solutions dfin stock looks fairly priced despite i",
-      "donnelley financial solutions inc announces officer status changes for",
-      "donnelley financial solutions named 1 technology company on bpis most",
-      "donnelley financial solutions named to 2026 americas top 100 most love",
-      "how investors may respond to donnelley financial solutions stock ai fi",
-      "should value investors buy donnelley financial solutions dfin stock",
-      "the zacks analyst blog highlights donnelley tactile and evertec",
-      "zacks industry outlook highlights red violet and donnelley financial"
-     ],
-     "sec_vistos": [
-      "2026-10-30Fondo grande >5 % (13G)"
-     ],
-     "recs_pct_compra": 88.9,
-     "proximos_resultados": "2027-02-15",
-     "resultados_recientes": null
-    }
-   },
-   "OPRT": {
-    "nombre": "Oportun Financial Corporation",
-    "sector": "Financial Services",
-    "grupo": "ideas",
-    "fecha": "2026-12-31",
-    "fecha_anterior": "2026-12-30",
-    "cierre": 10.71,
-    "cambio_pct": -0.46,
-    "cambio_5d_pct": 1.9,
-    "sigma_pct": 3.31,
-    "veces_normal": 0.1,
-    "volumen_rel": 1.3,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Movimiento normal para esta acción.",
-    "cambios": [
-     "1 titular nuevo"
-    ],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-02-24"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "Oportun Financial Corp",
-    "recs_pct_compra": 70.0,
-    "recs_n": 10,
-    "proximos_resultados": "2027-02-24",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "XLF",
-     "fecha": "2026-12-31",
-     "fecha_anterior": "2026-12-30",
-     "cierre": 54.9,
-     "cambio_pct": -0.96,
-     "cambio_5d_pct": -1.1,
-     "sigma_pct": 1.05,
-     "veces_normal": 0.9,
-     "volumen_rel": 0.7
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-31",
-      "titulo": "Is Oportun Financial (OPRT) Stock Undervalued Right Now?",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2b5671372569efbb6b151c9d1ee788c48d227571dbb3db60c5a10c328ea1aac1",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-28",
-      "titulo": "Here's Why Investors Should Hold Houlihan Lokey Stock for Now",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1003baa9b4c4f9e4c7aec065510f2932aa126c7733cf320364d9673fbeadae9a",
-      "causas": [],
-      "nueva": true,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "heres why investors should hold houlihan lokey stock for now",
-     "is oportun financial oprt stock undervalued right now"
-    ],
-    "sec_vistos": [],
-    "anterior": {
-     "fecha": null,
-     "vistos": null,
-     "sec_vistos": null,
-     "recs_pct_compra": null,
      "proximos_resultados": null,
      "resultados_recientes": null
     }

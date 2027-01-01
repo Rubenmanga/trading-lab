@@ -28,9 +28,11 @@ Cierre 10.24 (2026-12-31) · 5 días -0.5 % · lo normal en un día: ±6.26 %.
 ## SVRA · Savara — = +0.0 % · volumen 1.0x lo normal
 Cierre 4.17 (2026-12-31) · 5 días -1.2 % · lo normal en un día: ±3.66 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Decisión de la FDA sobre MOLBREEVI: pasó la fecha del 22-nov sin decisión y NO hay fecha nueva  (nota de Savara, 20-nov-2026); Resultados (fecha estimada por Finnhub) el 2027-03-11 (tras el cierre); Fin estimado del ensayo F3 «Inhaled Molgramostim in Pediatric Participants With Autoimmu» el 2027-06 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 93 % de 15.
+  - 2027-01-01 · [Wall Street Analysts Update Ratings and Price Targets for Savara Inc.](https://www.moomoo.com/ja/news/post/1008958756/a-quick-look-at-today-s-ratings-for-savara-svraus)
+  - 2027-01-01 · [Why Savara Stock Flatlined on Thursday](https://finnhub.io/api/news?id=89402d87e59efe0ef9b250f4a7dda1f18017ae263796c24bf30c6d0344a6a34d)
 
 ## KURA · Kura Oncology — ▲ +0.6 % · volumen 1.0x lo normal
 Cierre 6.68 (2026-12-31) · 5 días -3.5 % · lo normal en un día: ±4.24 %.
@@ -74,9 +76,9 @@ Cierre 0.89 (2026-12-31) · 5 días -1.2 % · lo normal en un día: ±4.45 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-17 (antes de abrir); Fin estimado del ensayo F2 «Tibulizumab Systemic Sclerosis Understanding and Response Ev» el 2027-05 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 93 % de 14.
 
-## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -7.7 % · volumen 0.3x lo normal
-Cierre 0.24 (2026-12-31) · 5 días -14.3 % · lo normal en un día: ±10.49 %.
-- **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
+## OONEF · 01 Quantum (en Trading 212 sale como DFK0; en Canadá ONE) — ▼ -3.9 % · volumen 1.3x lo normal
+Cierre 0.25 (2026-12-31) · 5 días -10.7 % · lo normal en un día: ±10.49 %.
+- **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-01-20.
 
@@ -162,9 +164,10 @@ Cierre 77.01 (2026-12-31) · 5 días -2.8 % · lo normal en un día: ±2.11 %.
 ## HRTG · Heritage Insurance — ▲ +0.6 % · volumen 0.9x lo normal
 Cierre 31.18 (2026-12-31) · 5 días +1.5 % · lo normal en un día: ±1.68 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-08.
 - Analistas que dicen comprar: 70 % de 10.
+  - 2027-01-01 · [Heritage Insurance Holdings, Inc. Price Target Announced by Freedom Broker](https://www.moomoo.com/hans/news/post/1008978693) [analistas]
 
 # Mejores ideas del buscador
 
@@ -177,22 +180,35 @@ Cierre 21.38 (2026-12-31) · 5 días +7.3 % · lo normal en un día: ±3.38 %.
 ## DCTH · Delcath Systems, Inc. — ▲ +1.4 % · volumen 1.0x lo normal
 Cierre 19.24 (2026-12-31) · 5 días -4.5 % · lo normal en un día: ±2.41 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22 (tras el cierre); Fin estimado del ensayo F2 «Evaluation of the Safety and Efficacy of Treatment w/High Do» el 2026-12 (ClinicalTrials.gov; no es fecha de datos).
 - Analistas que dicen comprar: 92 % de 12.
+  - 2027-01-01 · [Delcath Systems (NASDAQ:DCTH): Minervini Trend Strength Meets High-Growth Momentum](https://finnhub.io/api/news?id=a328ec1f3dadb0f2fd609e288c7caebc26a16a9bf81f2c86f6903806364b7864)
+
+## UVE · UNIVERSAL INSURANCE HOLDINGS IN — ▼ -0.1 % · volumen 1.0x lo normal
+Cierre 44.45 (2026-12-31) · 5 días +0.1 % · lo normal en un día: ±1.25 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22.
+- Analistas que dicen comprar: 0 % de 9.
+  - 2026-12-29 · [UVE Stock Outperforms Industry, Trades at a Premium: Time to Exit?](https://finnhub.io/api/news?id=f1da420e7316d233a0247b393c0f1977b3b91cf47be927037f12ff2302b76148)
+  - 2026-12-29 · [HRTG's Geographic Expansion Helps Offset Florida Pricing Pressure](https://finnhub.io/api/news?id=7ac9456d6bf43dfc6912b2f9e563620aa3bde15ef931427e0c2ea9752a41d63f)
+
+## SBC · SBC Medical Group Holdings Inco — ▼ -2.5 % · volumen 0.6x lo normal
+Cierre 5.86 (2026-12-31) · 5 días -8.4 % · lo normal en un día: ±3.32 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
+- Analistas que dicen comprar: 86 % de 7.
+  - 2026-12-30 · [SBC Medical: Cheap On Paper, But Related-Party Transactions Make Me Skeptical](https://finnhub.io/api/news?id=a1864882166eae6d05797aef43189e21e470a2fd9d1629060e3b4585210e7094)
+  - 2026-12-29 · [SBC Medical Group Holdings Inc. Completes Acquisition of Sakura Vision](https://www.businesswire.com/newsroom/industry/health)
+  - 2026-12-29 · [SBC Medical Completes Acquisition of Sakura Vision, Management Support Provider to Sakura Eye Clinic](https://finnhub.io/api/news?id=73fe7cc975c6914b91a5b3987af5aeff81669d97e1d75e59c73ae912489fd2b5)
 
 ## AII · American Integrity Insurance Gr — ▼ -2.1 % · volumen 1.3x lo normal
 Cierre 28.92 (2026-12-31) · 5 días -1.2 % · lo normal en un día: ±1.99 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 80 % de 10.
-
-## JAKK · JAKKS Pacific, Inc. — ▲ +1.1 % · volumen 0.6x lo normal
-Cierre 30.73 (2026-12-31) · 5 días -0.4 % · lo normal en un día: ±2.47 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
-- Analistas que dicen comprar: 88 % de 8.
 
 ## IBEX · IBEX Limited — ▲ +0.3 % · volumen 1.1x lo normal
 Cierre 62.22 (2026-12-31) · 5 días +1.5 % · lo normal en un día: ±1.65 %.
@@ -201,27 +217,18 @@ Cierre 62.22 (2026-12-31) · 5 días +1.5 % · lo normal en un día: ±1.65 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
+## JAKK · JAKKS Pacific, Inc. — ▲ +1.1 % · volumen 0.6x lo normal
+Cierre 30.73 (2026-12-31) · 5 días -0.4 % · lo normal en un día: ±2.47 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
+- Analistas que dicen comprar: 88 % de 8.
+
 ## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.7 % · volumen 0.7x lo normal
 Cierre 35.83 (2026-12-31) · 5 días +1.2 % · lo normal en un día: ±2.35 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 90 % de 10.
-
-## DFIN · Donnelley Financial Solutions,  — ▼ -2.5 % · volumen 0.6x lo normal
-Cierre 56.39 (2026-12-31) · 5 días -4.1 % · lo normal en un día: ±1.91 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
-- Analistas que dicen comprar: 89 % de 9.
-
-## OPRT · Oportun Financial Corporation — ▼ -0.5 % · volumen 1.3x lo normal
-Cierre 10.71 (2026-12-31) · 5 días +1.9 % · lo normal en un día: ±3.31 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
-- Analistas que dicen comprar: 70 % de 10.
-  - 2026-12-31 · [Is Oportun Financial (OPRT) Stock Undervalued Right Now?](https://finnhub.io/api/news?id=2b5671372569efbb6b151c9d1ee788c48d227571dbb3db60c5a10c328ea1aac1)
-  - 2026-12-28 · [Here's Why Investors Should Hold Houlihan Lokey Stock for Now](https://finnhub.io/api/news?id=1003baa9b4c4f9e4c7aec065510f2932aa126c7733cf320364d9673fbeadae9a)
 
 # Materias primas
 
