@@ -1,21 +1,21 @@
-# Seguimiento diario de ORIC · 2026-12-30
+# Seguimiento diario de ORIC · 2026-12-31
 
 ## Resumen (5 líneas)
 1. **Estado: ESPERAR.** La caída no ha frenado. Esperar a una de las dos señales del plan.
-2. Cierre 8.38 $ (-2.3 % en el día). RSI 43.7 · EMA 9 8.65 $ · media 50 9.05 $.
-3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -9.9 %).
-4. Pistas de hoy: sigue por debajo de la EMA 9 (la caída no ha frenado).
-5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 28.9 %) · objetivo 13 $ (potencial 55.1 %).
+2. Cierre 8.31 $ (-0.8 % en el día). RSI 42.7 · EMA 9 8.58 $ · media 50 8.94 $.
+3. Señales del plan: A = suelo en 7.2-7.5 $ con vela de giro y volumen · B = dos cierres por encima de 9.3 $ (ahora a -10.6 %).
+4. Pistas de hoy: sigue por debajo de la EMA 9 (la caída no ha frenado); baja con poco volumen (la venta se está secando).
+5. Comprar como mucho hasta 8.5 $ · stop de tesis 6.5 $ (a 27.8 %) · objetivo 13 $ (potencial 56.4 %).
 
 ## Indicadores de hoy
 | Indicador | Valor |
 |---|---|
-| Cierre ($) | 8.38 |
-| EMA 9 | 8.65 |
-| Media 50 | 9.05 |
-| Media 200 | 10.49 |
-| RSI 14 | 43.7 |
-| Volumen frente a su media de 20 días | 2.05 |
+| Cierre ($) | 8.31 |
+| EMA 9 | 8.58 |
+| Media 50 | 8.94 |
+| Media 200 | 10.47 |
+| RSI 14 | 42.7 |
+| Volumen frente a su media de 20 días | 0.64 |
 | Mínimo 52 semanas | 7.23 |
 | Máximo 52 semanas | 14.68 |
 | ¿En zona de soporte? | no |
@@ -30,6 +30,7 @@
 ## Últimos días
 | Fecha | Cierre | RSI | EMA 9 | Vol. rel. | Estado |
 |---|---|---|---|---|---|
+| 2026-12-31 | 8.31 | 42.7 | 8.58 | 0.64 | ESPERAR |
 | 2026-12-30 | 8.38 | 43.7 | 8.65 | 2.05 | ESPERAR |
 | 2026-12-29 | 8.58 | 46.4 | 8.72 | 0.57 | ESPERAR |
 | 2026-12-28 | 8.69 | 47.9 | 8.75 | 0.66 | ESPERAR |
@@ -44,7 +45,6 @@
 | 2026-12-11 | 8.46 | 44.6 | 8.63 | 1.21 | ESPERAR |
 | 2026-12-10 | 8.39 | 43.8 | 8.67 | 0.54 | ESPERAR |
 | 2026-12-09 | 8.7 | 46.7 | 8.74 | 0.68 | ESPERAR |
-| 2026-12-08 | 8.36 | 42.8 | 8.74 | 0.74 | ESPERAR |
 
 Plan completo: [investigacion/analisis/ORIC-2026-11-14.md](../../investigacion/analisis/ORIC-2026-11-14.md)
 
