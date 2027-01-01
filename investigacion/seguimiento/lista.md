@@ -174,13 +174,6 @@ Cierre 21.38 (2026-12-31) · 5 días +7.3 % · lo normal en un día: ±3.38 %.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 86 % de 7.
 
-## SBC · SBC Medical Group Holdings Inco — ▼ -2.5 % · volumen 0.6x lo normal
-Cierre 5.86 (2026-12-31) · 5 días -8.4 % · lo normal en un día: ±3.32 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
-- Analistas que dicen comprar: 86 % de 7.
-
 ## DCTH · Delcath Systems, Inc. — ▲ +1.4 % · volumen 1.0x lo normal
 Cierre 19.24 (2026-12-31) · 5 días -4.5 % · lo normal en un día: ±2.41 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -208,6 +201,12 @@ Cierre 62.22 (2026-12-31) · 5 días +1.5 % · lo normal en un día: ±1.65 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
 - Analistas que dicen comprar: 0 % de 7.
 
+## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.7 % · volumen 0.7x lo normal
+Cierre 35.83 (2026-12-31) · 5 días +1.2 % · lo normal en un día: ±2.35 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- Analistas que dicen comprar: 90 % de 10.
+
 ## DFIN · Donnelley Financial Solutions,  — ▼ -2.5 % · volumen 0.6x lo normal
 Cierre 56.39 (2026-12-31) · 5 días -4.1 % · lo normal en un día: ±1.91 %.
 - **Por qué:** Movimiento normal para esta acción.
@@ -215,11 +214,14 @@ Cierre 56.39 (2026-12-31) · 5 días -4.1 % · lo normal en un día: ±1.91 %.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
 - Analistas que dicen comprar: 89 % de 9.
 
-## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.7 % · volumen 0.7x lo normal
-Cierre 35.83 (2026-12-31) · 5 días +1.2 % · lo normal en un día: ±2.35 %.
+## OPRT · Oportun Financial Corporation — ▼ -0.5 % · volumen 1.3x lo normal
+Cierre 10.71 (2026-12-31) · 5 días +1.9 % · lo normal en un día: ±3.31 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- Analistas que dicen comprar: 90 % de 10.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
+  - 2026-12-31 · [Is Oportun Financial (OPRT) Stock Undervalued Right Now?](https://finnhub.io/api/news?id=2b5671372569efbb6b151c9d1ee788c48d227571dbb3db60c5a10c328ea1aac1)
+  - 2026-12-28 · [Here's Why Investors Should Hold Houlihan Lokey Stock for Now](https://finnhub.io/api/news?id=1003baa9b4c4f9e4c7aec065510f2932aa126c7733cf320364d9673fbeadae9a)
 
 # Materias primas
 

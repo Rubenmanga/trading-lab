@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T03:23:03+00:00",
+ "actualizado": "2027-01-01T04:00:59+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -315,7 +315,7 @@
  },
  "lista": {
   "fecha": "2026-12-31",
-  "hora": "2027-01-01T03:23Z",
+  "hora": "2027-01-01T04:01Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-31",
@@ -2875,93 +2875,6 @@
      "resultados_recientes": null
     }
    },
-   "SBC": {
-    "nombre": "SBC Medical Group Holdings Inco",
-    "sector": "Industrials",
-    "grupo": "ideas",
-    "fecha": "2026-12-31",
-    "fecha_anterior": "2026-12-30",
-    "cierre": 5.86,
-    "cambio_pct": -2.5,
-    "cambio_5d_pct": -8.4,
-    "sigma_pct": 3.32,
-    "veces_normal": 0.8,
-    "volumen_rel": 0.6,
-    "grande": false,
-    "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [
-     "Resultados (fecha estimada por Finnhub) el 2027-03-25"
-    ],
-    "avisos": [],
-    "avisos_nuevos": [],
-    "avisados": [],
-    "problemas": [],
-    "nombre_fuente": "SBC Medical Group Holdings Inc",
-    "recs_pct_compra": 85.7,
-    "recs_n": 7,
-    "proximos_resultados": "2027-03-25",
-    "resultados_recientes": null,
-    "referencia": {
-     "ticker": "XLI",
-     "fecha": "2026-12-31",
-     "fecha_anterior": "2026-12-30",
-     "cierre": 165.39,
-     "cambio_pct": -1.49,
-     "cambio_5d_pct": -1.9,
-     "sigma_pct": 1.33,
-     "veces_normal": 1.1,
-     "volumen_rel": 0.9
-    },
-    "titulares": [
-     {
-      "fecha": "2026-12-30",
-      "titulo": "SBC Medical: Cheap On Paper, But Related-Party Transactions Make Me Skeptical",
-      "fuente": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=a1864882166eae6d05797aef43189e21e470a2fd9d1629060e3b4585210e7094",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-29",
-      "titulo": "SBC Medical Group Holdings Inc. Completes Acquisition of Sakura Vision",
-      "fuente": "fiscal.ai",
-      "url": "https://www.businesswire.com/newsroom/industry/health",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     },
-     {
-      "fecha": "2026-12-29",
-      "titulo": "SBC Medical Completes Acquisition of Sakura Vision, Management Support Provider to Sakura Eye Clinic",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=73fe7cc975c6914b91a5b3987af5aeff81669d97e1d75e59c73ae912489fd2b5",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
-    "vistos": [
-     "sbc medical cheap on paper but relatedparty transactions make me skept",
-     "sbc medical completes acquisition of sakura vision management support",
-     "sbc medical group holdings inc completes acquisition of sakura vision"
-    ],
-    "sec_vistos": [],
-    "anterior": {
-     "fecha": "2026-12-30",
-     "vistos": [
-      "sbc medical cheap on paper but relatedparty transactions make me skept",
-      "sbc medical completes acquisition of sakura vision management support",
-      "sbc medical group holdings inc completes acquisition of sakura vision"
-     ],
-     "sec_vistos": [],
-     "recs_pct_compra": 85.7,
-     "proximos_resultados": "2027-03-25",
-     "resultados_recientes": null
-    }
-   },
    "DCTH": {
     "nombre": "Delcath Systems, Inc.",
     "sector": "salud",
@@ -3283,6 +3196,59 @@
      "resultados_recientes": null
     }
    },
+   "CCSI": {
+    "nombre": "Consensus Cloud Solutions, Inc.",
+    "sector": "Technology",
+    "grupo": "ideas",
+    "fecha": "2026-12-31",
+    "fecha_anterior": "2026-12-30",
+    "cierre": 35.83,
+    "cambio_pct": -0.72,
+    "cambio_5d_pct": 1.2,
+    "sigma_pct": 2.35,
+    "veces_normal": 0.3,
+    "volumen_rel": 0.7,
+    "grande": false,
+    "porque": "Movimiento normal para esta acción.",
+    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
+    "cambios": [],
+    "catalizadores": [],
+    "avisos": [],
+    "avisos_nuevos": [],
+    "avisados": [],
+    "problemas": [],
+    "nombre_fuente": "Consensus Cloud Solutions Inc",
+    "recs_pct_compra": 90.0,
+    "recs_n": 10,
+    "proximos_resultados": null,
+    "resultados_recientes": null,
+    "referencia": {
+     "ticker": "QQQ",
+     "fecha": "2026-12-31",
+     "fecha_anterior": "2026-12-30",
+     "cierre": 662.52,
+     "cambio_pct": -1.06,
+     "cambio_5d_pct": -2.2,
+     "sigma_pct": 1.69,
+     "veces_normal": 0.6,
+     "volumen_rel": 0.8
+    },
+    "titulares": [],
+    "vistos": [
+     "missed consensus cloud solutions ccsis run what holders had to believe"
+    ],
+    "sec_vistos": [],
+    "anterior": {
+     "fecha": "2026-12-30",
+     "vistos": [
+      "missed consensus cloud solutions ccsis run what holders had to believe"
+     ],
+     "sec_vistos": [],
+     "recs_pct_compra": 90.0,
+     "proximos_resultados": null,
+     "resultados_recientes": null
+    }
+   },
    "DFIN": {
     "nombre": "Donnelley Financial Solutions, ",
     "sector": "Technology",
@@ -3405,55 +3371,77 @@
      "resultados_recientes": null
     }
    },
-   "CCSI": {
-    "nombre": "Consensus Cloud Solutions, Inc.",
-    "sector": "Technology",
+   "OPRT": {
+    "nombre": "Oportun Financial Corporation",
+    "sector": "Financial Services",
     "grupo": "ideas",
     "fecha": "2026-12-31",
     "fecha_anterior": "2026-12-30",
-    "cierre": 35.83,
-    "cambio_pct": -0.72,
-    "cambio_5d_pct": 1.2,
-    "sigma_pct": 2.35,
-    "veces_normal": 0.3,
-    "volumen_rel": 0.7,
+    "cierre": 10.71,
+    "cambio_pct": -0.46,
+    "cambio_5d_pct": 1.9,
+    "sigma_pct": 3.31,
+    "veces_normal": 0.1,
+    "volumen_rel": 1.3,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
-    "catalizadores": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "1 titular nuevo"
+    ],
+    "catalizadores": [
+     "Resultados (fecha estimada por Finnhub) el 2027-02-24"
+    ],
     "avisos": [],
     "avisos_nuevos": [],
     "avisados": [],
     "problemas": [],
-    "nombre_fuente": "Consensus Cloud Solutions Inc",
-    "recs_pct_compra": 90.0,
+    "nombre_fuente": "Oportun Financial Corp",
+    "recs_pct_compra": 70.0,
     "recs_n": 10,
-    "proximos_resultados": null,
+    "proximos_resultados": "2027-02-24",
     "resultados_recientes": null,
     "referencia": {
-     "ticker": "QQQ",
+     "ticker": "XLF",
      "fecha": "2026-12-31",
      "fecha_anterior": "2026-12-30",
-     "cierre": 662.52,
-     "cambio_pct": -1.06,
-     "cambio_5d_pct": -2.2,
-     "sigma_pct": 1.69,
-     "veces_normal": 0.6,
-     "volumen_rel": 0.8
+     "cierre": 54.9,
+     "cambio_pct": -0.96,
+     "cambio_5d_pct": -1.1,
+     "sigma_pct": 1.05,
+     "veces_normal": 0.9,
+     "volumen_rel": 0.7
     },
-    "titulares": [],
+    "titulares": [
+     {
+      "fecha": "2026-12-31",
+      "titulo": "Is Oportun Financial (OPRT) Stock Undervalued Right Now?",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2b5671372569efbb6b151c9d1ee788c48d227571dbb3db60c5a10c328ea1aac1",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2026-12-28",
+      "titulo": "Here's Why Investors Should Hold Houlihan Lokey Stock for Now",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1003baa9b4c4f9e4c7aec065510f2932aa126c7733cf320364d9673fbeadae9a",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     }
+    ],
     "vistos": [
-     "missed consensus cloud solutions ccsis run what holders had to believe"
+     "heres why investors should hold houlihan lokey stock for now",
+     "is oportun financial oprt stock undervalued right now"
     ],
     "sec_vistos": [],
     "anterior": {
-     "fecha": "2026-12-30",
-     "vistos": [
-      "missed consensus cloud solutions ccsis run what holders had to believe"
-     ],
-     "sec_vistos": [],
-     "recs_pct_compra": 90.0,
+     "fecha": null,
+     "vistos": null,
+     "sec_vistos": null,
+     "recs_pct_compra": null,
      "proximos_resultados": null,
      "resultados_recientes": null
     }
