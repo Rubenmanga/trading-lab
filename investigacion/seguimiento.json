@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:33:07+00:00",
+ "actualizado": "2027-01-02T02:03:59+00:00",
  "empresas": {
   "ORIC": {
    "niveles": {
@@ -315,7 +315,7 @@
  },
  "lista": {
   "fecha": "2026-12-31",
-  "hora": "2027-01-01T21:30Z",
+  "hora": "2027-01-02T02:01Z",
   "mercado": {
    "ticker": "SPY",
    "fecha": "2026-12-31",
@@ -1706,17 +1706,7 @@
     "proximos_resultados": "2027-02-10",
     "resultados_recientes": null,
     "referencia": null,
-    "titulares": [
-     {
-      "fecha": "2026-12-27",
-      "titulo": "3 Semiconductor Equipment Stocks With Lower China Exposure For AI Investors",
-      "fuente": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e7f6e50af7dc6ccdba570a8919fbf25fd1d87477335f52eab330652c11c81fb2",
-      "causas": [],
-      "nueva": false,
-      "importante": false
-     }
-    ],
+    "titulares": [],
     "vistos": [
      "3 semiconductor equipment stocks with lower china exposure for ai inve",
      "aehr test systems just fell 7 and is down 20 in a month but still up 1",
@@ -1797,7 +1787,9 @@
     "grande": false,
     "porque": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
     "resumen": "No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.",
-    "cambios": [],
+    "cambios": [
+     "1 titular nuevo"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
     ],
@@ -1812,6 +1804,15 @@
     "resultados_recientes": null,
     "referencia": null,
     "titulares": [
+     {
+      "fecha": "2027-01-01",
+      "titulo": "Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7aa2a0afd01a7639afac448375653c1f44d754a654e48daa63f2876a8500f5c8",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-28",
       "titulo": "Ideal Power shares are trading higher after a Form 4 filing showed its CEO purchased 90,909 shares at an average price of $2.75.",
@@ -1861,6 +1862,7 @@
      "can axts integrated supply chain strengthen its competitive edge",
      "cfo stefan murry sold about 147000 of applied optoelectronics stock th",
      "china resumes gallium shipments to us after more than three years",
+     "coherent is betting 601 million on a chinese supplier for its ai laser",
      "cohr stock plunges as chip export curbs rattle ai infrastructure trade",
      "does axt axti look expensive after its sharp sector rally",
      "ideal power shares are trading higher after a form 4 filing showed its",
@@ -2781,15 +2783,6 @@
       "causas": [],
       "nueva": false,
       "importante": false
-     },
-     {
-      "fecha": "2026-12-27",
-      "titulo": "Heritage Insurance: Strong Or Lucky? The Numbers Suggest Both",
-      "fuente": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=f077e65ac61ccadc7a3a6799c9bc366bc967961ebef7c84fa2e291463508b6f3",
-      "causas": [],
-      "nueva": false,
-      "importante": false
      }
     ],
     "vistos": [
@@ -3319,8 +3312,10 @@
     "volumen_rel": 0.6,
     "grande": false,
     "porque": "Movimiento normal para esta acción.",
-    "resumen": "Sin cambios: movimiento normal y nada nuevo.",
-    "cambios": [],
+    "resumen": "Movimiento normal para esta acción.",
+    "cambios": [
+     "2 titulares nuevos"
+    ],
     "catalizadores": [
      "Resultados (fecha estimada por Finnhub) el 2027-02-17"
     ],
@@ -3345,6 +3340,24 @@
      "volumen_rel": 0.8
     },
     "titulares": [
+     {
+      "fecha": "2027-01-01",
+      "titulo": "JAKKS Pacific Announces New Toy Collection Inspired by Sonic the Hedgehog 4",
+      "fuente": "fiscal.ai",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429003/0/en/jakks-pacific-launches-all-new-toy-line-inspired-by-paramount-pictures-sonic-the-hedgehog-4.html",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
+     {
+      "fecha": "2027-01-01",
+      "titulo": "JAKKS Pacific Launches All-New Toy Line Inspired by Paramount Pictures’ Sonic the Hedgehog 4",
+      "fuente": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=30d0e29d8b3aa08bf1a86d140bc70f4789d61676a8b902c1891c574a066493a8",
+      "causas": [],
+      "nueva": true,
+      "importante": false
+     },
      {
       "fecha": "2026-12-31",
       "titulo": "Will Gaming Amortization Mask Hasbro's Cash Flow Strength in 2027?",
@@ -3378,6 +3391,8 @@
      "funko why there is still runway after more than doubling off the lows",
      "hasbro vs jakks pacific which toy stock is a better buy for 2027",
      "hasbro was the sp 500s worst stock monday days before christmas",
+     "jakks pacific announces new toy collection inspired by sonic the hedge",
+     "jakks pacific launches allnew toy line inspired by paramount pictures",
      "will gaming amortization mask hasbros cash flow strength in 2027"
     ],
     "sec_vistos": [
@@ -3460,13 +3475,13 @@
    "EURUSD": {
     "nombre": "Euro/dólar (para pasar tus acciones de dólares a euros)",
     "sector": "materia prima",
-    "fecha": "2027-01-01",
-    "fecha_anterior": "2026-12-31",
+    "fecha": "2026-12-31",
+    "fecha_anterior": "2026-12-30",
     "cierre": 1.06,
-    "cambio_pct": -0.43,
-    "cambio_5d_pct": -1.2,
+    "cambio_pct": -0.3,
+    "cambio_5d_pct": -1.0,
     "sigma_pct": 0.41,
-    "veces_normal": 1.0,
+    "veces_normal": 0.7,
     "volumen_rel": null,
     "grande": false,
     "porque": "Movimiento normal.",

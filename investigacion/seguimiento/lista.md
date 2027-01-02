@@ -101,9 +101,10 @@ Cierre 37.12 (2026-12-31) · 5 días -7.4 % · lo normal en un día: ±3.87 %.
 ## AXTI · AXT Inc — ▼ -5.1 % · volumen 1.0x lo normal
 Cierre 30.65 (2026-12-31) · 5 días -16.3 % · lo normal en un día: ±6.68 %.
 - **Por qué:** No hay ninguna noticia que lo explique en las fuentes gratuitas (puede ser flujo de compras/ventas, sector o algo que aún no ha salido). No se inventa una causa.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 1 titular nuevo.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 82 % de 11.
+  - 2027-01-01 · [Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers](https://finnhub.io/api/news?id=7aa2a0afd01a7639afac448375653c1f44d754a654e48daa63f2876a8500f5c8)
 
 ## PSIX · Power Solutions International — ▼ -2.2 % · volumen 0.6x lo normal
 Cierre 34.49 (2026-12-31) · 5 días -11.8 % · lo normal en un día: ±5.06 %.
@@ -220,9 +221,11 @@ Cierre 62.22 (2026-12-31) · 5 días +1.5 % · lo normal en un día: ±1.65 %.
 ## JAKK · JAKKS Pacific, Inc. — ▲ +1.1 % · volumen 0.6x lo normal
 Cierre 30.73 (2026-12-31) · 5 días -0.4 % · lo normal en un día: ±2.47 %.
 - **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
+- **Qué cambió:** 2 titulares nuevos.
 - **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-17.
 - Analistas que dicen comprar: 88 % de 8.
+  - 2027-01-01 · [JAKKS Pacific Announces New Toy Collection Inspired by Sonic the Hedgehog 4](https://www.globenewswire.com/news-release/2027/01/01/3429003/0/en/jakks-pacific-launches-all-new-toy-line-inspired-by-paramount-pictures-sonic-the-hedgehog-4.html)
+  - 2027-01-01 · [JAKKS Pacific Launches All-New Toy Line Inspired by Paramount Pictures’ Sonic the Hedgehog 4](https://finnhub.io/api/news?id=30d0e29d8b3aa08bf1a86d140bc70f4789d61676a8b902c1891c574a066493a8)
 
 ## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.7 % · volumen 0.7x lo normal
 Cierre 35.83 (2026-12-31) · 5 días +1.2 % · lo normal en un día: ±2.35 %.
@@ -232,8 +235,8 @@ Cierre 35.83 (2026-12-31) · 5 días +1.2 % · lo normal en un día: ±2.35 %.
 
 # Materias primas
 
-## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.4 %
-Cierre 1.06 (2027-01-01) · 5 días -1.2 % · lo normal en un día: ±0.41 %.
+## EURUSD · Euro/dólar (para pasar tus acciones de dólares a euros) — ▼ -0.3 %
+Cierre 1.06 (2026-12-31) · 5 días -1.0 % · lo normal en un día: ±0.41 %.
 - **Por qué:** Movimiento normal.
 - **Qué cambió:** nada nuevo.
 
