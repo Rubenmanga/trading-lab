@@ -1,7 +1,7 @@
-# Radar de fases III · 2027-01-01
+# Radar de fases III · 2027-01-02
 
 **Resumen en 5 líneas**
-1. 1397 ensayos de fase 3 de empresas terminan entre hace 4 meses y dentro de 12; 135 son de 98 empresas cotizadas de menos de 8.000 M$.
+1. 1395 ensayos de fase 3 de empresas terminan entre hace 4 meses y dentro de 12; 135 son de 98 empresas cotizadas de menos de 8.000 M$.
 2. 22 pueden dar datos en los próximos 90 días.
 3. Mejor nota: MLTX (81/100, Sonelokimab, Risankizumab).
 4. ⚠️ Alto riesgo: el día de los datos la acción puede subir +80 % o caer −70 %. El stop no protege.
