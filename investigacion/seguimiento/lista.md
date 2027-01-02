@@ -186,37 +186,11 @@ Cierre 19.24 (2026-12-31) · 5 días -4.5 % · lo normal en un día: ±2.41 %.
 - Analistas que dicen comprar: 92 % de 12.
   - 2027-01-01 · [Delcath Systems (NASDAQ:DCTH): Minervini Trend Strength Meets High-Growth Momentum](https://finnhub.io/api/news?id=a328ec1f3dadb0f2fd609e288c7caebc26a16a9bf81f2c86f6903806364b7864)
 
-## UVE · UNIVERSAL INSURANCE HOLDINGS IN — ▼ -0.1 % · volumen 1.0x lo normal
-Cierre 44.45 (2026-12-31) · 5 días +0.1 % · lo normal en un día: ±1.25 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-22.
-- Analistas que dicen comprar: 0 % de 9.
-  - 2026-12-29 · [UVE Stock Outperforms Industry, Trades at a Premium: Time to Exit?](https://finnhub.io/api/news?id=f1da420e7316d233a0247b393c0f1977b3b91cf47be927037f12ff2302b76148)
-  - 2026-12-29 · [HRTG's Geographic Expansion Helps Offset Florida Pricing Pressure](https://finnhub.io/api/news?id=7ac9456d6bf43dfc6912b2f9e563620aa3bde15ef931427e0c2ea9752a41d63f)
-
-## SBC · SBC Medical Group Holdings Inco — ▼ -2.5 % · volumen 0.6x lo normal
-Cierre 5.86 (2026-12-31) · 5 días -8.4 % · lo normal en un día: ±3.32 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** 1 titular nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-03-25.
-- Analistas que dicen comprar: 86 % de 7.
-  - 2026-12-30 · [SBC Medical: Cheap On Paper, But Related-Party Transactions Make Me Skeptical](https://finnhub.io/api/news?id=a1864882166eae6d05797aef43189e21e470a2fd9d1629060e3b4585210e7094)
-  - 2026-12-29 · [SBC Medical Group Holdings Inc. Completes Acquisition of Sakura Vision](https://www.businesswire.com/newsroom/industry/health)
-  - 2026-12-29 · [SBC Medical Completes Acquisition of Sakura Vision, Management Support Provider to Sakura Eye Clinic](https://finnhub.io/api/news?id=73fe7cc975c6914b91a5b3987af5aeff81669d97e1d75e59c73ae912489fd2b5)
-
 ## AII · American Integrity Insurance Gr — ▼ -2.1 % · volumen 1.3x lo normal
 Cierre 28.92 (2026-12-31) · 5 días -1.2 % · lo normal en un día: ±1.99 %.
 - **Por qué:** Movimiento normal para esta acción.
 - **Qué cambió:** nada nuevo.
 - Analistas que dicen comprar: 80 % de 10.
-
-## IBEX · IBEX Limited — ▲ +0.3 % · volumen 1.1x lo normal
-Cierre 62.22 (2026-12-31) · 5 días +1.5 % · lo normal en un día: ±1.65 %.
-- **Por qué:** Movimiento normal para esta acción.
-- **Qué cambió:** nada nuevo.
-- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
-- Analistas que dicen comprar: 0 % de 7.
 
 ## JAKK · JAKKS Pacific, Inc. — ▲ +1.1 % · volumen 0.6x lo normal
 Cierre 30.73 (2026-12-31) · 5 días -0.4 % · lo normal en un día: ±2.47 %.
@@ -226,6 +200,31 @@ Cierre 30.73 (2026-12-31) · 5 días -0.4 % · lo normal en un día: ±2.47 %.
 - Analistas que dicen comprar: 88 % de 8.
   - 2027-01-01 · [JAKKS Pacific Announces New Toy Collection Inspired by Sonic the Hedgehog 4](https://www.globenewswire.com/news-release/2027/01/01/3429003/0/en/jakks-pacific-launches-all-new-toy-line-inspired-by-paramount-pictures-sonic-the-hedgehog-4.html)
   - 2027-01-01 · [JAKKS Pacific Launches All-New Toy Line Inspired by Paramount Pictures’ Sonic the Hedgehog 4](https://finnhub.io/api/news?id=30d0e29d8b3aa08bf1a86d140bc70f4789d61676a8b902c1891c574a066493a8)
+
+## IBEX · IBEX Limited — ▲ +0.3 % · volumen 1.1x lo normal
+Cierre 62.22 (2026-12-31) · 5 días +1.5 % · lo normal en un día: ±1.65 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-03.
+- Analistas que dicen comprar: 0 % de 7.
+
+## DFIN · Donnelley Financial Solutions,  — ▼ -2.5 % · volumen 0.6x lo normal
+Cierre 56.39 (2026-12-31) · 5 días -4.1 % · lo normal en un día: ±1.91 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** nada nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-15 (antes de abrir).
+- Analistas que dicen comprar: 89 % de 9.
+  - 2026-12-29 · [Should Value Investors Buy Donnelley Financial Solutions (DFIN) Stock?](https://finnhub.io/api/news?id=dfaa20483ded27b3cce3e81d85402162a10007a7dab14f92fe50b69799670ca0)
+  - 2026-12-29 · [Donnelley Financial (NYSE:DFIN): A GARP Stock With Strong Returns and Attractive Valuation](https://finnhub.io/api/news?id=f3efa1d7fe667c7e9a00338ed2a4f681262b7caed200a8d08462c97b62f694f6)
+
+## OPRT · Oportun Financial Corporation — ▼ -0.5 % · volumen 1.3x lo normal
+Cierre 10.71 (2026-12-31) · 5 días +1.9 % · lo normal en un día: ±3.31 %.
+- **Por qué:** Movimiento normal para esta acción.
+- **Qué cambió:** 1 titular nuevo.
+- **Próximos catalizadores:** Resultados (fecha estimada por Finnhub) el 2027-02-24.
+- Analistas que dicen comprar: 70 % de 10.
+  - 2026-12-31 · [Is Oportun Financial (OPRT) Stock Undervalued Right Now?](https://finnhub.io/api/news?id=2b5671372569efbb6b151c9d1ee788c48d227571dbb3db60c5a10c328ea1aac1)
+  - 2026-12-28 · [Here's Why Investors Should Hold Houlihan Lokey Stock for Now](https://finnhub.io/api/news?id=1003baa9b4c4f9e4c7aec065510f2932aa126c7733cf320364d9673fbeadae9a)
 
 ## CCSI · Consensus Cloud Solutions, Inc. — ▼ -0.7 % · volumen 0.7x lo normal
 Cierre 35.83 (2026-12-31) · 5 días +1.2 % · lo normal en un día: ±2.35 %.

@@ -1,6 +1,6 @@
 # Carpeta del día · 02/01/2027
 
-_Resumen automático, sin IA. Precios y avisos del 2027-01-02 03:08 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2027-01-02 03:41 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 8.61 $ está en su zona de entrada (≤ 9.8), potencial 63% hasta objetivo
@@ -30,8 +30,7 @@ _Resumen automático, sin IA. Precios y avisos del 2027-01-02 03:08 UTC. Sigues 
 - Nada.
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #8 **DFIN** · nota 67.6 · Calidad barata
-- #9 **OPRT** · nota 67.3 · Líder en tendencia
+- #10 **DFIN** · nota 67.5 · Calidad barata
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **DYN** FDA 21/01: FDA decide sobre z-rostudirsen (Duchenne exón 51); datos en DM1 en T1-2027 (binaria)
