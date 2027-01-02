@@ -1,4 +1,4 @@
-# Laboratorio intradía · 2027-01-01
+# Laboratorio intradía · 2027-01-02
 
 **Resumen**
 
