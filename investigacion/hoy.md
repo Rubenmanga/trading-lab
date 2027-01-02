@@ -1,6 +1,6 @@
-# Carpeta del día · 01/01/2027
+# Carpeta del día · 02/01/2027
 
-_Resumen automático, sin IA. Precios y avisos del 2027-01-01 04:00 UTC. Sigues 22 acciones._
+_Resumen automático, sin IA. Precios y avisos del 2027-01-02 03:08 UTC. Sigues 22 acciones._
 
 ## 🔔 Avisos de hoy
 - **ZONA DE ENTRADA** · ZVRA a 8.61 $ está en su zona de entrada (≤ 9.8), potencial 63% hasta objetivo
@@ -9,16 +9,13 @@ _Resumen automático, sin IA. Precios y avisos del 2027-01-01 04:00 UTC. Sigues 
 - **ZONA DE ENTRADA** · PSIX a 34.49 $ está en su zona de entrada (≤ 35.0), potencial 39% hasta objetivo
 - **TESIS EN PELIGRO** · PLAB a 18.86 $ ha caído bajo el stop de tesis (21.0). Revisar.
 - **TESIS EN PELIGRO** · BLBD a 35.31 $ ha caído bajo el stop de tesis (50.0). Revisar.
-- … y 2 más
+- … y 1 más
 
 ## 📰 Hechos nuevos en tus expedientes (últimos 4 días)
-- 31/12 **PLAB** · 1 aviso de compra/venta de directivos (Form 4)
+- 31/12 **PLAB** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -4.17 %)
 - 30/12 **GSL** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -0.72 %)
 - 30/12 **ANIP** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -1.43 %)
 - 29/12 **COHU** · 1 aviso de compra/venta de directivos (Form 4) (1 día: -3.63 %)
-- 28/12 **SLS** · Aviso oficial de hecho relevante (8-K 7.01,9.01) (1 día: -4.96 %)
-- 28/12 **PLAB** · Aviso oficial de hecho relevante (8-K 8.01,9.01) (1 día: 4.42 %)
-- … y 1 más
 
 ## 🎯 Dentro de su zona de entrada
 - **ZVRA** a 8.61 $ ≤ zona 9.8, objetivo 14 (+63 %), stop de tesis 7.7 · comprar_en_zona
@@ -30,10 +27,11 @@ _Resumen automático, sin IA. Precios y avisos del 2027-01-01 04:00 UTC. Sigues 
 - … y 1 más
 
 ## 📅 Catalizadores en los próximos 14 días
-- 01/01 **HRTG** · Recompras nuevas 50 M$ (desde 1-ene-2027)
+- Nada.
 
 ## 🆕 Nuevas en el top 10 del ranking
-- #4 **UVE** · nota 69.5 · Calidad barata
+- #8 **DFIN** · nota 67.6 · Calidad barata
+- #9 **OPRT** · nota 67.3 · Líder en tendencia
 
 ## 🧪 Fases III y decisiones de medicamentos en 60 días (radar, alto riesgo)
 - ⚠️ **DYN** FDA 21/01: FDA decide sobre z-rostudirsen (Duchenne exón 51); datos en DM1 en T1-2027 (binaria)

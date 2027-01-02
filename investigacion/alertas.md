@@ -1,6 +1,6 @@
 # Alertas de medio plazo
 
-_Actualizado: 2027-01-01T04:00:59+00:00_
+_Actualizado: 2027-01-02T03:08:43+00:00_
 
 - **ZONA DE ENTRADA** · ZVRA a 8.61 $ está en su zona de entrada (≤ 9.8), potencial 63% hasta objetivo
 - **REVISAR ANÁLISIS** · ZVRA: el análisis es del 2026-11-30; conviene repasarlo
@@ -20,5 +20,4 @@ _Actualizado: 2027-01-01T04:00:59+00:00_
 - **REVISAR ANÁLISIS** · REPX: el análisis es del 2026-11-30; conviene repasarlo
 - **REVISAR ANÁLISIS** · GSL: el análisis es del 2026-11-30; conviene repasarlo
 - **REVISAR ANÁLISIS** · ANIP: el análisis es del 2026-11-30; conviene repasarlo
-- **CATALIZADOR CERCA** · HRTG: 'Recompras nuevas 50 M$ (desde 1-ene-2027)' el 2027-01-01 (en 0 días)
 - **REVISAR ANÁLISIS** · HRTG: el análisis es del 2026-11-30; conviene repasarlo
