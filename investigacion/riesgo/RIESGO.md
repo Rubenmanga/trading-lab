@@ -1,4 +1,4 @@
-# Control de riesgo · 2027-01-01
+# Control de riesgo · 2027-01-02
 
 - **¿Puede abrir hoy?** Sí
 - Hoy +0.00 % · semana +0.00 % · total -0.51 %
